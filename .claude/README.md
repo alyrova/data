@@ -19,7 +19,7 @@ Agent setup for this repository. `AGENTS.md` at the root holds the rules; these 
 
 ## Hooks
 
-A hook is a backstop for a rule with no exceptions. It matches the command text, so a very unusual command can slip past; the deny rules and the reviewer cover that. Needs `jq`.
+A hook is a backstop for a rule with no exceptions. It matches the command text, so a very unusual command can slip past; the deny rules and the review cover that. Needs `jq`.
 
 | Script                | When                    | What it does                                                                                     |
 | --------------------- | ----------------------- | ------------------------------------------------------------------------------------------------ |
@@ -27,16 +27,15 @@ A hook is a backstop for a rule with no exceptions. It matches the command text,
 | `block-secrets.sh`    | Bash, Read, Edit, Write | Blocks `.env*`, key files and `secrets/`. `.env.example` is allowed.                             |
 | `stop-verify.sh`      | Stop                    | Runs `pnpm validate` when `datasets/`, `LICENSES/`, `LICENSE` or `scripts/` changed. Exit 2 blocks the end of the turn. |
 
-## Agents
+## Plugins and agents
 
-| Agent         | Model  | Effort | Job                                                                                                  |
-| ------------- | ------ | ------ | ---------------------------------------------------------------------------------------------------- |
-| `pr-builder`  | Sonnet | medium | Build one briefed change in its own worktree and open one small PR. Never a release.                 |
-| `test-author` | Sonnet | medium | Write the failing tests from the brief first, in its own worktree. Files under `tests/` only.        |
-| `reviewer`    | Sonnet | high   | Read-only review against the brief, `AGENTS.md`, the privacy gate and the licence rules. Opus at R2. |
-| `test-runner` | Haiku  | low    | Run the checks you name; return only failures.                                                       |
+`settings.json` enables the shared marketplace `alyrova` (the `alyrova/alyrova` repository, `plugins/`) and its two plugins,
+`alyrova-engineering` and `alyrova-business` (D-76). This folder keeps only what belongs to this repository: the hooks, the
+settings and the `verify` skill, which holds the privacy gate and licence review checklist.
 
-Every agent ends with the same `HANDOFF` block. Skills: `verify` runs the checks for what changed.
+The agents come from the plugins: `code-reviewer`, `security-auditor`, `researcher` and `test-writer` (in `alyrova-engineering`),
+and `business-reviewer` (in `alyrova-business`). A plugin agent cannot carry hooks or permissions, so those stay in
+`settings.json`. Every agent ends with the same `HANDOFF` block.
 
 ## Models and budget
 

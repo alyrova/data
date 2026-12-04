@@ -1,6 +1,6 @@
 ---
 name: verify
-description: Run the checks for what changed in this repository: validate, Biome, tsc, and the tests. Use before every commit and before opening a pull request. Never publishes a release.
+description: "Run the checks for what changed in this repository: validate, Biome, tsc, and the tests. Use before every commit and before opening a pull request. Never publishes a release."
 ---
 
 # Verify what changed
@@ -19,10 +19,26 @@ The repository is small, so the checks are the same for every change. Run all of
 6. **Release dry run**, only when `datasets/`, `LICENSES/`, `LICENSE` or `scripts/release.ts` changed: `pnpm release`. It writes
    `dist/` (ignored by Git) and prints the tarball's SHA-256. Do not upload it. A person makes the GitHub release.
 
-## Privacy gate
+One test file: `pnpm exec vitest run tests/<file>`.
 
-For a new or changed record, check by eye what a script cannot: no real person, family, home address, account number or private
-entity. If in doubt, leave the record out and ask. See `AGENTS.md`.
+## Privacy gate and licences
+
+`pnpm validate` cannot see everything. Read every new or changed record and source by eye. This is the main review for this
+repository; `code-reviewer` and a person read it the same way.
+
+- **Privacy:** no real person, family member, trust or private entity. No home address, phone number, email address, account
+  number or travel plan. A published business contact only when the validator lists it. If in doubt, leave the record out and
+  ask. Never move anything that names a founder's family, a trust or a private entity.
+- **Licences:** every new upstream source is named in the dataset's `schema.json` (`x-upstream`) and has a file in `LICENSES/`
+  with the owner's own words on its terms, from a page someone read. A source we did not read is "link only": facts and a link,
+  no copied text.
+- **Schemas:** a new field is a schema change in the same pull request. Every data file is in `x-files`. Ids are unique where
+  `x-files` says so. No repeated JSON key.
+- **Datasets:** each has `README.md`, `schema.json` and `sources.md`. After a change to links, `pnpm sources:list` regenerated the
+  hosts table.
+- **Releases:** a published tarball never changes; a new version is made instead. The pull request creates no release.
+- **Pins and config:** Node and pnpm agree in `mise.toml`, `.nvmrc` and `package.json`. A config file has `@purpose` and `@why`
+  where the format allows comments. No secret and no `.env*`.
 
 ## Never
 
