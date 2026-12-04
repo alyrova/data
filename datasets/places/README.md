@@ -29,8 +29,15 @@ How it is rebuilt: `pnpm places:import` joins research runs into `us.json` and a
 
 ## Sources
 
-- Official pages first: state agencies, the Census Bureau, BEA, FEMA, the FAA and CMS. An aggregator only as a fallback, and its note says so.
-- **Open question:** about one value in five names the Tax Foundation as its source. See [LICENSES/tax-foundation.md](../../LICENSES/tax-foundation.md).
+- Official pages first: state agencies, the Census Bureau, the IRS, BEA, FEMA, the FAA and CMS. An aggregator only as a fallback, and its note says so.
+- **Tax values come from government pages only.** Version 2026.12.0 replaced every value taken from the Tax Foundation (decision D-73). State sales
+  tax rates come from the IRS Instructions for Schedule A (2025). Income, corporate and death tax values come from state pages or state legislative
+  reports. Each value names its page and the day we read it.
+- **Gaps.** Where we have not yet read a government page, the value is null with a note. Null means unknown and is never scored.
+- **Dropped measures.** Three measures are gone from this release because no government source we could read gives them for every state:
+  `sales_tax_avg_local_rate` (combined local sales tax rates are compiled only by private groups), `property_tax_effective_rate` (the Census
+  Bureau's American Community Survey has the inputs, but its API could not be reached for this release) and `capital_gains` (no national
+  government table; each state sets its own rules). Use each state's own page for these.
 
 The list of sources and a table of every web host linked are in [sources.md](sources.md).
 
@@ -39,7 +46,8 @@ The list of sources and a table of every web host linked are in [sources.md](sou
 Our own work in this dataset (the records, the structure and the notes) is under [CC BY 4.0](../../LICENSE) (decision D-73).
 Suggested credit: "Alyrova open data (alyrova/data), places". Upstream terms are kept and named per source:
 
-- **Tax Foundation values are under CC BY-NC 4.0 and need a decision before this repository goes public:** [LICENSES/tax-foundation.md](../../LICENSES/tax-foundation.md).
+- Tax rates and rules: federal pages are in [LICENSES/us-government-works.md](../../LICENSES/us-government-works.md). State and legislature pages are
+  facts and links only, in [LICENSES/publishers-link-only.md](../../LICENSES/publishers-link-only.md). No Tax Foundation value remains.
 - Map outlines: [LICENSES/us-census-boundaries.md](../../LICENSES/us-census-boundaries.md).
 - Federal facts: [LICENSES/us-government-works.md](../../LICENSES/us-government-works.md).
 - Other aggregators and publishers: facts and links only, [LICENSES/publishers-link-only.md](../../LICENSES/publishers-link-only.md).

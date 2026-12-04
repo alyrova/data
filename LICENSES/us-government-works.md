@@ -7,7 +7,8 @@
 - **Whose pages:** federal agencies we link to or take facts from, among them the Bureau of Labor Statistics, the Centers for
   Medicare and Medicaid Services, the Internal Revenue Service, the Federal Aviation Administration, FEMA, the CDC, the Census
   Bureau, the Department of Labor, the Social Security Administration and the Department of Agriculture.
-- **What we took:** facts (rates, dates, rules, counts) in our own words, each with the page it came from and the day we read it.
+- **What we took:** facts (rates, dates, rules, counts) in our own words, each with the page it came from and the day we read it. For
+  places, state sales tax rates come from the IRS Instructions for Schedule A (2025), read on 4 December 2026.
 - **Limits:** the rule covers a work made by a federal employee as part of the job. A page may carry a photograph, a logo or a
   table licensed from someone else, and the rule does not cover that. We took none. State and local government pages follow
   state or local law, and the states differ; we take facts and a link from them, not their text.

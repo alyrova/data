@@ -19,7 +19,7 @@ Sizes are for version 2026.12.0. Each folder has `README.md` (what it is, fields
 | [costs](datasets/costs/) | What life stages cost by place; what cloud services cost | 181 KB | Five foreign statistics offices, with credit lines |
 | [documents](datasets/documents/) | Government document types, issuers and checks, by country | 440 KB | US federal facts; link only |
 | [insurers](datasets/insurers/) | Insurers, claim channels, regulators, public programs | 228 KB | Link only |
-| [places](datasets/places/) | US states and metros compared on tax, law, cost, risk and travel, with map outlines | 1.7 MB | Census outlines; Tax Foundation question open |
+| [places](datasets/places/) | US states and metros compared on tax, law, cost, risk and travel, with map outlines | 1.7 MB | Census outlines; US government facts |
 | [platforms](datasets/platforms/) | Platforms a person, company or family office might connect | 952 KB | Link only |
 | [processes](datasets/processes/) | How things are done with an authority | 166 KB | US federal facts; link only |
 | [sources](datasets/sources/) | World Factbook, Natural Earth and Wikidata snapshots and the cross-check | 2.8 MB | Public domain; public domain; CC0 |

@@ -17,13 +17,12 @@ One file per source. A dataset names its sources in `schema.json` (`x-upstream`)
 | File | Source | Terms | Taken into |
 | ---- | ------ | ----- | ---------- |
 | [natural-earth.md](natural-earth.md) | Natural Earth | Public domain | sources |
-| [cia-world-factbook.md](cia-world-factbook.md) | CIA World Factbook (last edition, via a copy) | Public domain (US Government work) | sources |
+| [cia-world-factbook.md](cia-world-factbook.md) | CIA World Factbook (last edition, via a copy) | Public domain (US Government work; CIA site policy) | sources |
 | [wikidata.md](wikidata.md) | Wikidata | CC0 1.0 | sources (no values yet) |
 | [unicode-cldr.md](unicode-cldr.md) | Unicode CLDR release 48 | Unicode License v3 | atlas |
 | [us-census-boundaries.md](us-census-boundaries.md) | US Census Bureau cartographic boundaries, via us-atlas | US Government work; ISC for the TopoJSON | places |
 | [us-government-works.md](us-government-works.md) | US federal agencies (BLS, CMS, IRS, FAA, FEMA, CDC and others) | Not under copyright (17 U.S.C. 105) | most datasets |
 | [national-statistics-offices.md](national-statistics-offices.md) | Statistics Canada, INE (Spain), Istat, INEGI, SingStat | Each office's open licence | costs |
-| [tax-foundation.md](tax-foundation.md) | Tax Foundation tables | CC BY-NC 4.0 | places (open question) |
 | [publishers-link-only.md](publishers-link-only.md) | Everyone else we link to | Not individually checked | all datasets |
 
 ## What we did not do

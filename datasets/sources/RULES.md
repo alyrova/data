@@ -40,8 +40,9 @@ address, its archives included, now shows that notice. No official edition is pu
 read the last edition from `factbook/factbook.json`, a copy of the cia.gov country profiles in
 the CIA's own JSON format that refreshed weekly until the shutdown. Its newest facts are from
 December 2025. Every value is marked as from that copy. The Factbook is a US Government work,
-so it has no copyright (17 U.S.C. 105); the CIA's own statement saying so has been taken down
-with the rest of the site.
+so it has no copyright (17 U.S.C. 105). The CIA's site policy says the same for cia.gov:
+"Unless a copyright is indicated, information on our website is in the public domain" (read
+4 December 2026 at <https://www.cia.gov/site-policies>). The CIA asks only that it be cited as the source.
 
 ## Run it
 

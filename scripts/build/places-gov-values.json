@@ -1,0 +1,1584 @@
+{
+  "checked": "2026-12-04",
+  "checkedBy": "research:gov-sources-d73",
+  "drop": ["sales_tax_avg_local_rate", "property_tax_effective_rate", "capital_gains"],
+  "values": {
+    "sales_tax_state_rate": {
+      "AL": {
+        "value": 4.0,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "AZ": {
+        "value": 5.6,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "AR": {
+        "value": 6.5,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "CA": {
+        "value": 7.25,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "CO": {
+        "value": 2.9,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "CT": {
+        "value": 6.35,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "DC": {
+        "value": 6.0,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "FL": {
+        "value": 6.0,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "GA": {
+        "value": 4.0,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "HI": {
+        "value": 4.0,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "ID": {
+        "value": 6.0,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "IL": {
+        "value": 6.25,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "IN": {
+        "value": 7.0,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "IA": {
+        "value": 6.0,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "KS": {
+        "value": 6.5,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "KY": {
+        "value": 6.0,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "LA": {
+        "value": 5.0,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "ME": {
+        "value": 5.5,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "MD": {
+        "value": 6.0,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "MA": {
+        "value": 6.25,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "MI": {
+        "value": 6.0,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "MN": {
+        "value": 6.88,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "MS": {
+        "value": 7.0,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "MO": {
+        "value": 4.23,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "NE": {
+        "value": 5.5,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "NV": {
+        "value": 6.85,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "NJ": {
+        "value": 6.63,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "NM": {
+        "value": 4.88,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "NY": {
+        "value": 4.0,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "NC": {
+        "value": 4.75,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "ND": {
+        "value": 5.0,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "OH": {
+        "value": 5.75,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "OK": {
+        "value": 4.5,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "PA": {
+        "value": 6.0,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "RI": {
+        "value": 7.0,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "SC": {
+        "value": 6.0,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "SD": {
+        "value": 4.2,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "TN": {
+        "value": 7.0,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "TX": {
+        "value": 6.25,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "UT": {
+        "value": 4.85,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "VT": {
+        "value": 6.0,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "VA": {
+        "value": 4.3,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "WA": {
+        "value": 6.5,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "WV": {
+        "value": 6.0,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "WI": {
+        "value": 5.0,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "WY": {
+        "value": 4.0,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025, Optional State Sales Tax Tables)",
+        "note": "State general sales tax rate as printed in the IRS table for tax year 2025. The IRS rounds to two decimals. Local taxes are not included. Page last reviewed 30 April 2026."
+      },
+      "AK": {
+        "value": 0,
+        "asOf": "2025",
+        "url": "https://www.irs.gov/instructions/i1040sca",
+        "publisher": "Internal Revenue Service (Instructions for Schedule A, 2025)",
+        "note": "IRS: \"Residents of Alaska do not have a state sales tax.\" Some Alaska localities levy their own sales tax."
+      },
+      "DE": {
+        "value": 0,
+        "asOf": "2026",
+        "url": "https://revenue.delaware.gov/business-tax-forms/doing-business-in-delaware/step-4-gross-receipts-taxes/",
+        "publisher": "Delaware Division of Revenue",
+        "note": "\"Delaware does not impose a state or local sales tax.\" Page last modified 9 Jan 2026."
+      },
+      "MT": {
+        "value": 0,
+        "asOf": "2026",
+        "url": "https://revenue.mt.gov/taxes/general-sales-tax",
+        "publisher": "Montana Department of Revenue",
+        "note": "\"Montana does not have a general-use sales tax.\" The page shows only a 2026 copyright footer."
+      },
+      "NH": {
+        "value": 0,
+        "asOf": "2026",
+        "url": "https://www.revenue.nh.gov/resource-center/frequently-asked-questions/general-information",
+        "publisher": "New Hampshire Department of Revenue Administration",
+        "note": "\"There is no general sales tax on goods purchased in New Hampshire.\" The page shows no date."
+      },
+      "OR": {
+        "value": 0,
+        "asOf": "2026",
+        "url": "https://www.oregon.gov/dor/programs/businesses/pages/sales-tax.aspx",
+        "publisher": "Oregon Department of Revenue",
+        "note": "\"Oregon doesn't have a general sales or use/transaction tax.\" The page shows no date."
+      }
+    },
+    "income_tax_top_rate": {
+      "AL": {
+        "value": 5,
+        "asOf": "2022-08-05",
+        "url": "https://www.revenue.alabama.gov/faqs/what-is-alabamas-individual-income-tax-rate/",
+        "publisher": "Alabama Department of Revenue",
+        "note": "Top bracket is 5% on taxable income over $3,000 (single) or $6,000 (joint). The page gives no tax year; its metadata date is 5 Aug 2022."
+      },
+      "CA": {
+        "value": 12.3,
+        "asOf": "2025",
+        "url": "https://www.ftb.ca.gov/forms/2025/2025-540-tax-rate-schedules.pdf",
+        "publisher": "California Franchise Tax Board",
+        "note": "Top bracket of the 2025 rate schedule, 12.3% above $742,953 (single). The separate 1% Mental Health Services Tax on taxable income over $1 million is not in this figure."
+      },
+      "DC": {
+        "value": 10.75,
+        "asOf": "2022-01-01",
+        "url": "https://otr.cfo.dc.gov/page/dc-individual-and-fiduciary-income-tax-rates",
+        "publisher": "DC Office of Tax and Revenue",
+        "note": "10.75% on taxable income over $1,000,000, for tax years beginning after 31 Dec 2021. The page shows no update date."
+      },
+      "GA": {
+        "value": 4.99,
+        "asOf": "2026",
+        "url": "https://dor.georgia.gov/taxes/important-tax-updates",
+        "publisher": "Georgia Department of Revenue",
+        "note": "\"The Georgia income tax rate has been reduced to a flat rate of 4.99%\" (2026 Income Tax Changes)."
+      },
+      "HI": {
+        "value": 11,
+        "asOf": "2025-01-01",
+        "url": "https://tax.hawaii.gov/forms/d_25table-on/d_25table-on_p13/",
+        "publisher": "Hawaii Department of Taxation",
+        "note": "11% on taxable income over $325,000 (single), for tax years beginning after 31 Dec 2024."
+      },
+      "ID": {
+        "value": 5.3,
+        "asOf": "2025",
+        "url": "https://tax.idaho.gov/taxes/income-tax/individual-income/individual-income-tax-rate-schedule/",
+        "publisher": "Idaho State Tax Commission",
+        "note": "Flat 5.3% for tax year 2025 on income above $4,811 (single)."
+      },
+      "IL": {
+        "value": 4.95,
+        "asOf": "2017-07-01",
+        "url": "https://tax.illinois.gov/research/taxrates/income.html",
+        "publisher": "Illinois Department of Revenue",
+        "note": "Flat 4.95% of net income, effective 1 July 2017."
+      },
+      "IN": {
+        "value": 2.95,
+        "asOf": "2026",
+        "url": "https://www.in.gov/dor/resources/tax-rates-and-reports/rates-fees-and-penalties/",
+        "publisher": "Indiana Department of Revenue",
+        "note": "2026 rate 2.95%; the page says it falls to 2.90% in 2027."
+      },
+      "IA": {
+        "value": 3.8,
+        "asOf": "2026",
+        "url": "https://revenue.iowa.gov/press-release/2025-10-21/idr-announces-2026-individual-income-tax-and-interest-rates",
+        "publisher": "Iowa Department of Revenue",
+        "note": "Flat 3.8% for tax year 2026, announced 21 Oct 2025."
+      },
+      "LA": {
+        "value": 3,
+        "asOf": "2025-01-01",
+        "url": "https://revenue.louisiana.gov/individuals/general-resources/individual-income-tax/",
+        "publisher": "Louisiana Department of Revenue",
+        "note": "Flat 3% for taxable years beginning on or after 1 Jan 2025."
+      },
+      "AR": {
+        "value": 3.9,
+        "asOf": "2024-07-15",
+        "url": "https://www.dfa.arkansas.gov/news/income-tax-withholding-tables-adjusted-due-to-most-recent-tax-cut/",
+        "publisher": "Arkansas Department of Finance and Administration",
+        "note": "Top rate cut from 4.4% to 3.9%, announced 15 Jul 2024. A 2026 special session may have changed it; check."
+      },
+      "ME": {
+        "value": 7.15,
+        "asOf": "2026",
+        "url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/2026-05/ind_tax_rate_sched_2026_rev.pdf",
+        "publisher": "Maine Revenue Services",
+        "note": "7.15% on taxable income over $64,850 (single); plus a 2% surcharge above $1,000,000 (single)."
+      },
+      "MI": {
+        "value": 4.25,
+        "asOf": "2026",
+        "url": "https://www.michigan.gov/treasury/news/2026/04/15/state-individual-income-tax-rate-for-2026-tax-year-determined",
+        "publisher": "Michigan Department of Treasury",
+        "note": "Flat 4.25% for tax year 2026, announced 15 Apr 2026."
+      },
+      "MN": {
+        "value": 9.85,
+        "asOf": "2026",
+        "url": "https://www.revenue.state.mn.us/minnesota-income-tax-rates-and-brackets",
+        "publisher": "Minnesota Department of Revenue",
+        "note": "Top bracket 9.85% for tax year 2026, starting at $203,151 (single)."
+      },
+      "MT": {
+        "value": 5.65,
+        "asOf": "2026",
+        "url": "https://revenue.mt.gov/news/recent-news/HB-337",
+        "publisher": "Montana Department of Revenue",
+        "note": "5.65% for tax year 2026 and 5.4% for 2027 (HB 337). Page dated 14 Nov 2025."
+      },
+      "NE": {
+        "value": 4.55,
+        "asOf": "2026-01-01",
+        "url": "https://revenue.nebraska.gov/sites/default/files/doc/research/chronology/4-607table1.pdf",
+        "publisher": "Nebraska Department of Revenue",
+        "note": "Bracket 4 rate, effective 1 Jan 2026, in Table 1 of the department's rate chronology (Rev. 2-2026)."
+      },
+      "NC": {
+        "value": 3.99,
+        "asOf": "2026",
+        "url": "https://www.ncdor.gov/taxes-forms/individual-income-tax/tax-rate-schedules",
+        "publisher": "North Carolina Department of Revenue",
+        "note": "3.99% for 2026 (4.25% for 2025). The page says rates may change for 2027."
+      },
+      "ND": {
+        "value": 2.5,
+        "asOf": "2025",
+        "url": "https://www.tax.nd.gov/individual-income-tax",
+        "publisher": "North Dakota Office of State Tax Commissioner",
+        "note": "2.50% for tax year 2025. The page lists no 2026 rates."
+      },
+      "CT": {
+        "value": 6.99,
+        "asOf": "2025",
+        "url": "https://www.cga.ct.gov/2026/rpt/pdf/2026-R-0057.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2026-R-0057, 20 Mar 2026)",
+        "note": "Top rate 6.99% on taxable income over $500,000 (single), tax year 2025 as shown in the report."
+      },
+      "MA": {
+        "value": 9.0,
+        "asOf": "2025",
+        "url": "https://www.cga.ct.gov/2026/rpt/pdf/2026-R-0057.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2026-R-0057, 20 Mar 2026)",
+        "note": "The regular rate is 5%. The top figure of 9.0% applies to income over $1,083,150 (the 4% surtax on top of 5%), tax year 2025 as shown in the report. Certain capital gains are taxed at higher rates."
+      },
+      "NJ": {
+        "value": 10.75,
+        "asOf": "2025",
+        "url": "https://www.cga.ct.gov/2026/rpt/pdf/2026-R-0057.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2026-R-0057, 20 Mar 2026)",
+        "note": "10.75% on income over $1,000,000, tax year 2025 as shown in the report."
+      },
+      "NY": {
+        "value": 10.9,
+        "asOf": "2025",
+        "url": "https://www.cga.ct.gov/2026/rpt/pdf/2026-R-0057.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2026-R-0057, 20 Mar 2026)",
+        "note": "10.9% on income over $25,000,000, tax year 2025 as shown in the report. New York City adds its own resident income tax."
+      },
+      "RI": {
+        "value": 5.99,
+        "asOf": "2025",
+        "url": "https://www.cga.ct.gov/2026/rpt/pdf/2026-R-0057.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2026-R-0057, 20 Mar 2026)",
+        "note": "5.99% on income over $181,650, tax year 2025 as shown in the report."
+      },
+      "OH": {
+        "value": 2.75,
+        "asOf": "2026",
+        "url": "https://codes.ohio.gov/ohio-revised-code/section-5747.02",
+        "publisher": "Ohio Revised Code (Legislative Service Commission), section 5747.02",
+        "note": "Top rate for 2026 is 2.75% on income over $26,050, in the version effective 30 Sep 2025."
+      },
+      "MD": {
+        "value": 5.75,
+        "asOf": "2026",
+        "url": "https://commerce.maryland.gov/about/taxes",
+        "publisher": "Maryland Department of Commerce",
+        "note": "Top state rate 5.75% on income over $250,000 (single) or $300,000 (joint). Counties add a local income tax. The page shows no date."
+      },
+      "AZ": {
+        "value": 2.5,
+        "asOf": "2025",
+        "url": "https://www.azjlbc.gov/revenues/25taxbk.pdf",
+        "publisher": "Arizona Joint Legislative Budget Committee, 2025 Tax Handbook (Nov 2025)",
+        "note": "Flat 2.5% for all filers since tax year 2023."
+      },
+      "CO": {
+        "value": 4.4,
+        "asOf": "2025",
+        "url": "https://content.leg.colorado.gov/agencies/legislative-council-staff/individual-income-tax%C2%A0",
+        "publisher": "Colorado Legislative Council Staff",
+        "note": "Flat 4.40% of federal taxable income after state adjustments. The page does not date the rate; the latest year it mentions is tax year 2025."
+      },
+      "DE": {
+        "value": 6.6,
+        "asOf": "2014-01-01",
+        "url": "https://delcode.delaware.gov/title30/c011/sc01/index.shtml",
+        "publisher": "Delaware Code, Title 30, section 1102",
+        "note": "6.6% of taxable income over $60,000, for taxable years beginning after 31 Dec 2013."
+      },
+      "WV": {
+        "value": 4.82,
+        "asOf": "2026",
+        "url": "https://tax.wv.gov/Documents/Research/WestVirginiaStateTaxOverview.pdf",
+        "publisher": "West Virginia State Tax Department (State Tax Overview, calendar year 2026)",
+        "note": "Top personal income tax rate for calendar year 2026."
+      },
+      "WI": {
+        "value": 7.65,
+        "asOf": "2026",
+        "url": "https://www.revenue.wi.gov/Pages/FAQS/pcs-taxrates.aspx",
+        "publisher": "Wisconsin Department of Revenue",
+        "note": "7.65% for tax year 2026 on taxable income over $332,720 (single). Page dated 23 Nov 2026."
+      },
+      "SC": {
+        "value": 5.21,
+        "asOf": "2026",
+        "url": "https://dor.sc.gov/iit",
+        "publisher": "South Carolina Department of Revenue",
+        "note": "2026 top rate 5.21% (less $966) on taxable income of $30,000 and over; 1.99% below. The page shows no date."
+      },
+      "MO": {
+        "value": 4.7,
+        "asOf": "2025",
+        "url": "https://dor.mo.gov/taxation/individual/tax-types/income/year-changes/",
+        "publisher": "Missouri Department of Revenue",
+        "note": "\"The individual income tax rate for tax year 2025 is 4.7%.\" The page gives no 2026 rate."
+      },
+      "VT": {
+        "value": 8.75,
+        "asOf": "2024",
+        "url": "https://legislature.vermont.gov/Documents/2026/Workgroups/Senate%20Finance/Taxes/W~Patrick%20Titterton~%20Personal%20Income%20Tax%20Overview%20~1-20-2026.pdf",
+        "publisher": "Vermont Joint Fiscal Office (presentation to the Senate Committee on Finance, 20 Jan 2026)",
+        "note": "Top marginal rate 8.75% above $294,600 in the state comparison table, tax year 2024."
+      },
+      "OK": {
+        "value": 4.5,
+        "asOf": "2026",
+        "url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/forms/individuals/current/511-Pkt.pdf",
+        "publisher": "Oklahoma Tax Commission (2026 Form 511 packet)",
+        "note": "Top rate 4.5% for tax year 2026, per the packet's What's New section."
+      },
+      "AK": {
+        "value": 0,
+        "asOf": "2026",
+        "url": "https://www.commerce.alaska.gov/web/dcra/officeofthestateassessor/alaskataxfacts.aspx",
+        "publisher": "Alaska Department of Commerce, Community, and Economic Development",
+        "note": "\"There is no personal state income tax.\" Page revised 4 Nov 2026."
+      },
+      "FL": {
+        "value": 0,
+        "asOf": "2025-08",
+        "url": "https://floridarevenue.com/Forms_library/current/brochure/gt800025.pdf",
+        "publisher": "Florida Department of Revenue (GT-800025, Tax Information for New Residents, R. 08/25)",
+        "note": "\"Florida does not impose personal income tax, inheritance tax, gift taxes, or tax on intangible personal property.\""
+      },
+      "NH": {
+        "value": 0,
+        "asOf": "2025",
+        "url": "https://www.revenue.nh.gov/taxes-glance/interest-dividends-tax",
+        "publisher": "New Hampshire Department of Revenue Administration",
+        "note": "\"The State of New Hampshire does not have an income tax on an individual's reported W-2 wages.\" The interest and dividends tax is repealed for periods beginning after 31 Dec 2024."
+      },
+      "TX": {
+        "value": 0,
+        "asOf": "2026",
+        "url": "https://www.texas.gov/business-taxes/taxes",
+        "publisher": "State of Texas (texas.gov)",
+        "note": "\"Texas does not have a state personal income tax.\" The page shows only a 2026 copyright footer."
+      },
+      "WY": {
+        "value": 0,
+        "asOf": "2026",
+        "url": "https://www.wyo.gov/about-wyoming",
+        "publisher": "State of Wyoming (wyo.gov)",
+        "note": "\"Wyoming does not possess an individual or corporate income tax.\" The page shows only a 2026 copyright footer."
+      },
+      "TN": {
+        "value": 0,
+        "asOf": "2021-01-01",
+        "url": "https://revenue.support.tn.gov/hc/en-us/articles/360057828631-HIT-3-Hall-Income-Tax-Repealed-Beginning-January-1-2021",
+        "publisher": "Tennessee Department of Revenue",
+        "note": "The Hall income tax, on interest and dividends, was \"fully repealed beginning January 1, 2021.\" The page does not mention wages; Tennessee has not taxed wage income. Read as no personal income tax."
+      },
+      "NM": {
+        "value": 5.9,
+        "asOf": "2025",
+        "url": "https://realfile.tax.newmexico.gov/2025trt.pdf",
+        "publisher": "New Mexico Taxation and Revenue Department (2025 Tax Rate Table)",
+        "note": "Top rate 5.9% on taxable income over $210,000 (single), tax year 2025."
+      },
+      "PA": {
+        "value": 3.07,
+        "asOf": "2004-01-01",
+        "url": "https://www.pa.gov/agencies/revenue/resources/tax-rates/personal-income-tax-rates",
+        "publisher": "Pennsylvania Department of Revenue",
+        "note": "Flat 3.07%. The department's table lists it for tax years \"2004 - Present\"."
+      },
+      "VA": {
+        "value": 5.75,
+        "asOf": "2025",
+        "url": "https://www.tax.virginia.gov/sites/default/files/vatax-pdf/tax-table-2025.pdf",
+        "publisher": "Virginia Department of Taxation (tax rate schedule, Rev. 05/26)",
+        "note": "Top rate 5.75% on Virginia taxable income over $17,000 (the file is the 2025 table, revised 05/26)."
+      },
+      "OR": {
+        "value": 9.9,
+        "asOf": "2025",
+        "url": "https://www.oregon.gov/dor/programs/individuals/Documents/Full-year%20resident%20tax%20tables.pdf",
+        "publisher": "Oregon Department of Revenue (2025 full-year resident tax chart)",
+        "note": "Top rate 9.9% on taxable income over $125,000 (single), tax year 2025."
+      },
+      "UT": {
+        "value": 4.45,
+        "asOf": "2026-01-01",
+        "url": "https://le.utah.gov/xcode/Title59/Chapter10/C59-10-S104_2026050620260506.html",
+        "publisher": "Utah Code, section 59-10-104 (Utah Legislature)",
+        "note": "Flat 4.45% for taxable years beginning on or after 1 Jan 2026."
+      },
+      "MS": {
+        "value": 4.0,
+        "asOf": "2026",
+        "url": "https://www.dor.ms.gov/individual/tax-rates",
+        "publisher": "Mississippi Department of Revenue",
+        "note": "4% for tax year 2026 on taxable income above $10,000 (4.4% for 2025). The first $10,000 is taxed at 0%."
+      },
+      "KY": {
+        "value": 4,
+        "asOf": "2025",
+        "url": "https://revenue.ky.gov/Individual/Individual-Income-Tax/Pages/default.aspx",
+        "publisher": "Kentucky Department of Revenue",
+        "note": "\"The tax rate is four (4) percent.\" The page does not name a tax year."
+      }
+    },
+    "corporate_income_tax_top_rate": {
+      "IL": {
+        "value": 9.5,
+        "asOf": "2017-07-01",
+        "url": "https://tax.illinois.gov/research/taxrates/income.html",
+        "publisher": "Illinois Department of Revenue",
+        "note": "Income tax 7% plus personal property replacement tax 2.5% for corporations other than S corporations (9.5% combined). Business income tax effective 1 July 2017."
+      },
+      "ME": {
+        "value": 8.93,
+        "asOf": "2025",
+        "url": "https://www.maine.gov/revenue/taxes/income-estate-tax/corporate-income-tax-1120me",
+        "publisher": "Maine Revenue Services",
+        "note": "Top rate 8.93% on income over $3,500,000. The page shows no date."
+      },
+      "MI": {
+        "value": 6,
+        "asOf": "2026",
+        "url": "https://www.michigan.gov/taxes/business-taxes/cit",
+        "publisher": "Michigan Department of Treasury",
+        "note": "6% for C corporations and entities taxed as corporations. Page footer dated 2026."
+      },
+      "MT": {
+        "value": 6.75,
+        "asOf": "2026",
+        "url": "https://revenue.mt.gov/taxes/corporate-income-tax",
+        "publisher": "Montana Department of Revenue",
+        "note": "Standard rate 6.75%. The page shows only a 2026 copyright footer."
+      },
+      "NC": {
+        "value": 2.0,
+        "asOf": "2026",
+        "url": "https://www.ncdor.gov/taxes-forms/corporate-income-franchise-tax/corporate-income-and-franchise-tax-rates",
+        "publisher": "North Carolina Department of Revenue",
+        "note": "2.00% for 2026 (2.25% for 2025)."
+      },
+      "ND": {
+        "value": 4.31,
+        "asOf": "2015",
+        "url": "https://www.tax.nd.gov/business/corporate-income-tax",
+        "publisher": "North Dakota Office of State Tax Commissioner",
+        "note": "Top rate 4.31% on income above $50,000, unchanged since 2015 per the page."
+      },
+      "NY": {
+        "value": 7.25,
+        "asOf": "2026-01-01",
+        "url": "https://www.tax.ny.gov/data/stats/taxfacts/corporation-tax.htm",
+        "publisher": "New York State Department of Taxation and Finance",
+        "note": "Top rate on the business income base, as of 1 Jan 2026. The page was updated 13 May 2026 and says it does not reflect later rate changes."
+      },
+      "PA": {
+        "value": 7.49,
+        "asOf": "2026",
+        "url": "https://www.pa.gov/agencies/revenue/resources/tax-rates/corporation-tax-rates",
+        "publisher": "Pennsylvania Department of Revenue",
+        "note": "Corporate net income tax 7.49% for 2026 (7.99% for 2025)."
+      },
+      "MD": {
+        "value": 8.25,
+        "asOf": "2026",
+        "url": "https://commerce.maryland.gov/about/taxes",
+        "publisher": "Maryland Department of Commerce",
+        "note": "8.25% of net income allocable to Maryland. The page shows no date."
+      },
+      "DE": {
+        "value": 8.7,
+        "asOf": "2026",
+        "url": "https://revenue.delaware.gov/frequently-asked-questions/corporate-income-tax-faqs/",
+        "publisher": "Delaware Division of Revenue",
+        "note": "8.7% of federal taxable income allocated and apportioned to Delaware. Page last modified 8 Sep 2026."
+      },
+      "WV": {
+        "value": 6.5,
+        "asOf": "2026",
+        "url": "https://tax.wv.gov/Documents/Research/WestVirginiaStateTaxOverview.pdf",
+        "publisher": "West Virginia State Tax Department (State Tax Overview, calendar year 2026)",
+        "note": "Corporation net income tax rate for calendar year 2026."
+      },
+      "MO": {
+        "value": 4,
+        "asOf": "2020-01-01",
+        "url": "https://dor.mo.gov/taxation/business/tax-types/corporation-income/",
+        "publisher": "Missouri Department of Revenue",
+        "note": "\"The tax rate is 4 percent for tax years beginning on or after January 1, 2020.\""
+      },
+      "KY": {
+        "value": 5,
+        "asOf": "2026",
+        "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=55419",
+        "publisher": "Kentucky Revised Statutes, KRS 141.040",
+        "note": "5% of taxable net income for taxable years beginning in 2026."
+      },
+      "VT": {
+        "value": 8.5,
+        "asOf": "2026",
+        "url": "https://legislature.vermont.gov/Documents/2026/Workgroups/House%20Ways%20and%20Means/Corporate%20Income%20Tax/W~Patrick%20Titterton~Corporate%20Income%20Tax%20Overview~1-8-2026.pdf",
+        "publisher": "Vermont Joint Fiscal Office (presentation to House Ways and Means, 8 Jan 2026)",
+        "note": "Top rate 8.5% on net corporate income of $25,000 and up."
+      },
+      "WY": {
+        "value": 0,
+        "asOf": "2026",
+        "url": "https://www.wyo.gov/about-wyoming",
+        "publisher": "State of Wyoming (wyo.gov)",
+        "note": "\"Wyoming does not possess an individual or corporate income tax.\""
+      },
+      "SD": {
+        "value": 0,
+        "asOf": "2026",
+        "url": "https://dor.sd.gov/businesses/taxes/",
+        "publisher": "South Dakota Department of Revenue",
+        "note": "\"South Dakota does not impose a corporate income tax.\""
+      },
+      "CA": {
+        "value": 8.84,
+        "asOf": "2025",
+        "url": "https://www.ftb.ca.gov/file/business/tax-rates.html",
+        "publisher": "California Franchise Tax Board",
+        "note": "General C corporation franchise tax rate 8.84%. Page last updated 24 Sep 2025."
+      },
+      "GA": {
+        "value": 4.99,
+        "asOf": "2026",
+        "url": "https://dor.georgia.gov/taxes/corporate-income-and-net-worth-tax",
+        "publisher": "Georgia Department of Revenue",
+        "note": "\"The rate of taxation is 4.99% of a corporation's Georgia taxable net income.\" The page gives no date."
+      },
+      "VA": {
+        "value": 6,
+        "asOf": "2026",
+        "url": "https://www.tax.virginia.gov/corporation-income-tax",
+        "publisher": "Virginia Department of Taxation",
+        "note": "\"The tax rate is 6% of Virginia taxable income.\" The page gives no date for the rate."
+      },
+      "WI": {
+        "value": 7.9,
+        "asOf": "2026",
+        "url": "https://www.revenue.wi.gov/Pages/FAQS/ise-crpginfo.aspx",
+        "publisher": "Wisconsin Department of Revenue",
+        "note": "\"The tax rate is 7.9%.\" Guidance issued 5 Nov 2026."
+      },
+      "CT": {
+        "value": 7.5,
+        "asOf": "2026",
+        "url": "https://portal.ct.gov/drs/corporation-tax/tax-information",
+        "publisher": "Connecticut Department of Revenue Services",
+        "note": "Net income base tax rate 7.5%. A 10% surtax on the tax applies to companies with $100 million or more of income, or in a combined unitary group; it runs through the income year beginning on or after 1 Jan 2028."
+      },
+      "MN": {
+        "value": 9.8,
+        "asOf": "2024",
+        "url": "https://www.revenue.state.mn.us/sites/default/files/2026-06/2024-tax-handbook-online-post-publication-corrected.pdf",
+        "publisher": "Minnesota Department of Revenue (2024 Tax Handbook, published Jan 2025)",
+        "note": "Corporate franchise tax rate 9.8% as shown in the 2024 edition of the handbook."
+      }
+    },
+    "estate_tax": {
+      "CT": {
+        "value": "Exemption $13,610,000 (same as the federal exemption); top rate 12%",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "The report lists this state as one of 12 states and DC with an estate tax. Exemption and top rate as of 31 Dec 2024; some are indexed and may have changed since. Read the state's own page before relying on them."
+      },
+      "DC": {
+        "value": "Exemption $4,720,000; top rate 16%",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "The report lists this state as one of 12 states and DC with an estate tax. Exemption and top rate as of 31 Dec 2024; some are indexed and may have changed since. Read the state's own page before relying on them."
+      },
+      "HI": {
+        "value": "Exemption $5,490,000; top rate 20%",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "The report lists this state as one of 12 states and DC with an estate tax. Exemption and top rate as of 31 Dec 2024; some are indexed and may have changed since. Read the state's own page before relying on them."
+      },
+      "IL": {
+        "value": "Exemption $4,000,000; top rate 16%",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "The report lists this state as one of 12 states and DC with an estate tax. Exemption and top rate as of 31 Dec 2024; some are indexed and may have changed since. Read the state's own page before relying on them."
+      },
+      "ME": {
+        "value": "Exemption $6,800,000; top rate 12%",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "The report lists this state as one of 12 states and DC with an estate tax. Exemption and top rate as of 31 Dec 2024; some are indexed and may have changed since. Read the state's own page before relying on them."
+      },
+      "MD": {
+        "value": "Exemption $5,000,000; top rate 16%",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "The report lists this state as one of 12 states and DC with an estate tax. Exemption and top rate as of 31 Dec 2024; some are indexed and may have changed since. Read the state's own page before relying on them."
+      },
+      "MA": {
+        "value": "Exemption $2,000,000; top rate 16%",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "The report lists this state as one of 12 states and DC with an estate tax. Exemption and top rate as of 31 Dec 2024; some are indexed and may have changed since. Read the state's own page before relying on them."
+      },
+      "MN": {
+        "value": "Exemption $3,000,000; top rate 16%",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "The report lists this state as one of 12 states and DC with an estate tax. Exemption and top rate as of 31 Dec 2024; some are indexed and may have changed since. Read the state's own page before relying on them."
+      },
+      "NY": {
+        "value": "Exemption $6,940,000; top rate 16%",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "The report lists this state as one of 12 states and DC with an estate tax. Exemption and top rate as of 31 Dec 2024; some are indexed and may have changed since. Read the state's own page before relying on them."
+      },
+      "OR": {
+        "value": "Exemption $1,000,000; top rate 16%",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "The report lists this state as one of 12 states and DC with an estate tax. Exemption and top rate as of 31 Dec 2024; some are indexed and may have changed since. Read the state's own page before relying on them."
+      },
+      "RI": {
+        "value": "Exemption $1,770,000; top rate 16%",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "The report lists this state as one of 12 states and DC with an estate tax. Exemption and top rate as of 31 Dec 2024; some are indexed and may have changed since. Read the state's own page before relying on them."
+      },
+      "VT": {
+        "value": "Exemption $5,000,000; top rate 16%",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "The report lists this state as one of 12 states and DC with an estate tax. Exemption and top rate as of 31 Dec 2024; some are indexed and may have changed since. Read the state's own page before relying on them."
+      },
+      "AL": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "AK": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "AZ": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "AR": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "CA": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "CO": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "DE": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "FL": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "GA": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "ID": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "IN": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "IA": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "KS": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "KY": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "LA": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "MI": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "MS": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "MO": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "MT": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "NE": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "NV": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "NH": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "NJ": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "NM": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "NC": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "ND": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "OH": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "OK": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "PA": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "SC": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "SD": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "TN": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "TX": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "UT": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "VA": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "WV": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "WI": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      },
+      "WY": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 12 states and DC that have an estate tax, as of 31 Dec 2024."
+      }
+    },
+    "inheritance_tax": {
+      "KY": {
+        "value": "Inheritance tax. Rates and exemptions depend on the heir's relationship to the person who died; the source does not list them.",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "The report lists this state as one of 6 states with an inheritance tax (Iowa is the sixth; its tax ended 1 Jan 2025). Status as of 31 Dec 2024."
+      },
+      "MD": {
+        "value": "Inheritance tax. Rates and exemptions depend on the heir's relationship to the person who died; the source does not list them.",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "The report lists this state as one of 6 states with an inheritance tax (Iowa is the sixth; its tax ended 1 Jan 2025). Status as of 31 Dec 2024."
+      },
+      "NE": {
+        "value": "Inheritance tax. Rates and exemptions depend on the heir's relationship to the person who died; the source does not list them.",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "The report lists this state as one of 6 states with an inheritance tax (Iowa is the sixth; its tax ended 1 Jan 2025). Status as of 31 Dec 2024."
+      },
+      "NJ": {
+        "value": "Inheritance tax. Rates and exemptions depend on the heir's relationship to the person who died; the source does not list them.",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "The report lists this state as one of 6 states with an inheritance tax (Iowa is the sixth; its tax ended 1 Jan 2025). Status as of 31 Dec 2024."
+      },
+      "PA": {
+        "value": "Inheritance tax. Rates and exemptions depend on the heir's relationship to the person who died; the source does not list them.",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "The report lists this state as one of 6 states with an inheritance tax (Iowa is the sixth; its tax ended 1 Jan 2025). Status as of 31 Dec 2024."
+      },
+      "IA": {
+        "value": "None. Iowa's inheritance tax ends on 1 January 2025.",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "The report says Iowa's inheritance tax sunsets on 1 January 2025."
+      },
+      "AL": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "AK": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "AZ": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "AR": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "CA": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "CO": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "CT": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "DE": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "DC": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "FL": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "GA": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "HI": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "ID": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "IL": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "IN": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "KS": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "LA": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "ME": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "MA": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "MI": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "MN": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "MS": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "MO": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "MT": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "NV": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "NH": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "NM": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "NY": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "NC": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "ND": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "OH": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "OK": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "OR": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "RI": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "SC": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "SD": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "TN": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "TX": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "UT": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "VT": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "VA": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "WA": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "WV": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "WI": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      },
+      "WY": {
+        "value": "None",
+        "asOf": "2024-12-31",
+        "url": "https://cga.ct.gov/2024/rpt/pdf/2024-R-0197.pdf",
+        "publisher": "Connecticut General Assembly, Office of Legislative Research (report 2024-R-0197, 31 Dec 2024)",
+        "note": "Not on the report's list of the 6 states with an inheritance tax, as of 31 Dec 2024."
+      }
+    }
+  },
+  "scrub": {
+    "US-CA|franchise_tax": [[" No capital stock tax is listed by the Tax Foundation\\.", ""]],
+    "US-DE|franchise_tax": [
+      [" The Tax Foundation lists Delaware's capital stock tax as [^ ]+, maximum \\$[0-9,]+\\.", ""]
+    ],
+    "US-NV|gross_receipts_tax": [["; the Tax Foundation lists [0-9.]+% to [0-9.]+%", ""]],
+    "US-TN|gross_receipts_tax": [["; the Tax Foundation lists [0-9.]+% to [0-9.]+% by classification", ""]],
+    "US-WA|gross_receipts_tax": [
+      [
+        " The Tax Foundation lists a range of [0-9.]+% to [0-9.]+% across classifications \\(as of [0-9A-Za-z ]+\\)\\.",
+        ""
+      ]
+    ],
+    "msa-47900|local_income_tax": [
+      [
+        " West Virginia has city service fees in some cities \\(Tax Foundation\\) but none known in this metro\\.",
+        ""
+      ]
+    ]
+  }
+}
