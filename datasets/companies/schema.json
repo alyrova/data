@@ -1,0 +1,148 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://alyrova.com/open/data/schemas/companies.json",
+  "title": "Alyrova data: Companies",
+  "description": "Structural schema for the files in this dataset. Each file names the definition it must match in x-files.",
+  "x-licence": "CC-BY-4.0",
+  "x-upstream": [
+    "publishers-link-only"
+  ],
+  "x-files": [
+    {
+      "path": "rewards.json",
+      "def": "Rewards",
+      "unique": [
+        {
+          "at": "programs",
+          "key": "id"
+        }
+      ]
+    }
+  ],
+  "$defs": {
+    "Rewards": {
+      "type": "object",
+      "properties": {
+        "about": {
+          "type": "string"
+        },
+        "category": {
+          "type": "string"
+        },
+        "checked": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "programs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "alliance": {
+                "type": [
+                  "null",
+                  "string"
+                ]
+              },
+              "allianceVerified": {
+                "type": "boolean"
+              },
+              "category": {
+                "type": "string"
+              },
+              "checked": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              },
+              "company": {
+                "type": "string"
+              },
+              "countryScope": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "expiry": {
+                "type": [
+                  "null",
+                  "string"
+                ]
+              },
+              "expirySource": {
+                "type": [
+                  "null",
+                  "string"
+                ]
+              },
+              "found": {
+                "type": "boolean"
+              },
+              "id": {
+                "type": "string"
+              },
+              "membershipFee": {
+                "type": [
+                  "null",
+                  "string"
+                ]
+              },
+              "name": {
+                "type": "string"
+              },
+              "note": {
+                "type": "string"
+              },
+              "programType": {
+                "type": "string"
+              },
+              "termsUrl": {
+                "type": [
+                  "null",
+                  "string"
+                ]
+              },
+              "url": {
+                "type": [
+                  "null",
+                  "string"
+                ]
+              },
+              "verified": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "alliance",
+              "allianceVerified",
+              "category",
+              "checked",
+              "company",
+              "countryScope",
+              "expiry",
+              "expirySource",
+              "found",
+              "id",
+              "membershipFee",
+              "name",
+              "programType",
+              "termsUrl",
+              "url",
+              "verified"
+            ]
+          }
+        },
+        "version": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "about",
+        "category",
+        "checked",
+        "programs",
+        "version"
+      ]
+    }
+  }
+}

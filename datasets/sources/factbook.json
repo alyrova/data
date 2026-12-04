@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "factbook",
+    "title": "The World Factbook (Central Intelligence Agency), last edition",
+    "officialUrl": "https://www.cia.gov/the-world-factbook/",
+    "officialStatus": "Ended. The CIA's page, dated 4 February 2026, says the Factbook 'has sunset'. Every Factbook address, the archives included, now shows that notice. No official edition or archive is published.",
+    "officialCheckedOn": "2026-11-20",
+    "retrievedFrom": "https://raw.githubusercontent.com/factbook/factbook.json/master/<region>/<code>.json (codes from https://raw.githubusercontent.com/factbook/factbook/master/factbook-codes/data/codes.csv)",
+    "retrievedOn": "2026-11-20",
+    "fromMirror": true,
+    "mirrorNote": "factbook/factbook.json: a copy of the cia.gov country profiles in the CIA's own JSON format, refreshed weekly from cia.gov from August 2021 until the shutdown. Its newest facts are from December 2025. We could not read the last commit date from this sandbox, so the exact edition date is not confirmed. Every value here is from the mirror, not from cia.gov.",
+    "licence": "Public domain (United States Government work)",
+    "licenceUrl": "https://www.govinfo.gov/content/pkg/USCODE-2020-title17/html/USCODE-2020-title17-chap1-sec105.htm",
+    "licenceNote": "17 U.S.C. 105: no copyright in works of the US Government. The CIA's own statement that the Factbook 'is in the public domain' was on its FAQ page, which now shows only the shutdown notice. The CIA seal and some photographs are not covered.",
+    "contentSha256": "a7ad874da443390b3b390a6a971ff73285013d296edbd99eaf1c3ca37f9504d8",
+    "records": 260
+  },
+  "missing": [],
+  "recordsFile": "factbook.jsonl"
+}

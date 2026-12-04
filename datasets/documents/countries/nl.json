@@ -1,0 +1,257 @@
+{
+  "country": "nl",
+  "name": "Netherlands",
+  "checked": "2026-11-20",
+  "documents": [
+    {
+      "id": "nl.paspoort",
+      "region": null,
+      "name": "Passport",
+      "localName": "Paspoort",
+      "category": "identity",
+      "issuer": "nl-rvig",
+      "issuedBy": "The municipality, for the State",
+      "appliesTo": ["person"],
+      "identifiers": [
+        {
+          "name": "BSN (citizen service number)",
+          "localName": "Burgerservicenummer",
+          "pattern": "^\\d{9}$",
+          "patternVerified": true,
+          "check": "nl-bsn-11",
+          "checkVerified": true,
+          "note": "9 digits. It must pass the eleven test, as the RvIG design for the BSN sets out."
+        },
+        {
+          "name": "Machine-readable zone check digits",
+          "pattern": null,
+          "patternVerified": false,
+          "check": "icao-9303",
+          "checkVerified": true,
+          "note": "The zone at the foot of the photo page. Each field ends in a check digit, computed as ICAO Doc 9303 part 3 sets out."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": true,
+        "terms": [
+          {
+            "years": 10,
+            "who": "18 and older"
+          },
+          {
+            "years": 5,
+            "who": "under 18"
+          }
+        ],
+        "statement": "For people from 18 the passport or identity card is valid 10 years. For people under 18 it stays valid 5 years.",
+        "verified": true
+      },
+      "related": [
+        {
+          "kind": "carries",
+          "id": "nl.bsn-letter"
+        }
+      ],
+      "howToGet": {
+        "url": "https://www.rijksoverheid.nl/onderwerpen/paspoort-en-identiteitskaart/vraag-en-antwoord/duur-geldigheid-paspoort-of-nederlandse-identiteitskaart",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Rijksoverheid: how long a passport or Dutch identity card is valid",
+          "url": "https://www.rijksoverheid.nl/onderwerpen/paspoort-en-identiteitskaart/vraag-en-antwoord/duur-geldigheid-paspoort-of-nederlandse-identiteitskaart",
+          "checked": "2026-11-20"
+        },
+        {
+          "label": "Rijksoverheid: what is the BSN",
+          "url": "https://www.rijksoverheid.nl/onderwerpen/privacy-en-persoonsgegevens/vraag-en-antwoord/wat-is-het-burgerservicenummer-bsn",
+          "checked": "2026-11-20"
+        },
+        {
+          "label": "RvIG: logical design of the BSN",
+          "url": "https://www.rvig.nl/sites/default/files/2023-12/Logisch%20Ontwerp%20BSN%202024.Q1.pdf",
+          "checked": "2026-11-20"
+        },
+        {
+          "label": "ICAO Doc 9303, part 3: check digits in the machine-readable zone",
+          "url": "https://icao.int/publications/Documents/9303_p3_cons_en.pdf",
+          "checked": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "nl.identiteitskaart",
+      "region": null,
+      "name": "Identity card",
+      "localName": "Nederlandse identiteitskaart",
+      "category": "identity",
+      "issuer": "nl-rvig",
+      "issuedBy": "The municipality, for the State",
+      "appliesTo": ["person"],
+      "identifiers": [
+        {
+          "name": "BSN (citizen service number)",
+          "localName": "Burgerservicenummer",
+          "pattern": "^\\d{9}$",
+          "patternVerified": true,
+          "check": "nl-bsn-11",
+          "checkVerified": true,
+          "note": "9 digits. It must pass the eleven test, as the RvIG design for the BSN sets out."
+        },
+        {
+          "name": "Machine-readable zone check digits",
+          "pattern": null,
+          "patternVerified": false,
+          "check": "icao-9303",
+          "checkVerified": true,
+          "note": "The zone at the foot of the photo page. Each field ends in a check digit, computed as ICAO Doc 9303 part 3 sets out."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": true,
+        "terms": [
+          {
+            "years": 10,
+            "who": "18 and older"
+          },
+          {
+            "years": 5,
+            "who": "under 18"
+          }
+        ],
+        "statement": "For people from 18 the passport or identity card is valid 10 years. For people under 18 it stays valid 5 years.",
+        "verified": true
+      },
+      "related": [
+        {
+          "kind": "carries",
+          "id": "nl.bsn-letter"
+        }
+      ],
+      "howToGet": {
+        "url": "https://www.rijksoverheid.nl/onderwerpen/paspoort-en-identiteitskaart/vraag-en-antwoord/duur-geldigheid-paspoort-of-nederlandse-identiteitskaart",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Rijksoverheid: how long a passport or Dutch identity card is valid",
+          "url": "https://www.rijksoverheid.nl/onderwerpen/paspoort-en-identiteitskaart/vraag-en-antwoord/duur-geldigheid-paspoort-of-nederlandse-identiteitskaart",
+          "checked": "2026-11-20"
+        },
+        {
+          "label": "Rijksoverheid: what is the BSN",
+          "url": "https://www.rijksoverheid.nl/onderwerpen/privacy-en-persoonsgegevens/vraag-en-antwoord/wat-is-het-burgerservicenummer-bsn",
+          "checked": "2026-11-20"
+        },
+        {
+          "label": "RvIG: logical design of the BSN",
+          "url": "https://www.rvig.nl/sites/default/files/2023-12/Logisch%20Ontwerp%20BSN%202024.Q1.pdf",
+          "checked": "2026-11-20"
+        },
+        {
+          "label": "ICAO Doc 9303, part 3: check digits in the machine-readable zone",
+          "url": "https://icao.int/publications/Documents/9303_p3_cons_en.pdf",
+          "checked": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "nl.bsn-letter",
+      "region": null,
+      "name": "Proof of your BSN",
+      "localName": "Burgerservicenummer",
+      "category": "identity",
+      "issuer": "nl-rvig",
+      "issuedBy": "The municipality, when you register in the BRP",
+      "appliesTo": ["person"],
+      "identifiers": [
+        {
+          "name": "BSN (citizen service number)",
+          "localName": "Burgerservicenummer",
+          "pattern": "^\\d{9}$",
+          "patternVerified": true,
+          "check": "nl-bsn-11",
+          "checkVerified": true,
+          "note": "9 digits. It must pass the eleven test, as the RvIG design for the BSN sets out."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "You get a BSN when you register in the personal records database (BRP). It is shown on your passport, driving licence and identity card.",
+        "verified": true
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.rijksoverheid.nl/onderwerpen/privacy-en-persoonsgegevens/vraag-en-antwoord/wat-is-het-burgerservicenummer-bsn",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Rijksoverheid: what is the BSN",
+          "url": "https://www.rijksoverheid.nl/onderwerpen/privacy-en-persoonsgegevens/vraag-en-antwoord/wat-is-het-burgerservicenummer-bsn",
+          "checked": "2026-11-20"
+        },
+        {
+          "label": "RvIG: logical design of the BSN",
+          "url": "https://www.rvig.nl/sites/default/files/2023-12/Logisch%20Ontwerp%20BSN%202024.Q1.pdf",
+          "checked": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "nl.kvk-uittreksel",
+      "region": null,
+      "name": "Business register extract",
+      "localName": "Uittreksel Handelsregister",
+      "category": "company",
+      "issuer": "nl-kvk",
+      "issuedBy": "Kamer van Koophandel",
+      "appliesTo": ["company"],
+      "identifiers": [
+        {
+          "name": "KVK number",
+          "pattern": null,
+          "patternVerified": false,
+          "check": null,
+          "checkVerified": false,
+          "note": "We could not load the KVK page that gives the format today."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "We have not read how long it lasts on an official page.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.kvk.nl/producten-bestellen/kvk-uittreksel-opvragen/",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "KVK: order an extract",
+          "url": "https://www.kvk.nl/producten-bestellen/kvk-uittreksel-opvragen/",
+          "checked": "2026-11-20"
+        }
+      ]
+    }
+  ]
+}

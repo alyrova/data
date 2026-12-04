@@ -1,0 +1,509 @@
+{
+  "version": "2026.12.03-1",
+  "country": "pt",
+  "name": "Portugal",
+  "localName": "Portugal",
+  "region": "europe",
+  "eu": true,
+  "languages": ["pt"],
+  "checked": "2026-12-03",
+  "levels": [
+    {
+      "level": "national",
+      "localName": "Estado",
+      "holds": [
+        "taxes and the taxpayer number, NIF (Autoridade Tributária)",
+        "civil, property and company registers (IRN)",
+        "driving licences (IMT)",
+        "the national health service (SNS) and social security"
+      ]
+    },
+    {
+      "level": "region",
+      "localName": "Distrito or Região autónoma",
+      "holds": [
+        "districts are mainly administrative areas; the Azores and Madeira are autonomous regions with their own governments"
+      ]
+    }
+  ],
+  "registries": [
+    {
+      "id": "pt-at",
+      "name": "Autoridade Tributária e Aduaneira (AT), Portal das Finanças",
+      "localName": "Autoridade Tributária e Aduaneira (AT), Portal das Finanças",
+      "kind": "tax",
+      "holds": "National taxes and the NIF taxpayer number.",
+      "url": "https://info.portaldasfinancas.gov.pt/pt/at",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["as Finanças", "Portal das Finanças", "AT"],
+      "matters": ["personal-tax", "business-tax", "property-tax"],
+      "types": ["tax-authority", "customs-authority"]
+    },
+    {
+      "id": "pt-gov",
+      "name": "gov.pt",
+      "localName": "gov.pt",
+      "kind": "portal",
+      "holds": "The government's portal for public services.",
+      "url": "https://www.gov.pt/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": []
+    },
+    {
+      "id": "pt-imt",
+      "name": "Instituto da Mobilidade e dos Transportes (IMT)",
+      "localName": "Instituto da Mobilidade e dos Transportes (IMT)",
+      "kind": "drive",
+      "holds": "Driving licences and vehicle matters.",
+      "url": "https://www.imt-ip.pt/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["IMT"],
+      "matters": ["drive", "register-vehicle"],
+      "types": ["driving-licensing", "vehicle-registry"]
+    },
+    {
+      "id": "pt-irn",
+      "name": "Instituto dos Registos e do Notariado (IRN)",
+      "localName": "Instituto dos Registos e do Notariado (IRN)",
+      "kind": "civil",
+      "holds": "Civil, property, vehicle and company registers, and the citizen card.",
+      "url": "https://www.gov.pt/entidades/instituto-dos-registos-e-do-notariado",
+      "verified": true,
+      "found": false,
+      "checked": "2026-12-03",
+      "aliases": ["IRN", "a Conservatória"],
+      "matters": ["civil-records", "identity-documents", "property-records", "form-company"],
+      "types": ["civil-registry", "identity-documents", "land-registry", "business-registry"],
+      "source": "Checked: opened this page this session. States IRN 'executa e acompanha as políticas relativas aos serviços de registo,' covering civil identification/civil registry, property, commercial, movable-property and legal-entity registries, plus notarial oversight."
+    },
+    {
+      "id": "pt-bdp",
+      "name": "Banco de Portugal",
+      "localName": "Banco de Portugal",
+      "kind": "money",
+      "holds": "The central bank, within the euro system, and the bank supervisor.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "matters": ["banking", "consumer-finance"],
+      "types": ["central-bank", "banking-supervisor", "consumer-finance-regulator"]
+    },
+    {
+      "id": "pt-cmvm",
+      "name": "Comissão do Mercado de Valores Mobiliários (CMVM)",
+      "localName": "Comissão do Mercado de Valores Mobiliários (CMVM)",
+      "kind": "securities",
+      "holds": "The securities regulator.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["CMVM"],
+      "types": ["securities-regulator"]
+    },
+    {
+      "id": "pt-asf",
+      "name": "Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF)",
+      "localName": "Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF)",
+      "kind": "insurance",
+      "holds": "Supervises insurance and pension funds.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["ASF"],
+      "types": ["insurance-supervisor", "pensions-regulator"]
+    },
+    {
+      "id": "pt-cnpd",
+      "name": "Comissão Nacional de Proteção de Dados (CNPD)",
+      "localName": "Comissão Nacional de Proteção de Dados (CNPD)",
+      "kind": "data-protection",
+      "holds": "The data protection authority.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["CNPD"],
+      "types": ["data-protection"]
+    },
+    {
+      "id": "pt-sns",
+      "name": "Serviço Nacional de Saúde (SNS)",
+      "localName": "Serviço Nacional de Saúde (SNS)",
+      "kind": "health",
+      "holds": "The national health service.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["SNS"],
+      "types": ["health-cover"]
+    },
+    {
+      "id": "pt-seg-social",
+      "name": "Segurança Social",
+      "localName": "Segurança Social",
+      "kind": "work",
+      "holds": "Social security contributions and benefits.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "matters": ["benefits-pensions", "employ-people"],
+      "types": ["social-security"]
+    },
+    {
+      "id": "pt-anac",
+      "name": "Autoridade Nacional da Aviação Civil (ANAC)",
+      "localName": "Autoridade Nacional da Aviação Civil (ANAC)",
+      "kind": "aviation",
+      "holds": "The civil aviation authority.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["ANAC"],
+      "types": ["aviation-safety"]
+    },
+    {
+      "id": "pt-dre",
+      "name": "Diário da República",
+      "localName": "Diário da República",
+      "kind": "law",
+      "holds": "The official gazette.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "types": ["official-journal"]
+    },
+    {
+      "id": "pt-infarmed",
+      "name": "INFARMED, Autoridade Nacional do Medicamento e Produtos de Saúde",
+      "localName": "INFARMED, Autoridade Nacional do Medicamento e Produtos de Saúde",
+      "kind": "health",
+      "holds": "Medicines regulator: Approves medicines and medical devices and watches their safety.",
+      "url": "https://www.infarmed.pt/web/infarmed-en/links",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["medicines-regulator"],
+      "source": "Found: search result; also listed on gov.pt/entidades."
+    },
+    {
+      "id": "pt-asae",
+      "name": "Autoridade de Segurança Alimentar e Económica (ASAE)",
+      "localName": "Autoridade de Segurança Alimentar e Económica (ASAE)",
+      "kind": "health",
+      "holds": "Food safety authority: Sets and enforces food safety rules, and registers food businesses.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "types": ["food-safety"],
+      "source": "Named only: listed on gov.pt/entidades; its own site not seen in search results."
+    },
+    {
+      "id": "pt-adc",
+      "name": "Autoridade da Concorrência (AdC)",
+      "localName": "Autoridade da Concorrência (AdC)",
+      "kind": "competition",
+      "holds": "Competition authority: Enforces competition law: cartels, mergers and abuse of market power.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "types": ["competition-authority"],
+      "source": "Named only: its own site not seen in search results.",
+      "matters": ["competition"]
+    },
+    {
+      "id": "pt-erse",
+      "name": "Entidade Reguladora dos Serviços Energéticos (ERSE)",
+      "localName": "Entidade Reguladora dos Serviços Energéticos (ERSE)",
+      "kind": "energy",
+      "holds": "Energy and utilities regulator: Regulates electricity, gas and often water prices and providers.",
+      "url": "https://www.erse.pt/en/communication/highlights/pedro-verdelho-elected-chair-of-the-international-confederation-of-energy-regulators/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["energy-regulator"],
+      "source": "Found: search result (ICER search).",
+      "matters": ["energy", "local-services"]
+    },
+    {
+      "id": "pt-anacom",
+      "name": "ANACOM, Autoridade Nacional de Comunicações",
+      "localName": "ANACOM, Autoridade Nacional de Comunicações",
+      "kind": "telecoms",
+      "holds": "Telecoms regulator: Regulates phone, internet and broadcasting providers. Postal service or postal regulator: Delivers the universal postal service, or regulates it.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "types": ["telecoms-regulator", "postal-service"],
+      "source": "Named only: listed on gov.pt/entidades; its own site not seen in search results.",
+      "matters": ["telecoms", "post"]
+    },
+    {
+      "id": "pt-act",
+      "name": "Autoridade para as Condições do Trabalho (ACT)",
+      "localName": "Autoridade para as Condições do Trabalho (ACT)",
+      "kind": "work",
+      "holds": "Labour authority or inspectorate: Enforces pay, hours and workplace safety rules.",
+      "url": "https://www.gov.pt/servicos/fazer-uma-queixa-a-autoridade-para-as-condicoes-do-trabalho-act-",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["labour-inspectorate"],
+      "source": "Found: search result; the government portal's service page, its own site not seen.",
+      "matters": ["employ-people"]
+    },
+    {
+      "id": "pt-aima",
+      "name": "Agência para a Integração, Migrações e Asilo (AIMA)",
+      "localName": "Agência para a Integração, Migrações e Asilo (AIMA)",
+      "kind": "identity",
+      "holds": "Immigration authority: Decides visas, residence permits and citizenship.",
+      "url": "https://aima.gov.pt/pt/a-aima",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["immigration-authority"],
+      "source": "Found: search result."
+    },
+    {
+      "id": "pt-cncs",
+      "name": "Centro Nacional de Cibersegurança (CNCS)",
+      "localName": "Centro Nacional de Cibersegurança (CNCS)",
+      "kind": "public-safety",
+      "holds": "National cyber security agency: Warns the public about online threats and takes reports of cyber incidents.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "types": ["cyber-security-agency"],
+      "source": "Named only: its own site not seen in search results."
+    },
+    {
+      "id": "pt-empresa-na-hora",
+      "name": "Criar uma Empresa na Hora (run by the Instituto dos Registos e do Notariado)",
+      "localName": "Criar uma Empresa na Hora",
+      "kind": "company",
+      "holds": "On-the-spot company formation (sociedades por quotas, unipessoais por quotas, anónimas), open to anyone nationally.",
+      "url": "https://www.gov.pt/pt/servicos/criar-uma-empresa-na-hora",
+      "verified": true,
+      "found": false,
+      "checked": "2026-12-03",
+      "aliases": ["Empresa na Hora"],
+      "matters": ["form-company"],
+      "source": "Checked: opened this page this session, confirming on-the-spot company formation and that the service 'é da responsabilidade da entidade Instituto dos Registos e do Notariado' (IRN)."
+    }
+  ],
+  "legal": {
+    "status": "outline",
+    "checked": "2026-11-20",
+    "system": "civil law",
+    "systemNote": "From general reference. Not yet checked on an official page.",
+    "government": "A semi-presidential republic with an elected President and a one-chamber Assembly of the Republic. Not yet checked on an official page.",
+    "constitution": "Constituição da República Portuguesa (1976).",
+    "courts": [],
+    "lawsPublishedIn": null,
+    "sources": []
+  },
+  "culture": {
+    "status": "not-started",
+    "checked": "2026-11-20",
+    "items": []
+  },
+  "regions": [
+    {
+      "code": "PT-01",
+      "name": "Aveiro",
+      "kind": "distrito",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "PT-02",
+      "name": "Beja",
+      "kind": "distrito",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "PT-03",
+      "name": "Braga",
+      "kind": "distrito",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "PT-04",
+      "name": "Bragança",
+      "kind": "distrito",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "PT-05",
+      "name": "Castelo Branco",
+      "kind": "distrito",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "PT-06",
+      "name": "Coimbra",
+      "kind": "distrito",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "PT-07",
+      "name": "Évora",
+      "kind": "distrito",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "PT-08",
+      "name": "Faro",
+      "kind": "distrito",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "PT-09",
+      "name": "Guarda",
+      "kind": "distrito",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "PT-10",
+      "name": "Leiria",
+      "kind": "distrito",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "PT-11",
+      "name": "Lisbon",
+      "kind": "distrito",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "PT-12",
+      "name": "Portalegre",
+      "kind": "distrito",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "PT-13",
+      "name": "Porto",
+      "kind": "distrito",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "PT-14",
+      "name": "Santarém",
+      "kind": "distrito",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "PT-15",
+      "name": "Setúbal",
+      "kind": "distrito",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "PT-16",
+      "name": "Viana do Castelo",
+      "kind": "distrito",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "PT-17",
+      "name": "Vila Real",
+      "kind": "distrito",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "PT-18",
+      "name": "Viseu",
+      "kind": "distrito",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "PT-20",
+      "name": "Azores",
+      "kind": "região autónoma",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "PT-30",
+      "name": "Madeira",
+      "kind": "região autónoma",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    }
+  ]
+}

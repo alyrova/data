@@ -1,0 +1,525 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://alyrova.com/open/data/schemas/processes.json",
+  "title": "Alyrova data: Processes",
+  "description": "Structural schema for the files in this dataset. Each file names the definition it must match in x-files.",
+  "x-licence": "CC-BY-4.0",
+  "x-upstream": [
+    "us-government-works",
+    "publishers-link-only"
+  ],
+  "x-files": [
+    {
+      "path": "learned.json",
+      "def": "Learned",
+      "unique": [
+        {
+          "at": "processes",
+          "key": "id"
+        }
+      ]
+    },
+    {
+      "path": "layers.json",
+      "def": "Layers"
+    }
+  ],
+  "$defs": {
+    "Learned": {
+      "type": "object",
+      "properties": {
+        "about": {
+          "type": "string"
+        },
+        "merged": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "processes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "authority": {
+                "type": [
+                  "null",
+                  "string"
+                ]
+              },
+              "authorityText": {
+                "type": [
+                  "null",
+                  "string"
+                ]
+              },
+              "country": {
+                "type": "string"
+              },
+              "documents": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "entities": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "id": {
+                "type": "string"
+              },
+              "jurisdiction": {
+                "type": "string"
+              },
+              "learnedFrom": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              },
+              "produces": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "source": {
+                "type": "object",
+                "properties": {
+                  "checked": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "status": {
+                    "type": "string"
+                  },
+                  "url": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "checked",
+                  "status",
+                  "url"
+                ]
+              },
+              "steps": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "kind": {
+                      "type": [
+                        "null",
+                        "string"
+                      ]
+                    },
+                    "text": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "kind",
+                    "text"
+                  ]
+                }
+              }
+            },
+            "required": [
+              "authority",
+              "authorityText",
+              "country",
+              "documents",
+              "entities",
+              "id",
+              "jurisdiction",
+              "learnedFrom",
+              "name",
+              "produces",
+              "source",
+              "steps"
+            ]
+          }
+        },
+        "runs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "about",
+        "merged",
+        "processes",
+        "runs"
+      ]
+    },
+    "Layers": {
+      "type": "object",
+      "properties": {
+        "about": {
+          "type": "string"
+        },
+        "authorities": {
+          "type": "object",
+          "properties": {
+            "US-DE/companies": {
+              "type": "object",
+              "properties": {
+                "money": {
+                  "type": "object",
+                  "properties": {
+                    "source": {
+                      "type": "object",
+                      "properties": {
+                        "checked": {
+                          "type": "string",
+                          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                        },
+                        "publisher": {
+                          "type": "string"
+                        },
+                        "status": {
+                          "type": "string"
+                        },
+                        "url": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "checked",
+                        "publisher",
+                        "status",
+                        "url"
+                      ]
+                    },
+                    "value": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "source",
+                    "value"
+                  ]
+                },
+                "time": {
+                  "type": "object",
+                  "properties": {
+                    "source": {
+                      "type": "object",
+                      "properties": {
+                        "checked": {
+                          "type": "string",
+                          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                        },
+                        "publisher": {
+                          "type": "string"
+                        },
+                        "status": {
+                          "type": "string"
+                        },
+                        "url": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "checked",
+                        "publisher",
+                        "status",
+                        "url"
+                      ]
+                    },
+                    "value": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "source",
+                    "value"
+                  ]
+                }
+              },
+              "required": [
+                "money",
+                "time"
+              ]
+            },
+            "US-FL/companies": {
+              "type": "object",
+              "properties": {
+                "money": {
+                  "type": "object",
+                  "properties": {
+                    "source": {
+                      "type": "object",
+                      "properties": {
+                        "checked": {
+                          "type": "string",
+                          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                        },
+                        "publisher": {
+                          "type": "string"
+                        },
+                        "status": {
+                          "type": "string"
+                        },
+                        "url": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "checked",
+                        "publisher",
+                        "status",
+                        "url"
+                      ]
+                    },
+                    "value": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "source",
+                    "value"
+                  ]
+                },
+                "time": {
+                  "type": "object",
+                  "properties": {
+                    "source": {
+                      "type": "object",
+                      "properties": {
+                        "checked": {
+                          "type": "string",
+                          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                        },
+                        "publisher": {
+                          "type": "string"
+                        },
+                        "status": {
+                          "type": "string"
+                        },
+                        "url": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "checked",
+                        "publisher",
+                        "status",
+                        "url"
+                      ]
+                    },
+                    "value": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "source",
+                    "value"
+                  ]
+                }
+              },
+              "required": [
+                "money",
+                "time"
+              ]
+            },
+            "us-faa-aircraft-registry": {
+              "type": "object",
+              "properties": {
+                "money": {
+                  "type": "object",
+                  "properties": {
+                    "source": {
+                      "type": "object",
+                      "properties": {
+                        "checked": {
+                          "type": "string",
+                          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                        },
+                        "publisher": {
+                          "type": "string"
+                        },
+                        "status": {
+                          "type": "string"
+                        },
+                        "url": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "checked",
+                        "publisher",
+                        "status",
+                        "url"
+                      ]
+                    },
+                    "value": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "source",
+                    "value"
+                  ]
+                },
+                "time": {
+                  "type": "object",
+                  "properties": {
+                    "source": {
+                      "type": "object",
+                      "properties": {
+                        "checked": {
+                          "type": "string",
+                          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                        },
+                        "publisher": {
+                          "type": "string"
+                        },
+                        "status": {
+                          "type": "string"
+                        },
+                        "url": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "checked",
+                        "publisher",
+                        "status",
+                        "url"
+                      ]
+                    },
+                    "value": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "source",
+                    "value"
+                  ]
+                }
+              },
+              "required": [
+                "money",
+                "time"
+              ]
+            },
+            "us-irs": {
+              "type": "object",
+              "properties": {
+                "identityProof": {
+                  "type": "object",
+                  "properties": {
+                    "option": {
+                      "type": "string"
+                    },
+                    "source": {
+                      "type": "object",
+                      "properties": {
+                        "checked": {
+                          "type": "string",
+                          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                        },
+                        "publisher": {
+                          "type": "string"
+                        },
+                        "status": {
+                          "type": "string"
+                        },
+                        "url": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "checked",
+                        "publisher",
+                        "status",
+                        "url"
+                      ]
+                    },
+                    "value": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "option",
+                    "source",
+                    "value"
+                  ]
+                },
+                "time": {
+                  "type": "object",
+                  "properties": {
+                    "source": {
+                      "type": "object",
+                      "properties": {
+                        "checked": {
+                          "type": "string",
+                          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                        },
+                        "publisher": {
+                          "type": "string"
+                        },
+                        "status": {
+                          "type": "string"
+                        },
+                        "url": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "checked",
+                        "publisher",
+                        "status",
+                        "url"
+                      ]
+                    },
+                    "value": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "source",
+                    "value"
+                  ]
+                }
+              },
+              "required": [
+                "identityProof",
+                "time"
+              ]
+            }
+          },
+          "required": [
+            "US-DE/companies",
+            "US-FL/companies",
+            "us-faa-aircraft-registry",
+            "us-irs"
+          ]
+        },
+        "countries": {
+          "type": "object",
+          "properties": {
+            "us": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "required": [
+            "us"
+          ]
+        }
+      },
+      "required": [
+        "about",
+        "authorities",
+        "countries"
+      ]
+    }
+  }
+}

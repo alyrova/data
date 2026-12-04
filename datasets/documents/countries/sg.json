@@ -1,0 +1,151 @@
+{
+  "country": "sg",
+  "name": "Singapore",
+  "checked": "2026-11-20",
+  "documents": [
+    {
+      "id": "sg.nric",
+      "region": null,
+      "name": "National Registration Identity Card",
+      "localName": "NRIC",
+      "category": "identity",
+      "issuer": "sg-ica",
+      "issuedBy": "Immigration & Checkpoints Authority",
+      "appliesTo": ["person"],
+      "identifiers": [
+        {
+          "name": "NRIC number",
+          "pattern": "^[STFGM]\\d{7}[A-Z]$",
+          "patternVerified": true,
+          "check": null,
+          "checkVerified": false,
+          "note": "A letter (S or T for citizens and permanent residents), a 7-digit serial number and a check letter. The check method is not published."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Citizens and permanent residents must re-register their card at 30 and at 55, within 1 year of ICA's notice.",
+        "verified": true
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.ica.gov.sg/documents/ic/re-registration",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "ICA: re-register your IC",
+          "url": "https://www.ica.gov.sg/documents/ic/re-registration",
+          "checked": "2026-11-20"
+        },
+        {
+          "label": "OECD: Singapore, tax identification numbers",
+          "url": "https://www.oecd.org/tax/automatic-exchange/crs-implementation-and-assistance/tax-identification-numbers/Singapore-TIN.pdf",
+          "checked": "2026-11-20"
+        }
+      ],
+      "note": "Re-registration is tied to age, not to a printed date, so the product reminds from a date a person confirms."
+    },
+    {
+      "id": "sg.passport",
+      "region": null,
+      "name": "Singapore passport",
+      "category": "identity",
+      "issuer": "sg-ica",
+      "issuedBy": "Immigration & Checkpoints Authority",
+      "appliesTo": ["person"],
+      "identifiers": [
+        {
+          "name": "Machine-readable zone check digits",
+          "pattern": null,
+          "patternVerified": false,
+          "check": "icao-9303",
+          "checkVerified": true,
+          "note": "The zone at the foot of the photo page. Each field ends in a check digit, computed as ICAO Doc 9303 part 3 sets out."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": true,
+        "terms": [
+          {
+            "years": 10,
+            "who": "16 and above"
+          },
+          {
+            "years": 5,
+            "who": "under 16"
+          }
+        ],
+        "statement": "For citizens aged 16 and above who applied on or after 1 October 2021, the passport is valid 10 years. For children under 16 it is valid 5 years.",
+        "verified": true
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.ica.gov.sg/documents/singapore-passport",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "ICA: passports with a validity of 10 years from October 2021",
+          "url": "https://www.ica.gov.sg/news-and-publications/newsroom/media-release/singapore-passports-with-increased-validity-period-of-10-years-from-october-2021",
+          "checked": "2026-11-20"
+        },
+        {
+          "label": "ICAO Doc 9303, part 3: check digits in the machine-readable zone",
+          "url": "https://icao.int/publications/Documents/9303_p3_cons_en.pdf",
+          "checked": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "sg.uen",
+      "region": null,
+      "name": "Unique Entity Number registration",
+      "category": "company",
+      "issuer": "sg-acra",
+      "issuedBy": "Accounting and Corporate Regulatory Authority",
+      "appliesTo": ["company"],
+      "identifiers": [
+        {
+          "name": "UEN",
+          "pattern": "^(\\d{8}[A-Z]|\\d{9}[A-Z]|[ST]\\d{2}[A-Z]{2}\\d{4}[A-Z])$",
+          "patternVerified": true,
+          "check": null,
+          "checkVerified": false,
+          "note": "9 characters for a business, 10 for a local company or another entity, each ending in a check letter."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "We have not read how long it lasts on an official page.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://tech.gov.sg/products-and-services/unique-entity-number/",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "OECD: Singapore, tax identification numbers",
+          "url": "https://www.oecd.org/tax/automatic-exchange/crs-implementation-and-assistance/tax-identification-numbers/Singapore-TIN.pdf",
+          "checked": "2026-11-20"
+        }
+      ]
+    }
+  ]
+}

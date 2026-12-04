@@ -1,0 +1,2817 @@
+{
+  "run": "wealth-lending",
+  "doc": "lending-and-wealth.md",
+  "note": "Records whose base run is this one. A record listed by several runs is here once; its `runs` lists them all.",
+  "records": [
+    {
+      "id": "addepar",
+      "name": "Addepar API",
+      "vendor": "Addepar",
+      "audiences": ["business"],
+      "category": "wealth-and-family-office",
+      "subcategory": "portfolio data across public and private assets",
+      "url": "https://addepar.com",
+      "apiReference": "https://developers.addepar.com/docs/get-setup",
+      "standards": ["REST", "rest", "json:api"],
+      "auth": ["api-key (Firm Administration)", "oauth2", "api-key", "API key (Firm Administration)"],
+      "changeFeed": "not checked",
+      "sandbox": "development environments for clients and partners on request",
+      "access": "Addepar clients and partners",
+      "pricing": {
+        "model": null,
+        "notes": "not published; contact sales",
+        "source": null
+      },
+      "popularity": {
+        "value": "about $9 trillion; 1,400+ firms; 60 countries; ~650 integration partners",
+        "unit": "vendor-reported",
+        "asOf": "2026-04-03",
+        "source": {
+          "url": "https://addepar.com/blog/inside-addepar-q1-2026",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "regions": ["global", "US"],
+      "dataProvided": [
+        "entities",
+        "ownership",
+        "positions",
+        "transactions",
+        "portfolio queries",
+        "portfolio query",
+        "entities and ownership",
+        "holdings",
+        "performance"
+      ],
+      "alyrovaUse": [
+        "read-only for family offices that already use it",
+        "mode 2 read-only for family offices that already use it",
+        "family office portfolio and entity graph",
+        "reconcile ownership with our graph"
+      ],
+      "vision": "next",
+      "buildPhase": 7,
+      "recommendation": "Connect read-only; ask how loans and pledged accounts are modelled before mapping.",
+      "connectorStatus": "planned",
+      "risks": ["liability modelling not confirmed"],
+      "sources": [
+        {
+          "url": "https://developers.addepar.com/docs/get-setup",
+          "title": "Addepar API setup",
+          "status": "found",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://addepar.com/blog/inside-addepar-q1-2026",
+          "title": "Inside Addepar Q1 2026",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://developers.addepar.com/docs/oauth",
+          "title": "Addepar OAuth",
+          "status": "found",
+          "checked": "2026-11-20"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "group": 7,
+      "depth": "deep",
+      "mergeNote": "Listed by 3 research runs (wealth-lending, fintech, business); merged into one record on import (2026-11-21), with the wealth-lending record as the base.",
+      "runs": ["business", "fintech", "wealth-lending"]
+    },
+    {
+      "id": "advisor-credit-exchange",
+      "name": "Advisor Credit Exchange (ACE), incl. Envestnet Credit Exchange",
+      "vendor": "Advisor Credit Exchange (Envestnet holds a stake)",
+      "audiences": ["business"],
+      "category": "lending-and-credit",
+      "subcategory": "adviser lending marketplace",
+      "url": "https://www.envestnet.com/newsroom/press-releases/advisor-credit-exchange-announces-new-executive-leadership-appointments",
+      "apiReference": null,
+      "standards": [],
+      "auth": [],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "wealth management firms; integrates with wealth platforms (Tamarac, found)",
+      "pricing": {
+        "model": null,
+        "notes": "not published; contact sales",
+        "source": null
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "source": null,
+        "note": "no ACE-specific figures published"
+      },
+      "regions": ["US"],
+      "dataProvided": [
+        "SBLOCs",
+        "residential real estate loans",
+        "signature loans",
+        "commercial and alternative-asset lending",
+        "cash management"
+      ],
+      "alyrovaUse": ["attach facilities that advisers arrange through ACE"],
+      "vision": "watch",
+      "buildPhase": 4,
+      "recommendation": "Do not integrate as a lender channel yet; revisit a no-fee referral path after counsel.",
+      "connectorStatus": "not planned",
+      "risks": ["referral compensation to firms creates RESPA and fiduciary questions"],
+      "sources": [
+        {
+          "url": "https://www.envestnet.com/newsroom/press-releases/advisor-credit-exchange-announces-new-executive-leadership-appointments",
+          "title": "ACE leadership (2023-10-25)",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://prnewswire.com/news-releases/advisor-credit-exchange-recognized-as-a-technology-leader-in-the-lending-industry-at-the-wealthmanagementcom-awards-302240896.html",
+          "title": "ACE award (2024-09-06)",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://help.tamaracinc.com/help/content/tamarac_reporting/integrations/envestnet_integrations/advisorcreditexchange.htm",
+          "title": "Tamarac: ACE integration",
+          "status": "found",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["wealth-lending"]
+    },
+    {
+      "id": "aidentified",
+      "name": "Aidentified",
+      "vendor": "Aidentified",
+      "audiences": ["business"],
+      "category": "marketing",
+      "subcategory": "relationship and wealth intelligence",
+      "url": "https://www.aidentified.com",
+      "apiReference": null,
+      "standards": [],
+      "auth": [],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "subscription",
+      "pricing": {
+        "model": null,
+        "notes": "not published; contact sales",
+        "source": null
+      },
+      "popularity": {
+        "value": "300M consumer profiles; 90M professional profiles",
+        "unit": "vendor claims (data coverage, not users)",
+        "asOf": "2026-11",
+        "source": {
+          "url": "https://www.aidentified.com/platform/our-data",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "regions": ["US"],
+      "dataProvided": [
+        "consumer data incl. marital status, children, real estate, mortality",
+        "professional data and SEC data",
+        "wealth-event triggers",
+        "inferred income and household",
+        "relationship paths"
+      ],
+      "alyrovaUse": ["none until the separate enrichment decision"],
+      "vision": "avoid",
+      "buildPhase": null,
+      "recommendation": "Hold: large consumer profiling; decide in the enrichment review.",
+      "connectorStatus": "not planned",
+      "risks": ["inferred sensitive attributes", "people did not ask to be profiled"],
+      "sources": [
+        {
+          "url": "https://www.aidentified.com/platform/our-data",
+          "title": "Aidentified: our data",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://www.wealthmanagement.com/financial-technology/factset-invests-12-5m-in-aidentified",
+          "title": "FactSet invests in Aidentified",
+          "status": "found",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["wealth-lending"]
+    },
+    {
+      "id": "altoo",
+      "name": "Altoo Wealth Platform",
+      "vendor": "Altoo AG",
+      "audiences": ["business"],
+      "category": "wealth-and-family-office",
+      "subcategory": "wealth aggregation (Switzerland)",
+      "url": "https://altoo.io",
+      "apiReference": null,
+      "standards": [],
+      "auth": [],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "subscription; tailored quotes",
+      "pricing": {
+        "model": "quote by custodians connected and assets monitored",
+        "notes": "No figures published (third-party directory).",
+        "source": {
+          "url": "https://andsimple.co/companies/altoo",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "source": null,
+        "note": "not found in this run"
+      },
+      "regions": ["CH", "EU", "SG"],
+      "dataProvided": [
+        "listed and unlisted securities",
+        "real estate",
+        "private equity",
+        "art and collectibles",
+        "3,500+ custodian feeds"
+      ],
+      "alyrovaUse": ["EU/CH residency benchmark"],
+      "vision": "watch",
+      "buildPhase": null,
+      "recommendation": "Watch; an 'Altoo MCP' was announced but not read.",
+      "connectorStatus": "not planned",
+      "risks": [],
+      "sources": [
+        {
+          "url": "https://andsimple.co/companies/altoo",
+          "title": "&simple: Altoo (third-party)",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://www.thewealthmosaic.com/vendors/altoo/news/altoo-introduces-the-altoo-mcp-giving-wealth-owner/",
+          "title": "Wealth Mosaic: Altoo MCP",
+          "status": "found",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["wealth-lending"]
+    },
+    {
+      "id": "altruist",
+      "name": "Altruist",
+      "vendor": "Altruist",
+      "audiences": ["business"],
+      "category": "brokerage-and-retirement",
+      "subcategory": null,
+      "url": "https://altruist.com",
+      "apiReference": null,
+      "standards": [],
+      "auth": [],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "Not checked in this run (product research, not API research).",
+      "pricing": {
+        "model": null,
+        "notes": "Integration cost not researched in this run; see productPricing for what users pay.",
+        "source": null
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "source": null,
+        "note": "No figure found in this run."
+      },
+      "regions": ["us"],
+      "dataProvided": [],
+      "alyrovaUse": [],
+      "vision": "watch",
+      "buildPhase": null,
+      "recommendation": "Watch. Unverified: a reported Vanguard purchase near $4B (August 2026), from one article.",
+      "connectorStatus": "not planned",
+      "risks": [],
+      "sources": [
+        {
+          "url": "https://www.investmentnews.com/advisor-tech/can-altruist-really-threaten-schwab/269068",
+          "title": "InvestmentNews: can Altruist threaten Schwab (18 Nov 2026), third-party",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2026-12-21",
+      "depth": "brief",
+      "coreLoop": "Custody plus Hazel AI for advisers",
+      "productPricing": {
+        "plans": "Not stated",
+        "asOf": "2026-11-21",
+        "source": {
+          "url": "https://www.investmentnews.com/advisor-tech/can-altruist-really-threaten-schwab/269068",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "weaknesses": [],
+      "runs": ["wealth-lending"]
+    },
+    {
+      "id": "angellist",
+      "name": "AngelList Link (MCP)",
+      "vendor": "AngelList",
+      "audiences": ["business"],
+      "category": "cap-tables-and-equity",
+      "subcategory": "fund and SPV administration",
+      "url": "https://www.angellist.com/link",
+      "apiReference": "https://www.angellist.com/blog/introducing-angellist-link",
+      "standards": ["mcp"],
+      "auth": [],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "GPs whose funds run on AngelList; not for LPs; read-only at launch (2026-07-23)",
+      "pricing": {
+        "model": null,
+        "notes": "not published; contact sales",
+        "source": null
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "source": null,
+        "note": "not found in this run"
+      },
+      "regions": ["US", "global"],
+      "dataProvided": [
+        "capital calls",
+        "LP commitments and distributions",
+        "positions and marks",
+        "K-1s and capital account statements",
+        "fund and SPV positions"
+      ],
+      "alyrovaUse": ["GP-side fund records; LPs upload K-1s", "angel and SPV holdings"],
+      "vision": "watch",
+      "buildPhase": 7,
+      "recommendation": "GP-side only; for LPs use document intake.",
+      "connectorStatus": "not planned",
+      "risks": [],
+      "sources": [
+        {
+          "url": "https://www.angellist.com/blog/introducing-angellist-link",
+          "title": "Introducing AngelList Link",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://docs.angellist.com/docs/endpoints",
+          "title": "AngelList docs (login-gated)",
+          "status": "found",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "group": 6,
+      "depth": "breadth",
+      "mergeNote": "Listed by 2 research runs (wealth-lending, business); merged into one record on import (2026-11-21), with the wealth-lending record as the base.",
+      "runs": ["business", "wealth-lending"]
+    },
+    {
+      "id": "arch",
+      "name": "Arch",
+      "vendor": "Arch Labs",
+      "audiences": ["business"],
+      "category": "wealth-and-family-office",
+      "subcategory": "alternatives documents, capital calls, K-1s",
+      "url": "https://arch.co",
+      "apiReference": "https://www.envestnet.com/integrations/arch",
+      "standards": [],
+      "auth": [],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "clients; no public API found",
+      "pricing": {
+        "model": null,
+        "notes": "not published; contact sales",
+        "source": null
+      },
+      "popularity": {
+        "value": "$250B+ private market assets; 450+ allocators incl. 150 single family offices",
+        "unit": "vendor-reported",
+        "asOf": "2025-09-15",
+        "source": {
+          "url": "https://www.businesswire.com/news/home/20250915156402/en/Arch-Raises-$52M-Series-B-to-Modernize-Private-Markets-Infrastructure",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        "note": "later headline cites $500B+ (citybiz, found)"
+      },
+      "regions": ["US", "global"],
+      "dataProvided": [
+        "K-1s",
+        "statements",
+        "capital calls (Arch Pay)",
+        "private investment reporting",
+        "K-1s, statements, capital calls"
+      ],
+      "alyrovaUse": [
+        "alternative-investment commitments and capital calls",
+        "document collection for alternatives"
+      ],
+      "vision": "watch",
+      "buildPhase": 7,
+      "recommendation": "Our own document intake first; connect read-only if a client exports.",
+      "connectorStatus": "not planned",
+      "risks": [],
+      "sources": [
+        {
+          "url": "https://www.businesswire.com/news/home/20250915156402/en/Arch-Raises-$52M-Series-B-to-Modernize-Private-Markets-Infrastructure",
+          "title": "Arch Series B (2025-09-15)",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://www.citybiz.co/article/880989/arch-surpasses-500-billion-in-assets-adds-new-series-b-strategic-investors/",
+          "title": "citybiz: Arch $500B",
+          "status": "found",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://www.envestnet.com/integrations/arch",
+          "title": "Envestnet: Arch",
+          "status": "read",
+          "checked": "2026-11-20"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "group": 7,
+      "depth": "breadth",
+      "mergeNote": "Listed by 2 research runs (wealth-lending, business); merged into one record on import (2026-11-21), with the wealth-lending record as the base.",
+      "runs": ["business", "wealth-lending"]
+    },
+    {
+      "id": "asora",
+      "name": "Asora",
+      "vendor": "Asora Technologies",
+      "audiences": ["business"],
+      "category": "wealth-and-family-office",
+      "subcategory": "family office wealth platform",
+      "url": "https://www.asora.com",
+      "apiReference": "https://www.asora.com/technology-partner",
+      "standards": [],
+      "auth": [],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "subscription; technology partner programme",
+      "pricing": {
+        "model": "annual subscription tiered by net worth under management",
+        "notes": "Example $50-100M tier $15,600/year; onboarding $3,900 one-time (25% of year 1); extra 20 investment accounts $3,600/year; alternatives pack $3,600/year (via Canoe); private cloud +$4,000/year; over $1B custom.",
+        "source": {
+          "url": "https://www.asora.com/pricing",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "source": null,
+        "note": "not found in this run"
+      },
+      "regions": ["global"],
+      "dataProvided": [
+        "bank and custodian feeds (200+ custodians)",
+        "alternatives via Canoe",
+        "manual assets",
+        "family office aggregation"
+      ],
+      "alyrovaUse": ["price benchmark for families under about $100M", "family office data"],
+      "vision": "watch",
+      "buildPhase": 7,
+      "recommendation": "Replace for smaller families; use its published price as the benchmark to beat.",
+      "connectorStatus": "not planned",
+      "risks": [],
+      "sources": [
+        {
+          "url": "https://www.asora.com/pricing",
+          "title": "Asora pricing",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://www.asora.com/technology-partner",
+          "title": "Asora technology partner",
+          "status": "read",
+          "checked": "2026-11-20"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "group": 7,
+      "depth": "breadth",
+      "mergeNote": "Listed by 2 research runs (wealth-lending, business); merged into one record on import (2026-11-21), with the wealth-lending record as the base.",
+      "runs": ["business", "wealth-lending"]
+    },
+    {
+      "id": "black-diamond",
+      "name": "Black Diamond Wealth Platform",
+      "vendor": "SS&C Technologies",
+      "audiences": ["business"],
+      "category": "wealth-and-family-office",
+      "subcategory": "performance reporting, rebalancing, client portal",
+      "url": "https://www.sscblackdiamond.com",
+      "apiReference": "https://www.sscblackdiamond.com/media/vvigpui2/ssc-black-diamond-product-brief-api.pdf",
+      "standards": ["batch", "rest"],
+      "auth": ["oauth2"],
+      "changeFeed": "not checked",
+      "sandbox": "test environment for trusted partners",
+      "access": "firm staff and partners; follows user entitlements",
+      "pricing": {
+        "model": null,
+        "notes": "not published; contact sales",
+        "source": null
+      },
+      "popularity": {
+        "value": "about $2 trillion; almost 1,900 firms",
+        "unit": "vendor-reported AUM and firm count",
+        "asOf": "2022-05-18",
+        "source": {
+          "url": "https://prnewswire.com/news-releases/sscs-black-diamond-wealth-platform-reaches-2-trillion-aum-301550082.html",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        "note": "dated; no newer official figure found. The merged ssc-black-diamond record also cited 21M+ accounts sent via API daily (vendor claim, API brief, read 2026-11-21)."
+      },
+      "regions": ["US", "global"],
+      "dataProvided": [
+        "accounts",
+        "holdings",
+        "performance",
+        "households",
+        "documents",
+        "accounts and households",
+        "transactions",
+        "cost basis",
+        "bulk Batch API"
+      ],
+      "alyrovaUse": [
+        "read-only portfolio via the adviser's consent",
+        "advisor-held family data",
+        "mode 2 read-only for family offices that already use it"
+      ],
+      "vision": "later",
+      "buildPhase": 7,
+      "recommendation": "Connect read-only through the adviser's consent; same priority as Orion.",
+      "connectorStatus": "not planned",
+      "risks": [],
+      "sources": [
+        {
+          "url": "https://www.sscblackdiamond.com/media/vvigpui2/ssc-black-diamond-product-brief-api.pdf",
+          "title": "SS&C Black Diamond API brief",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://prnewswire.com/news-releases/sscs-black-diamond-wealth-platform-reaches-2-trillion-aum-301550082.html",
+          "title": "SS&C: $2T milestone (2022)",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "depth": "breadth",
+      "aliases": ["ssc-black-diamond"],
+      "mergeNote": "Merged ssc-black-diamond (fintech.json) into black-diamond on 2026-11-21; fields unioned, sources kept. Listed by 3 research runs (wealth-lending, fintech, business); merged into one record on import (2026-11-21), with the wealth-lending record as the base.",
+      "group": 7,
+      "runs": ["business", "fintech", "wealth-lending"]
+    },
+    {
+      "id": "bluerock",
+      "name": "Bluerock",
+      "vendor": "Bluerock",
+      "audiences": ["consumer"],
+      "category": "wealth-and-family-office",
+      "subcategory": "alternative asset manager (not a lender)",
+      "url": "https://bluerock.com",
+      "apiReference": null,
+      "standards": [],
+      "auth": [],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": null,
+      "pricing": {
+        "model": null,
+        "notes": "not published; contact sales",
+        "source": null
+      },
+      "popularity": {
+        "value": "$20B+ acquired and managed assets; 230,000+ shareholders",
+        "unit": "vendor-reported",
+        "asOf": "2026-11",
+        "source": {
+          "url": "https://bluerock.com/about",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "regions": ["US"],
+      "dataProvided": ["fund holdings via statements"],
+      "alyrovaUse": ["asset record if a family holds its funds"],
+      "vision": "avoid",
+      "buildPhase": null,
+      "recommendation": "Not a lending marketplace; record holdings from statements only.",
+      "connectorStatus": "not planned",
+      "risks": [],
+      "sources": [
+        {
+          "url": "https://bluerock.com/about",
+          "title": "About Bluerock",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["wealth-lending"]
+    },
+    {
+      "id": "bny-pershing-lending-solutions",
+      "name": "Pershing lending solutions (LoanAdvance, margin, fully paid lending)",
+      "vendor": "BNY Pershing / BNY Mellon, N.A.",
+      "audiences": ["consumer", "business"],
+      "category": "lending-and-credit",
+      "subcategory": "securities-backed lending via advisers",
+      "url": "https://www.bny.com/pershing/us/en/solutions/banking-lending/credit-lending-solutions.html",
+      "apiReference": null,
+      "standards": [],
+      "auth": [],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "through financial professionals on Pershing; contact us",
+      "pricing": {
+        "model": null,
+        "notes": "No rates, LTVs or fees on the page; fully paid lending needs $250,000 in Pershing accounts.",
+        "source": null
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "source": null,
+        "note": "not found in this run"
+      },
+      "regions": ["US"],
+      "dataProvided": ["facility terms via adviser statements"],
+      "alyrovaUse": ["facility record via the adviser"],
+      "vision": "later",
+      "buildPhase": 4,
+      "recommendation": "Record facilities from statements; Pershing data reaches us only via adviser SFTP feeds (fintech run).",
+      "connectorStatus": "not planned",
+      "risks": ["margin maintenance may increase at any time without notice"],
+      "sources": [
+        {
+          "url": "https://www.bny.com/pershing/us/en/solutions/banking-lending/credit-lending-solutions.html",
+          "title": "BNY Pershing credit and lending solutions",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["wealth-lending"]
+    },
+    {
+      "id": "cais",
+      "name": "CAIS",
+      "vendor": "CAIS",
+      "audiences": ["business"],
+      "category": "wealth-and-family-office",
+      "subcategory": "alternatives marketplace",
+      "url": "https://www.caisgroup.com",
+      "apiReference": null,
+      "standards": ["mcp"],
+      "auth": [],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "advisers in the CAIS network; MCP for a select group (2026-05-19)",
+      "pricing": {
+        "model": null,
+        "notes": "not published; contact sales",
+        "source": null
+      },
+      "popularity": {
+        "value": "2,500+ firms; 65,000+ advisers; ~$8.5T end-client assets",
+        "unit": "vendor-reported",
+        "asOf": "2026-05-19",
+        "source": {
+          "url": "https://www.caisgroup.com/our-company/press/cais-integrates-with-anthropics-claude-to-give-advisors-instant-access-to-alternative-investment-intelligence",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "regions": ["US"],
+      "dataProvided": ["fund data", "performance", "portfolio insights"],
+      "alyrovaUse": ["alternatives the family holds"],
+      "vision": "watch",
+      "buildPhase": 7,
+      "recommendation": "Watch.",
+      "connectorStatus": "not planned",
+      "risks": [],
+      "sources": [
+        {
+          "url": "https://www.caisgroup.com/our-company/press/cais-integrates-with-anthropics-claude-to-give-advisors-instant-access-to-alternative-investment-intelligence",
+          "title": "CAIS and Claude (2026-05-19)",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["wealth-lending"]
+    },
+    {
+      "id": "canoe",
+      "name": "Canoe Intelligence",
+      "vendor": "Canoe Intelligence",
+      "audiences": ["business"],
+      "category": "wealth-and-family-office",
+      "subcategory": "alternative-investment document extraction",
+      "url": "https://canoeintelligence.com",
+      "apiReference": "https://canoeintelligence.com/api-terms-of-use/",
+      "standards": ["rest"],
+      "auth": ["api (open APIs for partners)"],
+      "changeFeed": "not checked",
+      "sandbox": null,
+      "access": "clients and partners; extracts to Addepar, Black Diamond, QPLIX; Snowflake share",
+      "pricing": {
+        "model": null,
+        "notes": "not published; contact sales",
+        "source": null
+      },
+      "popularity": {
+        "value": "525+ clients; 30 countries; $11T+ AUA supported; 1.6M documents a month",
+        "unit": "vendor claims",
+        "asOf": "2026-11",
+        "source": {
+          "url": "https://canoeintelligence.com/llms.txt",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "regions": ["global", "US"],
+      "dataProvided": [
+        "capital calls",
+        "K-1s",
+        "distributions and statements (50+ document types)",
+        "extracted data from K-1s, capital calls, statements",
+        "alternative-investment documents",
+        "extracted data",
+        "K-1 and K-3 tax documents"
+      ],
+      "alyrovaUse": [
+        "capital-call commitments",
+        "K-1 collection",
+        "alternative-investment documents into commitments",
+        "mode 2 read-only for family offices that already use it"
+      ],
+      "vision": "later",
+      "buildPhase": 7,
+      "recommendation": "Partner or build our own extraction; compare on cost and quality.",
+      "connectorStatus": "not planned",
+      "risks": [],
+      "sources": [
+        {
+          "url": "https://canoeintelligence.com/llms.txt",
+          "title": "Canoe llms.txt",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://canoeintelligence.com/why-canoe/ecosystem",
+          "title": "Canoe ecosystem",
+          "status": "read",
+          "checked": "2026-11-20"
+        },
+        {
+          "url": "https://canoeintelligence.com/why-canoe/canoe-partner-program",
+          "title": "Canoe partner program",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "depth": "deep",
+      "aliases": ["canoe-intelligence"],
+      "mergeNote": "Merged canoe-intelligence (fintech.json) into canoe on 2026-11-21; fields unioned, sources kept. Listed by 3 research runs (wealth-lending, fintech, business); merged into one record on import (2026-11-21), with the wealth-lending record as the base.",
+      "group": 7,
+      "runs": ["business", "fintech", "wealth-lending"]
+    },
+    {
+      "id": "carta",
+      "name": "Carta API",
+      "vendor": "Carta",
+      "audiences": ["business"],
+      "category": "cap-tables-and-equity",
+      "subcategory": "cap tables and portfolio",
+      "url": "https://carta.com/api/",
+      "apiReference": "https://docs.carta.com/api-platform/guides/references/faq-and-support/",
+      "standards": ["REST", "rest"],
+      "auth": ["oauth2 scopes", "client credentials connected per firm"],
+      "changeFeed": "not checked",
+      "sandbox": "Playground and mocking service",
+      "access": "developer portal apps; firm admin connects; production requirements in guide",
+      "pricing": {
+        "model": null,
+        "notes": "not published; contact sales",
+        "source": null
+      },
+      "popularity": {
+        "value": "4.8 from 9.6K ratings",
+        "unit": "App Store ratings (equity app)",
+        "asOf": "2026-11-21",
+        "source": {
+          "url": "https://apps.apple.com/app/id1137735263",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "regions": ["US", "global"],
+      "dataProvided": [
+        "cap tables",
+        "investor portfolio",
+        "security transactions",
+        "securities",
+        "stakeholders",
+        "valuations"
+      ],
+      "alyrovaUse": [
+        "equity holdings; loan data not confirmed",
+        "ownership graph for startups and holding companies",
+        "409A and option commitments"
+      ],
+      "vision": "next",
+      "buildPhase": 7,
+      "recommendation": "Connect read-only as in the business-platforms run.",
+      "connectorStatus": "not planned",
+      "risks": [],
+      "sources": [
+        {
+          "url": "https://docs.carta.com/api-platform/guides/references/faq-and-support/",
+          "title": "Carta API FAQ",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://apps.apple.com/app/id1137735263",
+          "title": "Carta app on the App Store",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://docs.carta.com/api-platform/docs/scopes",
+          "title": "Carta API scopes",
+          "status": "read",
+          "checked": "2026-11-20"
+        },
+        {
+          "url": "https://carta.com/api/",
+          "title": "Carta API page",
+          "status": "read",
+          "checked": "2026-11-20"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "productPricing": {
+        "plans": "Equity holder app free; company plans from free (Launch) to quote",
+        "asOf": "2026-11-21",
+        "source": {
+          "url": "https://apps.apple.com/app/id1137735263",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "coreLoop": "Accept grants, exercise, see holdings",
+      "group": 6,
+      "depth": "deep",
+      "mergeNote": "Listed by 2 research runs (wealth-lending, business); merged into one record on import (2026-11-21), with the wealth-lending record as the base.",
+      "runs": ["business", "wealth-lending"]
+    },
+    {
+      "id": "catchlight",
+      "name": "Catchlight",
+      "vendor": "Catchlight Insights LLC (from Fidelity Labs)",
+      "audiences": ["business"],
+      "category": "marketing",
+      "subcategory": "prospect intelligence for advisers",
+      "url": "https://catchlight.ai",
+      "apiReference": null,
+      "standards": [],
+      "auth": [],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "adviser firms; Salesforce integration",
+      "pricing": {
+        "model": null,
+        "notes": "not published; contact sales",
+        "source": null
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "source": null,
+        "note": "not found in this run"
+      },
+      "regions": ["US"],
+      "dataProvided": ["lead scores", "up to 2,000 data points per lead from institutional data vendors"],
+      "alyrovaUse": ["none until the separate enrichment decision"],
+      "vision": "avoid",
+      "buildPhase": null,
+      "recommendation": "Hold: profiles people who did not ask; decide in the enrichment review.",
+      "connectorStatus": "not planned",
+      "risks": ["third-party consumer data", "privacy policy not read"],
+      "sources": [
+        {
+          "url": "https://www.businesswire.com/news/home/20220502005525/en/Catchlight%20Launches-to-Optimize-Lead-Qualification-for-Time-Starved-Financial-Advisors",
+          "title": "Catchlight launch (2022-05-02)",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://www.thewealthmosaic.com/vendors/catchlight/catchlight-for-advisors/",
+          "title": "Wealth Mosaic: Catchlight (third-party)",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["wealth-lending"]
+    },
+    {
+      "id": "clearco",
+      "name": "Clearco",
+      "vendor": "Clearco",
+      "audiences": ["business"],
+      "category": "lending-and-credit",
+      "subcategory": "revenue-based financing for US DTC ecommerce",
+      "url": "https://clear.co",
+      "apiReference": null,
+      "standards": [],
+      "auth": [],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "direct application; partner programme",
+      "pricing": {
+        "model": null,
+        "notes": "Rates based on performance; no figures. Eligibility: US DTC ecommerce, 6+ months over $100,000 a month; up to $10M; no personal guarantee.",
+        "source": {
+          "url": "https://clear.co/",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "source": null,
+        "note": "not found in this run"
+      },
+      "regions": ["US"],
+      "dataProvided": ["funding capacity", "cash advance", "invoice funding"],
+      "alyrovaUse": ["education only"],
+      "vision": "avoid",
+      "buildPhase": null,
+      "recommendation": "Narrow fit; mention in education, not as a connector.",
+      "connectorStatus": "not planned",
+      "risks": [],
+      "sources": [
+        {
+          "url": "https://clear.co/",
+          "title": "Clearco home",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["wealth-lending"]
+    },
+    {
+      "id": "emoney-advisor",
+      "name": "eMoney Access (eMoney Pro API)",
+      "vendor": "eMoney Advisor (Fidelity)",
+      "audiences": ["business"],
+      "category": "wealth-and-family-office",
+      "subcategory": "financial planning",
+      "url": "https://emoneyadvisor.com",
+      "apiReference": "https://explore.emoneyadvisor.com/apis",
+      "standards": ["OpenAPI"],
+      "auth": ["enterprise or partner credentials (not detailed)"],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "financial organizations and firms; more than 50 firms use the APIs",
+      "pricing": {
+        "model": null,
+        "notes": "not published; contact sales",
+        "source": null
+      },
+      "popularity": {
+        "value": "109,000+ financial professionals; 6 million+ US households; 35.62% planning-software share (T3 2026)",
+        "unit": "vendor boilerplate; survey share as reported by RightCapital",
+        "asOf": "2026-03",
+        "source": {
+          "url": "https://prnewswire.com/news-releases/emoney-advisor-delivers-customized-advisor-and-client-experiences-with-emoney-access-302223468.html",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "regions": ["US"],
+      "dataProvided": [
+        "client data sync",
+        "planning projections",
+        "users and clients",
+        "liabilities (mortgages, loans, student loans)"
+      ],
+      "alyrovaUse": ["export facilities, schedules and collateral to planners"],
+      "vision": "later",
+      "buildPhase": 7,
+      "recommendation": "Export to it; add an eMoney Access connector only if an adviser customer asks.",
+      "connectorStatus": "not planned",
+      "risks": [],
+      "sources": [
+        {
+          "url": "https://prnewswire.com/news-releases/emoney-advisor-delivers-customized-advisor-and-client-experiences-with-emoney-access-302223468.html",
+          "title": "eMoney Access release (2024-08-15)",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://blog.emoneyadvisor.com/best-practices/navigating-liability-management-in-emoney/",
+          "title": "eMoney: liability management (2024-08-19)",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://www.rightcapital.com/blog/rightcapital-in-the-t3-software-survey/",
+          "title": "T3 2026 shares (RightCapital blog)",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://explore.emoneyadvisor.com/apis",
+          "title": "eMoney APIs",
+          "status": "found",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["wealth-lending"]
+    },
+    {
+      "id": "eton-atlasfive",
+      "name": "AtlasFive",
+      "vendor": "Eton Solutions",
+      "audiences": ["business"],
+      "category": "wealth-and-family-office",
+      "subcategory": "family office GL, entities, bill pay, reporting",
+      "url": "https://eton-solutions.com/solutions/atlasfive/",
+      "apiReference": "https://familyoffice.com/technology-partner/eton-solutions-llp",
+      "standards": [],
+      "auth": ["contracted client access"],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "no public API; customer-scoped AtlasFive Reporting APIs and Power BI connector for contracted clients",
+      "pricing": {
+        "model": null,
+        "notes": "not published; contact sales",
+        "source": null
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "source": null,
+        "note": "no client count or AUM published; 'some of the largest single-family and multi-family offices' (Hubbis 2022, third-party)"
+      },
+      "regions": ["global"],
+      "dataProvided": [
+        "general ledger",
+        "partnership, fund and trust accounting",
+        "entities, assets, liabilities, accounts and transactions",
+        "bill pay and approvals",
+        "positions from 1,500+ banks and custodians",
+        "family office accounting"
+      ],
+      "alyrovaUse": [
+        "read-only extract via the client's reporting API or Power BI",
+        "person's view across the office",
+        "none"
+      ],
+      "vision": "watch",
+      "buildPhase": 7,
+      "recommendation": "Connect read-only through the client's own reporting extract; do not compete for large offices.",
+      "connectorStatus": "not planned",
+      "risks": ["no public API", "needs client's contract"],
+      "sources": [
+        {
+          "url": "https://apis.io/providers/eton-solutions/",
+          "title": "APIs.io: Eton Solutions (third-party directory)",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://www.hubbis.com/news/eton-solutions-introduces-atlasfive-2-0-the-next-phase-of-family-office-transformation-and-automation",
+          "title": "Hubbis: AtlasFive 2.0 (2022-01-27, third-party)",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://eton-solutions.com/solutions/atlasfive/",
+          "title": "Eton AtlasFive product page",
+          "status": "found",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://familyoffice.com/technology-partner/eton-solutions-llp",
+          "title": "Eton Solutions profile",
+          "status": "read",
+          "checked": "2026-11-20"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "group": 7,
+      "depth": "breadth",
+      "mergeNote": "Listed by 2 research runs (wealth-lending, business); merged into one record on import (2026-11-21), with the wealth-lending record as the base.",
+      "runs": ["business", "wealth-lending"]
+    },
+    {
+      "id": "facet",
+      "name": "Facet",
+      "vendor": "Facet",
+      "audiences": ["consumer"],
+      "category": "wealth-and-family-office",
+      "subcategory": null,
+      "url": "https://facet.com",
+      "apiReference": null,
+      "standards": [],
+      "auth": [],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "Not checked in this run (product research, not API research).",
+      "pricing": {
+        "model": null,
+        "notes": "Integration cost not researched in this run; see productPricing for what users pay.",
+        "source": null
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "source": null,
+        "note": "No figure found in this run."
+      },
+      "regions": ["us"],
+      "dataProvided": [],
+      "alyrovaUse": [],
+      "vision": "watch",
+      "buildPhase": null,
+      "recommendation": "",
+      "connectorStatus": "not planned",
+      "risks": [],
+      "sources": [
+        {
+          "url": "https://facet.com/pricing",
+          "title": "Facet pricing",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "depth": "brief",
+      "coreLoop": "A CFP on retainer",
+      "productPricing": {
+        "plans": "$2,400, $5,000 or $7,850 a year",
+        "asOf": "2026-11-21",
+        "source": {
+          "url": "https://facet.com/pricing",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "weaknesses": ["annual, non-refundable"],
+      "runs": ["wealth-lending"]
+    },
+    {
+      "id": "fidelity-securities-backed-line-of-credit",
+      "name": "Securities-backed line of credit",
+      "vendor": "Fidelity (lenders: U.S. Bank, Leader Bank)",
+      "audiences": ["consumer"],
+      "category": "lending-and-credit",
+      "subcategory": "securities-backed line (SBLOC)",
+      "url": "https://www.fidelity.com/lending/securities-backed-line-of-credit",
+      "apiReference": null,
+      "standards": [],
+      "auth": [],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "application facilitated by Fidelity; third-party bank lends",
+      "pricing": {
+        "model": "borrower cost: SOFR plus spread by line size",
+        "notes": "SOFR+3.10% ($100k-$499,999), +2.85%, +2.35%, SOFR+1.90% ($3M+); no application, origination, annual or prepayment fees; typically $500,000 pledged.",
+        "source": {
+          "url": "https://www.fidelity.com/lending/securities-backed-line-of-credit",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "source": null,
+        "note": "not found in this run"
+      },
+      "regions": ["US"],
+      "dataProvided": ["facility terms (from lender statements)"],
+      "alyrovaUse": ["facility record", "LTV alerts", "hand-off with consent"],
+      "vision": "core",
+      "buildPhase": 4,
+      "recommendation": "Model like the Schwab PAL; the lender of record is the bank, not Fidelity.",
+      "connectorStatus": "not planned",
+      "risks": ["each lender sets its own tiers", "may require more collateral or early repayment"],
+      "sources": [
+        {
+          "url": "https://www.fidelity.com/lending/securities-backed-line-of-credit",
+          "title": "Fidelity securities-backed line of credit",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2026-12-21",
+      "runs": ["wealth-lending"]
+    },
+    {
+      "id": "flourish",
+      "name": "Flourish Cash and Flourish Lending",
+      "vendor": "Flourish (MassMutual); SoraFinance, Inc. dba Flourish Lending",
+      "audiences": ["business"],
+      "category": "lending-and-credit",
+      "subcategory": "RIA cash and mortgage brokerage",
+      "url": "https://flourish.com",
+      "apiReference": null,
+      "standards": [],
+      "auth": [],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "RIAs; Flourish Lending is a licensed mortgage broker (NMLS #2355841), not a lender; not in all states",
+      "pricing": {
+        "model": null,
+        "notes": "not published; contact sales",
+        "source": null
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "source": null,
+        "note": "not found in this run"
+      },
+      "regions": ["US"],
+      "dataProvided": [
+        "deposits (Flourish Cash)",
+        "mortgage refinance, cash-out and purchase up to $10M",
+        "refinance alerts"
+      ],
+      "alyrovaUse": ["attach mortgages arranged via Flourish", "candidate no-fee hand-off destination"],
+      "vision": "watch",
+      "buildPhase": 4,
+      "recommendation": "Read results and attach documents; consider as a hand-off destination after counsel; no fees to us.",
+      "connectorStatus": "not planned",
+      "risks": [],
+      "sources": [
+        {
+          "url": "https://resources.flourish.com/shared/Flourish_Lending_Advisor_Factsheet.pdf",
+          "title": "Flourish Lending factsheet",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://info.flourish.com/flourish-acquisition-lending-solution",
+          "title": "Flourish: Sora acquisition (2025-03-20)",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://www.thinkadvisor.com/2026/03/23/flourish-launches-mortgage-lending-platform-for-rias/",
+          "title": "ThinkAdvisor: Flourish Lending launch (third-party)",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["wealth-lending"]
+    },
+    {
+      "id": "fox-direct-investing-network",
+      "name": "FOX Direct Investing Network",
+      "vendor": "Family Office Exchange (FOX)",
+      "audiences": ["business"],
+      "category": "wealth-and-family-office",
+      "subcategory": "family office deal-sharing network",
+      "url": "https://familyoffice.com/fox-direct-investing-network",
+      "apiReference": null,
+      "standards": [],
+      "auth": [],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "qualified FOX members (free); non-members by reduced-fee subscription",
+      "pricing": {
+        "model": null,
+        "notes": "not published; contact sales",
+        "source": null
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "source": null,
+        "note": "not found in this run"
+      },
+      "regions": ["US"],
+      "dataProvided": ["deal presentations twice a year"],
+      "alyrovaUse": ["calendar and contacts only"],
+      "vision": "avoid",
+      "buildPhase": 9,
+      "recommendation": "No integration; never share deal data automatically (affiliated with a FINRA member).",
+      "connectorStatus": "not planned",
+      "risks": ["securities activity"],
+      "sources": [
+        {
+          "url": "https://familyoffice.com/fox-direct-investing-network",
+          "title": "FOX Direct Investing Network",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["wealth-lending"]
+    },
+    {
+      "id": "icapital",
+      "name": "iCapital",
+      "vendor": "iCapital",
+      "audiences": ["business"],
+      "category": "wealth-and-family-office",
+      "subcategory": "alternatives and structured products platform",
+      "url": "https://icapital.com",
+      "apiReference": null,
+      "standards": [],
+      "auth": [],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "wealth management firms",
+      "pricing": {
+        "model": null,
+        "notes": "not published; contact sales",
+        "source": null
+      },
+      "popularity": {
+        "value": "$1.14T on platform; 3,300+ firms; 123,000 financial professionals",
+        "unit": "vendor boilerplate",
+        "asOf": "2026-01-31",
+        "source": {
+          "url": "https://icapital.com/newsroom/press-releases/icapital-and-aladdin-wealth-partner-to-bring-alternatives-into-core-advisor-portfolios/",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "regions": ["global"],
+      "dataProvided": ["alternative fund positions", "structured investments", "capital calls"],
+      "alyrovaUse": ["private credit and alternatives the family holds, as assets with commitments"],
+      "vision": "watch",
+      "buildPhase": 7,
+      "recommendation": "Read positions via the adviser's custodian or reports; it is an investment, not credit we borrow.",
+      "connectorStatus": "not planned",
+      "risks": [],
+      "sources": [
+        {
+          "url": "https://icapital.com/newsroom/press-releases/icapital-and-aladdin-wealth-partner-to-bring-alternatives-into-core-advisor-portfolios/",
+          "title": "iCapital and Aladdin Wealth (2026-03-25)",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/ICapital",
+          "title": "Wikipedia: iCapital (third-party)",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["wealth-lending"]
+    },
+    {
+      "id": "intralinks",
+      "name": "Intralinks APIs",
+      "vendor": "Intralinks (SS&C)",
+      "audiences": ["business"],
+      "category": "documents-and-signing",
+      "subcategory": "virtual data rooms",
+      "url": "https://www.intralinks.com",
+      "apiReference": "https://intralinks.com/products/platform/apis-deployment",
+      "standards": ["REST (Swagger portal)"],
+      "auth": [],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "contact sales",
+      "pricing": {
+        "model": null,
+        "notes": "not published; contact sales",
+        "source": null
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "source": null,
+        "note": "not found in this run"
+      },
+      "regions": ["US"],
+      "dataProvided": ["data room content", "users", "sessions", "activity"],
+      "alyrovaUse": ["import documents from data rooms the person was invited to"],
+      "vision": "later",
+      "buildPhase": 7,
+      "recommendation": "Import documents only, with the person's own access.",
+      "connectorStatus": "not planned",
+      "risks": [],
+      "sources": [
+        {
+          "url": "https://intralinks.com/products/platform/apis-deployment",
+          "title": "Intralinks APIs",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["wealth-lending"]
+    },
+    {
+      "id": "juniper-square",
+      "name": "Juniper Square",
+      "vendor": "Juniper Square",
+      "audiences": ["business"],
+      "category": "wealth-and-family-office",
+      "subcategory": "GP fund administration",
+      "url": "https://junipersquare.com",
+      "apiReference": "https://www.junipersquare.com/platform/apis-and-integrations",
+      "standards": ["REST", "webhooks", "mcp", "rest"],
+      "auth": ["oauth2 (not verified)"],
+      "changeFeed": "not checked",
+      "sandbox": null,
+      "access": "GP clients",
+      "pricing": {
+        "model": null,
+        "notes": "not published; contact sales",
+        "source": null
+      },
+      "popularity": {
+        "value": "2,300+ GPs; 750,000+ LPs; $1T investor equity",
+        "unit": "vendor claims",
+        "asOf": "2026-11",
+        "source": {
+          "url": "https://junipersquare.com/",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "regions": ["US", "global"],
+      "dataProvided": [
+        "investors",
+        "commitments",
+        "transactions",
+        "fund accounting",
+        "accounting",
+        "compliance",
+        "reporting",
+        "funds",
+        "capital activity"
+      ],
+      "alyrovaUse": [
+        "LP positions and capital calls via the GP's client",
+        "mode 2 read-only for family offices that already use it",
+        "LP positions in real-estate funds"
+      ],
+      "vision": "later",
+      "buildPhase": 7,
+      "recommendation": "Connect read-only via the GP's client.",
+      "connectorStatus": "not planned",
+      "risks": ["LP-side API access not described"],
+      "sources": [
+        {
+          "url": "https://junipersquare.com/",
+          "title": "Juniper Square home",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://www.junipersquare.com/platform/apis-and-integrations",
+          "title": "Juniper Square APIs and integrations",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "group": 7,
+      "depth": "breadth",
+      "mergeNote": "Listed by 3 research runs (wealth-lending, fintech, business); merged into one record on import (2026-11-21), with the wealth-lending record as the base.",
+      "runs": ["business", "fintech", "wealth-lending"]
+    },
+    {
+      "id": "kubera",
+      "name": "Kubera",
+      "vendor": "Kubera",
+      "audiences": ["consumer", "business"],
+      "category": "wealth-and-family-office",
+      "subcategory": null,
+      "url": "https://www.kubera.com",
+      "apiReference": null,
+      "standards": [],
+      "auth": [],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "Not checked in this run (product research, not API research).",
+      "pricing": {
+        "model": null,
+        "notes": "Integration cost not researched in this run; see productPricing for what users pay.",
+        "source": null
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "source": null,
+        "note": "No figure found in this run."
+      },
+      "regions": ["global"],
+      "dataProvided": [
+        "banks, brokerages, crypto, property values, manual assets",
+        "entities with partial ownership"
+      ],
+      "alyrovaUse": ["benchmark for net worth by owner (ED-7)"],
+      "vision": "watch",
+      "buildPhase": null,
+      "recommendation": "",
+      "connectorStatus": "not planned",
+      "risks": [],
+      "sources": [
+        {
+          "url": "https://www.kubera.com/how-kubera-works",
+          "title": "Kubera: how it works",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "depth": "brief",
+      "coreLoop": "Net worth across everything, by entity, with a dead man's switch",
+      "productPricing": {
+        "plans": "Essentials $250/yr (2 portfolios, 2 users); Black $2,500/yr; 14 days free",
+        "asOf": "2026-11-21",
+        "source": {
+          "url": "https://www.kubera.com/how-kubera-works",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "weaknesses": ["no budgeting", "costly for a household"],
+      "runs": ["wealth-lending"]
+    },
+    {
+      "id": "lendflow",
+      "name": "Lendflow",
+      "vendor": "Lendflow",
+      "audiences": ["business"],
+      "category": "lending-and-credit",
+      "subcategory": "embedded small-business credit infrastructure",
+      "url": "https://lendflow.com",
+      "apiReference": "https://docs.lendflow.com/api-docs/",
+      "standards": ["REST"],
+      "auth": [],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "brands (SaaS, marketplaces) and lenders",
+      "pricing": {
+        "model": "task-based and revenue-share",
+        "notes": "No amounts published.",
+        "source": {
+          "url": "https://www.lendflow.com/llms.txt",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": "$1.5B+ annual loan offers processed; 75+ lenders",
+        "unit": "vendor claims",
+        "asOf": "2026-11",
+        "source": {
+          "url": "https://www.lendflow.com/llms.txt",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "regions": ["US"],
+      "dataProvided": ["term loans", "merchant cash advances", "equipment financing", "KYB and decisioning"],
+      "alyrovaUse": ["possible business-capital hand-off"],
+      "vision": "watch",
+      "buildPhase": 5,
+      "recommendation": "Hold: revenue share and California AB 2116 broker licensing; counsel first.",
+      "connectorStatus": "not planned",
+      "risks": ["revenue share", "CA AB 2116 broker licensing from 2028-07-01"],
+      "sources": [
+        {
+          "url": "https://www.lendflow.com/llms.txt",
+          "title": "Lendflow llms.txt",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["wealth-lending"]
+    },
+    {
+      "id": "lendio",
+      "name": "Lendio Embedded Marketplace",
+      "vendor": "Lendio",
+      "audiences": ["business"],
+      "category": "lending-and-credit",
+      "subcategory": "small-business loan marketplace",
+      "url": "https://www.lendio.com/embedded",
+      "apiReference": null,
+      "standards": ["REST"],
+      "auth": ["secure token handoff"],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "partner programme; 4-6 weeks to implement",
+      "pricing": {
+        "model": "partner revenue share (undisclosed)",
+        "notes": "Page says a 'new revenue stream' for partners; no terms.",
+        "source": null
+      },
+      "popularity": {
+        "value": "$16B small business funding over a decade; 75+ lenders",
+        "unit": "vendor claims",
+        "asOf": "2026-11",
+        "source": {
+          "url": "https://www.lendio.com/embedded",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "regions": ["US"],
+      "dataProvided": ["term loans", "SBA loans", "lines of credit", "revenue-based financing"],
+      "alyrovaUse": ["possible business-capital comparison"],
+      "vision": "watch",
+      "buildPhase": 5,
+      "recommendation": "After counsel only; would need to decline revenue share.",
+      "connectorStatus": "not planned",
+      "risks": ["partner revenue share", "CA AB 2116"],
+      "sources": [
+        {
+          "url": "https://www.lendio.com/embedded",
+          "title": "Lendio embedded marketplace",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["wealth-lending"]
+    },
+    {
+      "id": "masttro",
+      "name": "Masttro API and MCP server",
+      "vendor": "Masttro",
+      "audiences": ["business"],
+      "category": "wealth-and-family-office",
+      "subcategory": "family office wealth platform",
+      "url": "https://masttro.com",
+      "apiReference": "https://masttro.com/ai-info-page",
+      "standards": ["mcp", "rest"],
+      "auth": ["client activation and authorisation", "api entitlement"],
+      "changeFeed": "not checked",
+      "sandbox": null,
+      "access": "eligible clients with API entitlements; MCP off by default; available from 2026-11-16",
+      "pricing": {
+        "model": null,
+        "notes": "No additional Masttro charge at launch (third-party press).",
+        "source": {
+          "url": "https://pulse2.com/masttro-launches-mcp-server-and-developer-portal-for-family-office-ai-connectivity/",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": "400+ firms; 10,000+ end clients; 40 countries; 750+ custodial connections",
+        "unit": "vendor claims via press",
+        "asOf": "2026-11",
+        "source": {
+          "url": "https://pulse2.com/masttro-launches-mcp-server-and-developer-portal-for-family-office-ai-connectivity/",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "regions": ["global", "US"],
+      "dataProvided": ["holdings", "transactions", "performance", "entity and ownership structures"],
+      "alyrovaUse": [
+        "read-only pilot with a family office client",
+        "mode 2 read-only for family offices that already use it",
+        "read-only family office data for workers"
+      ],
+      "vision": "next",
+      "buildPhase": 7,
+      "recommendation": "Pilot read-only with a client; liabilities not confirmed. MCP server launched 16 Nov 2026, read-only.",
+      "connectorStatus": "planned",
+      "risks": ["data governed by the AI provider once exported"],
+      "sources": [
+        {
+          "url": "https://pulse2.com/masttro-launches-mcp-server-and-developer-portal-for-family-office-ai-connectivity/",
+          "title": "Pulse 2.0: Masttro MCP (third-party)",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://masttro.com/pricing",
+          "title": "Masttro pricing",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://masttro.com/ai-info-page",
+          "title": "Masttro AI info page",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2026-12-21",
+      "productPricing": {
+        "plans": "A proposal; 'doesn't scale with your AUM' (earlier run)",
+        "asOf": "2026-11-21",
+        "source": {
+          "url": "https://masttro.com/pricing",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "coreLoop": "Every asset and entity on one map",
+      "group": 7,
+      "depth": "deep",
+      "mergeNote": "Listed by 3 research runs (wealth-lending, fintech, business); merged into one record on import (2026-11-21), with the wealth-lending record as the base.",
+      "runs": ["business", "fintech", "wealth-lending"]
+    },
+    {
+      "id": "morgan-stanley-liquidity-access-line",
+      "name": "Liquidity Access Line",
+      "vendor": "Morgan Stanley Private Bank, N.A. / Morgan Stanley Bank, N.A.",
+      "audiences": ["consumer", "business"],
+      "category": "lending-and-credit",
+      "subcategory": "securities-backed line (SBLOC)",
+      "url": "https://www.morganstanley.com/what-we-do/wealth-management/liquidity-access-line",
+      "apiReference": null,
+      "standards": [],
+      "auth": [],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "Morgan Stanley Smith Barney clients",
+      "pricing": {
+        "model": null,
+        "notes": "No rate, index or minimum on the page; prepayment fee on fixed-rate advances.",
+        "source": null
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "source": null,
+        "note": "not found in this run"
+      },
+      "regions": ["US"],
+      "dataProvided": ["facility terms via statements"],
+      "alyrovaUse": ["facility record"],
+      "vision": "later",
+      "buildPhase": 4,
+      "recommendation": "Record from statements; Morgan Stanley is an SFTP-only gap for aggregation (fintech run).",
+      "connectorStatus": "not planned",
+      "risks": [
+        "may sell pledged securities without notice",
+        "may raise maintenance requirements at any time"
+      ],
+      "sources": [
+        {
+          "url": "https://www.morganstanley.com/what-we-do/wealth-management/liquidity-access-line",
+          "title": "Morgan Stanley LAL",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["wealth-lending"]
+    },
+    {
+      "id": "morningstar-byallaccounts",
+      "name": "ByAllAccounts",
+      "vendor": "ByAllAccounts (being sold by Morningstar to Pello Companies)",
+      "audiences": ["business"],
+      "category": "aggregators",
+      "subcategory": "held-away investment and liability aggregation",
+      "url": "https://developers.byallaccounts.morningstar.com",
+      "apiReference": "https://developers.byallaccounts.morningstar.com/docs/get-set-up-for-access",
+      "standards": ["open banking", "SFTP custodial feeds", "open banking APIs", "custodial SFTP/FTP feeds"],
+      "auth": ["Firm ID and API credentials after contract", "firm credentials (DataConnect API)"],
+      "changeFeed": "not checked",
+      "sandbox": "DEV Firm ID after contract",
+      "access": "contract and SOW; implementation manager",
+      "pricing": {
+        "model": null,
+        "notes": "not published; contact sales",
+        "source": null
+      },
+      "popularity": {
+        "value": "about 15,000 data sources; 1,200 institutional connections",
+        "unit": "vendor product sheet (fintech run)",
+        "asOf": "2026-11",
+        "source": null
+      },
+      "regions": ["US"],
+      "dataProvided": [
+        "holdings",
+        "transactions",
+        "tax lots",
+        "credit, loans, mortgages",
+        "401(k)",
+        "tax lots (open and closed)",
+        "retirement and 401(k)",
+        "cash, credit, loans, mortgages",
+        "crypto"
+      ],
+      "alyrovaUse": [
+        "family-office held-away assets and liabilities",
+        "family office held-away assets across trusts and companies",
+        "daily reconciliation of investments"
+      ],
+      "vision": "core",
+      "buildPhase": 4,
+      "recommendation": "Keep as the family-office source; add a change-of-control clause and ask Pello for its roadmap and prices.",
+      "connectorStatus": "planned",
+      "risks": [
+        "change of owner: Pello agreement 2026-04-09, close expected H1 2026, not confirmed",
+        "pledge status not reported",
+        "Pershing and Morgan Stanley not on open banking (SFTP advisor feeds only)",
+        "token expiry: Schwab 365 days, Fidelity 360, Vanguard 90",
+        "prices unpublished"
+      ],
+      "sources": [
+        {
+          "url": "https://newsroom.morningstar.com/news/news-details/2026/Pello-Companies-to-Acquire-ByAllAccounts-from-Morningstar/default.aspx",
+          "title": "Morningstar: Pello to acquire ByAllAccounts",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://marketing.morningstar.com/content/cs-assets/v3/assets/blt9415ea4cc4157833/blta6bbf45618074e90/DataAggregation_BAA_ProductSheet.pdf",
+          "title": "Morningstar ByAllAccounts product sheet",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://developers.byallaccounts.morningstar.com/docs/open_banking_sources",
+          "title": "ByAllAccounts open banking sources",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://developers.byallaccounts.morningstar.com/docs/get-set-up-for-access",
+          "title": "ByAllAccounts get set up for access",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2026-12-21",
+      "mergeNote": "Listed by 2 research runs (wealth-lending, fintech); merged into one record on import (2026-11-21), with the wealth-lending record as the base.",
+      "runs": ["fintech", "wealth-lending"]
+    },
+    {
+      "id": "opto-investments",
+      "name": "Opto Investments",
+      "vendor": "Opto Investments",
+      "audiences": ["business"],
+      "category": "wealth-and-family-office",
+      "subcategory": "private markets for RIAs (no lending)",
+      "url": "https://www.optoinvest.com",
+      "apiReference": null,
+      "standards": [],
+      "auth": [],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "RIA partners",
+      "pricing": {
+        "model": null,
+        "notes": "not published; contact sales",
+        "source": null
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "source": null,
+        "note": "not found in this run"
+      },
+      "regions": ["US"],
+      "dataProvided": ["private-markets allocations", "capital call tracking", "white-label investor portal"],
+      "alyrovaUse": ["private-markets commitments for a client"],
+      "vision": "watch",
+      "buildPhase": 7,
+      "recommendation": "Not a lender; treat as a private-markets source only.",
+      "connectorStatus": "not planned",
+      "risks": [],
+      "sources": [
+        {
+          "url": "https://www.optoinvest.com/capabilities",
+          "title": "Opto capabilities",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["wealth-lending"]
+    },
+    {
+      "id": "orion",
+      "name": "Orion Connect API",
+      "vendor": "Orion Advisor Solutions",
+      "audiences": ["business"],
+      "category": "wealth-and-family-office",
+      "subcategory": "RIA portfolio accounting, billing, trading",
+      "url": "https://orion.com",
+      "apiReference": "https://developers.orionadvisor.com/quick-start/",
+      "standards": ["REST", "rest"],
+      "auth": ["API credentials on request", "API token", "oauth2"],
+      "changeFeed": null,
+      "sandbox": "test environment https://testapi.orionadvisor.com/api/v1",
+      "access": "credentials on request via Orion contact or SME-Integrations@orion.com; vendor partners",
+      "pricing": {
+        "model": "monthly vendor 'Connected Ecosystem Support Fee'; usage-based from Q1 2027",
+        "notes": "Reported $2,000-$20,000 a month per vendor, first invoiced late October 2026 (WealthManagement.com, third-party).",
+        "source": {
+          "url": "https://wealthmanagement.com/advisor-support-platforms/wealthtech-vendors-scramble-as-orion-introduces-data-access-fees",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": "$6.6 trillion assets under administration; 8.6 million technology accounts",
+        "unit": "vendor-reported AUA and accounts",
+        "asOf": "2026-06-30",
+        "source": {
+          "url": "https://www.businesswire.com/news/home/20260727324127/en/",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "regions": ["US", "global"],
+      "dataProvided": ["accounts", "positions", "transactions", "billing", "households", "portfolios"],
+      "alyrovaUse": ["read-only portfolio for an adviser's clients", "advisor-held data"],
+      "vision": "later",
+      "buildPhase": 7,
+      "recommendation": "Connect read-only only when a paying adviser customer asks; budget the vendor fee per firm.",
+      "connectorStatus": "not planned",
+      "risks": ["new vendor data access fee", "fee formula undisclosed"],
+      "sources": [
+        {
+          "url": "https://developers.orionadvisor.com/quick-start/",
+          "title": "Orion developer quick start",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://wealthmanagement.com/advisor-support-platforms/wealthtech-vendors-scramble-as-orion-introduces-data-access-fees",
+          "title": "WealthManagement.com: Orion data access fees (2026-10-08, third-party)",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://www.businesswire.com/news/home/20260727324127/en/",
+          "title": "Orion press release 2026-07-27",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://developers.orionadvisor.com/guides/oauth/",
+          "title": "Orion OAuth guide",
+          "status": "found",
+          "checked": "2026-11-20"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2026-12-21",
+      "group": 7,
+      "depth": "breadth",
+      "mergeNote": "Listed by 2 research runs (wealth-lending, business); merged into one record on import (2026-11-21), with the wealth-lending record as the base.",
+      "runs": ["business", "wealth-lending"]
+    },
+    {
+      "id": "pipe-capital",
+      "name": "Pipe Capital",
+      "vendor": "Pipe",
+      "audiences": ["business"],
+      "category": "lending-and-credit",
+      "subcategory": "embedded capital for SMBs on payment platforms",
+      "url": "https://pipe.com",
+      "apiReference": null,
+      "standards": [],
+      "auth": [],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "vertical software and payment platform partners",
+      "pricing": {
+        "model": null,
+        "notes": "not published; contact sales",
+        "source": null
+      },
+      "popularity": {
+        "value": "800,000+ merchants reachable; $100B+ GPV via partners",
+        "unit": "vendor claims",
+        "asOf": "2024-04-16",
+        "source": {
+          "url": "https://pipe.com/resources/press-releases/pipe-launches-embedded-capital-as-a-service",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "regions": ["US"],
+      "dataProvided": ["capital offers from merchant transaction data"],
+      "alyrovaUse": ["education only"],
+      "vision": "avoid",
+      "buildPhase": null,
+      "recommendation": "Not a fit: partner must be a payment platform.",
+      "connectorStatus": "not planned",
+      "risks": [],
+      "sources": [
+        {
+          "url": "https://pipe.com/resources/press-releases/pipe-launches-embedded-capital-as-a-service",
+          "title": "Pipe embedded capital (2024-04-16)",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["wealth-lending"]
+    },
+    {
+      "id": "pitchbook-api",
+      "name": "PitchBook API (Direct Data)",
+      "vendor": "PitchBook (Morningstar)",
+      "audiences": ["business"],
+      "category": "analytics",
+      "subcategory": "private-market data",
+      "url": "https://pitchbook.com/products/direct-access-data",
+      "apiReference": "https://pitchbook.com/help/pitchbook-api",
+      "standards": ["REST"],
+      "auth": ["api-key"],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "standalone contract with the Direct Data team; separate from the platform licence",
+      "pricing": {
+        "model": null,
+        "notes": "not published; contact sales",
+        "source": null
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "source": null,
+        "note": "not found in this run"
+      },
+      "regions": ["US"],
+      "dataProvided": ["companies", "deals and financings", "investors", "VC exit predictions"],
+      "alyrovaUse": ["context on private holdings"],
+      "vision": "later",
+      "buildPhase": 7,
+      "recommendation": "Later; expensive context, not a record of what the family owns.",
+      "connectorStatus": "not planned",
+      "risks": [],
+      "sources": [
+        {
+          "url": "https://pitchbook.com/help/pitchbook-api",
+          "title": "PitchBook API help",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["wealth-lending"]
+    },
+    {
+      "id": "range",
+      "name": "Range",
+      "vendor": "Range",
+      "audiences": ["consumer"],
+      "category": "wealth-and-family-office",
+      "subcategory": null,
+      "url": "https://range.com",
+      "apiReference": null,
+      "standards": [],
+      "auth": [],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "Not checked in this run (product research, not API research).",
+      "pricing": {
+        "model": null,
+        "notes": "Integration cost not researched in this run; see productPricing for what users pay.",
+        "source": null
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "source": null,
+        "note": "No figure found in this run."
+      },
+      "regions": ["us"],
+      "dataProvided": [],
+      "alyrovaUse": [],
+      "vision": "watch",
+      "buildPhase": null,
+      "recommendation": "",
+      "connectorStatus": "not planned",
+      "risks": [],
+      "sources": [
+        {
+          "url": "https://range.com/pricing",
+          "title": "Range pricing",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "depth": "brief",
+      "coreLoop": "A flat-fee planner plus AI",
+      "productPricing": {
+        "plans": "$3,950, $6,950 or $12,500 a year",
+        "asOf": "2026-11-21",
+        "source": {
+          "url": "https://range.com/pricing",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "weaknesses": ["advice-led", "expensive"],
+      "runs": ["wealth-lending"]
+    },
+    {
+      "id": "redtail",
+      "name": "Redtail CRM API",
+      "vendor": "Redtail Technology (Orion)",
+      "audiences": ["business"],
+      "category": "crm",
+      "subcategory": "adviser CRM",
+      "url": "https://corporate.redtailtechnology.com",
+      "apiReference": "https://corporate.redtailtechnology.com/api",
+      "standards": ["REST"],
+      "auth": ["API key by request"],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "'API Access' for firm-only use or 'Redtail Partner' for all users; request form and terms",
+      "pricing": {
+        "model": null,
+        "notes": "No fees stated; Orion's vendor fee may apply (not confirmed).",
+        "source": null
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "source": null,
+        "note": "not found in this run"
+      },
+      "regions": ["US"],
+      "dataProvided": ["contacts", "calendar", "opportunities", "workflows"],
+      "alyrovaUse": ["push consented prospects from intake"],
+      "vision": "next",
+      "buildPhase": 9,
+      "recommendation": "Second CRM push target; check whether Orion's vendor fee applies.",
+      "connectorStatus": "not planned",
+      "risks": [],
+      "sources": [
+        {
+          "url": "https://corporate.redtailtechnology.com/api",
+          "title": "Redtail API",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["wealth-lending"]
+    },
+    {
+      "id": "rightcapital",
+      "name": "RightCapital",
+      "vendor": "RightCapital",
+      "audiences": ["business"],
+      "category": "wealth-and-family-office",
+      "subcategory": "financial planning, debt module",
+      "url": "https://www.rightcapital.com",
+      "apiReference": null,
+      "standards": [],
+      "auth": [],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "partner integrations from the Advisor Portal; no public API described",
+      "pricing": {
+        "model": null,
+        "notes": "not published; contact sales",
+        "source": null
+      },
+      "popularity": {
+        "value": "21.37% planning-software market share",
+        "unit": "T3/Inside Information 2026 survey, as reported by the vendor",
+        "asOf": "2026-03-12",
+        "source": {
+          "url": "https://www.rightcapital.com/blog/rightcapital-in-the-t3-software-survey/",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "regions": ["US"],
+      "dataProvided": [
+        "debt payoff strategies (avalanche, snowball)",
+        "refinance modelling",
+        "amortization schedules"
+      ],
+      "alyrovaUse": ["export target for planners"],
+      "vision": "later",
+      "buildPhase": 7,
+      "recommendation": "Export to it; our scenarios should cover HELOCs, ARMs and interest-only loans that it excludes.",
+      "connectorStatus": "not planned",
+      "risks": ["no public API"],
+      "sources": [
+        {
+          "url": "https://help.rightcapital.com/article/debt-management",
+          "title": "RightCapital debt management",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://help.rightcapital.com/integrations/overview",
+          "title": "RightCapital integrations",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["wealth-lending"]
+    },
+    {
+      "id": "salesforce-financial-services-cloud",
+      "name": "Salesforce Financial Services Cloud",
+      "vendor": "Salesforce",
+      "audiences": ["business"],
+      "category": "crm",
+      "subcategory": "wealth CRM data model",
+      "url": "https://www.salesforce.com/financial-services/",
+      "apiReference": "https://developer.salesforce.com/docs/platform/data-models/guide/financial-account.html",
+      "standards": ["REST", "change data capture"],
+      "auth": ["oauth2"],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "firm's licence; API on Enterprise and above",
+      "pricing": {
+        "model": null,
+        "notes": "not published; contact sales",
+        "source": null
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "source": null,
+        "note": "not found in this run"
+      },
+      "regions": ["US"],
+      "dataProvided": [
+        "Financial Account",
+        "Party Financial Liability",
+        "Financial Account Party",
+        "balances and transactions"
+      ],
+      "alyrovaUse": ["push consented prospects", "read client liabilities for an enterprise adviser"],
+      "vision": "later",
+      "buildPhase": 9,
+      "recommendation": "Build when an enterprise adviser customer asks.",
+      "connectorStatus": "not planned",
+      "risks": [],
+      "sources": [
+        {
+          "url": "https://developer.salesforce.com/docs/platform/data-models/guide/financial-account.html",
+          "title": "Salesforce financial account data model",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["wealth-lending"]
+    },
+    {
+      "id": "savvy-wealth",
+      "name": "Savvy Wealth",
+      "vendor": "Savvy Wealth",
+      "audiences": ["business"],
+      "category": "wealth-and-family-office",
+      "subcategory": null,
+      "url": "https://www.savvywealth.com",
+      "apiReference": null,
+      "standards": [],
+      "auth": [],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "Not checked in this run (product research, not API research).",
+      "pricing": {
+        "model": null,
+        "notes": "Integration cost not researched in this run; see productPricing for what users pay.",
+        "source": null
+      },
+      "popularity": {
+        "value": "$9B+ client assets; 150+ advisers",
+        "unit": "third-party report",
+        "asOf": "2026-09-09",
+        "source": {
+          "url": "https://www.investmentnews.com/transformation/savvy-wealth-lands-100m-to-scale-ai-agents-for-advisors/268127",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "regions": ["us"],
+      "dataProvided": [],
+      "alyrovaUse": [],
+      "vision": "watch",
+      "buildPhase": null,
+      "recommendation": "Watch: an RIA with its own platform; not a connector target.",
+      "connectorStatus": "not planned",
+      "risks": [],
+      "sources": [
+        {
+          "url": "https://www.investmentnews.com/transformation/savvy-wealth-lands-100m-to-scale-ai-agents-for-advisors/268127",
+          "title": "InvestmentNews: Savvy Wealth $100M (9 Sep 2026), third-party",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "depth": "brief",
+      "coreLoop": "AI agents for advisers' reports and plan analysis",
+      "productPricing": {
+        "plans": "Not a consumer product; no price",
+        "asOf": "2026-11-21",
+        "source": {
+          "url": "https://www.investmentnews.com/transformation/savvy-wealth-lands-100m-to-scale-ai-agents-for-advisors/268127",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "weaknesses": ["advice model"],
+      "runs": ["wealth-lending"]
+    },
+    {
+      "id": "sba-lender-match",
+      "name": "Lender Match",
+      "vendor": "US Small Business Administration",
+      "audiences": ["business"],
+      "category": "lending-and-credit",
+      "subcategory": "SBA lender matching",
+      "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+      "apiReference": null,
+      "standards": [],
+      "auth": [],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "public web tool",
+      "pricing": {
+        "model": "free",
+        "notes": "Free to borrowers.",
+        "source": {
+          "url": "https://ussba.github.io/brand/assets/sba/sba-lenders/Lender-Match-Fact-Sheet-Borrower-Version.pdf",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "source": null,
+        "note": "not found in this run"
+      },
+      "regions": ["US"],
+      "dataProvided": ["lender introductions within two days"],
+      "alyrovaUse": ["plain link for companies on Alyrova"],
+      "vision": "next",
+      "buildPhase": 5,
+      "recommendation": "Link out first: free, official, no fee to us.",
+      "connectorStatus": "not planned",
+      "risks": [],
+      "sources": [
+        {
+          "url": "https://ussba.github.io/brand/assets/sba/sba-lenders/Lender-Match-Fact-Sheet-Borrower-Version.pdf",
+          "title": "SBA Lender Match fact sheet",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+          "title": "SBA Lender Match",
+          "status": "found",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["wealth-lending"]
+    },
+    {
+      "id": "schwab-bank-home-lending",
+      "name": "Schwab Bank home lending (originated by Rocket Mortgage)",
+      "vendor": "Rocket Mortgage, LLC with Charles Schwab Bank",
+      "audiences": ["consumer"],
+      "category": "lending-and-credit",
+      "subcategory": "jumbo mortgages, HELOCs",
+      "url": "https://advisorservices.schwab.com/serving-your-clients/products/lending-solutions",
+      "apiReference": null,
+      "standards": [],
+      "auth": [],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "client works with Rocket and Schwab Bank; mutual data-sharing consent",
+      "pricing": {
+        "model": "borrower rates; IAP discounts 0.25-1.00% from $250,000 qualifying assets",
+        "notes": "Illustrative jumbo refinance 2026-11-20 ($1.3M, 60% LTV): 10-yr ARM 7.375%, 30-yr fixed 8.125%.",
+        "source": {
+          "url": "https://advisorservices.schwab.com/serving-your-clients/products/lending-solutions",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "source": null,
+        "note": "not found in this run"
+      },
+      "regions": ["US"],
+      "dataProvided": ["mortgage terms via statements"],
+      "alyrovaUse": ["mortgage facility record", "hand-off with consent"],
+      "vision": "later",
+      "buildPhase": 4,
+      "recommendation": "Lead hand-off with consent; never quote its rates (Schwab: RIAs should not quote unless licensed).",
+      "connectorStatus": "not planned",
+      "risks": ["rate quoting may require NMLS licensing"],
+      "sources": [
+        {
+          "url": "https://advisorservices.schwab.com/serving-your-clients/products/lending-solutions",
+          "title": "Schwab Advisor Services: home lending",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["wealth-lending"]
+    },
+    {
+      "id": "schwab-pledged-asset-line",
+      "name": "Pledged Asset Line",
+      "vendor": "Charles Schwab Bank, SSB",
+      "audiences": ["consumer", "business"],
+      "category": "lending-and-credit",
+      "subcategory": "securities-backed demand line (SBLOC)",
+      "url": "https://www.schwab.com/pledged-asset-line",
+      "apiReference": null,
+      "standards": [],
+      "auth": [],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "online for individual, joint and trust accounts; entities via a Schwab Financial Professional or by phone; RIAs via Schwab Advisor Services",
+      "pricing": {
+        "model": "borrower cost: SOFR plus spread tiered by loan value of collateral",
+        "notes": "As of 2026-11-16: SOFR+4.40% (<$250k, 8.33% APR), +3.90%, +3.40%, +2.90%, SOFR+2.40% ($2.5M+, 6.33%); IAP discount 0.25-1.00%; no opening fees; $25 late fee; $100,000 minimum.",
+        "source": {
+          "url": "https://www.schwab.com/pledged-asset-line/rates",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "source": null,
+        "note": "not found in this run"
+      },
+      "regions": ["US"],
+      "dataProvided": ["facility terms (from statements and agreement)", "pledged account restrictions"],
+      "alyrovaUse": [
+        "facility record",
+        "LTV alerts",
+        "rate tier as a sourced fact",
+        "hand-off to Schwab Bank with consent"
+      ],
+      "vision": "core",
+      "buildPhase": 4,
+      "recommendation": "Model as a demand facility with pledges; refresh the rate table monthly; hand off, never originate.",
+      "connectorStatus": "not planned",
+      "risks": [
+        "demand loan: callable at any time",
+        "may sell pledged securities without further notice",
+        "rate changes weekly with SOFR"
+      ],
+      "sources": [
+        {
+          "url": "https://www.schwab.com/pledged-asset-line/faqs",
+          "title": "Schwab PAL FAQs",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://www.schwab.com/pledged-asset-line/rates",
+          "title": "Schwab PAL rates",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://www.schwab.com/learn/story/what-is-securities-based-lending",
+          "title": "Schwab: what is a securities-based line",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2026-12-21",
+      "runs": ["wealth-lending"]
+    },
+    {
+      "id": "sofi-home-equity",
+      "name": "SoFi home lending (HELOC)",
+      "vendor": "SoFi",
+      "audiences": ["consumer"],
+      "category": "lending-and-credit",
+      "subcategory": "consumer HELOC and mortgages",
+      "url": "https://www.sofi.com",
+      "apiReference": null,
+      "standards": [],
+      "auth": [],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": null,
+      "pricing": {
+        "model": null,
+        "notes": "not published; contact sales",
+        "source": null
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "source": null,
+        "note": "not found in this run"
+      },
+      "regions": ["US"],
+      "dataProvided": ["mortgage and HELOC terms via statements"],
+      "alyrovaUse": ["facility record"],
+      "vision": "watch",
+      "buildPhase": 4,
+      "recommendation": "No SBLOC found; record HELOCs and mortgages via aggregators.",
+      "connectorStatus": "not planned",
+      "risks": [],
+      "sources": [
+        {
+          "url": "https://investors.sofi.com/news/news-details/2026/SoFi-Expands-Home-Lending-to-Give-Members-Greater-Access-to-Home-Equity-and-Support-Across-Homeownership-Journey/default.aspx",
+          "title": "SoFi home lending expansion (2026-04-22)",
+          "status": "found",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["wealth-lending"]
+    },
+    {
+      "id": "supernova-lending",
+      "name": "Supernova",
+      "vendor": "Supernova Companies",
+      "audiences": ["business"],
+      "category": "lending-and-credit",
+      "subcategory": "SBLOC platform for RIAs and broker-dealers",
+      "url": "https://www.supernovacompanies.com/clients/ria",
+      "apiReference": null,
+      "standards": [],
+      "auth": [],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "firms; unnamed funding partners",
+      "pricing": {
+        "model": null,
+        "notes": "Vendor: $0 setup, maintenance or cancellation; 'revenue share opportunities' for firms.",
+        "source": null
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "source": null,
+        "note": "not found in this run"
+      },
+      "regions": ["US"],
+      "dataProvided": ["SBLOC origination", "collateral management", "loan accounting"],
+      "alyrovaUse": ["attach SBLOCs arranged through it"],
+      "vision": "watch",
+      "buildPhase": 4,
+      "recommendation": "Do not integrate as a channel (revenue share to firms); read results only.",
+      "connectorStatus": "not planned",
+      "risks": ["revenue share to firms"],
+      "sources": [
+        {
+          "url": "https://www.supernovacompanies.com/clients/ria",
+          "title": "Supernova for RIAs",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["wealth-lending"]
+    },
+    {
+      "id": "wealthbox",
+      "name": "Wealthbox API",
+      "vendor": "Wealthbox",
+      "audiences": ["business"],
+      "category": "crm",
+      "subcategory": "adviser CRM",
+      "url": "https://www.wealthbox.com",
+      "apiReference": "https://dev.wealthbox.com/",
+      "standards": ["REST"],
+      "auth": ["access token per workspace", "oauth2 for partner apps"],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "partner application",
+      "pricing": {
+        "model": null,
+        "notes": "not published; contact sales",
+        "source": null
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "source": null,
+        "note": "not found in this run"
+      },
+      "regions": ["US"],
+      "dataProvided": ["contacts", "households", "tasks", "events", "notes", "opportunities", "projects"],
+      "alyrovaUse": ["push consented prospects from intake"],
+      "vision": "next",
+      "buildPhase": 9,
+      "recommendation": "First CRM push target for adviser intake.",
+      "connectorStatus": "not planned",
+      "risks": [],
+      "sources": [
+        {
+          "url": "https://www.wealthbox.com/api/",
+          "title": "Wealthbox API",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["wealth-lending"]
+    },
+    {
+      "id": "yodlee",
+      "name": "Yodlee",
+      "vendor": "Yodlee (STG)",
+      "audiences": ["consumer", "business"],
+      "category": "aggregators",
+      "subcategory": "bank, card, loan and wealth aggregation",
+      "url": "https://www.yodlee.com",
+      "apiReference": "https://developer.yodlee.com/pricing",
+      "standards": ["api", "fastlink"],
+      "auth": ["jwt / client credentials"],
+      "changeFeed": "not checked",
+      "sandbox": "Sandbox (5 test users); Engage free (100 activities per month, 90 days)",
+      "access": "Sandbox and Engage free; Enterprise contact",
+      "pricing": {
+        "model": "activity-based",
+        "notes": "Engage: 100 activities a month for 90 days; Enterprise contact (fintech run).",
+        "source": {
+          "url": "https://developer.yodlee.com/pricing",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "source": null,
+        "note": "not found in this run"
+      },
+      "regions": ["US", "global (vendor claim)"],
+      "dataProvided": [
+        "accounts",
+        "liabilities",
+        "wealth aggregation",
+        "transactions",
+        "wealth and investment data",
+        "verification"
+      ],
+      "alyrovaUse": ["second source for held-away accounts", "long-tail institutions"],
+      "vision": "later",
+      "buildPhase": 4,
+      "recommendation": "No change since the fintech run; second source after ByAllAccounts.",
+      "connectorStatus": "not planned",
+      "risks": ["private-equity owner since 2025-09-02", "2020 privacy class action (Wesch v. Yodlee)"],
+      "sources": [
+        {
+          "url": "https://newsroom.envestnet.com/2025-09-02-ENVESTNET%2C-INC-COMPLETES-SALE-OF-YODLEE%2C-INC-TO-STG",
+          "title": "Envestnet: sale of Yodlee to STG",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://developer.yodlee.com/pricing",
+          "title": "Yodlee pricing",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://www.yodlee.com/company/yodlee-vs-plaid",
+          "title": "Yodlee vs Plaid (vendor page)",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://www.classaction.org/news/yodlee-hit-with-privacy-class-action-over-alleged-behind-the-scenes-sale-of-sensitive-consumer-financial-data",
+          "title": "ClassAction.org: Wesch v. Yodlee",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "mergeNote": "Listed by 2 research runs (wealth-lending, fintech); merged into one record on import (2026-11-21), with the wealth-lending record as the base.",
+      "runs": ["fintech", "wealth-lending"]
+    }
+  ]
+}

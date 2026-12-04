@@ -1,0 +1,89 @@
+{
+  "about": "The country and authority layers of the processes data (product doc 41). Each value has the source it was read on. A block with no value here resolves to 'not researched yet'. Authority keys are atlas ids, or a regional agency written <ISO 3166-2>/<atlas role>.",
+  "countries": {
+    "us": {}
+  },
+  "authorities": {
+    "us-faa-aircraft-registry": {
+      "money": {
+        "value": "A $5.00 fee, with AC Form 8050-1 and evidence of ownership such as a bill of sale.",
+        "source": {
+          "url": "https://www.faa.gov/licenses_certificates/aircraft_certification/aircraft_registry/register_aircraft/index.cfm?print=go",
+          "publisher": "Federal Aviation Administration",
+          "status": "read",
+          "checked": "2026-11-20"
+        }
+      },
+      "time": {
+        "value": "A Certificate of Aircraft Registration expires seven years after the last day of the month it was issued. It is renewed in the six months before.",
+        "source": {
+          "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-47/subpart-B/section-47.40",
+          "publisher": "eCFR, 14 CFR 47.40",
+          "status": "read",
+          "checked": "2026-11-20"
+        }
+      }
+    },
+    "us-irs": {
+      "identityProof": {
+        "value": "To apply for an EIN online, the responsible party gives an SSN or ITIN.",
+        "option": "remote",
+        "source": {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/apply-for-an-employer-identification-number-ein-online",
+          "publisher": "Internal Revenue Service",
+          "status": "read",
+          "checked": "2026-11-20"
+        }
+      },
+      "time": {
+        "value": "One EIN per responsible party per day online. Others apply by phone, fax or mail.",
+        "source": {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/apply-for-an-employer-identification-number-ein-online",
+          "publisher": "Internal Revenue Service",
+          "status": "read",
+          "checked": "2026-11-20"
+        }
+      }
+    },
+    "US-FL/companies": {
+      "money": {
+        "value": "LLC annual report $138.75; $538.75 if received after 1 May.",
+        "source": {
+          "url": "https://dos.fl.gov/sunbiz/forms/fees/llc-fees/",
+          "publisher": "Florida Division of Corporations",
+          "status": "read",
+          "checked": "2026-11-20"
+        }
+      },
+      "time": {
+        "value": "The LLC annual report is due by 1 May.",
+        "source": {
+          "url": "https://dos.fl.gov/sunbiz/forms/fees/llc-fees/",
+          "publisher": "Florida Division of Corporations",
+          "status": "read",
+          "checked": "2026-11-20"
+        }
+      }
+    },
+    "US-DE/companies": {
+      "money": {
+        "value": "LLC annual tax $400. Late: a $200 penalty plus 1.5% interest a month on tax and penalty.",
+        "source": {
+          "url": "https://corp.delaware.gov/alt-entitytaxinstructions/",
+          "publisher": "Delaware Division of Corporations",
+          "status": "read",
+          "checked": "2026-11-20"
+        }
+      },
+      "time": {
+        "value": "The LLC annual tax is due on or before 1 June.",
+        "source": {
+          "url": "https://corp.delaware.gov/alt-entitytaxinstructions/",
+          "publisher": "Delaware Division of Corporations",
+          "status": "read",
+          "checked": "2026-11-20"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,4456 @@
+{
+  "about": "Processes the research runs learned, each with its source. Steps are in the research's words; a step's kind is classified from its first words, or null. Authorities and documents are resolved to the atlas and the documents catalogue where we hold them.",
+  "runs": [
+    "research:ai-context-import",
+    "research:company-life",
+    "research:cost-risk",
+    "research:cross-border",
+    "research:integrations",
+    "research:scenarios",
+    "research:start-from-zero",
+    "research:states-legal",
+    "research:structure-studio"
+  ],
+  "merged": "2026-11-20",
+  "processes": [
+    {
+      "id": "openai.export-chatgpt-data",
+      "name": "Export ChatGPT data",
+      "country": "op",
+      "jurisdiction": "OP",
+      "authority": null,
+      "authorityText": "pvt-openai",
+      "entities": ["person"],
+      "steps": [
+        {
+          "text": "Sign in to ChatGPT on the web.",
+          "kind": "sign"
+        },
+        {
+          "text": "Open profile menu > Settings > Data controls.",
+          "kind": null
+        },
+        {
+          "text": "Choose Export data > Export, then Confirm export.",
+          "kind": null
+        },
+        {
+          "text": "Wait for the email or text (up to 7 days).",
+          "kind": "wait"
+        },
+        {
+          "text": "Download the ZIP within 24 hours, signed in to the same account.",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": ["openai.chatgpt-data-export"],
+      "source": {
+        "url": "https://help-lb.openai.com/en/articles/7260999-exporting-your-chatgpt-history-and-data",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:ai-context-import"
+    },
+    {
+      "id": "google.takeout-gemini",
+      "name": "Download Gemini Apps data with Google Takeout",
+      "country": "go",
+      "jurisdiction": "GO",
+      "authority": null,
+      "authorityText": "pvt-google",
+      "entities": ["person"],
+      "steps": [
+        {
+          "text": "Go to takeout.google.com.",
+          "kind": null
+        },
+        {
+          "text": "Deselect all, then check Gemini (for Gems).",
+          "kind": null
+        },
+        {
+          "text": "Check My Activity > All activity data included > Deselect all > Gemini Apps > OK.",
+          "kind": null
+        },
+        {
+          "text": "Next step: choose delivery, frequency and file type.",
+          "kind": null
+        },
+        {
+          "text": "Download from the emailed link within 7 days.",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": ["google.takeout-gemini-archive"],
+      "source": {
+        "url": "https://support.google.com/gemini/answer/16920332",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:ai-context-import"
+    },
+    {
+      "id": "anthropic.export-claude-data",
+      "name": "Export Claude data",
+      "country": "an",
+      "jurisdiction": "AN",
+      "authority": null,
+      "authorityText": "pvt-anthropic",
+      "entities": ["person"],
+      "steps": [
+        {
+          "text": "Open Claude on the web or desktop.",
+          "kind": null
+        },
+        {
+          "text": "Settings > Privacy > Export data.",
+          "kind": null
+        },
+        {
+          "text": "Download from the emailed link within 24 hours (may work once).",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": ["anthropic.claude-data-export"],
+      "source": {
+        "url": "https://support.claude.com/en/articles/9450526-export-your-claude-data",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:ai-context-import"
+    },
+    {
+      "id": "google.data-portability-authorise",
+      "name": "Authorise a third party through the Google Data Portability API",
+      "country": "go",
+      "jurisdiction": "GO",
+      "authority": null,
+      "authorityText": "pvt-google",
+      "entities": ["person"],
+      "steps": [
+        {
+          "text": "Start on the third party's site or app (only in listed countries, incl. EEA, UK, CH; not under 18).",
+          "kind": null
+        },
+        {
+          "text": "Choose the data to copy and the duration: once, 30 days or 180 days.",
+          "kind": null
+        },
+        {
+          "text": "Google creates the archive; the third party downloads it.",
+          "kind": null
+        },
+        {
+          "text": "Revoke at myaccount.google.com/linkedapps; copies already moved stay with the third party.",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": ["google.data-portability-archive"],
+      "source": {
+        "url": "https://support.google.com/accounts/answer/14452558?authuser=0",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:ai-context-import"
+    },
+    {
+      "id": "eu.gdpr-subject-access-request",
+      "name": "GDPR subject access request (Art. 15)",
+      "country": "eu",
+      "jurisdiction": "EU",
+      "authority": "eu-edpb",
+      "authorityText": null,
+      "entities": ["person"],
+      "steps": [
+        {
+          "text": "Ask the controller for confirmation and a copy of your personal data.",
+          "kind": null
+        },
+        {
+          "text": "The controller provides a copy; extra copies may cost a reasonable fee.",
+          "kind": null
+        },
+        {
+          "text": "The copy must not adversely affect others' rights.",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": ["eu.gdpr-art15-copy"],
+      "source": {
+        "url": "https://eur-lex.europa.eu/eli/reg/2016/679/art_15/oj/eng",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:ai-context-import"
+    },
+    {
+      "id": "eu.gdpr-portability-request",
+      "name": "GDPR data portability request (Art. 20)",
+      "country": "eu",
+      "jurisdiction": "EU",
+      "authority": "eu-edpb",
+      "authorityText": null,
+      "entities": ["person"],
+      "steps": [
+        {
+          "text": "Ask the controller for data you provided, where processing rests on consent or contract and is automated.",
+          "kind": null
+        },
+        {
+          "text": "Receive it in a structured, commonly used, machine-readable format, or ask for direct transfer to another controller where technically feasible.",
+          "kind": "receive"
+        },
+        {
+          "text": "The receiving controller keeps only relevant, not excessive data and needs its own basis for third parties' data.",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": ["eu.gdpr-art20-portable-data"],
+      "source": {
+        "url": "https://dataprotection.ro/servlet/ViewDocument?id=1333",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:ai-context-import"
+    },
+    {
+      "id": "us-ca.ccpa-request-to-know",
+      "name": "CCPA request to know",
+      "country": "us",
+      "jurisdiction": "US-CA",
+      "authority": "us-ca-cppa",
+      "authorityText": null,
+      "entities": ["person"],
+      "steps": [
+        {
+          "text": "Submit a verifiable consumer request to the business.",
+          "kind": "file"
+        },
+        {
+          "text": "The business discloses the personal information, covering the 12 months before the request by default.",
+          "kind": null
+        },
+        {
+          "text": "Specific pieces come in a portable, machine-readable format on request.",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": ["us.ca-ccpa-right-to-know-response"],
+      "source": {
+        "url": "https://california.public.law/codes/civil_code_section_1798.130",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:ai-context-import"
+    },
+    {
+      "id": "us-de.keep-corporation-in-good-standing",
+      "name": "Pay Delaware franchise tax and file the annual report",
+      "country": "us",
+      "jurisdiction": "US-DE",
+      "authority": "US-DE/companies",
+      "authorityText": null,
+      "entities": ["corporation", "llc", "partnership"],
+      "steps": [
+        {
+          "text": "Corporations: by March 1, file the Annual Franchise Tax Report online and pay the franchise tax (choose the authorized shares or assumed par value capital method) plus the $50 fee.",
+          "kind": null
+        },
+        {
+          "text": "LLCs, LPs and GPs: by June 1, pay the $400 annual tax (no report).",
+          "kind": null
+        },
+        {
+          "text": "If late, a $200 penalty and 1.5% monthly interest apply.",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": ["us.de-annual-franchise-tax-report", "us.de-alt-entity-annual-tax"],
+      "source": {
+        "url": "https://corp.delaware.gov/frtax/",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:company-life"
+    },
+    {
+      "id": "us-de.file-gross-receipts-tax",
+      "name": "Register for and file Delaware gross receipts tax",
+      "country": "us",
+      "jurisdiction": "US-DE",
+      "authority": "US-DE/tax",
+      "authorityText": null,
+      "entities": ["corporation", "llc", "partnership", "person"],
+      "steps": [
+        {
+          "text": "Get a Delaware business license; its number is needed to register for the online portal.",
+          "kind": "receive"
+        },
+        {
+          "text": "Start as a quarterly filer; the Division may move you to monthly based on a look-back period.",
+          "kind": null
+        },
+        {
+          "text": "File online and pay on gross receipts above the exclusion for your activity.",
+          "kind": "file"
+        }
+      ],
+      "documents": ["us.de-business-license"],
+      "produces": ["us.de-gross-receipts-tax-return"],
+      "source": {
+        "url": "https://revenue.delaware.gov/frequently-asked-questions/gross-receipts-tax-faqs/",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:company-life"
+    },
+    {
+      "id": "us-tx.file-franchise-tax",
+      "name": "File the Texas franchise tax report",
+      "country": "us",
+      "jurisdiction": "US-TX",
+      "authority": "US-TX/tax",
+      "authorityText": null,
+      "entities": ["corporation", "llc", "partnership"],
+      "steps": [
+        {
+          "text": "Work out total revenue for the report year.",
+          "kind": null
+        },
+        {
+          "text": "At or below $2,650,000 (2026 and 2027 report years), use no tax due reporting.",
+          "kind": null
+        },
+        {
+          "text": "Above it, compute tax at 0.375% (retail or wholesale) or 0.75%, or use the EZ computation (0.331%) if revenue is $20 million or less.",
+          "kind": null
+        },
+        {
+          "text": "File with the Public Information Report or Ownership Information Report by May 15 (next business day if a weekend or holiday).",
+          "kind": "file"
+        }
+      ],
+      "documents": ["us.tx-public-information-report"],
+      "produces": ["us.tx-franchise-tax-report", "us.tx-no-tax-due-report"],
+      "source": {
+        "url": "https://comptroller.texas.gov/taxes/franchise/",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:company-life"
+    },
+    {
+      "id": "us-or.register-and-file-cat",
+      "name": "Register for and file the Oregon Corporate Activity Tax",
+      "country": "us",
+      "jurisdiction": "US-OR",
+      "authority": "US-OR/tax",
+      "authorityText": null,
+      "entities": ["corporation", "llc", "partnership", "person"],
+      "steps": [
+        {
+          "text": "Register once Oregon commercial activity reaches $750,000.",
+          "kind": "file"
+        },
+        {
+          "text": "If commercial activity is above $1 million, file a return.",
+          "kind": null
+        },
+        {
+          "text": "Subtract 35% of the greater of cost inputs or labor costs sourced to Oregon; pay $250 plus 0.57% of taxable commercial activity above $1 million.",
+          "kind": null
+        },
+        {
+          "text": "File by the 15th day of the fourth month after the tax year.",
+          "kind": "file"
+        }
+      ],
+      "documents": [],
+      "produces": ["us.or-cat-return"],
+      "source": {
+        "url": "https://www.oregon.gov/dor/programs/businesses/pages/corporate-activity-tax.aspx",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:company-life"
+    },
+    {
+      "id": "us-tn.register-business-tax",
+      "name": "Register for Tennessee business tax and get a business license",
+      "country": "us",
+      "jurisdiction": "US-TN",
+      "authority": "US-TN/tax",
+      "authorityText": null,
+      "entities": ["corporation", "llc", "partnership", "person"],
+      "steps": [
+        {
+          "text": "Register for business tax in TNTAP (can take up to 10 business days).",
+          "kind": "file"
+        },
+        {
+          "text": "Get the minimal activity license (over $3,000 and under $100,000 of receipts) or the standard license ($100,000 or more) from the county and/or city clerk, paying the $15 registration fee; post it before operating.",
+          "kind": "receive"
+        },
+        {
+          "text": "Out-of-state non-contractors with $100,000 or more of Tennessee sales register with the state but need no local county license.",
+          "kind": null
+        },
+        {
+          "text": "File the annual return by the 15th of the fourth month after the fiscal year ends.",
+          "kind": "file"
+        }
+      ],
+      "documents": [],
+      "produces": ["us.tn-business-license", "us.tn-business-tax-return"],
+      "source": {
+        "url": "https://www.tn.gov/revenue/taxes/business-tax/registration-and-licensing.html",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:company-life"
+    },
+    {
+      "id": "us-pa.file-annual-report",
+      "name": "File the Pennsylvania Annual Report",
+      "country": "us",
+      "jurisdiction": "US-PA",
+      "authority": "US-PA/companies",
+      "authorityText": null,
+      "entities": ["corporation", "llc", "partnership", "trust"],
+      "steps": [
+        {
+          "text": "File online between 1 January and the due date for your entity type (30 June for business corporations, 30 Sept for LLCs, 31 Dec for others).",
+          "kind": "file"
+        },
+        {
+          "text": "Pay $7 (business corporations and LLCs); nonprofits pay nothing.",
+          "kind": "pay"
+        },
+        {
+          "text": "From 2027 reports, an entity that does not file is dissolved or cancelled six months after the due date.",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": ["us.pa-annual-report"],
+      "source": {
+        "url": "https://www.pa.gov/agencies/dos/programs/business/types-of-filings-and-registrations/annual-reports",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:company-life"
+    },
+    {
+      "id": "us-mt.file-annual-report",
+      "name": "File the Montana Annual Report",
+      "country": "us",
+      "jurisdiction": "US-MT",
+      "authority": "US-MT/companies",
+      "authorityText": null,
+      "entities": ["corporation", "llc", "nonprofit"],
+      "steps": [
+        {
+          "text": "File online with the Secretary of State.",
+          "kind": "file"
+        },
+        {
+          "text": "File between 1 January and 15 April to have the $35 fee waived.",
+          "kind": "file"
+        }
+      ],
+      "documents": [],
+      "produces": ["us.mt-annual-report"],
+      "source": {
+        "url": "https://help.sosmt.gov/en-us/article/how-do-i-file-my-annual-report-ywawrv/",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:company-life"
+    },
+    {
+      "id": "us-tx.register-ui-employer-account",
+      "name": "Register as an employer for Texas unemployment tax",
+      "country": "us",
+      "jurisdiction": "US-TX",
+      "authority": "US-TX/tax",
+      "authorityText": null,
+      "entities": ["corporation", "llc", "partnership", "person", "nonprofit"],
+      "steps": [
+        {
+          "text": "Check the liability tests: $1,500 or more in gross wages in a calendar quarter; or at least one employee in 20 different weeks of a year; or the agricultural, domestic ($1,000 cash wages in a quarter), FUTA, acquisition or nonprofit tests. One test is enough.",
+          "kind": null
+        },
+        {
+          "text": "Register in TWC's Unemployment Tax Registration (UTR) system within ten days of becoming liable.",
+          "kind": "file"
+        },
+        {
+          "text": "Report employee wages and pay unemployment tax on wages up to the Texas taxable wage base ($9,000 in 2026).",
+          "kind": null
+        }
+      ],
+      "documents": ["us.sigpros-ui-laws"],
+      "produces": ["us.tx-ui-tax-account"],
+      "source": {
+        "url": "https://www.twc.texas.gov/programs/unemployment-tax/determine-tax-account",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:company-life"
+    },
+    {
+      "id": "us-ny.file-nyc-resident-income-tax",
+      "name": "File New York State return with NYC and Yonkers tax",
+      "country": "us",
+      "jurisdiction": "US-NY",
+      "authority": "US-NY/tax",
+      "authorityText": null,
+      "entities": ["person"],
+      "steps": [
+        {
+          "text": "Live in New York City (or Yonkers) for all or part of the year.",
+          "kind": null
+        },
+        {
+          "text": "Complete Form IT-201; figure NYC tax from the NYC table or rate schedule.",
+          "kind": null
+        },
+        {
+          "text": "Yonkers residents add the 16.75% surcharge; Yonkers nonresident workers attach Form Y-203.",
+          "kind": null
+        },
+        {
+          "text": "Self-employed people with over $50,000 of net earnings in the MCTMT zone figure the MCTMT (0.60% zone 1, 0.34% zone 2).",
+          "kind": null
+        },
+        {
+          "text": "File with NY DTF by the state due date.",
+          "kind": "file"
+        }
+      ],
+      "documents": ["us.ny-y-203"],
+      "produces": ["us.ny-it-201"],
+      "source": {
+        "url": "https://www.tax.ny.gov/pdf/2025/inc/it201i_2025.pdf",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:cost-risk"
+    },
+    {
+      "id": "us-nj-newark.pay-payroll-tax",
+      "name": "Pay the Newark employer payroll tax",
+      "country": "us",
+      "jurisdiction": "US-NJ",
+      "authority": "us-nj-newark.finance",
+      "authorityText": null,
+      "entities": ["corporation", "llc", "partnership", "nonprofit"],
+      "steps": [
+        {
+          "text": "Check if quarterly payroll for Newark work is over $2,500 (government and some insurers are exempt; charities pay only on business-activity payroll).",
+          "kind": null
+        },
+        {
+          "text": "Total payroll subject to federal withholding for services in or supervised from Newark.",
+          "kind": null
+        },
+        {
+          "text": "File and pay quarterly by the last day of January, April, July and October for the prior quarter.",
+          "kind": "file"
+        },
+        {
+          "text": "Temporary or seasonal businesses file within 10 days after the work ends.",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": ["us.nj-newark-payroll-tax-return"],
+      "source": {
+        "url": "https://ecode360.com/36680222",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:cost-risk"
+    },
+    {
+      "id": "us-pa-philadelphia.withhold-wage-tax",
+      "name": "Register for and withhold Philadelphia Wage Tax",
+      "country": "us",
+      "jurisdiction": "US-PA",
+      "authority": "us-pa-philadelphia.revenue",
+      "authorityText": null,
+      "entities": ["corporation", "llc", "partnership", "nonprofit"],
+      "steps": [
+        {
+          "text": "Register with the City within 30 days of employing a Philadelphia resident, or a non-resident working for a Philadelphia employer.",
+          "kind": "file"
+        },
+        {
+          "text": "Withhold Wage Tax at the resident or non-resident rate.",
+          "kind": null
+        },
+        {
+          "text": "Pay quarterly, monthly, semi-monthly or weekly depending on the amount withheld.",
+          "kind": "pay"
+        },
+        {
+          "text": "File quarterly returns in the Philadelphia Tax Center (2026: 30 Apr, 31 Jul, 31 Oct, 1 Feb 2027).",
+          "kind": "file"
+        },
+        {
+          "text": "Send W-2s to the City.",
+          "kind": "deliver"
+        }
+      ],
+      "documents": [],
+      "produces": ["us.pa-philadelphia-wage-tax-return"],
+      "source": {
+        "url": "https://www.phila.gov/services/payments-assistance-taxes/business-taxes/wage-tax-employers/",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:cost-risk"
+    },
+    {
+      "id": "us-pa.file-local-eit",
+      "name": "File the Pennsylvania local Earned Income Tax (outside Philadelphia)",
+      "country": "us",
+      "jurisdiction": "US-PA",
+      "authority": "US-PA/local",
+      "authorityText": null,
+      "entities": ["person"],
+      "steps": [
+        {
+          "text": "Look up the PSD code and EIT rate for home and work addresses.",
+          "kind": null
+        },
+        {
+          "text": "Give the employer a Residency Certification Form when hired or after moving.",
+          "kind": null
+        },
+        {
+          "text": "File the annual local EIT return with the Tax Collection District's collector; make quarterly estimated payments if no withholding.",
+          "kind": "file"
+        }
+      ],
+      "documents": ["us.pa-residency-certification"],
+      "produces": ["us.pa-annual-local-earned-income-tax-return"],
+      "source": {
+        "url": "https://dced.pa.gov/local-government/local-income-tax-information/psd-codes-and-eit-rates/",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:cost-risk"
+    },
+    {
+      "id": "us-de-wilmington.wage-tax",
+      "name": "Pay or claim a refund of Wilmington wage tax",
+      "country": "us",
+      "jurisdiction": "US-DE",
+      "authority": "us-de-wilmington.finance",
+      "authorityText": null,
+      "entities": ["person", "corporation", "llc", "partnership"],
+      "steps": [
+        {
+          "text": "Residents and people working in the city have wage tax withheld by the employer.",
+          "kind": null
+        },
+        {
+          "text": "Self-reporting employees open an Earned Income Taxpayer Account.",
+          "kind": null
+        },
+        {
+          "text": "Businesses file the Net Profits Tax Return.",
+          "kind": null
+        },
+        {
+          "text": "Non-residents who worked outside the city may apply for a refund on Form WCWT-5.",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": ["us.de-wilmington-wcwt-5"],
+      "source": {
+        "url": "https://wilmingtonde.gov/residents/earned-income-tax-and-net-profits-tax",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:cost-risk"
+    },
+    {
+      "id": "us-mi-detroit.file-city-income-tax",
+      "name": "File Detroit city income tax",
+      "country": "us",
+      "jurisdiction": "US-MI",
+      "authority": "US-MI/tax",
+      "authorityText": null,
+      "entities": ["person", "corporation", "partnership", "trust", "estate"],
+      "steps": [
+        {
+          "text": "Residents file D-1040; non-residents with Detroit income file D-1040(NR), with Schedule N if they worked part of the time outside Detroit.",
+          "kind": null
+        },
+        {
+          "text": "Corporations pay 2.0% on Detroit income.",
+          "kind": null
+        },
+        {
+          "text": "Employers withhold and file the DW-3 annual reconciliation electronically.",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": ["us.mi-detroit-d-1040", "us.mi-detroit-dw-3"],
+      "source": {
+        "url": "https://detroitmi.gov/taxonomy/term/2286",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:cost-risk"
+    },
+    {
+      "id": "us-mo-stlouis.pay-earnings-tax",
+      "name": "Pay the City of St. Louis earnings tax",
+      "country": "us",
+      "jurisdiction": "US-MO",
+      "authority": "us-mo-stlouis.collector",
+      "authorityText": null,
+      "entities": ["person", "corporation", "llc", "partnership"],
+      "steps": [
+        {
+          "text": "People who work in the city pay 1% of earnings (retired and unemployed people do not).",
+          "kind": null
+        },
+        {
+          "text": "Employers withhold it and pay the payroll expense tax.",
+          "kind": null
+        },
+        {
+          "text": "Businesses file business earnings tax returns with the Collector of Revenue.",
+          "kind": null
+        },
+        {
+          "text": "The tax must be renewed by voters every five years; renewed 7 April 2026.",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": [],
+      "source": {
+        "url": "https://www.stlouis-mo.gov/government/departments/collector/earnings-tax/general-fund-revenues.cfm",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:cost-risk"
+    },
+    {
+      "id": "us-co-denver.pay-opt",
+      "name": "Pay Denver Occupational Privilege Tax",
+      "country": "us",
+      "jurisdiction": "US-CO",
+      "authority": "us-co-denver.treasury",
+      "authorityText": null,
+      "entities": ["person", "corporation", "llc", "partnership"],
+      "steps": [
+        {
+          "text": "Register in Denver's eBiz Tax Center.",
+          "kind": "file"
+        },
+        {
+          "text": "Withhold $5.75 a month from each employee paid at least $500 in a month for work in Denver.",
+          "kind": null
+        },
+        {
+          "text": "Pay the business OPT of $4.00 a month per taxable employee and per owner, partner or manager working in Denver.",
+          "kind": "pay"
+        },
+        {
+          "text": "Pay online, in person or by mail.",
+          "kind": "pay"
+        }
+      ],
+      "documents": ["us.co-denver-opt-withholding-certificate"],
+      "produces": [],
+      "source": {
+        "url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Department-of-Finance/Our-Divisions/Treasury/Business-Tax-Information",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:cost-risk"
+    },
+    {
+      "id": "us-or.file-shs-pfa",
+      "name": "File the Metro SHS and Multnomah County PFA income tax returns",
+      "country": "us",
+      "jurisdiction": "US-OR",
+      "authority": "us-or-portland.revenue",
+      "authorityText": null,
+      "entities": ["person"],
+      "steps": [
+        {
+          "text": "Full-year residents check whether Oregon taxable income is over the threshold.",
+          "kind": null
+        },
+        {
+          "text": "Non-residents and part-year residents check Metro- or county-source income.",
+          "kind": null
+        },
+        {
+          "text": "File MET-40 (or MET-40-NP) and MC-40 (or MC-40-NP) by about 15 April; an extension does not extend the payment date.",
+          "kind": "file"
+        }
+      ],
+      "documents": [],
+      "produces": ["us.or-metro-met-40", "us.or-multnomah-mc-40"],
+      "source": {
+        "url": "https://www.portland.gov/revenue/personal-tax",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:cost-risk"
+    },
+    {
+      "id": "us.enroll-marketplace-plan",
+      "name": "Enroll in an ACA marketplace plan",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "us-cms",
+      "authorityText": null,
+      "entities": ["person"],
+      "steps": [
+        {
+          "text": "Find whether the state of residence runs its own exchange (CMS list) or uses HealthCare.gov.",
+          "kind": null
+        },
+        {
+          "text": "Apply on that exchange during open enrollment or a special enrollment period.",
+          "kind": "apply"
+        }
+      ],
+      "documents": [],
+      "produces": [],
+      "source": {
+        "url": "https://www.cms.gov/cciio/resources/fact-sheets-and-faqs/state-marketplaces",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:cost-risk"
+    },
+    {
+      "id": "us.annual-foreign-information-reporting",
+      "name": "Yearly foreign information reporting for a US person",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "us-irs",
+      "authorityText": null,
+      "entities": ["person", "llc", "corporation", "partnership", "trust", "estate"],
+      "steps": [
+        {
+          "text": "List every foreign account, entity, trust, fund and transfer held or made in the year.",
+          "kind": null
+        },
+        {
+          "text": "Check each against its threshold: FBAR $10,000 combined; Form 8938 by residence and filing status; 10% and 50% tests for Forms 5471 and 8865; PFIC holdings for Form 8621; transfers for Form 926.",
+          "kind": null
+        },
+        {
+          "text": "Check each foreign entity's US classification (default rules or a Form 8832 election) to pick Form 5471, 8865 or 8858.",
+          "kind": null
+        },
+        {
+          "text": "Attach Forms 8938, 5471, 8865, 8858, 8621, 926 and 1116 to the income tax return by its due date with extensions.",
+          "kind": null
+        },
+        {
+          "text": "File the FBAR separately on BSA E-Filing by April 15 (automatic extension to October 15).",
+          "kind": "file"
+        },
+        {
+          "text": "Attach Form 8833 if a treaty position overrides the Code.",
+          "kind": null
+        }
+      ],
+      "documents": ["us.irs-8832"],
+      "produces": [
+        "us.fincen-114",
+        "us.irs-8938",
+        "us.irs-5471",
+        "us.irs-8865",
+        "us.irs-8858",
+        "us.irs-8621",
+        "us.irs-926",
+        "us.irs-1116",
+        "us.irs-8833"
+      ],
+      "source": {
+        "url": "https://www.irs.gov/payments/international-information-reporting-penalties",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:cross-border"
+    },
+    {
+      "id": "us.foreign-trust-annual-reporting",
+      "name": "Yearly reporting of a foreign trust with a US owner or US beneficiaries",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "us-irs",
+      "authorityText": null,
+      "entities": ["person", "trust"],
+      "steps": [
+        {
+          "text": "The foreign trust files Form 3520-A by the 15th day of the 3rd month after year-end, or files Form 7004 for a 6-month extension.",
+          "kind": null
+        },
+        {
+          "text": "The trust gives owner and beneficiary statements.",
+          "kind": null
+        },
+        {
+          "text": "The US owner or beneficiary files Form 3520 by the 15th day of the 4th month (6th if abroad).",
+          "kind": null
+        },
+        {
+          "text": "If the trust did not file, the US owner attaches a substitute Form 3520-A.",
+          "kind": null
+        }
+      ],
+      "documents": ["us.irs-7004"],
+      "produces": ["us.irs-3520-a", "us.irs-3520"],
+      "source": {
+        "url": "https://www.irs.gov/individuals/international-taxpayers/reminder-to-us-owners-of-a-foreign-trust",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:cross-border"
+    },
+    {
+      "id": "us.entity-classification-election",
+      "name": "Electing the US tax classification of a foreign entity",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "us-irs",
+      "authorityText": null,
+      "entities": ["llc", "corporation", "partnership"],
+      "steps": [
+        {
+          "text": "Check that the entity is not on the per se corporation list (Regulations 301.7701-2(b)(8)).",
+          "kind": null
+        },
+        {
+          "text": "Work out its default classification from the members' liability.",
+          "kind": null
+        },
+        {
+          "text": "If a different classification is wanted, file Form 8832 within 75 days back or 12 months ahead of the chosen date.",
+          "kind": null
+        },
+        {
+          "text": "Do not change again for 60 months, as a rule.",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": ["us.irs-8832"],
+      "source": {
+        "url": "https://www.irs.gov/pub/irs-pdf/f8832.pdf",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:cross-border"
+    },
+    {
+      "id": "it.annual-foreign-asset-monitoring",
+      "name": "Yearly RW monitoring and IVIE/IVAFE for an Italian resident",
+      "country": "it",
+      "jurisdiction": "IT",
+      "authority": "it-agenzia-entrate",
+      "authorityText": null,
+      "entities": ["person", "partnership", "nonprofit"],
+      "steps": [
+        {
+          "text": "List foreign property and financial assets held at any time in the year, with your share.",
+          "kind": null
+        },
+        {
+          "text": "Fill quadro RW in the Redditi PF return.",
+          "kind": null
+        },
+        {
+          "text": "Work out IVIE (1.06%) on foreign property and IVAFE (0.2%, 0.4% for privileged-tax states, €34.20 per account) on financial assets.",
+          "kind": null
+        },
+        {
+          "text": "Pay by F24 with the income taxes (balance and first advance by 30 June).",
+          "kind": "pay"
+        }
+      ],
+      "documents": [],
+      "produces": ["it.redditi-pf-quadro-rw", "it.f24-ivie", "it.f24-ivafe"],
+      "source": {
+        "url": "https://www.normattiva.it/eli/stato/LEGGE/2023/12/30/213/CONSOLIDATED",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:cross-border"
+    },
+    {
+      "id": "it.elect-new-resident-flat-tax",
+      "name": "Electing the new-resident flat tax (art. 24-bis TUIR)",
+      "country": "it",
+      "jurisdiction": "IT",
+      "authority": "it-agenzia-entrate",
+      "authorityText": null,
+      "entities": ["person"],
+      "steps": [
+        {
+          "text": "Check you were not resident in Italy in at least 9 of the last 10 tax years.",
+          "kind": null
+        },
+        {
+          "text": "Move tax residence to Italy.",
+          "kind": null
+        },
+        {
+          "text": "Make the option in the return (or by an advance ruling request), and name any family members to include.",
+          "kind": null
+        },
+        {
+          "text": "Pay the fixed tax each year (€300,000 for moves after 1 Jan 2026, plus €50,000 per family member), for up to 15 years.",
+          "kind": "pay"
+        }
+      ],
+      "documents": [],
+      "produces": ["it.opzione-24-bis"],
+      "source": {
+        "url": "https://www.wfw.com/articles/the-italian-2026-non-domiciled-tax-regime/?l=it",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:cross-border"
+    },
+    {
+      "id": "de.report-foreign-participation",
+      "name": "Reporting foreign businesses and participations (§138 Abs. 2 AO)",
+      "country": "de",
+      "jurisdiction": "DE",
+      "authority": "de-finanzamt",
+      "authorityText": null,
+      "entities": ["person", "corporation", "partnership", "llc"],
+      "steps": [
+        {
+          "text": "Note each reportable event: founding a foreign business or branch, a foreign partnership stake change, a foreign corporation stake of 10% or over €150,000 in cost, or first control of a third-state company.",
+          "kind": null
+        },
+        {
+          "text": "Report it with the tax return for that year.",
+          "kind": null
+        },
+        {
+          "text": "Report at the latest 14 months after the year ends.",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": ["de.ao-138-anzeige"],
+      "source": {
+        "url": "https://www.gesetze-im-internet.de/ao_1977/__138.html",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:cross-border"
+    },
+    {
+      "id": "de.exit-tax-on-shares",
+      "name": "Exit tax on shares when leaving Germany (§6 AStG)",
+      "country": "de",
+      "jurisdiction": "DE",
+      "authority": "de-finanzamt",
+      "authorityText": null,
+      "entities": ["person"],
+      "steps": [
+        {
+          "text": "Check you were fully taxable for at least 7 of the last 12 years and hold §17 EStG shares.",
+          "kind": null
+        },
+        {
+          "text": "On leaving, or on a gift to a non-resident, the shares are treated as sold at fair value.",
+          "kind": null
+        },
+        {
+          "text": "Optionally apply to pay in 7 yearly instalments, usually against security.",
+          "kind": null
+        },
+        {
+          "text": "If you return within 7 years (extendable by 5) and conditions hold, the tax lapses.",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": ["de.astg-6-ratenantrag"],
+      "source": {
+        "url": "https://www.gesetze-im-internet.de/astg/__6.html",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:cross-border"
+    },
+    {
+      "id": "es.annual-foreign-asset-reporting",
+      "name": "Yearly foreign asset reporting for a Spanish resident (modelos 720 and 721)",
+      "country": "es",
+      "jurisdiction": "ES",
+      "authority": "es-aeat",
+      "authorityText": null,
+      "entities": ["person", "corporation"],
+      "steps": [
+        {
+          "text": "Total each block at 31 December: accounts, securities and insurance, real estate, and crypto held abroad.",
+          "kind": null
+        },
+        {
+          "text": "File modelo 720 for any block over €50,000, and modelo 721 for crypto abroad over €50,000.",
+          "kind": "file"
+        },
+        {
+          "text": "File between 1 January and 31 March.",
+          "kind": "file"
+        },
+        {
+          "text": "In later years, file again only if a block grew by more than €20,000 or changed as the rules require.",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": ["es.modelo-720", "es.modelo-721"],
+      "source": {
+        "url": "https://sede.agenciatributaria.gob.es/Sede/todas-gestiones/impuestos-tasas/declaraciones-informativas/modelo-720-decla_____sobre-bienes-derechos-extranjero_/plazos-presentacion.html",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:cross-border"
+    },
+    {
+      "id": "es.annual-wealth-taxes",
+      "name": "Yearly wealth tax and solidarity tax for a Spanish resident",
+      "country": "es",
+      "jurisdiction": "ES",
+      "authority": "es-aeat",
+      "authorityText": null,
+      "entities": ["person"],
+      "steps": [
+        {
+          "text": "Value worldwide assets and debts at 31 December.",
+          "kind": null
+        },
+        {
+          "text": "File modelo 714 if tax is due or gross assets are over €2,000,000.",
+          "kind": "file"
+        },
+        {
+          "text": "If net wealth is over €3,000,000, file modelo 718, crediting the regional wealth tax paid.",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": ["es.modelo-714", "es.modelo-718"],
+      "source": {
+        "url": "https://sede.agenciatributaria.gob.es/static_files/Sede/Biblioteca/Manual/Practicos/Patrimonio/Patrimonio-2025/ManualPatrimonio2025_es_es.pdf",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:cross-border"
+    },
+    {
+      "id": "es.opt-into-beckham-regime",
+      "name": "Opting into the regime for workers moved to Spain (art. 93 LIRPF)",
+      "country": "es",
+      "jurisdiction": "ES",
+      "authority": "es-aeat",
+      "authorityText": null,
+      "entities": ["person"],
+      "steps": [
+        {
+          "text": "Check you were not resident in Spain in the 5 prior years, and that the move is for a qualifying reason.",
+          "kind": null
+        },
+        {
+          "text": "File modelo 149 to opt in.",
+          "kind": "file"
+        },
+        {
+          "text": "File modelo 151 each year of the regime: the year of the move plus 5 years.",
+          "kind": "file"
+        }
+      ],
+      "documents": [],
+      "produces": ["es.modelo-149", "es.modelo-151"],
+      "source": {
+        "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/manual-tributacion-no-residentes/regimenes-opcionales/regimen-especial-impatriados.html",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:cross-border"
+    },
+    {
+      "id": "fr.annual-foreign-account-declaration",
+      "name": "Yearly declaration of foreign accounts (form 3916)",
+      "country": "fr",
+      "jurisdiction": "FR",
+      "authority": "fr-dgfip",
+      "authorityText": null,
+      "entities": ["person"],
+      "steps": [
+        {
+          "text": "List every foreign account, life insurance contract and digital-asset account opened, held, used or closed in the year.",
+          "kind": null
+        },
+        {
+          "text": "Fill one 3916 / 3916-bis per account with the income tax return.",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": ["fr.3916"],
+      "source": {
+        "url": "https://www.impots.gouv.fr/international-particulier/questions/declaring-foreign-bank-accounts-and-life-insurance-policies-held",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:cross-border"
+    },
+    {
+      "id": "fr.trustee-declarations",
+      "name": "Trustee declarations for trusts linked to France (art. 1649 AB CGI)",
+      "country": "fr",
+      "jurisdiction": "FR",
+      "authority": "fr-dgfip",
+      "authorityText": null,
+      "entities": ["trust"],
+      "steps": [
+        {
+          "text": "Check whether the settlor or a beneficiary is French resident, the trust holds French assets, or the trustee is French.",
+          "kind": null
+        },
+        {
+          "text": "File 2181-TRUST 1 within one month of creation, change or end.",
+          "kind": "file"
+        },
+        {
+          "text": "File 2181-TRUST 2 with values at 1 January by 15 June each year.",
+          "kind": "file"
+        }
+      ],
+      "documents": [],
+      "produces": ["fr.2181-trust-1", "fr.2181-trust-2"],
+      "source": {
+        "url": "https://bofip.impots.gouv.fr/bofip/7886-PGP.html/identifiant=BOI-DJC-TRUST-20220330",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:cross-border"
+    },
+    {
+      "id": "fr.annual-ifi",
+      "name": "Yearly IFI on real estate",
+      "country": "fr",
+      "jurisdiction": "FR",
+      "authority": "fr-dgfip",
+      "authorityText": null,
+      "entities": ["person"],
+      "steps": [
+        {
+          "text": "Value French and foreign real estate (for a French resident) at 1 January, less allowable debts and the 30% main-home allowance.",
+          "kind": null
+        },
+        {
+          "text": "If net value is over €1,300,000, file 2042-IFI with the income tax return.",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": ["fr.2042-ifi"],
+      "source": {
+        "url": "https://www.impots.gouv.fr/particulier/calcul-de-lifi",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:cross-border"
+    },
+    {
+      "id": "us-irs.tds-request-transcript",
+      "name": "Get IRS transcripts through the Transcript Delivery System",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "us-irs",
+      "authorityText": null,
+      "entities": ["person", "llc", "corporation", "partnership", "trust", "estate", "nonprofit"],
+      "steps": [
+        {
+          "text": "The taxpayer signs Form 8821 or Form 2848 for a practitioner, or Form 8665 for a reporting agent.",
+          "kind": null
+        },
+        {
+          "text": "The form is put on file with the IRS.",
+          "kind": null
+        },
+        {
+          "text": "The practitioner signs in to IRS e-Services and requests transcripts in TDS.",
+          "kind": null
+        }
+      ],
+      "documents": ["us.irs-form-8821", "us.irs-form-2848", "us.irs-form-8665"],
+      "produces": ["us.irs-transcript"],
+      "source": {
+        "url": "https://www.irs.gov/tax-professionals/transcript-delivery-system-tds",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:integrations"
+    },
+    {
+      "id": "us-irs.tin-matching",
+      "name": "IRS TIN Matching before filing information returns",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "us-irs",
+      "authorityText": null,
+      "entities": ["llc", "corporation", "partnership", "trust", "estate", "nonprofit", "person"],
+      "steps": [
+        {
+          "text": "The payer or its authorised agent applies in e-Services as an authorised payer of income subject to backup withholding.",
+          "kind": null
+        },
+        {
+          "text": "The payer must be in the IRS Payer Account File.",
+          "kind": null
+        },
+        {
+          "text": "Check payee name and TIN pairs, interactively or in bulk.",
+          "kind": null
+        }
+      ],
+      "documents": ["us.irs-form-1099"],
+      "produces": [],
+      "source": {
+        "url": "https://www.irs.gov/node/59071",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:integrations"
+    },
+    {
+      "id": "us-irs.iris-file-information-returns",
+      "name": "E-file information returns with IRIS",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "us-irs",
+      "authorityText": null,
+      "entities": ["person", "llc", "corporation", "partnership", "trust", "estate", "nonprofit"],
+      "steps": [
+        {
+          "text": "Apply for an IRIS TCC (Portal) or an A2A TCC and API Client ID.",
+          "kind": "apply"
+        },
+        {
+          "text": "For A2A, get the schema package and pass Assurance Testing System transmissions.",
+          "kind": null
+        },
+        {
+          "text": "File through the free Taxpayer Portal (up to 100 returns at a time) or A2A (up to 100 MB).",
+          "kind": "file"
+        }
+      ],
+      "documents": ["us.irs-iris-tcc"],
+      "produces": ["us.irs-form-1099"],
+      "source": {
+        "url": "https://www.irs.gov/IRIS",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:integrations"
+    },
+    {
+      "id": "us-fincen.boi-reporting-foreign",
+      "name": "BOI reporting (foreign reporting companies only)",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "us-fincen",
+      "authorityText": null,
+      "entities": ["corporation", "llc"],
+      "steps": [
+        {
+          "text": "Check whether the company is formed under foreign law and registered to do business in a US state or tribal jurisdiction.",
+          "kind": null
+        },
+        {
+          "text": "If registered before the rule's publication, file within 30 days of publication.",
+          "kind": null
+        },
+        {
+          "text": "If registered on or after publication, file within 30 calendar days of notice that registration is effective.",
+          "kind": null
+        },
+        {
+          "text": "US persons are not reported as beneficial owners.",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": ["us.fincen-boi-report"],
+      "source": {
+        "url": "https://www.fincen.gov/news/news-releases/fincen-removes-beneficial-ownership-reporting-requirements-us-companies-and-us",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:integrations"
+    },
+    {
+      "id": "us-fl.download-sunbiz-data",
+      "name": "Download Florida corporate data files",
+      "country": "us",
+      "jurisdiction": "US-FL",
+      "authority": "US-FL/companies",
+      "authorityText": null,
+      "entities": ["llc", "corporation", "partnership", "nonprofit"],
+      "steps": [
+        {
+          "text": "Connect by browser or SFTP client to the public host shown on the Data Downloads page.",
+          "kind": null
+        },
+        {
+          "text": "Sign in with the public login shown there.",
+          "kind": "sign"
+        },
+        {
+          "text": "Open the public directory and pick daily or quarterly files.",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": ["us.fl-sunbiz-data-files"],
+      "source": {
+        "url": "https://dos.fl.gov/sunbiz/other-services/data-downloads/",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:integrations"
+    },
+    {
+      "id": "us-usps.ncoalink-processing",
+      "name": "NCOALink mailing list update (licensees only)",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "us-usps",
+      "authorityText": null,
+      "entities": ["llc", "corporation", "partnership", "nonprofit"],
+      "steps": [
+        {
+          "text": "A company is licensed by USPS in one of six categories and certified.",
+          "kind": null
+        },
+        {
+          "text": "End-user mailers may only process their own house files.",
+          "kind": null
+        },
+        {
+          "text": "Licensees use CASS Certified address matching and get a Processing Acknowledgement Form from customers.",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": [],
+      "source": {
+        "url": "https://postalpro.usps.com/mailing-and-shipping-services/NCOALink",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:integrations"
+    },
+    {
+      "id": "us-sd.driver-licence-full-time-traveler",
+      "name": "Get a South Dakota driver licence as a full-time traveler",
+      "country": "us",
+      "jurisdiction": "US-SD",
+      "authority": "US-SD/driving",
+      "authorityText": null,
+      "entities": ["person"],
+      "steps": [
+        {
+          "text": "Stay at least one night in South Dakota lodging and keep the receipt in your name",
+          "kind": null
+        },
+        {
+          "text": "Get PMB proof under a year old (no virtual addresses)",
+          "kind": "receive"
+        },
+        {
+          "text": "Complete the Residency Affidavit",
+          "kind": null
+        },
+        {
+          "text": "Apply in person at a driver licence exam station",
+          "kind": "apply"
+        },
+        {
+          "text": "Later renewals and duplicates can be done online or by mail",
+          "kind": null
+        }
+      ],
+      "documents": ["us.sd-overnight-receipt", "us.sd-pmb-proof", "us.sd-residency-affidavit"],
+      "produces": ["us.sd-driver-licence"],
+      "source": {
+        "url": "https://dps.sd.gov/driver-licensing/required-documents",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:scenarios"
+    },
+    {
+      "id": "us-sd.register-to-vote-resident",
+      "name": "Register to vote in South Dakota (rules from 2025 and 2026)",
+      "country": "us",
+      "jurisdiction": "US-SD",
+      "authority": "US-SD/elections",
+      "authorityText": null,
+      "entities": ["person"],
+      "steps": [
+        {
+          "text": "Live and usually sleep at a fixed dwelling for at least 30 days in a row",
+          "kind": null
+        },
+        {
+          "text": "A residence address that is only a commercial mail receiving agency or mail forwarding service means federal-only registration (from 1 January 2026)",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": [],
+      "source": {
+        "url": "https://sdsos.gov/elections-voting/voting/register-to-vote/residency-qualification.aspx",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:scenarios"
+    },
+    {
+      "id": "us-sd.title-vehicle",
+      "name": "Title and register a vehicle in South Dakota",
+      "country": "us",
+      "jurisdiction": "US-SD",
+      "authority": "US-SD/driving",
+      "authorityText": null,
+      "entities": ["person", "llc", "trust", "vehicle"],
+      "steps": [
+        {
+          "text": "Update the title within 45 days of purchase",
+          "kind": null
+        },
+        {
+          "text": "Pay the 4% motor vehicle excise tax",
+          "kind": "pay"
+        },
+        {
+          "text": "Pay a $100 non-resident fee if you have no SD licence or ID and no physical SD address (PO boxes and mail forwarding do not count)",
+          "kind": "pay"
+        }
+      ],
+      "documents": ["us.vehicle-title", "us.sd-driver-licence"],
+      "produces": ["us.vehicle-title"],
+      "source": {
+        "url": "https://dor.sd.gov/individuals/motor-vehicle/all-vehicles-title-fees-registration/",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:scenarios"
+    },
+    {
+      "id": "us-tx.driver-licence-new-resident",
+      "name": "Get a Texas driver licence as a new resident",
+      "country": "us",
+      "jurisdiction": "US-TX",
+      "authority": "US-TX/driving",
+      "authorityText": null,
+      "entities": ["person"],
+      "steps": [
+        {
+          "text": "Register your vehicles in Texas first",
+          "kind": "file"
+        },
+        {
+          "text": "Drive on the old licence for up to 90 days",
+          "kind": null
+        },
+        {
+          "text": "Bring two printed residency documents from different sources (one showing 30 days in Texas, waived if surrendering a valid out-of-state licence); forwarding labels not accepted",
+          "kind": null
+        },
+        {
+          "text": "Or use the Texas Residency Affidavit (DL-5)",
+          "kind": null
+        },
+        {
+          "text": "Show Texas registration and insurance for each vehicle owned",
+          "kind": null
+        }
+      ],
+      "documents": ["us.tx-dl-5", "us.vehicle-title"],
+      "produces": ["us.tx-driver-licence"],
+      "source": {
+        "url": "https://www.dps.texas.gov/internetforms/Forms/DL-15.pdf",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:scenarios"
+    },
+    {
+      "id": "us-tx.register-vehicle-new-resident",
+      "name": "Register a vehicle in Texas as a new resident",
+      "country": "us",
+      "jurisdiction": "US-TX",
+      "authority": "us-tx-county-tac",
+      "authorityText": null,
+      "entities": ["person", "llc", "trust", "vehicle"],
+      "steps": [
+        {
+          "text": "Within 30 days of moving",
+          "kind": null
+        },
+        {
+          "text": "Pass an emissions inspection if in a listed county (commercial vehicles need a safety inspection)",
+          "kind": null
+        },
+        {
+          "text": "Get Texas minimum liability insurance",
+          "kind": "receive"
+        },
+        {
+          "text": "Take Form 130-U, proof of ownership and insurance to the county tax assessor-collector",
+          "kind": null
+        },
+        {
+          "text": "Pay the tax-related fees",
+          "kind": "pay"
+        }
+      ],
+      "documents": ["us.tx-form-130-u", "us.vehicle-title"],
+      "produces": ["us.vehicle-title"],
+      "source": {
+        "url": "https://www.txdmv.gov/motorists/new-to-texas",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:scenarios"
+    },
+    {
+      "id": "us-fl.driver-licence-new-resident",
+      "name": "Get a Florida driver licence as a new resident",
+      "country": "us",
+      "jurisdiction": "US-FL",
+      "authority": "US-FL/driving",
+      "authorityText": null,
+      "entities": ["person"],
+      "steps": [
+        {
+          "text": "Within 30 days of becoming a resident",
+          "kind": null
+        },
+        {
+          "text": "Bring two approved residential address documents, or an HSMV 71120 certification from the person you live with",
+          "kind": null
+        }
+      ],
+      "documents": ["us.fl-hsmv-71120"],
+      "produces": ["us.fl-driver-licence"],
+      "source": {
+        "url": "https://www.flhsmv.gov/driver-licenses-id-cards/visiting-florida-faqs/",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:scenarios"
+    },
+    {
+      "id": "us-fl.register-vehicle-new-resident",
+      "name": "Title and register vehicles and vessels as a new Florida resident",
+      "country": "us",
+      "jurisdiction": "US-FL",
+      "authority": "US-FL/driving",
+      "authorityText": null,
+      "entities": ["person", "llc", "trust", "vehicle", "vessel"],
+      "steps": [
+        {
+          "text": "Within 10 days of establishing residency",
+          "kind": null
+        },
+        {
+          "text": "Get insurance from a Florida-licensed agent",
+          "kind": "receive"
+        },
+        {
+          "text": "Have the VIN physically verified",
+          "kind": null
+        },
+        {
+          "text": "Apply at the county tax collector or licence plate agent",
+          "kind": "apply"
+        }
+      ],
+      "documents": ["us.vehicle-title"],
+      "produces": ["us.vehicle-title"],
+      "source": {
+        "url": "https://www.flhsmv.gov/new-resident/",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:scenarios"
+    },
+    {
+      "id": "us-fl.file-declaration-of-domicile",
+      "name": "File a Florida Declaration of Domicile",
+      "country": "us",
+      "jurisdiction": "US-FL",
+      "authority": "us-fl-county-clerk",
+      "authorityText": null,
+      "entities": ["person"],
+      "steps": [
+        {
+          "text": "Establish a Florida home",
+          "kind": null
+        },
+        {
+          "text": "Sign the sworn statement under oath before an official who can take affidavits",
+          "kind": "sign"
+        },
+        {
+          "text": "File it with the clerk of the circuit court in your county and pay the fee",
+          "kind": "file"
+        },
+        {
+          "text": "The clerk records it",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": ["us.fl-declaration-of-domicile"],
+      "source": {
+        "url": "https://flsenate.gov/Laws/Statutes/2025/222.17",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:scenarios"
+    },
+    {
+      "id": "us-ca.change-domicile",
+      "name": "Change domicile away from California",
+      "country": "us",
+      "jurisdiction": "US-CA",
+      "authority": "US-CA/tax",
+      "authorityText": null,
+      "entities": ["person"],
+      "steps": [
+        {
+          "text": "Abandon the California domicile",
+          "kind": null
+        },
+        {
+          "text": "Physically move to and live in the new place",
+          "kind": null
+        },
+        {
+          "text": "Intend to stay there, shown by your actions (closest connections)",
+          "kind": null
+        },
+        {
+          "text": "Watch the nine-month presumption and keep records",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": [],
+      "source": {
+        "url": "https://www.ftb.ca.gov/forms/2025/2025-1031-publication.pdf",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:scenarios"
+    },
+    {
+      "id": "us-ny.change-domicile",
+      "name": "Change domicile away from New York",
+      "country": "us",
+      "jurisdiction": "US-NY",
+      "authority": "US-NY/tax",
+      "authorityText": null,
+      "entities": ["person"],
+      "steps": [
+        {
+          "text": "Show you abandoned the New York domicile",
+          "kind": null
+        },
+        {
+          "text": "Establish a new domicile outside New York",
+          "kind": null
+        },
+        {
+          "text": "Avoid statutory residency (a permanent place of abode for substantially all the year plus 184 days)",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": [],
+      "source": {
+        "url": "https://www.tax.ny.gov/pit/file/pit_definitions.htm",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:scenarios"
+    },
+    {
+      "id": "us.document-vessel",
+      "name": "Document a vessel with the Coast Guard",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "us-uscg-nvdc",
+      "authorityText": null,
+      "entities": ["person", "llc", "corporation", "partnership", "trust", "vessel"],
+      "steps": [
+        {
+          "text": "Check the vessel is at least five net tons and wholly owned by eligible US citizens",
+          "kind": null
+        },
+        {
+          "text": "Apply to the NVDC (CG-1258)",
+          "kind": "apply"
+        },
+        {
+          "text": "Renew a recreational COD every 1 to 5 years",
+          "kind": null
+        },
+        {
+          "text": "Still register with the state where the boat is kept if that state requires it (e.g. Florida, South Dakota, Texas)",
+          "kind": null
+        }
+      ],
+      "documents": ["us.uscg-cg-1258"],
+      "produces": ["us.uscg-certificate-of-documentation"],
+      "source": {
+        "url": "https://www.law.cornell.edu/cfr/text/46/67.5",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:scenarios"
+    },
+    {
+      "id": "us.register-aircraft-faa",
+      "name": "Register an aircraft with the FAA",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "us-faa-aircraft-registry",
+      "authorityText": null,
+      "entities": ["person", "llc", "corporation", "partnership", "trust", "aircraft"],
+      "steps": [
+        {
+          "text": "Check owner eligibility (citizen, permanent resident, qualifying corporation, or non-citizen corporation with the aircraft based and primarily used in the US)",
+          "kind": null
+        },
+        {
+          "text": "For a trust: send a certified copy of the trust and the beneficiary affidavit (14 CFR 47.7(c))",
+          "kind": null
+        },
+        {
+          "text": "For a voting trust: send the agreement and voting trustee affidavits (14 CFR 47.8)",
+          "kind": null
+        },
+        {
+          "text": "File AC Form 8050-1 with evidence of ownership and $5",
+          "kind": "file"
+        },
+        {
+          "text": "Renew within six months before the seven-year expiry",
+          "kind": null
+        }
+      ],
+      "documents": [
+        "us.faa-ac-8050-1",
+        "us.faa-ac-8050-2",
+        "us.faa-trust-affidavit",
+        "us.faa-voting-trust-agreement"
+      ],
+      "produces": ["us.faa-certificate-of-aircraft-registration"],
+      "source": {
+        "url": "https://www.faa.gov/licenses_certificates/aircraft_certification/aircraft_registry/register_aircraft/index.cfm?print=go",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:scenarios"
+    },
+    {
+      "id": "us-fl.pay-use-tax-boat-aircraft",
+      "name": "Pay or avoid Florida use tax on a boat or aircraft brought in",
+      "country": "us",
+      "jurisdiction": "US-FL",
+      "authority": "US-FL/tax",
+      "authorityText": null,
+      "entities": ["person", "llc", "trust", "vessel", "aircraft"],
+      "steps": [
+        {
+          "text": "Tax is due if bought out of state and brought into Florida within six months",
+          "kind": null
+        },
+        {
+          "text": "Boats: 6% plus surtax, maximum $18,000; check the 10-day, 90-day, 20-day dockage and repair exemptions",
+          "kind": null
+        },
+        {
+          "text": "Aircraft: 6% plus surtax on the first $5,000; check the nonresident exemption",
+          "kind": null
+        },
+        {
+          "text": "Claim credit for like tax paid elsewhere",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": [],
+      "source": {
+        "url": "https://floridarevenue.com/Forms_library/gt800005.pdf",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:scenarios"
+    },
+    {
+      "id": "us-tx.pay-boat-tax",
+      "name": "Pay Texas boat and motor sales and use tax",
+      "country": "us",
+      "jurisdiction": "US-TX",
+      "authority": "US-TX/boating",
+      "authorityText": null,
+      "entities": ["person", "llc", "trust", "vessel"],
+      "steps": [
+        {
+          "text": "6.25% of the price, or $15 new resident tax if eligible",
+          "kind": null
+        },
+        {
+          "text": "Pay when you title and register with TPWD (or a participating county office)",
+          "kind": "pay"
+        },
+        {
+          "text": "Claim credit for tax paid in another state",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": [],
+      "source": {
+        "url": "https://comptroller.texas.gov/taxes/boat/",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:scenarios"
+    },
+    {
+      "id": "us-tx.aircraft-use-tax",
+      "name": "Texas aircraft sales and use tax",
+      "country": "us",
+      "jurisdiction": "US-TX",
+      "authority": "US-TX/tax",
+      "authorityText": null,
+      "entities": ["person", "llc", "trust", "corporation", "aircraft"],
+      "steps": [
+        {
+          "text": "6.25% state rate plus local",
+          "kind": null
+        },
+        {
+          "text": "Not taxed if bought outside Texas and predominantly used outside Texas for at least one year",
+          "kind": null
+        },
+        {
+          "text": "Fly-away exemption if used and registered in another state or country",
+          "kind": null
+        },
+        {
+          "text": "Pay use tax to the Comptroller (Form 01-156) if not collected",
+          "kind": "pay"
+        }
+      ],
+      "documents": [],
+      "produces": [],
+      "source": {
+        "url": "https://comptroller.texas.gov/taxes/publications/94-168.php",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:scenarios"
+    },
+    {
+      "id": "us-sd.register-aircraft",
+      "name": "Register an aircraft in South Dakota",
+      "country": "us",
+      "jurisdiction": "US-SD",
+      "authority": "us-sd-dot-aero",
+      "authorityText": null,
+      "entities": ["person", "llc", "aircraft"],
+      "steps": [
+        {
+          "text": "Within 30 days of operation if not yet registered in SD",
+          "kind": null
+        },
+        {
+          "text": "Pay 4% of purchase price (3% agricultural)",
+          "kind": "pay"
+        },
+        {
+          "text": "Register yearly (SDCL 50-11-9)",
+          "kind": "file"
+        }
+      ],
+      "documents": [],
+      "produces": [],
+      "source": {
+        "url": "https://dot.sd.gov/transportation/aviation/office-of-aeronautics-services/",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:scenarios"
+    },
+    {
+      "id": "us-or.register-aircraft",
+      "name": "Register an aircraft based in Oregon",
+      "country": "us",
+      "jurisdiction": "US-OR",
+      "authority": "us-or-odav",
+      "authorityText": null,
+      "entities": ["person", "llc", "aircraft"],
+      "steps": [
+        {
+          "text": "Register within 60 days of buying, bringing in or returning to service",
+          "kind": "file"
+        },
+        {
+          "text": "Renew yearly on the anniversary",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": [],
+      "source": {
+        "url": "https://www.oregon.gov/aviation/doing-business-with-odav/pages/registration-renewal.aspx",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:scenarios"
+    },
+    {
+      "id": "us.claim-feie",
+      "name": "Claim the Foreign Earned Income Exclusion",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "us-irs",
+      "authorityText": null,
+      "entities": ["person"],
+      "steps": [
+        {
+          "text": "Have a tax home in a foreign country and foreign earned income",
+          "kind": null
+        },
+        {
+          "text": "Meet the physical presence test (330 full days in 12 months) or the bona fide residence test (a full tax year)",
+          "kind": null
+        },
+        {
+          "text": "File Form 2555 with the return; extension to June 15 if living abroad",
+          "kind": "file"
+        },
+        {
+          "text": "Exclusion up to $130,000 (2025) or $132,900 (2026)",
+          "kind": null
+        }
+      ],
+      "documents": ["us.irs-form-2555", "us.irs-form-8938"],
+      "produces": [],
+      "source": {
+        "url": "https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-exclusion",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:scenarios"
+    },
+    {
+      "id": "us.file-fbar",
+      "name": "File the FBAR",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "us-fincen",
+      "authorityText": null,
+      "entities": ["person", "llc", "corporation", "partnership", "trust", "estate"],
+      "steps": [
+        {
+          "text": "Check if foreign accounts total over $10,000 at any time in the year",
+          "kind": null
+        },
+        {
+          "text": "File electronically with FinCEN BSA E-Filing by April 15 (automatic extension to October 15)",
+          "kind": "file"
+        }
+      ],
+      "documents": [],
+      "produces": ["us.fincen-114-fbar"],
+      "source": {
+        "url": "https://www.irs.gov/businesses/comparison-of-form-8938-and-fbar-requirements",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:scenarios"
+    },
+    {
+      "id": "us.vote-from-abroad",
+      "name": "Vote from abroad",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "us-fvap",
+      "authorityText": null,
+      "entities": ["person"],
+      "steps": [
+        {
+          "text": "Your voting residence is the last state you lived in before leaving",
+          "kind": null
+        },
+        {
+          "text": "Send an FPCA every January and each time you move",
+          "kind": "deliver"
+        }
+      ],
+      "documents": ["us.fvap-fpca"],
+      "produces": [],
+      "source": {
+        "url": "https://www.fvap.gov/uploads/FVAP/VAO/Voting%20Residence_Overseas%20Citizens.pdf",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:scenarios"
+    },
+    {
+      "id": "us.foreign-qualify-llc",
+      "name": "Register an LLC in another state where it transacts business",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "US-FL/companies",
+      "authorityText": null,
+      "entities": ["llc"],
+      "steps": [
+        {
+          "text": "Decide if the LLC transacts business in the other state",
+          "kind": null
+        },
+        {
+          "text": "Get a certificate of good standing from the home state",
+          "kind": "receive"
+        },
+        {
+          "text": "File the foreign registration (Florida certificate of authority; California LLC-5)",
+          "kind": "file"
+        }
+      ],
+      "documents": ["us.ca-llc-5"],
+      "produces": ["us.fl-certificate-of-authority-llc"],
+      "source": {
+        "url": "https://www.flsenate.gov/Laws/Statutes/2025/0605.0902",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:scenarios"
+    },
+    {
+      "id": "us.convert-or-domesticate-llc",
+      "name": "Move an LLC to a new state by conversion or domestication",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "US-DE/companies",
+      "authorityText": null,
+      "entities": ["llc", "corporation", "partnership"],
+      "steps": [
+        {
+          "text": "Approve the plan under the old state's law",
+          "kind": null
+        },
+        {
+          "text": "File in the new state: Florida articles of conversion; Delaware certificate of conversion plus certificate of formation; Wyoming articles of domestication",
+          "kind": "file"
+        },
+        {
+          "text": "File in the old state if it requires (e.g. Delaware certificate of transfer)",
+          "kind": "file"
+        },
+        {
+          "text": "The entity continues as the same entity",
+          "kind": null
+        }
+      ],
+      "documents": [
+        "us.fl-articles-of-conversion",
+        "us.de-certificate-of-conversion",
+        "us.de-certificate-of-transfer",
+        "us.wy-articles-of-domestication"
+      ],
+      "produces": [],
+      "source": {
+        "url": "https://delcode.delaware.gov/title6/c018/sc02/",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:scenarios"
+    },
+    {
+      "id": "us.move-owner-companies-trust",
+      "name": "Move a person who owns LLCs and a trust",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": null,
+      "authorityText": "professional adviser (no single authority)",
+      "entities": ["person", "llc", "trust"],
+      "steps": [
+        {
+          "text": "Map entities and the trust (trustees, beneficiaries, property, income sources)",
+          "kind": null
+        },
+        {
+          "text": "Move the person's domicile",
+          "kind": null
+        },
+        {
+          "text": "Foreign-register or convert each LLC",
+          "kind": null
+        },
+        {
+          "text": "Update the trust and the certificate of trust",
+          "kind": null
+        },
+        {
+          "text": "Update IRS, state, FAA, NVDC and DMV records",
+          "kind": null
+        },
+        {
+          "text": "File first returns under the new facts",
+          "kind": "file"
+        }
+      ],
+      "documents": [
+        "us.fl-certification-of-trust",
+        "us.ny-it-205-c",
+        "us.ca-form-541",
+        "us.fl-articles-of-conversion"
+      ],
+      "produces": [],
+      "source": {
+        "url": "https://www.tax.ny.gov/forms/current-forms/it/it205i.htm",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:scenarios"
+    },
+    {
+      "id": "us.apply-ssn-noncitizen",
+      "name": "Apply for an SSN as a noncitizen",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "us-ssa",
+      "authorityText": null,
+      "entities": ["person"],
+      "steps": [
+        {
+          "text": "Get DHS work authorization, or have a valid nonwork reason",
+          "kind": "receive"
+        },
+        {
+          "text": "Apply with the immigrant visa, or with the work permit application, or at SSA",
+          "kind": "apply"
+        },
+        {
+          "text": "Show identity, immigration status and age",
+          "kind": "prove-identity"
+        }
+      ],
+      "documents": ["us.foreign-passport"],
+      "produces": ["us.social-security-card"],
+      "source": {
+        "url": "https://www.ssa.gov/pubs/EN-05-10096.pdf",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:start-from-zero"
+    },
+    {
+      "id": "us.apply-itin",
+      "name": "Apply for an ITIN",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "us-irs",
+      "authorityText": null,
+      "entities": ["person"],
+      "steps": [
+        {
+          "text": "Confirm you are not eligible for an SSN and have a federal tax purpose",
+          "kind": null
+        },
+        {
+          "text": "Complete Form W-7",
+          "kind": null
+        },
+        {
+          "text": "Attach a federal tax return unless an exception applies",
+          "kind": null
+        },
+        {
+          "text": "Send with a passport or two documents, by mail, at a Taxpayer Assistance Center or through a CAA",
+          "kind": "deliver"
+        },
+        {
+          "text": "Wait about 7 to 11 weeks",
+          "kind": "wait"
+        }
+      ],
+      "documents": ["us.form-w7", "us.foreign-passport"],
+      "produces": ["us.itin-notice-cp565"],
+      "source": {
+        "url": "https://www.irs.gov/taxtopics/tc857",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:start-from-zero"
+    },
+    {
+      "id": "us.form-llc-fl",
+      "name": "Form a Florida LLC",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "US-FL/companies",
+      "authorityText": null,
+      "entities": ["llc"],
+      "steps": [
+        {
+          "text": "Search that the name is distinguishable",
+          "kind": null
+        },
+        {
+          "text": "Appoint a registered agent with a Florida street address",
+          "kind": null
+        },
+        {
+          "text": "File articles of organization online ($125)",
+          "kind": "file"
+        }
+      ],
+      "documents": [],
+      "produces": ["us.fl-articles-of-organization"],
+      "source": {
+        "url": "https://dos.fl.gov/sunbiz/start-business/efile/fl-llc/instructions/",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:start-from-zero"
+    },
+    {
+      "id": "us.form-llc-de",
+      "name": "Form a Delaware LLC",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "US-DE/companies",
+      "authorityText": null,
+      "entities": ["llc"],
+      "steps": [
+        {
+          "text": "Check the name, or reserve it ($75, 120 days)",
+          "kind": null
+        },
+        {
+          "text": "Appoint a Delaware registered agent",
+          "kind": null
+        },
+        {
+          "text": "File the certificate of formation online or by mail ($110)",
+          "kind": "file"
+        }
+      ],
+      "documents": [],
+      "produces": ["us.de-certificate-of-formation"],
+      "source": {
+        "url": "https://corp.delaware.gov/howtoform",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:start-from-zero"
+    },
+    {
+      "id": "us.foreign-qualification",
+      "name": "Register an out-of-state LLC to do business in Florida",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "US-FL/companies",
+      "authorityText": null,
+      "entities": ["llc"],
+      "steps": [
+        {
+          "text": "Apply for a certificate of authority before transacting business in Florida",
+          "kind": "apply"
+        },
+        {
+          "text": "Include a certificate of existence from the home state",
+          "kind": null
+        }
+      ],
+      "documents": ["us.de-certificate-of-formation"],
+      "produces": ["us.fl-certificate-of-authority-foreign-llc"],
+      "source": {
+        "url": "https://m.flsenate.gov/Statutes/605.0902",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:start-from-zero"
+    },
+    {
+      "id": "us.apply-ein-online",
+      "name": "Apply for an EIN online",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "us-irs",
+      "authorityText": null,
+      "entities": ["llc", "corporation", "partnership", "trust", "estate", "nonprofit"],
+      "steps": [
+        {
+          "text": "Business must be located in the US or its territories",
+          "kind": null
+        },
+        {
+          "text": "Responsible party must have an SSN, ITIN or EIN",
+          "kind": null
+        },
+        {
+          "text": "Complete the online application; the EIN is issued at once",
+          "kind": null
+        }
+      ],
+      "documents": ["us.fl-articles-of-organization", "us.social-security-card"],
+      "produces": ["us.ein-notice-cp575"],
+      "source": {
+        "url": "https://irs.gov/node/17164",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:start-from-zero"
+    },
+    {
+      "id": "us.apply-ein-international",
+      "name": "Apply for an EIN as an international applicant",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "us-irs",
+      "authorityText": null,
+      "entities": ["llc", "corporation", "partnership", "trust"],
+      "steps": [
+        {
+          "text": "Complete Form SS-4; enter 'foreign' on line 7b if the responsible party has no SSN or ITIN",
+          "kind": null
+        },
+        {
+          "text": "Call 267-941-1099, or fax 304-707-9471 (from abroad), or mail to the EIN International Operation in Cincinnati",
+          "kind": null
+        },
+        {
+          "text": "Fax: about 4 business days; mail: about 4 weeks",
+          "kind": null
+        }
+      ],
+      "documents": ["us.form-ss4", "us.de-certificate-of-formation"],
+      "produces": ["us.ein-notice-cp575"],
+      "source": {
+        "url": "https://www.irs.gov/instructions/iss4",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:start-from-zero"
+    },
+    {
+      "id": "us.open-bank-account",
+      "name": "Open a bank account (Customer Identification Program)",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "us-fincen",
+      "authorityText": null,
+      "entities": ["person", "llc", "corporation"],
+      "steps": [
+        {
+          "text": "Give name, date of birth, address and an ID number (TIN; or for a non-US person, a passport number and country)",
+          "kind": null
+        },
+        {
+          "text": "The bank checks it with documents or other methods",
+          "kind": null
+        },
+        {
+          "text": "For a company, show documents proving it exists",
+          "kind": null
+        }
+      ],
+      "documents": [
+        "us.ein-notice-cp575",
+        "us.fl-articles-of-organization",
+        "us.operating-agreement",
+        "us.foreign-passport"
+      ],
+      "produces": [],
+      "source": {
+        "url": "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1020/subpart-B/section-1020.220",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:start-from-zero"
+    },
+    {
+      "id": "us.file-boi-foreign-reporting-company",
+      "name": "File a BOI report (foreign reporting company only)",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "us-fincen",
+      "authorityText": null,
+      "entities": ["llc", "corporation"],
+      "steps": [
+        {
+          "text": "Check if the entity is formed under foreign law and registered in a US state",
+          "kind": null
+        },
+        {
+          "text": "File with FinCEN within 30 days of notice that the registration is effective",
+          "kind": "file"
+        },
+        {
+          "text": "Do not report US persons",
+          "kind": null
+        },
+        {
+          "text": "Update within 30 days of a change",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": ["us.boi-report"],
+      "source": {
+        "url": "https://www.fincen.gov/system/files/2026-08/BOIFinalRuleforFR.pdf",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:start-from-zero"
+    },
+    {
+      "id": "us.fl-register-business-tax",
+      "name": "Register for Florida business taxes",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "US-FL/tax",
+      "authorityText": null,
+      "entities": ["llc", "corporation", "partnership", "person"],
+      "steps": [
+        {
+          "text": "Use the online Florida Business Tax Application",
+          "kind": null
+        },
+        {
+          "text": "Register for sales and use tax before you start selling taxable goods or services",
+          "kind": "file"
+        },
+        {
+          "text": "Register for reemployment tax if hiring",
+          "kind": "file"
+        }
+      ],
+      "documents": ["us.ein-notice-cp575"],
+      "produces": ["us.fl-dr-1"],
+      "source": {
+        "url": "https://floridarevenue.com/taxes/registration",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:start-from-zero"
+    },
+    {
+      "id": "us.complete-form-i9",
+      "name": "Verify a new hire (Form I-9, optional E-Verify)",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "us-uscis",
+      "authorityText": null,
+      "entities": ["llc", "corporation", "partnership", "person"],
+      "steps": [
+        {
+          "text": "Employee completes Section 1 by the first day of work",
+          "kind": null
+        },
+        {
+          "text": "Employer completes Section 2 within 3 business days of the hire date",
+          "kind": null
+        },
+        {
+          "text": "Use E-Verify if required by a federal contract, state law or court order, or by choice",
+          "kind": null
+        }
+      ],
+      "documents": ["us.passport-book", "us.social-security-card"],
+      "produces": ["us.form-i9"],
+      "source": {
+        "url": "https://uscis.gov/i-9-central/20-who-must-complete-form-i-9",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:start-from-zero"
+    },
+    {
+      "id": "us.fl-llc-annual-report",
+      "name": "File the Florida LLC annual report",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "US-FL/companies",
+      "authorityText": null,
+      "entities": ["llc"],
+      "steps": [
+        {
+          "text": "File on Sunbiz between January 1 and May 1",
+          "kind": "file"
+        },
+        {
+          "text": "Pay $138.75 ($538.75 after May 1)",
+          "kind": "pay"
+        },
+        {
+          "text": "If not filed by the third Friday of September, the LLC is dissolved",
+          "kind": null
+        }
+      ],
+      "documents": ["us.ein-notice-cp575"],
+      "produces": ["us.fl-llc-annual-report"],
+      "source": {
+        "url": "https://dos.fl.gov/sunbiz/manage-business/efile/annual-report/",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:start-from-zero"
+    },
+    {
+      "id": "us.de-llc-annual-tax",
+      "name": "Pay the Delaware LLC annual tax",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "US-DE/companies",
+      "authorityText": null,
+      "entities": ["llc"],
+      "steps": [
+        {
+          "text": "Pay $400 by June 1",
+          "kind": "pay"
+        },
+        {
+          "text": "A late payment adds a $200 penalty plus 1.5% interest a month",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": ["us.de-llc-annual-tax-payment"],
+      "source": {
+        "url": "https://corp.delaware.gov/alt-entitytaxinstructions",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:start-from-zero"
+    },
+    {
+      "id": "us.wy-annual-report",
+      "name": "File the Wyoming annual report",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "US-WY/companies",
+      "authorityText": null,
+      "entities": ["llc", "corporation"],
+      "steps": [
+        {
+          "text": "File by the first day of the month the entity was formed, starting at the first anniversary",
+          "kind": "file"
+        },
+        {
+          "text": "Pay the licence tax (minimum $60)",
+          "kind": "pay"
+        }
+      ],
+      "documents": [],
+      "produces": ["us.wy-annual-report"],
+      "source": {
+        "url": "https://sos.wyo.gov/Forms/WyoBiz/What's_Next.pdf",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:start-from-zero"
+    },
+    {
+      "id": "us.choose-tax-classification",
+      "name": "Choose an LLC's federal tax classification",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "us-irs",
+      "authorityText": null,
+      "entities": ["llc"],
+      "steps": [
+        {
+          "text": "Default: one member is disregarded; two or more is a partnership",
+          "kind": null
+        },
+        {
+          "text": "File Form 8832 to elect corporation status",
+          "kind": "file"
+        },
+        {
+          "text": "Or file Form 2553 on time for S corporation status (no Form 8832 needed); no nonresident alien shareholders",
+          "kind": null
+        }
+      ],
+      "documents": ["us.ein-notice-cp575"],
+      "produces": ["us.form-8832", "us.form-2553"],
+      "source": {
+        "url": "https://www.irs.gov/businesses/small-businesses-self-employed/llc-filing-as-a-corporation-or-partnership",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:start-from-zero"
+    },
+    {
+      "id": "us.file-5472-foreign-owned-de",
+      "name": "File Form 5472 for a foreign-owned disregarded LLC",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "us-irs",
+      "authorityText": null,
+      "entities": ["llc"],
+      "steps": [
+        {
+          "text": "Complete a pro forma Form 1120 (name, address, items B and E)",
+          "kind": null
+        },
+        {
+          "text": "Attach Form 5472",
+          "kind": null
+        },
+        {
+          "text": "Fax to 855-887-7737 or mail to the Ogden PIN Unit by the 1120 due date",
+          "kind": null
+        }
+      ],
+      "documents": ["us.ein-notice-cp575"],
+      "produces": ["us.form-5472-pro-forma-1120"],
+      "source": {
+        "url": "https://www.irs.gov/node/40646",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:start-from-zero"
+    },
+    {
+      "id": "us.file-1040nr",
+      "name": "File a nonresident income tax return",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "us-irs",
+      "authorityText": null,
+      "entities": ["person"],
+      "steps": [
+        {
+          "text": "Apply the substantial presence test to set residency",
+          "kind": "apply"
+        },
+        {
+          "text": "If nonresident and engaged in a US trade or business, file Form 1040-NR",
+          "kind": null
+        }
+      ],
+      "documents": ["us.itin-notice-cp565"],
+      "produces": ["us.form-1040nr"],
+      "source": {
+        "url": "https://www.irs.gov/form1040NR",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:start-from-zero"
+    },
+    {
+      "id": "us-nv.file-declaration-of-domicile",
+      "name": "File a Nevada Declaration of Domicile",
+      "country": "us",
+      "jurisdiction": "US-NV",
+      "authority": "us-nv-district-court-clerk",
+      "authorityText": null,
+      "entities": ["person"],
+      "steps": [
+        {
+          "text": "Prepare the declaration (NRS 41.191 for Nevada, 41.193 for another state).",
+          "kind": null
+        },
+        {
+          "text": "Sign it under oath.",
+          "kind": "sign"
+        },
+        {
+          "text": "File it with the clerk of the district court of the county.",
+          "kind": "file"
+        }
+      ],
+      "documents": [],
+      "produces": ["us.nv-declaration-of-domicile"],
+      "source": {
+        "url": "https://nevada.public.law/statutes/nrs_41.193",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:states-legal"
+    },
+    {
+      "id": "us-nv.record-homestead",
+      "name": "Record a Nevada Declaration of Homestead",
+      "country": "us",
+      "jurisdiction": "US-NV",
+      "authority": "us-nv-county-recorder",
+      "authorityText": null,
+      "entities": ["person", "real-property"],
+      "steps": [
+        {
+          "text": "Prepare the declaration of homestead.",
+          "kind": null
+        },
+        {
+          "text": "Sign and acknowledge it (both spouses if separate property of one).",
+          "kind": "sign"
+        },
+        {
+          "text": "Record it with the county recorder.",
+          "kind": "record"
+        }
+      ],
+      "documents": [],
+      "produces": ["us.nv-declaration-of-homestead"],
+      "source": {
+        "url": "https://www.leg.state.nv.us/nrs/nrs-115.html",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:states-legal"
+    },
+    {
+      "id": "us-sd.title-boat",
+      "name": "Title and register a boat in South Dakota",
+      "country": "us",
+      "jurisdiction": "US-SD",
+      "authority": "US-SD/driving",
+      "authorityText": null,
+      "entities": ["person", "llc", "trust", "vessel"],
+      "steps": [
+        {
+          "text": "Complete Form 1001.",
+          "kind": null
+        },
+        {
+          "text": "Apply at the county treasurer within 45 days (30 for personal watercraft).",
+          "kind": "apply"
+        },
+        {
+          "text": "Pay the excise tax in lieu of sales tax.",
+          "kind": "pay"
+        }
+      ],
+      "documents": [],
+      "produces": ["us.sd-title-application-1001"],
+      "source": {
+        "url": "https://dor.sd.gov/media/qesfmkgf/tax-fact-boats.pdf",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:states-legal"
+    },
+    {
+      "id": "us-sd.driver-license-full-time-traveler",
+      "name": "Get or renew a South Dakota driver licence as a full-time traveler",
+      "country": "us",
+      "jurisdiction": "US-SD",
+      "authority": "US-SD/driving",
+      "authorityText": null,
+      "entities": ["person"],
+      "steps": [
+        {
+          "text": "Complete and notarize the residency affidavit.",
+          "kind": null
+        },
+        {
+          "text": "Bring a receipt for one night in a South Dakota hotel, campground or RV park within the past year.",
+          "kind": null
+        },
+        {
+          "text": "Bring a mail-forwarding (PMB) receipt no more than a year old.",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": ["us.sd-residency-affidavit"],
+      "source": {
+        "url": "https://dps.sd.gov/driver-licensing/renew-and-duplicate/full-time-travelers",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:states-legal"
+    },
+    {
+      "id": "us-sd.register-to-vote-mail-forwarding",
+      "name": "Register to vote in South Dakota with a mail-forwarding address",
+      "country": "us",
+      "jurisdiction": "US-SD",
+      "authority": "US-SD/elections",
+      "authorityText": null,
+      "entities": ["person"],
+      "steps": [
+        {
+          "text": "Give a description of where you actually live and sleep; a mail-forwarding address alone is not enough from 1 January 2026.",
+          "kind": null
+        },
+        {
+          "text": "Without it, you may be registered only as a federal voter.",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": [],
+      "source": {
+        "url": "https://sdsos.gov/elections-voting/voting/register-to-vote/residency-qualification.aspx",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:states-legal"
+    },
+    {
+      "id": "us-tx.voter-address-confirmation",
+      "name": "Answer a Texas voter address confirmation for a commercial mailbox address",
+      "country": "us",
+      "jurisdiction": "US-TX",
+      "authority": "US-TX/elections",
+      "authorityText": null,
+      "entities": ["person"],
+      "steps": [
+        {
+          "text": "Return the confirmation with a copy of a document showing your residence, or sign the no-address affidavit.",
+          "kind": null
+        },
+        {
+          "text": "If you do not, you are placed on suspense.",
+          "kind": null
+        },
+        {
+          "text": "To vote from suspense, complete a Statement of Residence.",
+          "kind": null
+        }
+      ],
+      "documents": ["us.tx-statement-of-residence"],
+      "produces": [],
+      "source": {
+        "url": "https://www.sos.state.tx.us/elections/laws/advisory2021-10.shtml",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:states-legal"
+    },
+    {
+      "id": "us-nv.register-vehicle-new-resident",
+      "name": "Register an out-of-state vehicle in Nevada",
+      "country": "us",
+      "jurisdiction": "US-NV",
+      "authority": "US-NV/driving",
+      "authorityText": null,
+      "entities": ["person", "llc", "trust", "vehicle"],
+      "steps": [
+        {
+          "text": "Get a VIN inspection at the DMV station or by an officer (VP 015).",
+          "kind": "receive"
+        },
+        {
+          "text": "Get Nevada insurance and an emissions report if required.",
+          "kind": "receive"
+        },
+        {
+          "text": "Register at the DMV.",
+          "kind": "file"
+        }
+      ],
+      "documents": ["us.nv-vin-inspection"],
+      "produces": [],
+      "source": {
+        "url": "https://dmv.nv.gov/newresident.htm",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:states-legal"
+    },
+    {
+      "id": "us-ak.transfer-vehicle",
+      "name": "Transfer an out-of-state vehicle to Alaska",
+      "country": "us",
+      "jurisdiction": "US-AK",
+      "authority": "US-AK/driving",
+      "authorityText": null,
+      "entities": ["person", "llc", "trust", "vehicle"],
+      "steps": [
+        {
+          "text": "Bring the out-of-state title and Form V1.",
+          "kind": null
+        },
+        {
+          "text": "Pay the $15 title fee, any lien fee and registration fees.",
+          "kind": "pay"
+        }
+      ],
+      "documents": ["us.ak-vehicle-transaction-v1"],
+      "produces": [],
+      "source": {
+        "url": "https://dmv.alaska.gov/vehicle-services/transfer-my-vehicle-from-another-state/",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:states-legal"
+    },
+    {
+      "id": "us-de.register-vehicle-new-resident",
+      "name": "Title and register a vehicle as a new Delaware resident",
+      "country": "us",
+      "jurisdiction": "US-DE",
+      "authority": "US-DE/driving",
+      "authorityText": null,
+      "entities": ["person", "llc", "trust", "vehicle"],
+      "steps": [
+        {
+          "text": "Within 60 days, bring the title, proof of insurance and MV-212 to a DMV office.",
+          "kind": null
+        },
+        {
+          "text": "Pass the DMV safety and emissions inspection.",
+          "kind": null
+        },
+        {
+          "text": "Pay the document fee unless tax was paid to another state within 90 days.",
+          "kind": "pay"
+        }
+      ],
+      "documents": ["us.de-title-application-mv212"],
+      "produces": [],
+      "source": {
+        "url": "https://dmv.de.gov/forms/other_forms/pdfs/ve_frm_newresid.pdf",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:states-legal"
+    },
+    {
+      "id": "us-nh.register-vehicle-new-resident",
+      "name": "Register a vehicle as a new New Hampshire resident",
+      "country": "us",
+      "jurisdiction": "US-NH",
+      "authority": "US-NH/driving",
+      "authorityText": null,
+      "entities": ["person", "vehicle"],
+      "steps": [
+        {
+          "text": "Within 60 days of domicile, bring the title and proof of residency to your town or city clerk.",
+          "kind": null
+        },
+        {
+          "text": "Complete state registration.",
+          "kind": null
+        },
+        {
+          "text": "Get a safety inspection at an authorized station.",
+          "kind": "receive"
+        }
+      ],
+      "documents": [],
+      "produces": [],
+      "source": {
+        "url": "https://dmv.nh.gov/vehicles-boats-or-titles/vehicle-registrations/new-resident-new-hampshire",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:states-legal"
+    },
+    {
+      "id": "us-ca.register-out-of-state-vehicle",
+      "name": "Register an out-of-state vehicle in California",
+      "country": "us",
+      "jurisdiction": "US-CA",
+      "authority": "US-CA/driving",
+      "authorityText": null,
+      "entities": ["person", "llc", "trust", "vehicle"],
+      "steps": [
+        {
+          "text": "Get a smog certification if required.",
+          "kind": "receive"
+        },
+        {
+          "text": "Have the vehicle verified (REG 31).",
+          "kind": null
+        },
+        {
+          "text": "Submit REG 343, the out-of-state title and registration, and fees within 20 days of their due date.",
+          "kind": "file"
+        }
+      ],
+      "documents": ["us.ca-title-application-reg343"],
+      "produces": [],
+      "source": {
+        "url": "https://www.dmv.ca.gov/portal/how-to-9-register-a-vehicle-from-out-of-state-nonresident-vehicle/",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:states-legal"
+    },
+    {
+      "id": "us-ny.register-out-of-state-vehicle",
+      "name": "Register an out-of-state vehicle in New York",
+      "country": "us",
+      "jurisdiction": "US-NY",
+      "authority": "US-NY/driving",
+      "authorityText": null,
+      "entities": ["person", "llc", "trust", "vehicle"],
+      "steps": [
+        {
+          "text": "Within 30 days of residency, submit MV-82 with proof of identity, ownership and New York insurance.",
+          "kind": null
+        },
+        {
+          "text": "Pay sales tax and fees.",
+          "kind": "pay"
+        },
+        {
+          "text": "Use the 10-day inspection extension sticker and get the vehicle inspected.",
+          "kind": null
+        }
+      ],
+      "documents": ["us.ny-registration-title-mv82"],
+      "produces": [],
+      "source": {
+        "url": "https://dmv.ny.gov/registration/register-out-state-vehicle",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:states-legal"
+    },
+    {
+      "id": "us-co.register-vehicle-new-resident",
+      "name": "Title and register a vehicle as a new Colorado resident",
+      "country": "us",
+      "jurisdiction": "US-CO",
+      "authority": "US-CO/driving",
+      "authorityText": null,
+      "entities": ["person", "llc", "trust", "vehicle"],
+      "steps": [
+        {
+          "text": "Get a physical VIN inspection (DR 2698).",
+          "kind": "receive"
+        },
+        {
+          "text": "Pass emissions if the vehicle is over 7 model years old in a listed county.",
+          "kind": null
+        },
+        {
+          "text": "Within 90 days of residency, title and register at your county office.",
+          "kind": null
+        }
+      ],
+      "documents": ["us.co-vin-verification-dr2698"],
+      "produces": [],
+      "source": {
+        "url": "https://dmv.colorado.gov/new-to-colorado",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:states-legal"
+    },
+    {
+      "id": "us-fl.form-llc",
+      "name": "Form an LLC (FL)",
+      "country": "us",
+      "jurisdiction": "US-FL",
+      "authority": "US-FL/companies",
+      "authorityText": null,
+      "entities": ["llc"],
+      "steps": [
+        {
+          "text": "Choose a name and a registered agent.",
+          "kind": null
+        },
+        {
+          "text": "File the articles (or certificate) of formation with the state and pay the fee.",
+          "kind": "file"
+        }
+      ],
+      "documents": [],
+      "produces": ["us.fl-llc-articles"],
+      "source": {
+        "url": "https://dos.fl.gov/sunbiz/forms/fees/llc-fees/",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:states-legal"
+    },
+    {
+      "id": "us-wy.form-llc",
+      "name": "Form an LLC (WY)",
+      "country": "us",
+      "jurisdiction": "US-WY",
+      "authority": "US-WY/companies",
+      "authorityText": null,
+      "entities": ["llc"],
+      "steps": [
+        {
+          "text": "Choose a name and a registered agent.",
+          "kind": null
+        },
+        {
+          "text": "File the articles (or certificate) of formation with the state and pay the fee.",
+          "kind": "file"
+        }
+      ],
+      "documents": [],
+      "produces": ["us.wy-llc-articles"],
+      "source": {
+        "url": "https://sos.wyo.gov:443/Business/docs/BusinessFees.pdf",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:states-legal"
+    },
+    {
+      "id": "us-nv.form-llc",
+      "name": "Form an LLC (NV)",
+      "country": "us",
+      "jurisdiction": "US-NV",
+      "authority": "US-NV/companies",
+      "authorityText": null,
+      "entities": ["llc"],
+      "steps": [
+        {
+          "text": "Choose a name and a registered agent.",
+          "kind": null
+        },
+        {
+          "text": "File the articles (or certificate) of formation with the state and pay the fee.",
+          "kind": "file"
+        }
+      ],
+      "documents": [],
+      "produces": ["us.nv-llc-articles"],
+      "source": {
+        "url": "https://nvsos.prod.govaccess.org/home/showpublisheddocument/1047/638308047406100000",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:states-legal"
+    },
+    {
+      "id": "us-sd.form-llc",
+      "name": "Form an LLC (SD)",
+      "country": "us",
+      "jurisdiction": "US-SD",
+      "authority": "US-SD/elections",
+      "authorityText": null,
+      "entities": ["llc"],
+      "steps": [
+        {
+          "text": "Choose a name and a registered agent.",
+          "kind": null
+        },
+        {
+          "text": "File the articles (or certificate) of formation with the state and pay the fee.",
+          "kind": "file"
+        }
+      ],
+      "documents": [],
+      "produces": ["us.sd-llc-articles"],
+      "source": {
+        "url": "https://sdsos.gov/general-information/filing-fees.aspx",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:states-legal"
+    },
+    {
+      "id": "us-tx.form-llc",
+      "name": "Form an LLC (TX)",
+      "country": "us",
+      "jurisdiction": "US-TX",
+      "authority": "US-TX/elections",
+      "authorityText": null,
+      "entities": ["llc"],
+      "steps": [
+        {
+          "text": "Choose a name and a registered agent.",
+          "kind": null
+        },
+        {
+          "text": "File the articles (or certificate) of formation with the state and pay the fee.",
+          "kind": "file"
+        }
+      ],
+      "documents": [],
+      "produces": ["us.tx-llc-articles"],
+      "source": {
+        "url": "https://www.sos.state.tx.us/corp/instructions/205.shtml",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:states-legal"
+    },
+    {
+      "id": "us-fl.llc-annual-compliance",
+      "name": "Keep an LLC in good standing (FL)",
+      "country": "us",
+      "jurisdiction": "US-FL",
+      "authority": "US-FL/companies",
+      "authorityText": null,
+      "entities": ["llc"],
+      "steps": [
+        {
+          "text": "File the annual report or pay the annual tax by the due date.",
+          "kind": "file"
+        },
+        {
+          "text": "Pay late penalties if it is late.",
+          "kind": "pay"
+        }
+      ],
+      "documents": [],
+      "produces": ["us.fl-llc-annual-report"],
+      "source": {
+        "url": "https://dos.fl.gov/sunbiz/forms/fees/llc-fees/",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:states-legal"
+    },
+    {
+      "id": "us-wy.llc-annual-compliance",
+      "name": "Keep an LLC in good standing (WY)",
+      "country": "us",
+      "jurisdiction": "US-WY",
+      "authority": "US-WY/companies",
+      "authorityText": null,
+      "entities": ["llc"],
+      "steps": [
+        {
+          "text": "File the annual report or pay the annual tax by the due date.",
+          "kind": "file"
+        },
+        {
+          "text": "Pay late penalties if it is late.",
+          "kind": "pay"
+        }
+      ],
+      "documents": [],
+      "produces": ["us.wy-llc-annual-report"],
+      "source": {
+        "url": "https://sos.wyo.gov:443/Business/docs/BusinessFees.pdf",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:states-legal"
+    },
+    {
+      "id": "us-nv.llc-annual-compliance",
+      "name": "Keep an LLC in good standing (NV)",
+      "country": "us",
+      "jurisdiction": "US-NV",
+      "authority": "US-NV/companies",
+      "authorityText": null,
+      "entities": ["llc"],
+      "steps": [
+        {
+          "text": "File the annual report or pay the annual tax by the due date.",
+          "kind": "file"
+        },
+        {
+          "text": "Pay late penalties if it is late.",
+          "kind": "pay"
+        }
+      ],
+      "documents": [],
+      "produces": ["us.nv-llc-annual-report"],
+      "source": {
+        "url": "https://nvsos.prod.govaccess.org/home/showpublisheddocument/1047/638308047406100000",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:states-legal"
+    },
+    {
+      "id": "us-sd.llc-annual-compliance",
+      "name": "Keep an LLC in good standing (SD)",
+      "country": "us",
+      "jurisdiction": "US-SD",
+      "authority": "US-SD/elections",
+      "authorityText": null,
+      "entities": ["llc"],
+      "steps": [
+        {
+          "text": "File the annual report or pay the annual tax by the due date.",
+          "kind": "file"
+        },
+        {
+          "text": "Pay late penalties if it is late.",
+          "kind": "pay"
+        }
+      ],
+      "documents": [],
+      "produces": ["us.sd-llc-annual-report"],
+      "source": {
+        "url": "https://sdsos.gov/general-information/filing-fees.aspx",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:states-legal"
+    },
+    {
+      "id": "us-de.llc-annual-compliance",
+      "name": "Keep an LLC in good standing (DE)",
+      "country": "us",
+      "jurisdiction": "US-DE",
+      "authority": "US-DE/companies",
+      "authorityText": null,
+      "entities": ["llc"],
+      "steps": [
+        {
+          "text": "File the annual report or pay the annual tax by the due date.",
+          "kind": "file"
+        },
+        {
+          "text": "Pay late penalties if it is late.",
+          "kind": "pay"
+        }
+      ],
+      "documents": [],
+      "produces": ["us.de-llc-annual-report"],
+      "source": {
+        "url": "https://corp.delaware.gov/alt-entitytaxinstructions/",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:states-legal"
+    },
+    {
+      "id": "us-tx.title-boat",
+      "name": "Title and register a boat in Texas",
+      "country": "us",
+      "jurisdiction": "US-TX",
+      "authority": "US-TX/boating",
+      "authorityText": null,
+      "entities": ["person", "llc", "trust", "vessel"],
+      "steps": [
+        {
+          "text": "Apply to Texas Parks and Wildlife or the county tax assessor-collector.",
+          "kind": "apply"
+        },
+        {
+          "text": "Pay 6.25% boat and motor tax, or $15 as a new resident bringing a boat in.",
+          "kind": "pay"
+        }
+      ],
+      "documents": [],
+      "produces": ["us.tx-boat-title-registration"],
+      "source": {
+        "url": "https://comptroller.texas.gov/taxes/boat/faq.php",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:states-legal"
+    },
+    {
+      "id": "us-tn.register-boat",
+      "name": "Register a boat in Tennessee",
+      "country": "us",
+      "jurisdiction": "US-TN",
+      "authority": "US-TN/boating",
+      "authorityText": null,
+      "entities": ["person", "llc", "trust", "vessel"],
+      "steps": [
+        {
+          "text": "Get certification that sales tax was paid from a county clerk or dealer.",
+          "kind": "receive"
+        },
+        {
+          "text": "Apply to TWRA online, by upload or at a regional office.",
+          "kind": "apply"
+        }
+      ],
+      "documents": [],
+      "produces": ["us.tn-boat-registration"],
+      "source": {
+        "url": "https://www.tn.gov/twra/license-sales/boat-registration.html",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:states-legal"
+    },
+    {
+      "id": "us-ak.register-boat",
+      "name": "Register a boat (AK)",
+      "country": "us",
+      "jurisdiction": "US-AK",
+      "authority": "US-AK/driving",
+      "authorityText": null,
+      "entities": ["person", "llc", "trust", "vessel"],
+      "steps": [
+        {
+          "text": "Gather proof of ownership (title or bill of sale).",
+          "kind": null
+        },
+        {
+          "text": "Apply to the registering agency and pay fees and any tax due.",
+          "kind": "apply"
+        }
+      ],
+      "documents": [],
+      "produces": ["us.ak-boat-registration"],
+      "source": {
+        "url": "https://dmv.alaska.gov/boats/",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:states-legal"
+    },
+    {
+      "id": "us-de.register-boat",
+      "name": "Register a boat (DE)",
+      "country": "us",
+      "jurisdiction": "US-DE",
+      "authority": "US-DE/boating",
+      "authorityText": null,
+      "entities": ["person", "llc", "trust", "vessel"],
+      "steps": [
+        {
+          "text": "Gather proof of ownership (title or bill of sale).",
+          "kind": null
+        },
+        {
+          "text": "Apply to the registering agency and pay fees and any tax due.",
+          "kind": "apply"
+        }
+      ],
+      "documents": [],
+      "produces": ["us.de-vessel-registration"],
+      "source": {
+        "url": "https://dnrec.delaware.gov/fish-wildlife/boating/registration",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:states-legal"
+    },
+    {
+      "id": "us-nh.register-boat",
+      "name": "Register a boat (NH)",
+      "country": "us",
+      "jurisdiction": "US-NH",
+      "authority": "US-NH/driving",
+      "authorityText": null,
+      "entities": ["person", "llc", "trust", "vessel"],
+      "steps": [
+        {
+          "text": "Gather proof of ownership (title or bill of sale).",
+          "kind": null
+        },
+        {
+          "text": "Apply to the registering agency and pay fees and any tax due.",
+          "kind": "apply"
+        }
+      ],
+      "documents": [],
+      "produces": ["us.nh-boat-registration"],
+      "source": {
+        "url": "https://dmv.nh.gov/vehicles-boats-or-titles/boat-registrations",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:states-legal"
+    },
+    {
+      "id": "us-wa.register-boat",
+      "name": "Register a boat (WA)",
+      "country": "us",
+      "jurisdiction": "US-WA",
+      "authority": "US-WA/driving",
+      "authorityText": null,
+      "entities": ["person", "llc", "trust", "vessel"],
+      "steps": [
+        {
+          "text": "Gather proof of ownership (title or bill of sale).",
+          "kind": null
+        },
+        {
+          "text": "Apply to the registering agency and pay fees and any tax due.",
+          "kind": "apply"
+        }
+      ],
+      "documents": [],
+      "produces": ["us.wa-vessel-registration"],
+      "source": {
+        "url": "https://dor.wa.gov/education/industry-guides/vessel-brokers-and-dealers/tax-responsibilities-boat-owners",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:states-legal"
+    },
+    {
+      "id": "us-ca.register-boat",
+      "name": "Register a boat (CA)",
+      "country": "us",
+      "jurisdiction": "US-CA",
+      "authority": "US-CA/driving",
+      "authorityText": null,
+      "entities": ["person", "llc", "trust", "vessel"],
+      "steps": [
+        {
+          "text": "Gather proof of ownership (title or bill of sale).",
+          "kind": null
+        },
+        {
+          "text": "Apply to the registering agency and pay fees and any tax due.",
+          "kind": "apply"
+        }
+      ],
+      "documents": [],
+      "produces": ["us.ca-vessel-registration"],
+      "source": {
+        "url": "https://www.cdtfa.ca.gov/industry/vehicles-vessels-aircraft/vessels.htm",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:states-legal"
+    },
+    {
+      "id": "us-co.register-boat",
+      "name": "Register a boat (CO)",
+      "country": "us",
+      "jurisdiction": "US-CO",
+      "authority": "US-CO/boating",
+      "authorityText": null,
+      "entities": ["person", "llc", "trust", "vessel"],
+      "steps": [
+        {
+          "text": "Gather proof of ownership (title or bill of sale).",
+          "kind": null
+        },
+        {
+          "text": "Apply to the registering agency and pay fees and any tax due.",
+          "kind": "apply"
+        }
+      ],
+      "documents": [],
+      "produces": ["us.co-boat-registration"],
+      "source": {
+        "url": "https://cpw.state.co.us/register-boat",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:states-legal"
+    },
+    {
+      "id": "us-nv.register-boat",
+      "name": "Register a boat (NV)",
+      "country": "us",
+      "jurisdiction": "US-NV",
+      "authority": "US-NV/boating",
+      "authorityText": null,
+      "entities": ["person", "llc", "trust", "vessel"],
+      "steps": [
+        {
+          "text": "Gather proof of ownership (title or bill of sale).",
+          "kind": null
+        },
+        {
+          "text": "Apply to the registering agency and pay fees and any tax due.",
+          "kind": "apply"
+        }
+      ],
+      "documents": [],
+      "produces": ["us.nv-vessel-title"],
+      "source": {
+        "url": "https://www.nasbla.org/nasblamain/advocacy/registrationdashboard/nevada",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:states-legal"
+    },
+    {
+      "id": "us-wy.register-boat",
+      "name": "Register a boat (WY)",
+      "country": "us",
+      "jurisdiction": "US-WY",
+      "authority": "US-WY/boating",
+      "authorityText": null,
+      "entities": ["person", "llc", "trust", "vessel"],
+      "steps": [
+        {
+          "text": "Gather proof of ownership (title or bill of sale).",
+          "kind": null
+        },
+        {
+          "text": "Apply to the registering agency and pay fees and any tax due.",
+          "kind": "apply"
+        }
+      ],
+      "documents": [],
+      "produces": ["us.wy-watercraft-registration"],
+      "source": {
+        "url": "https://wgfd.wyo.gov/Ask-Game-and-Fish/Debbie,-how-do-I-register-my-boat",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:states-legal"
+    },
+    {
+      "id": "us-wa.register-aircraft",
+      "name": "Register an aircraft in Washington",
+      "country": "us",
+      "jurisdiction": "US-WA",
+      "authority": "us-wa-wsdot-aviation",
+      "authorityText": null,
+      "entities": ["person", "llc", "trust", "corporation", "aircraft"],
+      "steps": [
+        {
+          "text": "Within 30 days, register with WSDOT Aviation.",
+          "kind": null
+        },
+        {
+          "text": "Pay any sales or use tax due to the Department of Revenue.",
+          "kind": "pay"
+        },
+        {
+          "text": "Pay the aircraft excise tax each January.",
+          "kind": "pay"
+        }
+      ],
+      "documents": ["us.faa-certificate-of-aircraft-registration"],
+      "produces": ["us.wa-aircraft-registration"],
+      "source": {
+        "url": "https://dor.wa.gov/taxes-rates/other-taxes/aircraft-excise-tax",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:states-legal"
+    },
+    {
+      "id": "us-fl.aircraft-use-tax",
+      "name": "Pay Florida use tax on an aircraft brought into Florida",
+      "country": "us",
+      "jurisdiction": "US-FL",
+      "authority": "US-FL/tax",
+      "authorityText": null,
+      "entities": ["person", "llc", "trust", "corporation", "aircraft"],
+      "steps": [
+        {
+          "text": "Check whether the aircraft was bought out of state and brought in within six months, or another listed case.",
+          "kind": null
+        },
+        {
+          "text": "Pay 6% use tax plus county surtax on the first $5,000, unless an exemption applies.",
+          "kind": "pay"
+        },
+        {
+          "text": "Register with the FAA only; Florida has no state aircraft registration.",
+          "kind": "file"
+        }
+      ],
+      "documents": ["us.faa-certificate-of-aircraft-registration"],
+      "produces": [],
+      "source": {
+        "url": "https://floridarevenue.com/Forms_library/gt800008.pdf",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:states-legal"
+    },
+    {
+      "id": "us.get-ein",
+      "name": "Get an EIN",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "us-irs",
+      "authorityText": null,
+      "entities": ["llc", "corporation", "partnership", "trust", "estate", "nonprofit"],
+      "steps": [
+        {
+          "text": "Check the entity is US-formed with a US principal place of business",
+          "kind": null
+        },
+        {
+          "text": "Apply online as the responsible party with an SSN or ITIN (one per day)",
+          "kind": "apply"
+        },
+        {
+          "text": "Otherwise apply by phone, fax or mail",
+          "kind": null
+        }
+      ],
+      "documents": ["us.form-ss-4"],
+      "produces": ["us.ein-assignment"],
+      "source": {
+        "url": "https://www.irs.gov/businesses/small-businesses-self-employed/apply-for-an-employer-identification-number-ein-online",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "us.fincen-boi-foreign",
+      "name": "File BOI report (foreign reporting company only)",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "us-fincen",
+      "authorityText": null,
+      "entities": ["llc", "corporation"],
+      "steps": [
+        {
+          "text": "Check if the entity is formed abroad and registered to do business in a US state",
+          "kind": null
+        },
+        {
+          "text": "If yes and no exemption, file a company report with a US address",
+          "kind": null
+        },
+        {
+          "text": "Report only non-US beneficial owners",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": ["us.boi-report"],
+      "source": {
+        "url": "https://www.mofo.com/resources/insights/260820-fincen-ends-beneficial-ownership-reporting",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "us-de.form-llc",
+      "name": "Form a Delaware LLC",
+      "country": "us",
+      "jurisdiction": "US-DE",
+      "authority": "US-DE/companies",
+      "authorityText": null,
+      "entities": ["llc"],
+      "steps": [
+        {
+          "text": "Appoint a Delaware registered agent",
+          "kind": null
+        },
+        {
+          "text": "Optionally reserve the name ($75, 120 days)",
+          "kind": null
+        },
+        {
+          "text": "File the Certificate of Formation online or by mail",
+          "kind": "file"
+        },
+        {
+          "text": "Pay the $300 annual tax by 1 June each year",
+          "kind": "pay"
+        }
+      ],
+      "documents": [],
+      "produces": ["us.de-certificate-of-formation"],
+      "source": {
+        "url": "https://corp.delaware.gov/howtoform",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "us-ca.form-llc",
+      "name": "Form a California LLC",
+      "country": "us",
+      "jurisdiction": "US-CA",
+      "authority": "US-CA/companies",
+      "authorityText": null,
+      "entities": ["llc"],
+      "steps": [
+        {
+          "text": "File Articles of Organization online ($70)",
+          "kind": "file"
+        },
+        {
+          "text": "File the Statement of Information within 90 days ($20), then every two years",
+          "kind": "file"
+        }
+      ],
+      "documents": [],
+      "produces": ["us.ca-articles-of-organization", "us.ca-statement-of-information"],
+      "source": {
+        "url": "https://sos.ca.gov/business-programs/cannabizfile/cannabis-forms-and-fees/limited-liability-companies-llc-california",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "us-ny.form-llc",
+      "name": "Form a New York LLC",
+      "country": "us",
+      "jurisdiction": "US-NY",
+      "authority": "US-NY/companies",
+      "authorityText": null,
+      "entities": ["llc"],
+      "steps": [
+        {
+          "text": "File Articles of Organization ($200)",
+          "kind": "file"
+        },
+        {
+          "text": "Adopt a written operating agreement within 90 days",
+          "kind": null
+        },
+        {
+          "text": "Publish in two newspapers for six weeks",
+          "kind": null
+        },
+        {
+          "text": "File the Certificate of Publication ($50) within 120 days",
+          "kind": "file"
+        }
+      ],
+      "documents": ["us.llc-operating-agreement"],
+      "produces": ["us.ny-articles-of-organization", "us.ny-certificate-of-publication"],
+      "source": {
+        "url": "https://dos.ny.gov/forming-limited-liability-company-new-york",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "us.fund-revocable-trust",
+      "name": "Fund a revocable living trust",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "us-county-recorder",
+      "authorityText": null,
+      "entities": ["trust", "person", "real-property"],
+      "steps": [
+        {
+          "text": "Sign the trust",
+          "kind": "sign"
+        },
+        {
+          "text": "Sign and record a new deed for each property to the trustee",
+          "kind": "sign"
+        },
+        {
+          "text": "Ask each bank or broker to retitle accounts; give a certificate of trust if allowed",
+          "kind": null
+        },
+        {
+          "text": "List untitled items in a schedule or assignment",
+          "kind": null
+        }
+      ],
+      "documents": ["us.revocable-trust-instrument", "us.certificate-of-trust"],
+      "produces": ["us.deed-to-trustee", "us.assignment-of-property"],
+      "source": {
+        "url": "https://www.nolo.com/legal-encyclopedia/funding-your-living-trust.html",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "us.send-certified-mail",
+      "name": "Send USPS Certified Mail with Return Receipt",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "us-usps",
+      "authorityText": null,
+      "entities": ["person", "llc", "corporation", "trust"],
+      "steps": [
+        {
+          "text": "Buy Certified Mail and Return Receipt at mailing (cannot be added later)",
+          "kind": null
+        },
+        {
+          "text": "Keep the mailing receipt and tracking number",
+          "kind": "record"
+        },
+        {
+          "text": "Receive the green card or Electronic Return Receipt",
+          "kind": "receive"
+        },
+        {
+          "text": "If missing, request with PS Form 3811-A within 90 days",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": ["us.certified-mail-receipt", "us.return-receipt"],
+      "source": {
+        "url": "https://faq.usps.com/articles/Knowledge/Return-Receipt-The-Basics",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "es.form-sl",
+      "name": "Form a Spanish SL",
+      "country": "es",
+      "jurisdiction": "ES",
+      "authority": "es-registradores",
+      "authorityText": null,
+      "entities": ["corporation"],
+      "steps": [
+        {
+          "text": "Get the name certificate",
+          "kind": "receive"
+        },
+        {
+          "text": "Sign the founders' agreement; request a provisional NIF with modelo 036 (valid six months)",
+          "kind": "sign"
+        },
+        {
+          "text": "Grant the public deed before a notary (in person or videoconference if cash-only)",
+          "kind": null
+        },
+        {
+          "text": "Inscribe at the Registro Mercantil",
+          "kind": null
+        },
+        {
+          "text": "Request the definitive NIF within one month",
+          "kind": null
+        }
+      ],
+      "documents": ["es.certificacion-negativa-denominacion", "es.modelo-036"],
+      "produces": ["es.escritura-constitucion"],
+      "source": {
+        "url": "https://sede.agenciatributaria.gob.es/Sede/censos-nif-domicilio-fiscal/solicitar-nif/nif-juridica.html",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "es.transfer-sl-shares",
+      "name": "Transfer shares in a Spanish SL",
+      "country": "es",
+      "jurisdiction": "ES",
+      "authority": "es-notariado",
+      "authorityText": null,
+      "entities": ["corporation"],
+      "steps": [
+        {
+          "text": "Record the transfer in a public document (LSC art. 106.1)",
+          "kind": "record"
+        }
+      ],
+      "documents": [],
+      "produces": ["es.transmision-participaciones"],
+      "source": {
+        "url": "https://papelea.com/es/leyes/ley-de-sociedades-de-capital/titulo-iv_capitulo-iii_seccion-2-la-transmision-de-las-participaciones",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "es.register-trust-rctir",
+      "name": "Register a trust in Spain's RCTIR",
+      "country": "es",
+      "jurisdiction": "ES",
+      "authority": "es-rctir",
+      "authorityText": null,
+      "entities": ["trust"],
+      "steps": [
+        {
+          "text": "Trustee declares the trust and beneficial owners electronically at the Ministry of Justice sede",
+          "kind": null
+        },
+        {
+          "text": "Amend or remove as needed",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": ["es.rctir-trust-declaration"],
+      "source": {
+        "url": "https://www.mjusticia.gob.es/es/entidad/registros/registro-central-titularidades-reales",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "es.send-burofax",
+      "name": "Send a Correos burofax",
+      "country": "es",
+      "jurisdiction": "ES",
+      "authority": "es-correos",
+      "authorityText": null,
+      "entities": ["person", "llc", "corporation", "trust"],
+      "steps": [
+        {
+          "text": "Register free at Mi Oficina",
+          "kind": "file"
+        },
+        {
+          "text": "Upload a PDF and add recipients",
+          "kind": null
+        },
+        {
+          "text": "Choose acuse de recibo and certificación de contenido",
+          "kind": null
+        },
+        {
+          "text": "Pay",
+          "kind": "pay"
+        }
+      ],
+      "documents": [],
+      "produces": ["es.burofax"],
+      "source": {
+        "url": "https://www.correos.es/es/es/empresas/enviar/comunicaciones-postales-para-empresas/burofax",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "it.form-srl",
+      "name": "Form an Italian srl or srls",
+      "country": "it",
+      "jurisdiction": "IT",
+      "authority": "it-registro-imprese",
+      "authorityText": null,
+      "entities": ["corporation"],
+      "steps": [
+        {
+          "text": "Deposit the cash capital in the notary's dedicated account (videoconference route)",
+          "kind": null
+        },
+        {
+          "text": "Sign the atto costitutivo before the notary",
+          "kind": "sign"
+        },
+        {
+          "text": "File ComUnica with the Registro delle Imprese, which forwards to Agenzia delle Entrate (AA7)",
+          "kind": "file"
+        }
+      ],
+      "documents": ["it.comunica"],
+      "produces": ["it.atto-costitutivo-srl"],
+      "source": {
+        "url": "https://www.osborneclarke.com/it/insights/costituzione-di-societa-mediante-videoconferenza-registrazione-online-di-sedi-secondarie",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "it.transfer-srl-quotas",
+      "name": "Transfer srl quotas",
+      "country": "it",
+      "jurisdiction": "IT",
+      "authority": "it-registro-imprese",
+      "authorityText": null,
+      "entities": ["corporation"],
+      "steps": [
+        {
+          "text": "Sign the transfer act with authenticated signature",
+          "kind": "sign"
+        },
+        {
+          "text": "The notary files it at the Registro delle Imprese within 30 days",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": ["it.atto-trasferimento-quote"],
+      "source": {
+        "url": "https://www.brocardi.it/codice-civile/libro-quinto/titolo-v/capo-vii/sezione-ii/art2470.html",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "it.send-pec",
+      "name": "Send a PEC",
+      "country": "it",
+      "jurisdiction": "IT",
+      "authority": "it-agid",
+      "authorityText": null,
+      "entities": ["person", "corporation", "trust"],
+      "steps": [
+        {
+          "text": "Send from a PEC box to a PEC box",
+          "kind": "deliver"
+        },
+        {
+          "text": "Keep acceptance and delivery receipts",
+          "kind": "record"
+        }
+      ],
+      "documents": [],
+      "produces": ["it.pec-ricevute"],
+      "source": {
+        "url": "https://www.agid.gov.it/index.php/it/piattaforme/posta-elettronica-certificata",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "de.form-gmbh",
+      "name": "Form a German GmbH",
+      "country": "de",
+      "jurisdiction": "DE",
+      "authority": "de-handelsregister",
+      "authorityText": null,
+      "entities": ["corporation"],
+      "steps": [
+        {
+          "text": "Define name, purpose, seat, shareholders, capital, management",
+          "kind": null
+        },
+        {
+          "text": "Check name with the IHK",
+          "kind": null
+        },
+        {
+          "text": "Notarial deed (in person or video, cash only)",
+          "kind": null
+        },
+        {
+          "text": "Pay capital into the GmbH i.Gr. account; send proof to the notary",
+          "kind": "pay"
+        },
+        {
+          "text": "Notary files at the Handelsregister",
+          "kind": null
+        },
+        {
+          "text": "Gewerbeanmeldung",
+          "kind": null
+        },
+        {
+          "text": "Tax registration with the Finanzamt",
+          "kind": null
+        },
+        {
+          "text": "Report beneficial owners to the Transparenzregister",
+          "kind": null
+        }
+      ],
+      "documents": ["de.fragebogen-steuerliche-erfassung"],
+      "produces": [
+        "de.gesellschaftsvertrag-gmbh",
+        "de.gesellschafterliste",
+        "de.handelsregisterauszug",
+        "de.transparenzregister-meldung"
+      ],
+      "source": {
+        "url": "https://www.ihk.de/koeln/hauptnavigation/recht-steuern/checkliste-zur-gmbh-gruendung-merkblatt-5155156",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "de.transfer-gmbh-shares",
+      "name": "Transfer GmbH shares",
+      "country": "de",
+      "jurisdiction": "DE",
+      "authority": "de-notar",
+      "authorityText": null,
+      "entities": ["corporation"],
+      "steps": [
+        {
+          "text": "Conclude the obligation and assignment in notarial form (§15(3),(4) GmbHG)",
+          "kind": null
+        },
+        {
+          "text": "Update the shareholder list",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": ["de.abtretungsvertrag", "de.gesellschafterliste"],
+      "source": {
+        "url": "https://www.gesetze-im-internet.de/gmbhg/__15.html",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "de.report-trust-transparenzregister",
+      "name": "Report a trust to the Transparenzregister",
+      "country": "de",
+      "jurisdiction": "DE",
+      "authority": "de-transparenzregister",
+      "authorityText": null,
+      "entities": ["trust"],
+      "steps": [
+        {
+          "text": "Trustee with German residence, or non-EU trustee buying German real estate or entering German business, collects BO data",
+          "kind": null
+        },
+        {
+          "text": "Report without delay; report changes without delay",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": ["de.transparenzregister-meldung"],
+      "source": {
+        "url": "https://www.gesetze-im-internet.de/gwg_2017/__21.html",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "fr.form-company",
+      "name": "Form a French company",
+      "country": "fr",
+      "jurisdiction": "FR",
+      "authority": "fr-inpi",
+      "authorityText": null,
+      "entities": ["corporation"],
+      "steps": [
+        {
+          "text": "File on the guichet unique, including beneficial owners (€19.33)",
+          "kind": "file"
+        },
+        {
+          "text": "Greffe and INSEE validate",
+          "kind": null
+        },
+        {
+          "text": "INSEE assigns SIREN and SIRET; data enters the RNE",
+          "kind": null
+        }
+      ],
+      "documents": ["fr.statuts-et-depot-gu", "fr.declaration-beneficiaires-effectifs"],
+      "produces": ["fr.avis-situation-sirene"],
+      "source": {
+        "url": "https://www.inpi.fr/formalites-entreprises/guichet-unique",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "fr.transfer-shares",
+      "name": "Transfer shares in a French company",
+      "country": "fr",
+      "jurisdiction": "FR",
+      "authority": "fr-dgfip",
+      "authorityText": null,
+      "entities": ["corporation"],
+      "steps": [
+        {
+          "text": "Sign a written transfer act",
+          "kind": "sign"
+        },
+        {
+          "text": "Register it within one month online or with form 2759",
+          "kind": "file"
+        },
+        {
+          "text": "Pay duty: 0.1% actions, 3% parts after allowance, 5% real-estate companies",
+          "kind": "pay"
+        }
+      ],
+      "documents": [],
+      "produces": ["fr.acte-cession-droits-sociaux"],
+      "source": {
+        "url": "https://www.impots.gouv.fr/professionnel/cession-de-droits-sociaux",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "fr.declare-trust",
+      "name": "Declare a trust in France",
+      "country": "fr",
+      "jurisdiction": "FR",
+      "authority": "fr-dgfip",
+      "authorityText": null,
+      "entities": ["trust"],
+      "steps": [
+        {
+          "text": "Check triggers (French-resident settlor or beneficiary, French asset, French trustee)",
+          "kind": null
+        },
+        {
+          "text": "File 2181-TRUST 1 within one month of any event",
+          "kind": "file"
+        },
+        {
+          "text": "File 2181-TRUST 2 by 15 June each year",
+          "kind": "file"
+        }
+      ],
+      "documents": [],
+      "produces": ["fr.2181-trust-1", "fr.2181-trust-2"],
+      "source": {
+        "url": "https://bofip.impots.gouv.fr/bofip/7886-PGP.html/identifiant=BOI-DJC-TRUST-20220330",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "fr.send-lre",
+      "name": "Send a lettre recommandée électronique",
+      "country": "fr",
+      "jurisdiction": "FR",
+      "authority": "fr-anssi",
+      "authorityText": null,
+      "entities": ["person", "corporation", "trust"],
+      "steps": [
+        {
+          "text": "Use a qualified provider listed by ANSSI",
+          "kind": null
+        },
+        {
+          "text": "Keep the proofs of sending and receipt",
+          "kind": "record"
+        }
+      ],
+      "documents": [],
+      "produces": ["fr.lre-preuves"],
+      "source": {
+        "url": "https://cyber.gouv.fr/lenvoi-recommande-electronique",
+        "status": "read",
+        "checked": "2026-11-20"
+      },
+      "learnedFrom": "research:structure-studio"
+    }
+  ]
+}

@@ -1,0 +1,358 @@
+{
+  "country": "de",
+  "name": "Germany",
+  "checked": "2026-11-20",
+  "documents": [
+    {
+      "id": "de.ao-138-anzeige",
+      "region": null,
+      "name": "Report of foreign activities and participations (§138 Abs. 2 AO)",
+      "category": "company",
+      "issuer": "de-finanzamt",
+      "issuedBy": "de-finanzamt",
+      "appliesTo": ["person", "company"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.gesetze-im-internet.de/ao_1977/__138.html",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"cross-border\", read",
+          "url": "https://www.gesetze-im-internet.de/ao_1977/__138.html",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "sent to the responsible Finanzamt with the tax return, at the latest 14 months after the year ends",
+      "transacts": {
+        "kind": "records-an-event",
+        "text": "records founding foreign businesses, foreign partnership stakes, foreign corporation stakes of 10% or over €150,000 in cost, and first control of third-state companies"
+      },
+      "entities": ["person", "corporation", "partnership", "llc"],
+      "learnedFrom": "research:cross-border"
+    },
+    {
+      "id": "de.astg-6-ratenantrag",
+      "region": null,
+      "name": "Application to pay exit tax in 7 yearly instalments (§6 Abs. 4 AStG)",
+      "category": "tax",
+      "issuer": "de-finanzamt",
+      "issuedBy": "de-finanzamt",
+      "appliesTo": ["person"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.gesetze-im-internet.de/astg/__6.html",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"cross-border\", read",
+          "url": "https://www.gesetze-im-internet.de/astg/__6.html",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "application to the responsible tax office",
+      "transacts": {
+        "kind": "authorises",
+        "text": "authorises paying the exit tax on §17 EStG shares in 7 equal yearly instalments, generally against security"
+      },
+      "entities": ["person"],
+      "learnedFrom": "research:cross-border"
+    },
+    {
+      "id": "de.gesellschaftsvertrag-gmbh",
+      "region": null,
+      "name": "GmbH articles (Gesellschaftsvertrag) and founding protocol",
+      "category": "company",
+      "issuer": "de-notar",
+      "issuedBy": "de-notar, filed at de-handelsregister",
+      "appliesTo": ["company"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.ihk.de/koeln/hauptnavigation/recht-steuern/checkliste-zur-gmbh-gruendung-merkblatt-5155156",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"structure-studio\", read",
+          "url": "https://www.ihk.de/koeln/hauptnavigation/recht-steuern/checkliste-zur-gmbh-gruendung-merkblatt-5155156",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "Notarial deed; filed electronically at the Handelsregister",
+      "transacts": {
+        "kind": "creates-or-changes-a-right",
+        "text": "Creates a German GmbH or UG"
+      },
+      "entities": ["corporation"],
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "de.gesellschafterliste",
+      "region": null,
+      "name": "Shareholder list (Gesellschafterliste)",
+      "category": "licence-and-certificate",
+      "issuer": "de-notar",
+      "issuedBy": "de-notar, filed at de-handelsregister",
+      "appliesTo": ["company"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.ihk.de/koeln/hauptnavigation/recht-steuern/checkliste-zur-gmbh-gruendung-merkblatt-5155156",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"structure-studio\", read",
+          "url": "https://www.ihk.de/koeln/hauptnavigation/recht-steuern/checkliste-zur-gmbh-gruendung-merkblatt-5155156",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "Held in the Handelsregister",
+      "transacts": {
+        "kind": "records-an-event",
+        "text": "Records the GmbH's shareholders"
+      },
+      "entities": ["corporation"],
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "de.handelsregisterauszug",
+      "region": null,
+      "name": "Commercial register extract",
+      "category": "company",
+      "issuer": "de-handelsregister",
+      "issuedBy": "de-handelsregister",
+      "appliesTo": ["company"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.wbs.legal/handelsrecht-gesellschaftsrecht/seit-dem-1-8-2022-das-handelsregister-ist-in-deutschland-jetzt-gratis-61548/",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"structure-studio\", read",
+          "url": "https://www.wbs.legal/handelsrecht-gesellschaftsrecht/seit-dem-1-8-2022-das-handelsregister-ist-in-deutschland-jetzt-gratis-61548/",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "Downloadable free from handelsregister.de",
+      "transacts": {
+        "kind": "proves-a-fact",
+        "text": "Evidences the company's registration and data"
+      },
+      "entities": ["corporation", "partnership"],
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "de.abtretungsvertrag",
+      "region": null,
+      "name": "Notarial share transfer deed (Abtretungsvertrag)",
+      "category": "property",
+      "issuer": "de-notar",
+      "issuedBy": "de-notar",
+      "appliesTo": ["company"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.gesetze-im-internet.de/gmbhg/__15.html",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"structure-studio\", read",
+          "url": "https://www.gesetze-im-internet.de/gmbhg/__15.html",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "Notarial deed",
+      "transacts": {
+        "kind": "creates-or-changes-a-right",
+        "text": "Assigns GmbH shares; required form under §15(3) GmbHG; the obligation to transfer also needs notarial form (§15(4))"
+      },
+      "entities": ["corporation"],
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "de.fragebogen-steuerliche-erfassung",
+      "region": null,
+      "name": "Tax registration questionnaire (steuerlicher Erfassungsbogen)",
+      "category": "company",
+      "issuer": "de-finanzamt",
+      "issuedBy": "de-finanzamt",
+      "appliesTo": ["company"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.ihk.de/koeln/hauptnavigation/recht-steuern/checkliste-zur-gmbh-gruendung-merkblatt-5155156",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"structure-studio\", read",
+          "url": "https://www.ihk.de/koeln/hauptnavigation/recht-steuern/checkliste-zur-gmbh-gruendung-merkblatt-5155156",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "Filed with the Finanzamt (ELSTER)",
+      "transacts": {
+        "kind": "records-an-event",
+        "text": "Registers the company for tax and obtains a Steuernummer"
+      },
+      "entities": ["corporation", "partnership"],
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "de.transparenzregister-meldung",
+      "region": null,
+      "name": "Transparenzregister filing",
+      "category": "trust-and-estate",
+      "issuer": "de-transparenzregister",
+      "issuedBy": "de-transparenzregister",
+      "appliesTo": ["person", "company"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.gesetze-im-internet.de/gwg_2017/__21.html",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"structure-studio\", read",
+          "url": "https://www.gesetze-im-internet.de/gwg_2017/__21.html",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "Held in the Transparenzregister",
+      "transacts": {
+        "kind": "records-an-event",
+        "text": "Reports beneficial owners of a company, or of a trust under §21 GwG"
+      },
+      "entities": ["corporation", "partnership", "trust"],
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "de.einschreiben-rueckschein",
+      "region": null,
+      "name": "Einschreiben Rückschein",
+      "category": "tax",
+      "issuer": null,
+      "issuedBy": "Deutsche Post",
+      "appliesTo": ["person", "company"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.deutschepost.de/de/e/einschreiben.html",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"structure-studio\", read",
+          "url": "https://www.deutschepost.de/de/e/einschreiben.html",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "Return card mailed to sender; delivery receipt viewable online",
+      "transacts": {
+        "kind": "proves-a-fact",
+        "text": "Proof of delivery against signature"
+      },
+      "entities": ["person", "corporation", "trust"],
+      "learnedFrom": "research:structure-studio"
+    }
+  ]
+}

@@ -1,0 +1,469 @@
+{
+  "version": "2026.11.20-8",
+  "checked": "2026-11-20",
+  "about": "Emergency numbers and official help lines for harm to a person or a child's safety, one entry per atlas country (CZ-33). A crisis page points here and does not try to handle harm itself. Each line comes from an official page. 'verified' means we opened that exact page on 'checked' and it states the number; 'found' means we only saw it in a search result. The two are never both true. 'gaps' says plainly where we have no verified line of a kind.",
+  "kinds": {
+    "emergency": "Police, ambulance and fire. Call this first when someone is in danger now.",
+    "child": "A line for children at risk, or for reporting harm to a child.",
+    "violence": "A line for domestic or gender-based violence.",
+    "welfare": "A government social welfare line, used where no child or violence line is verified."
+  },
+  "countries": [
+    {
+      "country": "us",
+      "lines": [
+        {
+          "kind": "emergency",
+          "number": "911",
+          "name": "911",
+          "for": "Any situation that needs immediate help from the police, the fire department or an ambulance.",
+          "url": "https://www.911.gov/calling-911",
+          "publisher": "National 911 Program (NHTSA, US Department of Transportation)",
+          "verified": true,
+          "found": false,
+          "checked": "2026-11-20"
+        },
+        {
+          "kind": "child",
+          "number": "1-800-422-4453",
+          "name": "Childhelp National Child Abuse Hotline (1-800-4-A-CHILD)",
+          "for": "Call or text about child abuse or neglect. Counsellors 24 hours a day, 7 days a week, in over 170 languages.",
+          "url": "https://www.childwelfare.gov/topics/responding/reporting/",
+          "publisher": "Child Welfare Information Gateway, Children's Bureau, US Department of Health and Human Services",
+          "verified": true,
+          "found": false,
+          "checked": "2026-11-20",
+          "note": "The page also says: in an emergency, call 911. The Gateway itself is not a hotline."
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "violence",
+          "note": "No domestic violence line verified on an official page yet."
+        }
+      ]
+    },
+    {
+      "country": "it",
+      "lines": [
+        {
+          "kind": "emergency",
+          "number": "112",
+          "name": "112, the European emergency number",
+          "for": "Police, ambulance and fire, free from any phone in every EU country.",
+          "url": "https://europa.eu/youreurope/citizens/travel/safety/emergency/index_it.htm",
+          "publisher": "Your Europe, European Union",
+          "verified": true,
+          "found": false,
+          "checked": "2026-11-20"
+        },
+        {
+          "kind": "violence",
+          "number": "1522",
+          "name": "1522, numero antiviolenza e stalking",
+          "for": "Victims of gender-based violence and stalking. Free, 24 hours a day, every day, in Italian, English, French, Spanish and Arabic.",
+          "url": "https://regione.lazio.it/notizie/pari-opportunita/numero-verde-nazionale-anti-violenza-stalking-1522",
+          "publisher": "Regione Lazio, reposting the Dipartimento per le pari opportunità",
+          "verified": true,
+          "found": false,
+          "checked": "2026-11-20",
+          "note": "A regional government page about the national line; the Department's own page not yet opened."
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "child",
+          "note": "No child line verified on an official page yet."
+        }
+      ]
+    },
+    {
+      "country": "es",
+      "lines": [
+        {
+          "kind": "emergency",
+          "number": "112",
+          "name": "112, the European emergency number",
+          "for": "Police, ambulance and fire, free from any phone in every EU country.",
+          "url": "https://europa.eu/youreurope/citizens/travel/safety/emergency/index_it.htm",
+          "publisher": "Your Europe, European Union",
+          "verified": true,
+          "found": false,
+          "checked": "2026-11-20"
+        },
+        {
+          "kind": "violence",
+          "number": "016",
+          "name": "016, atención a víctimas de violencia de género",
+          "for": "Help for victims of gender-based violence.",
+          "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/igualdad/Paginas/2026/telefono-016-que-es.aspx",
+          "publisher": "La Moncloa, Government of Spain",
+          "verified": false,
+          "found": true,
+          "checked": "2026-11-20",
+          "note": "Seen in a search result. The page did not load for our tools, so its details are not confirmed."
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "violence",
+          "note": "016 is found, not yet checked: its official page did not load for our tools."
+        },
+        {
+          "kind": "child",
+          "note": "No child line verified on an official page yet."
+        }
+      ]
+    },
+    {
+      "country": "fr",
+      "lines": [
+        {
+          "kind": "emergency",
+          "number": "112",
+          "name": "112, numéro d'urgence européen",
+          "for": "Any emergency. The same page lists 15 (medical), 17 (police) and 18 (fire).",
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17758?lang=fr",
+          "publisher": "Service-Public.fr (Direction de l'information légale et administrative)",
+          "verified": true,
+          "found": false,
+          "checked": "2026-11-20",
+          "note": "A news item from October 2024, marked by the site as older and possibly out of date."
+        },
+        {
+          "kind": "child",
+          "number": "119",
+          "name": "119, Allô enfance en danger",
+          "for": "Children in danger.",
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17758?lang=fr",
+          "publisher": "Service-Public.fr (Direction de l'information légale et administrative)",
+          "verified": true,
+          "found": false,
+          "checked": "2026-11-20",
+          "note": "Same page as 112, from October 2024."
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "violence",
+          "note": "3919 is not on the page we opened. No violence line verified yet."
+        }
+      ]
+    },
+    {
+      "country": "ca",
+      "lines": [
+        {
+          "kind": "emergency",
+          "number": "911",
+          "name": "9-1-1",
+          "for": "Immediate danger, or urgent medical support.",
+          "url": "https://www.canada.ca/en/public-health/services/health-promotion/stop-family-violence/contact.html",
+          "publisher": "Public Health Agency of Canada",
+          "verified": true,
+          "found": false,
+          "checked": "2026-11-20"
+        },
+        {
+          "kind": "child",
+          "number": "1-800-668-6868",
+          "name": "Kids Help Phone",
+          "for": "Mental health support for kids, teens and young adults across Canada, 24/7. Or text CONNECT to 686868.",
+          "url": "https://www.canada.ca/en/public-health/services/health-promotion/stop-family-violence/contact.html",
+          "publisher": "Public Health Agency of Canada",
+          "verified": true,
+          "found": false,
+          "checked": "2026-11-20",
+          "note": "Kids Help Phone is a charity; this government page lists it as the national line for young people."
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "violence",
+          "note": "Family violence lines in Canada are run by province and territory. None verified yet."
+        }
+      ]
+    },
+    {
+      "country": "mx",
+      "lines": [
+        {
+          "kind": "emergency",
+          "number": "911",
+          "name": "911",
+          "for": "The one emergency number for all of Mexico, 24 hours a day, every day.",
+          "url": "https://www.exteriores.gob.es/Embajadas/mexico/es/Comunicacion/Noticias/Paginas/Articulos/Tel%C3%A9fono-de-emergencias-911.aspx",
+          "publisher": "Embassy of Spain in Mexico, Ministry of Foreign Affairs of Spain",
+          "verified": true,
+          "found": false,
+          "checked": "2026-11-20",
+          "note": "A 2016 news item from a foreign government. A Mexican government page is still to be found."
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "child",
+          "note": "No child line verified on an official page yet."
+        },
+        {
+          "kind": "violence",
+          "note": "No violence line verified on an official page yet."
+        }
+      ]
+    },
+    {
+      "country": "nl",
+      "lines": [
+        {
+          "kind": "emergency",
+          "number": "112",
+          "name": "112, the European emergency number",
+          "for": "Police, ambulance and fire, free from any phone in every EU country.",
+          "url": "https://europa.eu/youreurope/citizens/travel/safety/emergency/index_it.htm",
+          "publisher": "Your Europe, European Union",
+          "verified": true,
+          "found": false,
+          "checked": "2026-11-20"
+        },
+        {
+          "kind": "child",
+          "number": "0800 2000",
+          "name": "Veilig Thuis",
+          "for": "Advice and reports about domestic violence and child abuse. Free, 24 hours a day, 7 days a week.",
+          "url": "https://www.rijksoverheid.nl/contact/contactgids/veilig-thuis",
+          "publisher": "Rijksoverheid (Government of the Netherlands)",
+          "verified": true,
+          "found": false,
+          "checked": "2026-11-20"
+        },
+        {
+          "kind": "violence",
+          "number": "0800 2000",
+          "name": "Veilig Thuis",
+          "for": "Advice and reports about domestic violence and child abuse. Free, 24 hours a day, 7 days a week.",
+          "url": "https://www.rijksoverheid.nl/contact/contactgids/veilig-thuis",
+          "publisher": "Rijksoverheid (Government of the Netherlands)",
+          "verified": true,
+          "found": false,
+          "checked": "2026-11-20"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "country": "pt",
+      "lines": [
+        {
+          "kind": "emergency",
+          "number": "112",
+          "name": "112, número europeu de emergência",
+          "for": "The single European emergency number, 24 hours a day, free.",
+          "url": "https://www.gov.pt/guias/contactos-de-emergencia-em-portugal",
+          "publisher": "gov.pt, the Portuguese government portal",
+          "verified": true,
+          "found": false,
+          "checked": "2026-11-20"
+        },
+        {
+          "kind": "child",
+          "number": "116 111",
+          "name": "Linha de Apoio à Criança",
+          "for": "Support for children who want to talk about problems that affect them. 24 hours a day, free.",
+          "url": "https://www.gov.pt/guias/contactos-de-emergencia-em-portugal",
+          "publisher": "gov.pt, the Portuguese government portal",
+          "verified": true,
+          "found": false,
+          "checked": "2026-11-20"
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "violence",
+          "note": "The page we opened has no domestic violence line. None verified yet."
+        }
+      ]
+    },
+    {
+      "country": "ch",
+      "lines": [
+        {
+          "kind": "emergency",
+          "number": "112",
+          "name": "112",
+          "for": "The main emergency number in Switzerland. Also 117 (police), 118 (fire) and 144 (ambulance).",
+          "url": "https://www.ch.ch/de/brand",
+          "publisher": "ch.ch, a service of the Confederation, the cantons and the communes",
+          "verified": true,
+          "found": false,
+          "checked": "2026-11-20"
+        },
+        {
+          "kind": "child",
+          "number": "147",
+          "name": "147, Pro Juventute",
+          "for": "Phone help for children and young people.",
+          "url": "https://www.ch.ch/de/brand",
+          "publisher": "ch.ch, a service of the Confederation, the cantons and the communes",
+          "verified": true,
+          "found": false,
+          "checked": "2026-11-20",
+          "note": "Pro Juventute is a foundation; ch.ch lists the line."
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "violence",
+          "note": "No violence line verified on an official page yet."
+        }
+      ]
+    },
+    {
+      "country": "sg",
+      "lines": [
+        {
+          "kind": "emergency",
+          "number": "999",
+          "name": "999, police",
+          "for": "Imminent danger. Or SMS 70999.",
+          "url": "https://www.msf.gov.sg/what-we-do/break-the-silence/get-help",
+          "publisher": "Ministry of Social and Family Development",
+          "verified": true,
+          "found": false,
+          "checked": "2026-11-20"
+        },
+        {
+          "kind": "emergency",
+          "number": "995",
+          "name": "995, SCDF emergency ambulance",
+          "for": "Life-threatening emergencies only, such as cardiac arrest, seizures, breathlessness, loss of consciousness, heavy bleeding, major injury and stroke.",
+          "url": "https://scdf.gov.sg/home/about-us/information-on-ems/scdf-emergency-medical-services",
+          "publisher": "Singapore Civil Defence Force",
+          "verified": true,
+          "found": false,
+          "checked": "2026-11-20"
+        },
+        {
+          "kind": "violence",
+          "number": "1800-777-0000",
+          "name": "National Anti-Violence and Sexual Harassment Helpline (NAVH)",
+          "for": "Reporting domestic violence. Airtime charges apply from mobiles.",
+          "url": "https://www.msf.gov.sg/what-we-do/break-the-silence/get-help",
+          "publisher": "Ministry of Social and Family Development",
+          "verified": true,
+          "found": false,
+          "checked": "2026-11-20"
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "child",
+          "note": "No separate child line verified on an official page yet."
+        }
+      ]
+    },
+    {
+      "country": "hk",
+      "lines": [
+        {
+          "kind": "emergency",
+          "number": "999",
+          "name": "999",
+          "for": "Emergency ambulance service.",
+          "url": "https://www.hkfsd.gov.hk/eng/source/safety/uambu.htm",
+          "publisher": "Fire Services Department",
+          "verified": true,
+          "found": false,
+          "checked": "2026-11-20",
+          "note": "The page we opened is about ambulances; it does not speak for police or fire."
+        },
+        {
+          "kind": "welfare",
+          "number": "2343 2255",
+          "name": "Social Welfare Department hotline",
+          "for": "Information on welfare services, 24 hours by recorded voice. Social workers on duty weekdays 9 am to 5 pm and Saturdays 9 am to noon.",
+          "url": "https://www.swd.gov.hk/en/department/",
+          "publisher": "Social Welfare Department",
+          "verified": true,
+          "found": false,
+          "checked": "2026-11-20",
+          "note": "The page does not say the line is for child abuse or family violence."
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "child",
+          "note": "No child line verified on an official page yet."
+        },
+        {
+          "kind": "violence",
+          "note": "No violence line verified on an official page yet."
+        }
+      ]
+    },
+    {
+      "country": "au",
+      "lines": [
+        {
+          "kind": "emergency",
+          "number": "000",
+          "name": "Triple Zero (000)",
+          "for": "Police, fire or ambulance in life-threatening or emergency situations. People with a speech or hearing impairment can use 106.",
+          "url": "https://www.triplezero.gov.au/triple-zero/How-to-Call-000",
+          "publisher": "triplezero.gov.au (Australian Government)",
+          "verified": true,
+          "found": false,
+          "checked": "2026-11-20"
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "child",
+          "note": "No child line verified on an official page yet."
+        },
+        {
+          "kind": "violence",
+          "note": "No violence line verified on an official page yet."
+        }
+      ]
+    },
+    {
+      "country": "ae",
+      "lines": [
+        {
+          "kind": "emergency",
+          "number": "999",
+          "name": "999, police",
+          "for": "Crimes and emergencies, anywhere in the UAE. Also 998 (ambulance) and 997 (fire).",
+          "url": "https://u.ae/en/information-and-services/justice-safety-and-the-law/handling-emergencies",
+          "publisher": "u.ae, the UAE government portal",
+          "verified": true,
+          "found": false,
+          "checked": "2026-11-20"
+        },
+        {
+          "kind": "child",
+          "number": "116111",
+          "name": "Ministry of Interior hotline",
+          "for": "Toll-free line for domestic violence, women and children.",
+          "url": "https://u.ae/en/information-and-services/justice-safety-and-the-law/handling-emergencies",
+          "publisher": "u.ae, the UAE government portal",
+          "verified": true,
+          "found": false,
+          "checked": "2026-11-20"
+        },
+        {
+          "kind": "violence",
+          "number": "116111",
+          "name": "Ministry of Interior hotline",
+          "for": "Toll-free line for domestic violence, women and children.",
+          "url": "https://u.ae/en/information-and-services/justice-safety-and-the-law/handling-emergencies",
+          "publisher": "u.ae, the UAE government portal",
+          "verified": true,
+          "found": false,
+          "checked": "2026-11-20"
+        }
+      ],
+      "gaps": []
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "id": "wikidata",
+    "title": "Wikidata: countries, codes, capitals, forms of government, languages, currencies, time zones",
+    "officialUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+    "officialStatus": "Live. Structured data in the main, property and lexeme namespaces is CC0.",
+    "officialCheckedOn": "2026-11-20",
+    "retrievedFrom": "https://query.wikidata.org/sparql",
+    "retrievedOn": "never",
+    "fromMirror": false,
+    "mirrorNote": "No mirror used. A copy of Wikidata we could not verify as faithful is not used.",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+    "licenceNote": "Structured data is CC0. Text in other namespaces is CC BY-SA, and we take none of it.",
+    "contentSha256": null,
+    "records": 0
+  },
+  "endpoint": "https://query.wikidata.org/sparql",
+  "query": "# Countries, their codes and the facts we compare, from Wikidata (CC0).\nSELECT ?item ?iso2 ?fips ?label ?capital ?capitalLabel ?form ?formLabel ?language ?languageLabel ?currency ?currencyCode ?timezone ?timezoneLabel WHERE {\n  ?item wdt:P297 ?iso2 .\n  OPTIONAL { ?item wdt:P901 ?fips }\n  OPTIONAL { ?item wdt:P36 ?capital }\n  OPTIONAL { ?item wdt:P122 ?form }\n  OPTIONAL { ?item wdt:P37 ?language }\n  OPTIONAL { ?item wdt:P38 ?currency . OPTIONAL { ?currency wdt:P498 ?currencyCode } }\n  OPTIONAL { ?item wdt:P421 ?timezone }\n  ?item rdfs:label ?label . FILTER(LANG(?label) = \"en\")\n  SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\" . }\n}",
+  "attempts": [
+    {
+      "on": "2026-11-20",
+      "route": "curl to query.wikidata.org, www.wikidata.org, dumps.wikimedia.org, qlever.dev and two other public mirrors of the query service",
+      "result": "failed: the sandbox's network policy refused each host (HTTP 403 at the proxy)"
+    },
+    {
+      "on": "2026-11-20",
+      "route": "The research tool's page reader (WebFetch) on query.wikidata.org and Special:EntityData",
+      "result": "failed: these addresses are not on the session's allowlist"
+    },
+    {
+      "on": "2026-11-20",
+      "route": "Firecrawl scrape of the query URL",
+      "result": "failed: the connected Firecrawl account had no credits"
+    },
+    {
+      "on": "2026-11-20",
+      "route": "npm registry search for a faithful Wikidata extract of countries",
+      "result": "none found that copies Wikidata faithfully; none used"
+    },
+    {
+      "on": "2026-11-20",
+      "route": "scripts/sources-import.mjs --wikidata (direct)",
+      "result": "failed: fetch failed / Request was cancelled."
+    }
+  ],
+  "entities": []
+}

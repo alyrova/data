@@ -1,0 +1,5 @@
+{
+  "recordsFile": "qid-proposals.jsonl",
+  "generated": "2026-11-20",
+  "note": "Proposed only. Nothing here is written to the atlas. Methods: code+name = the ISO code and the name both match Natural Earth (strong); code-only = the code matches and the name differs, Natural Earth's name in brackets (weak); no-source = no source had an id (none); needs-wikidata = an authority, to be matched by kind, country and name in a live Wikidata run. All need a person's review."
+}

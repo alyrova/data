@@ -1,0 +1,269 @@
+{
+  "kind": "program",
+  "note": "Public insurance programs: where a claim goes and what the program publishes about deadlines.",
+  "records": [
+    {
+      "id": "nfip",
+      "name": "National Flood Insurance Program (NFIP)",
+      "country": "us",
+      "region": null,
+      "operator": "FEMA",
+      "lines": ["flood"],
+      "route": "through-insurer",
+      "howToClaim": "Contact the agent or insurer that sold the policy. If your declarations page has the FEMA logo, the policy is with NFIP Direct and you report to its servicing agent online.",
+      "startUrl": "https://www.fema.gov/nfip-file-your-claim",
+      "startUrlVerified": true,
+      "phones": [
+        {
+          "number": "800-427-4661",
+          "label": "NFIP Call Center: finds your insurer and answers questions",
+          "hours": null,
+          "verified": true
+        },
+        {
+          "number": "800-621-3362",
+          "label": "800-621-FEMA, to register for disaster assistance",
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "participants": {
+        "name": "Write Your Own companies",
+        "url": "https://agents.floodsmart.gov/write-your-own-flood-insurance-company-list",
+        "count": 48,
+        "listed": [
+          "Allied Trust Insurance Company",
+          "Allstate Insurance Company",
+          "American Bankers Insurance Company of Florida, DBA: Assurant",
+          "American Commerce Insurance Company",
+          "American Family Mutual Insurance Company",
+          "American National Property and Casualty Company",
+          "American Strategic Insurance Corporation",
+          "American Traditions Insurance Company",
+          "Auto Club South Insurance Company",
+          "Auto-Owners Insurance Company",
+          "Baldwin Mutual Insurance Company",
+          "Bankers Insurance Group, DBA: First Community Insurance Company"
+        ],
+        "note": "FEMA's list shows 48 companies; the first page, read on 2026-11-21, shows these 12. The rest load by script and were not read."
+      },
+      "timeLimits": [
+        {
+          "text": "Your adjuster will generally contact you within 24 to 48 hours after receiving your notice of loss.",
+          "source": "https://www.fema.gov/nfip-file-your-claim"
+        },
+        {
+          "text": "The policy requires prompt written notice of your loss. Ask your insurer about its deadlines.",
+          "source": "https://www.fema.gov/nfip-file-your-claim"
+        }
+      ],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://www.fema.gov/nfip-file-your-claim",
+          "title": "FEMA: how do I start my flood claim?",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://agents.floodsmart.gov/write-your-own-flood-insurance-company-list",
+          "title": "FEMA: Write Your Own company list",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "california-earthquake-authority",
+      "name": "California Earthquake Authority (CEA)",
+      "country": "us",
+      "region": "ca",
+      "operator": "California Earthquake Authority",
+      "lines": ["earthquake"],
+      "route": "through-insurer",
+      "howToClaim": "CEA policies are sold through participating home insurers. Start with the insurer that sold your policy; CEA's own page explains how.",
+      "startUrl": "https://EarthquakeAuthority.com/california-earthquake-insurance-policies/manage-your-earthquake-policy/how-to-file-earthquake-policy-claim",
+      "startUrlVerified": false,
+      "phones": [],
+      "participants": {
+        "name": "Participating residential insurers",
+        "url": "https://earthquakeauthority.com/Insurance-Policies/Participating-Residential-Insurers",
+        "count": null,
+        "listed": [],
+        "note": "Not read in this run."
+      },
+      "timeLimits": [],
+      "notes": ["CEA's claims page could not be read on 2026-11-21; the address was found by search."],
+      "sources": [
+        {
+          "url": "https://EarthquakeAuthority.com/california-earthquake-insurance-policies/manage-your-earthquake-policy/how-to-file-earthquake-policy-claim",
+          "title": "CEA: how to file an earthquake policy claim",
+          "status": "found",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "citizens-florida",
+      "name": "Citizens Property Insurance Corporation",
+      "country": "us",
+      "region": "fl",
+      "operator": "State of Florida",
+      "lines": ["homeowners", "condo", "renters"],
+      "route": "direct",
+      "howToClaim": "Report in myPolicy, Citizens' online account (the Claims tab), or call the claims hotline.",
+      "startUrl": "https://citizensfla.com/report-a-claim",
+      "startUrlVerified": true,
+      "phones": [
+        {
+          "number": "866-411-2742",
+          "label": "Claims hotline",
+          "hours": "24/7",
+          "verified": true
+        }
+      ],
+      "participants": null,
+      "timeLimits": [],
+      "notes": ["The NAIC's 2025 top 25 ranks Citizens 19th in homeowners premium (NAIC code 10064)."],
+      "sources": [
+        {
+          "url": "https://citizensfla.com/report-a-claim",
+          "title": "Citizens: report a claim",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf",
+          "title": "NAIC: 2025 top 25 property and casualty groups by countrywide premium",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "california-fair-plan",
+      "name": "California FAIR Plan",
+      "country": "us",
+      "region": "ca",
+      "operator": "California FAIR Plan Association",
+      "lines": ["homeowners", "business"],
+      "route": "direct",
+      "howToClaim": "File online with the FAIR Plan as soon as a loss happens.",
+      "startUrl": "https://www.cfpnet.com/claims/",
+      "startUrlVerified": true,
+      "phones": [],
+      "participants": null,
+      "timeLimits": [],
+      "notes": [
+        "The claims page gives no phone. Its online form is at https://action.cfpnet.com/#/report-claim."
+      ],
+      "sources": [
+        {
+          "url": "https://www.cfpnet.com/claims/",
+          "title": "California FAIR Plan: claims",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-fair-plans",
+      "name": "State FAIR plans",
+      "country": "us",
+      "region": null,
+      "operator": "Each state's plan",
+      "lines": ["homeowners", "business"],
+      "route": "direct",
+      "howToClaim": "A FAIR plan is the insurer of last resort in a state. You file with the plan itself, using the details on your policy.",
+      "startUrl": "https://content.naic.org/insurance-topics/fair-access-to-insurance-requirements-plans",
+      "startUrlVerified": true,
+      "phones": [],
+      "participants": null,
+      "timeLimits": [],
+      "notes": [
+        "The NAIC says 33 states have some form of FAIR plan. Only California's is in this dataset so far; Florida's role is filled by Citizens."
+      ],
+      "sources": [
+        {
+          "url": "https://content.naic.org/insurance-topics/fair-access-to-insurance-requirements-plans",
+          "title": "NAIC: FAIR plans (updated 2024-12-13)",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "fr-catnat",
+      "name": "Catastrophes naturelles (CatNat)",
+      "country": "fr",
+      "region": null,
+      "operator": "French State, through home insurers",
+      "lines": ["homeowners", "auto", "business"],
+      "route": "through-insurer",
+      "howToClaim": "After the government publishes a natural disaster order (arrêté) for your town, declare the loss to your insurer or broker, preferably by registered letter.",
+      "startUrl": "https://www.service-public.gouv.fr/particuliers/vosdroits/F3078",
+      "startUrlVerified": true,
+      "phones": [],
+      "participants": null,
+      "timeLimits": [
+        {
+          "text": "Declare the loss no later than 30 days after the order is published in the Journal officiel.",
+          "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F3078"
+        },
+        {
+          "text": "The insurer pays an advance within 2 months and the full amount within 3 months.",
+          "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F3078"
+        }
+      ],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F3078",
+          "title": "Service-Public.fr: natural or technological disaster, compensation (updated 2026-04-10)",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "es-consorcio",
+      "name": "Consorcio de Compensación de Seguros (CCS)",
+      "country": "es",
+      "region": null,
+      "operator": "Spain's Ministry of Economy",
+      "lines": ["homeowners", "auto", "business", "life"],
+      "route": "direct",
+      "howToClaim": "The Consorcio pays for extraordinary risks such as floods and earthquakes on Spanish policies. Its own claim channels were not read in this run.",
+      "startUrl": null,
+      "startUrlVerified": false,
+      "phones": [],
+      "participants": null,
+      "timeLimits": [],
+      "notes": [
+        "Not checked in this run: the Consorcio's website did not surface, and the government note found could not be read."
+      ],
+      "sources": [
+        {
+          "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/economia-comercio-empresa/Paginas/2026/221026-compensacion-dana-adam.aspx",
+          "title": "La Moncloa: the Consorcio and DANA Adam (22 October 2026)",
+          "status": "found",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    }
+  ]
+}

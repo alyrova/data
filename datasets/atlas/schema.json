@@ -1,0 +1,1287 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://alyrova.com/open/data/schemas/atlas.json",
+  "title": "Alyrova data: Atlas",
+  "description": "Structural schema for the files in this dataset. Each file names the definition it must match in x-files.",
+  "x-licence": "CC-BY-4.0",
+  "x-upstream": [
+    "unicode-cldr",
+    "us-government-works",
+    "publishers-link-only"
+  ],
+  "x-files": [
+    {
+      "path": "ae.json",
+      "def": "AtlasCountry",
+      "unique": [
+        {
+          "at": "registries",
+          "key": "id"
+        },
+        {
+          "at": "regions",
+          "key": "code"
+        }
+      ]
+    },
+    {
+      "path": "au.json",
+      "def": "AtlasCountry",
+      "unique": [
+        {
+          "at": "registries",
+          "key": "id"
+        },
+        {
+          "at": "regions",
+          "key": "code"
+        }
+      ]
+    },
+    {
+      "path": "ca.json",
+      "def": "AtlasCountry",
+      "unique": [
+        {
+          "at": "registries",
+          "key": "id"
+        },
+        {
+          "at": "regions",
+          "key": "code"
+        }
+      ]
+    },
+    {
+      "path": "ch.json",
+      "def": "AtlasCountry",
+      "unique": [
+        {
+          "at": "registries",
+          "key": "id"
+        },
+        {
+          "at": "regions",
+          "key": "code"
+        }
+      ]
+    },
+    {
+      "path": "es.json",
+      "def": "AtlasCountry",
+      "unique": [
+        {
+          "at": "registries",
+          "key": "id"
+        },
+        {
+          "at": "regions",
+          "key": "code"
+        }
+      ]
+    },
+    {
+      "path": "fr.json",
+      "def": "AtlasCountry",
+      "unique": [
+        {
+          "at": "registries",
+          "key": "id"
+        },
+        {
+          "at": "regions",
+          "key": "code"
+        }
+      ]
+    },
+    {
+      "path": "hk.json",
+      "def": "AtlasCountry",
+      "unique": [
+        {
+          "at": "registries",
+          "key": "id"
+        }
+      ]
+    },
+    {
+      "path": "it.json",
+      "def": "AtlasCountry",
+      "unique": [
+        {
+          "at": "registries",
+          "key": "id"
+        },
+        {
+          "at": "regions",
+          "key": "code"
+        }
+      ]
+    },
+    {
+      "path": "mx.json",
+      "def": "AtlasCountry",
+      "unique": [
+        {
+          "at": "registries",
+          "key": "id"
+        },
+        {
+          "at": "regions",
+          "key": "code"
+        }
+      ]
+    },
+    {
+      "path": "nl.json",
+      "def": "AtlasCountry",
+      "unique": [
+        {
+          "at": "registries",
+          "key": "id"
+        },
+        {
+          "at": "regions",
+          "key": "code"
+        }
+      ]
+    },
+    {
+      "path": "pt.json",
+      "def": "AtlasCountry",
+      "unique": [
+        {
+          "at": "registries",
+          "key": "id"
+        },
+        {
+          "at": "regions",
+          "key": "code"
+        }
+      ]
+    },
+    {
+      "path": "sg.json",
+      "def": "AtlasCountry",
+      "unique": [
+        {
+          "at": "registries",
+          "key": "id"
+        }
+      ]
+    },
+    {
+      "path": "us.json",
+      "def": "AtlasCountry",
+      "unique": [
+        {
+          "at": "registries",
+          "key": "id"
+        },
+        {
+          "at": "regions",
+          "key": "code"
+        }
+      ]
+    },
+    {
+      "path": "global.json",
+      "def": "AtlasGlobal",
+      "unique": [
+        {
+          "at": "registries",
+          "key": "id"
+        }
+      ]
+    },
+    {
+      "path": "bodies.json",
+      "def": "AtlasBodies",
+      "unique": [
+        {
+          "at": "bodies",
+          "key": "id"
+        }
+      ]
+    },
+    {
+      "path": "places.json",
+      "def": "AtlasPlaces",
+      "unique": [
+        {
+          "at": "countries",
+          "key": "code"
+        },
+        {
+          "at": "subdivisions",
+          "key": "code"
+        }
+      ]
+    },
+    {
+      "path": "help-lines.json",
+      "def": "AtlasHelpLines",
+      "unique": []
+    },
+    {
+      "path": "upstream-log.json",
+      "def": "AtlasUpstreamLog",
+      "unique": []
+    }
+  ],
+  "$defs": {
+    "AtlasCountry": {
+      "type": "object",
+      "properties": {
+        "checked": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "country": {
+          "type": "string"
+        },
+        "culture": {
+          "type": "object",
+          "properties": {
+            "checked": {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "source": {
+                    "type": "object",
+                    "properties": {
+                      "found": {
+                        "type": "boolean"
+                      },
+                      "title": {
+                        "type": "string"
+                      },
+                      "url": {
+                        "type": "string"
+                      },
+                      "verified": {
+                        "type": "boolean"
+                      }
+                    },
+                    "required": [
+                      "found",
+                      "title",
+                      "url",
+                      "verified"
+                    ]
+                  },
+                  "text": {
+                    "type": "string"
+                  },
+                  "topic": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "source",
+                  "text",
+                  "topic"
+                ]
+              }
+            },
+            "status": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "checked",
+            "items",
+            "status"
+          ]
+        },
+        "eu": {
+          "type": "boolean"
+        },
+        "languages": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "legal": {
+          "type": "object",
+          "properties": {
+            "checked": {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            "constitution": {
+              "type": "string"
+            },
+            "courts": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "government": {
+              "type": "string"
+            },
+            "lawsPublishedIn": {
+              "type": [
+                "null",
+                "object"
+              ],
+              "properties": {
+                "found": {
+                  "type": "boolean"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string"
+                },
+                "verified": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "found",
+                "name",
+                "url",
+                "verified"
+              ]
+            },
+            "sources": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "found": {
+                    "type": "boolean"
+                  },
+                  "title": {
+                    "type": "string"
+                  },
+                  "url": {
+                    "type": "string"
+                  },
+                  "verified": {
+                    "type": "boolean"
+                  }
+                },
+                "required": [
+                  "found",
+                  "title",
+                  "url",
+                  "verified"
+                ]
+              }
+            },
+            "status": {
+              "type": "string"
+            },
+            "system": {
+              "type": "string"
+            },
+            "systemNote": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "checked",
+            "constitution",
+            "courts",
+            "government",
+            "lawsPublishedIn",
+            "sources",
+            "status",
+            "system",
+            "systemNote"
+          ]
+        },
+        "levels": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "holds": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "level": {
+                "type": "string"
+              },
+              "localName": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "holds",
+              "level",
+              "localName"
+            ]
+          }
+        },
+        "localName": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "region": {
+          "type": "string"
+        },
+        "regions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "agencies": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "aliases": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "checked": {
+                      "type": "string",
+                      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                    },
+                    "found": {
+                      "type": "boolean"
+                    },
+                    "name": {
+                      "type": "string"
+                    },
+                    "role": {
+                      "type": "string"
+                    },
+                    "source": {
+                      "type": "string"
+                    },
+                    "types": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "url": {
+                      "type": [
+                        "null",
+                        "string"
+                      ]
+                    },
+                    "verified": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "found",
+                    "name",
+                    "role",
+                    "url",
+                    "verified"
+                  ]
+                }
+              },
+              "capital": {
+                "type": [
+                  "null",
+                  "string"
+                ]
+              },
+              "cities": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "agencies": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "found": {
+                            "type": "boolean"
+                          },
+                          "name": {
+                            "type": "string"
+                          },
+                          "role": {
+                            "type": "string"
+                          },
+                          "url": {
+                            "type": [
+                              "null",
+                              "string"
+                            ]
+                          },
+                          "verified": {
+                            "type": "boolean"
+                          }
+                        },
+                        "required": [
+                          "found",
+                          "name",
+                          "role",
+                          "url",
+                          "verified"
+                        ]
+                      }
+                    },
+                    "checked": {
+                      "type": "string",
+                      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                    },
+                    "code": {
+                      "type": "string"
+                    },
+                    "codeScheme": {
+                      "type": "string"
+                    },
+                    "codeVerified": {
+                      "type": "boolean"
+                    },
+                    "kind": {
+                      "type": "string"
+                    },
+                    "name": {
+                      "type": "string"
+                    },
+                    "note": {
+                      "type": "string"
+                    },
+                    "portal": {
+                      "type": "string"
+                    },
+                    "status": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "agencies",
+                    "checked",
+                    "code",
+                    "codeScheme",
+                    "codeVerified",
+                    "kind",
+                    "name",
+                    "note",
+                    "portal",
+                    "status"
+                  ]
+                }
+              },
+              "code": {
+                "type": "string"
+              },
+              "kind": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              },
+              "portal": {
+                "type": [
+                  "null",
+                  "string"
+                ]
+              },
+              "requirements": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "activity": {
+                      "type": "string"
+                    },
+                    "agency": {
+                      "type": "string"
+                    },
+                    "checked": {
+                      "type": "string",
+                      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                    },
+                    "found": {
+                      "type": "boolean"
+                    },
+                    "note": {
+                      "type": "string"
+                    },
+                    "source": {
+                      "type": "string"
+                    },
+                    "status": {
+                      "type": "string"
+                    },
+                    "summary": {
+                      "type": [
+                        "null",
+                        "string"
+                      ]
+                    },
+                    "url": {
+                      "type": [
+                        "null",
+                        "string"
+                      ]
+                    },
+                    "verified": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "activity",
+                    "agency",
+                    "checked",
+                    "found",
+                    "status",
+                    "summary",
+                    "url",
+                    "verified"
+                  ]
+                }
+              },
+              "status": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "agencies",
+              "capital",
+              "code",
+              "kind",
+              "name",
+              "portal",
+              "status"
+            ]
+          }
+        },
+        "registries": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "aliases": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "checked": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              },
+              "found": {
+                "type": "boolean"
+              },
+              "holds": {
+                "type": "string"
+              },
+              "id": {
+                "type": "string"
+              },
+              "kind": {
+                "type": "string"
+              },
+              "localName": {
+                "type": "string"
+              },
+              "matters": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "name": {
+                "type": "string"
+              },
+              "source": {
+                "type": "string"
+              },
+              "types": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "typesNote": {
+                "type": "string"
+              },
+              "url": {
+                "type": [
+                  "null",
+                  "string"
+                ]
+              },
+              "verified": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "checked",
+              "found",
+              "holds",
+              "id",
+              "kind",
+              "localName",
+              "name",
+              "url",
+              "verified"
+            ]
+          }
+        },
+        "requirements": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "activity": {
+                "type": "string"
+              },
+              "agency": {
+                "type": "string"
+              },
+              "authority": {
+                "type": "string"
+              },
+              "checked": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              },
+              "found": {
+                "type": "boolean"
+              },
+              "note": {
+                "type": "string"
+              },
+              "status": {
+                "type": "string"
+              },
+              "summary": {
+                "type": [
+                  "null",
+                  "string"
+                ]
+              },
+              "url": {
+                "type": [
+                  "null",
+                  "string"
+                ]
+              },
+              "verified": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "activity",
+              "agency",
+              "checked",
+              "found",
+              "status",
+              "summary",
+              "url",
+              "verified"
+            ]
+          }
+        },
+        "version": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "checked",
+        "country",
+        "culture",
+        "eu",
+        "languages",
+        "legal",
+        "levels",
+        "localName",
+        "name",
+        "region",
+        "regions",
+        "registries",
+        "version"
+      ]
+    },
+    "AtlasGlobal": {
+      "type": "object",
+      "properties": {
+        "checked": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "registries": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "aliases": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "checked": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              },
+              "found": {
+                "type": "boolean"
+              },
+              "holds": {
+                "type": "string"
+              },
+              "id": {
+                "type": "string"
+              },
+              "kind": {
+                "type": "string"
+              },
+              "localName": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              },
+              "scope": {
+                "type": "string"
+              },
+              "source": {
+                "type": "string"
+              },
+              "url": {
+                "type": [
+                  "null",
+                  "string"
+                ]
+              },
+              "verified": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "checked",
+              "found",
+              "holds",
+              "id",
+              "kind",
+              "localName",
+              "name",
+              "scope",
+              "url",
+              "verified"
+            ]
+          }
+        },
+        "version": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "checked",
+        "registries",
+        "version"
+      ]
+    },
+    "AtlasBodies": {
+      "type": "object",
+      "properties": {
+        "about": {
+          "type": "string"
+        },
+        "bodies": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "activities": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "aliases": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "checked": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              },
+              "found": {
+                "type": "boolean"
+              },
+              "id": {
+                "type": "string"
+              },
+              "localName": {
+                "type": "string"
+              },
+              "matters": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "name": {
+                "type": "string"
+              },
+              "recognisedBy": {
+                "type": "string"
+              },
+              "recognisedFor": {
+                "type": "string"
+              },
+              "relationships": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "found": {
+                      "type": "boolean"
+                    },
+                    "note": {
+                      "type": "string"
+                    },
+                    "source": {
+                      "type": "string"
+                    },
+                    "target": {
+                      "type": "string"
+                    },
+                    "type": {
+                      "type": "string"
+                    },
+                    "verified": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "found",
+                    "target",
+                    "type",
+                    "verified"
+                  ]
+                }
+              },
+              "scope": {
+                "type": "string"
+              },
+              "type": {
+                "type": "string"
+              },
+              "types": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "url": {
+                "type": [
+                  "null",
+                  "string"
+                ]
+              },
+              "verified": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "activities",
+              "checked",
+              "found",
+              "id",
+              "localName",
+              "matters",
+              "name",
+              "recognisedBy",
+              "recognisedFor",
+              "relationships",
+              "scope",
+              "type",
+              "url",
+              "verified"
+            ]
+          }
+        },
+        "checked": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "label": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "about",
+        "bodies",
+        "checked",
+        "label",
+        "version"
+      ]
+    },
+    "AtlasPlaces": {
+      "type": "object",
+      "properties": {
+        "about": {
+          "type": "string"
+        },
+        "countries": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "code",
+              "name"
+            ]
+          }
+        },
+        "licence": {
+          "type": "string"
+        },
+        "licenceUrl": {
+          "type": "string"
+        },
+        "notice": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        },
+        "sourceUrl": {
+          "type": "string"
+        },
+        "subdivisions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string"
+              },
+              "country": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              },
+              "parts": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "code": {
+                      "type": "string"
+                    },
+                    "name": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "code",
+                    "name"
+                  ]
+                }
+              }
+            },
+            "required": [
+              "code",
+              "country",
+              "name"
+            ]
+          }
+        },
+        "version": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "about",
+        "countries",
+        "licence",
+        "licenceUrl",
+        "notice",
+        "source",
+        "sourceUrl",
+        "subdivisions",
+        "version"
+      ]
+    },
+    "AtlasHelpLines": {
+      "type": "object",
+      "properties": {
+        "about": {
+          "type": "string"
+        },
+        "checked": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "countries": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "country": {
+                "type": "string"
+              },
+              "gaps": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "kind": {
+                      "type": "string"
+                    },
+                    "note": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "kind",
+                    "note"
+                  ]
+                }
+              },
+              "lines": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "checked": {
+                      "type": "string",
+                      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                    },
+                    "for": {
+                      "type": "string"
+                    },
+                    "found": {
+                      "type": "boolean"
+                    },
+                    "kind": {
+                      "type": "string"
+                    },
+                    "name": {
+                      "type": "string"
+                    },
+                    "note": {
+                      "type": "string"
+                    },
+                    "number": {
+                      "type": "string"
+                    },
+                    "publisher": {
+                      "type": "string"
+                    },
+                    "url": {
+                      "type": "string"
+                    },
+                    "verified": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "checked",
+                    "for",
+                    "found",
+                    "kind",
+                    "name",
+                    "number",
+                    "publisher",
+                    "url",
+                    "verified"
+                  ]
+                }
+              }
+            },
+            "required": [
+              "country",
+              "gaps",
+              "lines"
+            ]
+          }
+        },
+        "kinds": {
+          "type": "object",
+          "properties": {
+            "child": {
+              "type": "string"
+            },
+            "emergency": {
+              "type": "string"
+            },
+            "violence": {
+              "type": "string"
+            },
+            "welfare": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "child",
+            "emergency",
+            "violence",
+            "welfare"
+          ]
+        },
+        "version": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "about",
+        "checked",
+        "countries",
+        "kinds",
+        "version"
+      ]
+    },
+    "AtlasUpstreamLog": {
+      "type": "object",
+      "properties": {
+        "about": {
+          "type": "string"
+        },
+        "checked": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "entries": {
+          "type": "array"
+        },
+        "version": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "about",
+        "checked",
+        "entries",
+        "version"
+      ]
+    }
+  }
+}

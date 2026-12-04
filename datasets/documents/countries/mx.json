@@ -1,0 +1,225 @@
+{
+  "country": "mx",
+  "name": "Mexico",
+  "checked": "2026-11-20",
+  "documents": [
+    {
+      "id": "mx.curp",
+      "region": null,
+      "name": "Population registry code (CURP)",
+      "localName": "Constancia de la CURP",
+      "category": "identity",
+      "issuer": "mx-renapo",
+      "issuedBy": "Secretaría de Gobernación, through RENAPO",
+      "appliesTo": ["person"],
+      "identifiers": [
+        {
+          "name": "CURP",
+          "localName": "Clave Única de Registro de Población",
+          "pattern": "^[A-Z]{4}\\d{6}[HM][A-Z]{2}[A-Z]{3}[0-9A-J]\\d$",
+          "patternVerified": true,
+          "check": null,
+          "checkVerified": false,
+          "note": "18 characters: letters from the surnames and name, date of birth, sex, state of birth, inner consonants, a differentiator (0-9 to 1999, A-J from 2000) and a check digit. The instructivo does not publish the check method."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": false,
+        "terms": [],
+        "statement": "The CURP is a code for life. It is corrected, not renewed.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": null,
+        "verified": false,
+        "found": false
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Diario Oficial: instructivo normativo for the CURP",
+          "url": "https://dof.gob.mx/nota_detalle_popup.php?codigo=5526717",
+          "checked": "2026-11-20"
+        }
+      ],
+      "note": "That it never expires is our reading of the instructivo, not a sentence on it, so validity is unverified."
+    },
+    {
+      "id": "mx.rfc",
+      "region": null,
+      "name": "Taxpayer registration (RFC)",
+      "localName": "Constancia de situación fiscal",
+      "category": "tax",
+      "issuer": "mx-sat",
+      "issuedBy": "Servicio de Administración Tributaria",
+      "appliesTo": ["person", "company"],
+      "identifiers": [
+        {
+          "name": "RFC",
+          "pattern": null,
+          "patternVerified": false,
+          "check": null,
+          "checkVerified": false,
+          "note": "13 characters for people and 12 for companies, as commonly described. We did not read it on a SAT page."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "We have not read how long it lasts on an official page.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.sat.gob.mx/",
+        "verified": false,
+        "found": false
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "SAT",
+          "url": "https://www.sat.gob.mx/",
+          "checked": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "mx.credencial-para-votar",
+      "region": null,
+      "name": "Voter credential",
+      "localName": "Credencial para Votar",
+      "category": "identity",
+      "issuer": "mx-ine",
+      "issuedBy": "Instituto Nacional Electoral",
+      "appliesTo": ["person"],
+      "identifiers": [
+        {
+          "name": "CURP",
+          "localName": "Clave Única de Registro de Población",
+          "pattern": "^[A-Z]{4}\\d{6}[HM][A-Z]{2}[A-Z]{3}[0-9A-J]\\d$",
+          "patternVerified": true,
+          "check": null,
+          "checkVerified": false,
+          "note": "18 characters: letters from the surnames and name, date of birth, sex, state of birth, inner consonants, a differentiator (0-9 to 1999, A-J from 2000) and a check digit. The instructivo does not publish the check method."
+        }
+      ],
+      "fields": [
+        "name",
+        "address",
+        "age and sex",
+        "national folio",
+        "voter key (clave de elector)",
+        "CURP",
+        "year of registration",
+        "year of issue",
+        "valid until"
+      ],
+      "fieldsVerified": true,
+      "validity": {
+        "expires": true,
+        "terms": [
+          {
+            "years": 10,
+            "who": "everyone"
+          }
+        ],
+        "statement": "Each credential is valid for ten years from issue and must then be renewed. Older series 03, 06, 12, 15 and 18 no longer serve to vote or as official ID.",
+        "verified": true
+      },
+      "related": [
+        {
+          "kind": "carries",
+          "id": "mx.curp"
+        }
+      ],
+      "howToGet": {
+        "url": "https://www.ine.mx/",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "INE: the ABC of the voter credential",
+          "url": "https://www.ine.mx/wp-content/uploads/2022/10/DERFEABCCREDENCIAL2022.pdf",
+          "checked": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "mx.pasaporte",
+      "region": null,
+      "name": "Passport",
+      "localName": "Pasaporte mexicano",
+      "category": "identity",
+      "issuer": "mx-sre",
+      "issuedBy": "Secretaría de Relaciones Exteriores",
+      "appliesTo": ["person"],
+      "identifiers": [
+        {
+          "name": "Machine-readable zone check digits",
+          "pattern": null,
+          "patternVerified": false,
+          "check": "icao-9303",
+          "checkVerified": true,
+          "note": "The zone at the foot of the photo page. Each field ends in a check digit, computed as ICAO Doc 9303 part 3 sets out."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": true,
+        "terms": [
+          {
+            "years": 10,
+            "who": "over 18, 10-year passport"
+          },
+          {
+            "years": 6,
+            "who": "6-year passport"
+          },
+          {
+            "years": 3,
+            "who": "3-year passport"
+          },
+          {
+            "years": 1,
+            "who": "under 3, 1-year passport"
+          }
+        ],
+        "statement": "Passports are issued for 1, 3, 6 or 10 years. One year is only for children under three; ten years only for people over 18.",
+        "verified": true
+      },
+      "related": [
+        {
+          "kind": "carries",
+          "id": "mx.curp"
+        }
+      ],
+      "howToGet": {
+        "url": "https://consulmex.sre.gob.mx/sanfrancisco/index.php/documentos-de-identidad/pasaporte",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "SRE, Consulate in San Francisco: passport",
+          "url": "https://consulmex.sre.gob.mx/sanfrancisco/index.php/documentos-de-identidad/pasaporte",
+          "checked": "2026-11-20"
+        },
+        {
+          "label": "ICAO Doc 9303, part 3: check digits in the machine-readable zone",
+          "url": "https://icao.int/publications/Documents/9303_p3_cons_en.pdf",
+          "checked": "2026-11-20"
+        }
+      ]
+    }
+  ]
+}

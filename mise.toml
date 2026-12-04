@@ -1,0 +1,6 @@
+# @purpose This repository's toolchain, for mise.
+# @why     The checkout selects the same Node and pnpm as alyrova/cloud and alyrova/alyrova
+#          (package.json engines and packageManager). Change all four together.
+[tools]
+node = "26"
+"npm:pnpm" = "12.26.0"

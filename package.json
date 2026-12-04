@@ -1,0 +1,39 @@
+{
+  "name": "alyrova-data",
+  "version": "2026.12.0",
+  "description": "Alyrova open data: the datasets behind alyrova.com/open/data, with schemas, sources and licences.",
+  "private": true,
+  "license": "CC-BY-4.0",
+  "type": "module",
+  "engines": {
+    "node": "26.x"
+  },
+  "packageManager": "pnpm@12.26.0",
+  "scripts": {
+    "validate": "node scripts/validate.ts",
+    "release": "node scripts/release.ts",
+    "test": "vitest run",
+    "check": "tsc --noEmit",
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
+    "sources:list": "node scripts/sources-list.ts",
+    "atlas:places": "node scripts/build/atlas-places.mjs",
+    "places:import": "node scripts/build/places-import.mjs",
+    "places:geo": "node scripts/build/places-geo.mjs",
+    "platforms:import": "node scripts/build/platforms-import.mjs",
+    "learned:merge": "node scripts/build/learned-merge.mjs",
+    "sources:import": "node scripts/build/sources-import.mjs"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "catalog:",
+    "@types/node": "catalog:",
+    "ajv": "8.20.0",
+    "ajv-formats": "2.1.1",
+    "d3-geo": "3.1.2",
+    "topojson-client": "3.1.0",
+    "topojson-simplify": "3.0.3",
+    "typescript": "catalog:",
+    "us-atlas": "3.0.1",
+    "vitest": "catalog:"
+  }
+}

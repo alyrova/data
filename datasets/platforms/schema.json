@@ -1,0 +1,645 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://alyrova.com/open/data/schemas/platforms.json",
+  "title": "Alyrova data: Platforms",
+  "description": "Structural schema for the files in this dataset. Each file names the definition it must match in x-files.",
+  "x-licence": "CC-BY-4.0",
+  "x-upstream": [
+    "publishers-link-only"
+  ],
+  "x-files": [
+    {
+      "path": "business.json",
+      "def": "PlatformFile",
+      "unique": [
+        {
+          "at": "records",
+          "key": "id"
+        }
+      ]
+    },
+    {
+      "path": "consumer.json",
+      "def": "PlatformFile",
+      "unique": [
+        {
+          "at": "records",
+          "key": "id"
+        }
+      ]
+    },
+    {
+      "path": "fintech.json",
+      "def": "PlatformFile",
+      "unique": [
+        {
+          "at": "records",
+          "key": "id"
+        }
+      ]
+    },
+    {
+      "path": "wealth-lending.json",
+      "def": "PlatformFile",
+      "unique": [
+        {
+          "at": "records",
+          "key": "id"
+        }
+      ]
+    }
+  ],
+  "$defs": {
+    "PlatformFile": {
+      "type": "object",
+      "properties": {
+        "run": {
+          "type": "string",
+          "enum": [
+            "consumer",
+            "business",
+            "fintech",
+            "wealth-lending"
+          ]
+        },
+        "doc": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        },
+        "records": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "vendor": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "vendorNote": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "audiences": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "enum": [
+                    "consumer",
+                    "business"
+                  ]
+                }
+              },
+              "category": {
+                "type": "string",
+                "enum": [
+                  "personal-finance",
+                  "identity",
+                  "email",
+                  "calendar",
+                  "contacts",
+                  "files",
+                  "documents-and-signing",
+                  "notes-and-knowledge",
+                  "tasks-and-projects",
+                  "messaging",
+                  "video-meetings",
+                  "social",
+                  "photos",
+                  "password-managers",
+                  "banking",
+                  "cards",
+                  "brokerage-and-retirement",
+                  "aggregators",
+                  "payments-and-bill-pay",
+                  "lending-and-credit",
+                  "insurance",
+                  "tax",
+                  "payroll-and-hr",
+                  "accounting",
+                  "erp",
+                  "crm",
+                  "commerce",
+                  "subscriptions",
+                  "health",
+                  "fitness-and-wearables",
+                  "pharmacy",
+                  "telehealth",
+                  "home-automation",
+                  "smart-devices",
+                  "security-cameras",
+                  "energy-and-utilities",
+                  "vehicles",
+                  "travel",
+                  "location",
+                  "real-estate-and-property",
+                  "government-and-civic",
+                  "education",
+                  "childcare-and-family",
+                  "care-and-caregiving",
+                  "legal",
+                  "estate-and-trusts",
+                  "wealth-and-family-office",
+                  "cap-tables-and-equity",
+                  "registers-and-compliance",
+                  "groceries-and-delivery",
+                  "shopping",
+                  "media-and-reading",
+                  "ai-assistants",
+                  "developer-and-it",
+                  "security-and-it-admin",
+                  "analytics",
+                  "marketing",
+                  "support"
+                ]
+              },
+              "subcategory": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "url": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "apiReference": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "standards": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "auth": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "changeFeed": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "sandbox": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "access": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "pricing": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "notes": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "source": {
+                    "anyOf": [
+                      {
+                        "type": "object",
+                        "properties": {
+                          "url": {
+                            "anyOf": [
+                              {
+                                "type": "string",
+                                "format": "uri"
+                              },
+                              {
+                                "type": "string",
+                                "pattern": "^\\/[a-z0-9/-]*$"
+                              }
+                            ]
+                          },
+                          "title": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "status": {
+                            "type": "string",
+                            "enum": [
+                              "read",
+                              "found"
+                            ]
+                          },
+                          "checked": {
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "url",
+                          "status",
+                          "checked"
+                        ]
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "model",
+                  "notes",
+                  "source"
+                ]
+              },
+              "popularity": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": [
+                      "string",
+                      "number",
+                      "null"
+                    ]
+                  },
+                  "unit": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "asOf": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "source": {
+                    "anyOf": [
+                      {
+                        "type": "object",
+                        "properties": {
+                          "url": {
+                            "anyOf": [
+                              {
+                                "type": "string",
+                                "format": "uri"
+                              },
+                              {
+                                "type": "string",
+                                "pattern": "^\\/[a-z0-9/-]*$"
+                              }
+                            ]
+                          },
+                          "title": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "status": {
+                            "type": "string",
+                            "enum": [
+                              "read",
+                              "found"
+                            ]
+                          },
+                          "checked": {
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "url",
+                          "status",
+                          "checked"
+                        ]
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "note": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  }
+                },
+                "required": [
+                  "value",
+                  "unit",
+                  "asOf"
+                ]
+              },
+              "regions": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "dataProvided": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "alyrovaUse": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "vision": {
+                "type": "string",
+                "enum": [
+                  "core",
+                  "next",
+                  "later",
+                  "watch",
+                  "avoid"
+                ]
+              },
+              "buildPhase": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 9
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "recommendation": {
+                "type": "string"
+              },
+              "connectorStatus": {
+                "type": "string",
+                "enum": [
+                  "exists",
+                  "planned",
+                  "not planned"
+                ]
+              },
+              "risks": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "sources": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "url": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        {
+                          "type": "string",
+                          "pattern": "^\\/[a-z0-9/-]*$"
+                        }
+                      ]
+                    },
+                    "title": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "status": {
+                      "type": "string",
+                      "enum": [
+                        "read",
+                        "found"
+                      ]
+                    },
+                    "checked": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "url",
+                    "status",
+                    "checked"
+                  ]
+                }
+              },
+              "checked": {
+                "type": "string"
+              },
+              "nextCheck": {
+                "type": "string"
+              },
+              "depth": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "enum": [
+                      "deep",
+                      "breadth",
+                      "brief"
+                    ]
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "group": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": -9007199254740991,
+                    "maximum": 9007199254740991
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "coreLoop": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "productPricing": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "plans": {
+                        "type": "string"
+                      },
+                      "asOf": {
+                        "type": "string"
+                      },
+                      "source": {
+                        "type": "object",
+                        "properties": {
+                          "url": {
+                            "anyOf": [
+                              {
+                                "type": "string",
+                                "format": "uri"
+                              },
+                              {
+                                "type": "string",
+                                "pattern": "^\\/[a-z0-9/-]*$"
+                              }
+                            ]
+                          },
+                          "title": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "status": {
+                            "type": "string",
+                            "enum": [
+                              "read",
+                              "found"
+                            ]
+                          },
+                          "checked": {
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "url",
+                          "status",
+                          "checked"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "plans",
+                      "asOf",
+                      "source"
+                    ]
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "weaknesses": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "aliases": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "mergeNote": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "runs": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "enum": [
+                    "consumer",
+                    "business",
+                    "fintech",
+                    "wealth-lending"
+                  ]
+                }
+              },
+              "placeholder": {
+                "type": "boolean",
+                "const": true
+              }
+            },
+            "required": [
+              "id",
+              "name",
+              "vendor",
+              "audiences",
+              "category",
+              "subcategory",
+              "url",
+              "apiReference",
+              "standards",
+              "auth",
+              "changeFeed",
+              "sandbox",
+              "access",
+              "pricing",
+              "popularity",
+              "regions",
+              "dataProvided",
+              "alyrovaUse",
+              "vision",
+              "buildPhase",
+              "recommendation",
+              "connectorStatus",
+              "risks",
+              "sources",
+              "checked",
+              "nextCheck",
+              "runs"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "run",
+        "doc",
+        "note",
+        "records"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

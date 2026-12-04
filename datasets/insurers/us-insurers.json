@@ -1,0 +1,3477 @@
+{
+  "kind": "insurer",
+  "country": "us",
+  "note": "Major US brands from the NAIC 2025 top 25 for homeowners and private passenger auto, plus renters, home insurtech and pet insurers. Read on the insurer's own site on 2026-11-21.",
+  "records": [
+    {
+      "id": "state-farm",
+      "name": "State Farm",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": "State Farm Group",
+      "ids": [
+        {
+          "scheme": "naic-group",
+          "id": "176",
+          "source": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf"
+        }
+      ],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://www.statefarm.com/",
+      "domains": ["statefarm.com"],
+      "lines": ["auto", "condo", "homeowners", "renters"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["homeowners", "auto", "renters", "condo"],
+          "claimsPage": "https://www.statefarm.com/claims",
+          "claimsPageVerified": true,
+          "startUrl": "https://reportloss.claims.statefarm.com/start-claim",
+          "startUrlVerified": true,
+          "phones": [
+            {
+              "number": "800-732-5246",
+              "label": "800-SF-CLAIM",
+              "hours": null,
+              "verified": false,
+              "source": "https://insurance.ky.gov/ppc/Documents/P&C%20TOLL%20FREE%20CLAIMS%20NUMBERS.pdf",
+              "note": "From the Kentucky DOI's undated list. Not shown on State Farm's claims page."
+            }
+          ],
+          "notes": [
+            "Someone who is not a State Farm customer can file at https://reportloss.claims.statefarm.com/claimant."
+          ],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [
+        {
+          "name": "State Farm mobile app",
+          "ios": null,
+          "android": null,
+          "page": "https://www.statefarm.com/customer-care/download-mobile-apps/state-farm-mobile-app.html"
+        }
+      ],
+      "catastrophePage": "https://www.statefarm.com/claims/weather-catastrophe",
+      "writingCompanies": [],
+      "rankings": [
+        {
+          "report": "naic-2025-top-25",
+          "line": "homeowners",
+          "rank": 1,
+          "share": 18.69
+        },
+        {
+          "report": "naic-2025-top-25",
+          "line": "auto",
+          "rank": 1,
+          "share": 18.64
+        }
+      ],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://www.statefarm.com/claims",
+          "title": "State Farm claims",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf",
+          "title": "NAIC: 2025 top 25 property and casualty groups by countrywide premium",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://insurance.ky.gov/ppc/Documents/P&C%20TOLL%20FREE%20CLAIMS%20NUMBERS.pdf",
+          "title": "Kentucky Department of Insurance: toll-free numbers for policyholders (undated)",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "allstate",
+      "name": "Allstate",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": "Allstate Insurance Group",
+      "ids": [
+        {
+          "scheme": "naic-group",
+          "id": "8",
+          "source": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf"
+        }
+      ],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://www.allstate.com/",
+      "domains": ["allstate.com"],
+      "lines": ["auto", "flood", "homeowners"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["homeowners", "auto", "renters", "condo"],
+          "claimsPage": "https://www.allstate.com/claims/file-track",
+          "claimsPageVerified": true,
+          "startUrl": "https://myaccountrwd.allstate.com/anon/account/login?returnurl=/secured/claims",
+          "startUrlVerified": true,
+          "phones": [
+            {
+              "number": "800-255-7828",
+              "label": "Claims for people who are not Allstate customers, and boat claims",
+              "hours": null,
+              "verified": true
+            },
+            {
+              "number": "800-547-8676",
+              "label": "800-54-STORM",
+              "hours": null,
+              "verified": false,
+              "source": "https://insurance.ky.gov/ppc/Documents/P&C%20TOLL%20FREE%20CLAIMS%20NUMBERS.pdf",
+              "note": "From the Kentucky DOI's undated list."
+            }
+          ],
+          "notes": [],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [
+        {
+          "name": "Allstate mobile app",
+          "ios": null,
+          "android": null,
+          "page": null
+        }
+      ],
+      "catastrophePage": "https://www.allstate.com/claims/catastrophe",
+      "writingCompanies": [],
+      "rankings": [
+        {
+          "report": "naic-2025-top-25",
+          "line": "homeowners",
+          "rank": 2,
+          "share": 9.42
+        },
+        {
+          "report": "naic-2025-top-25",
+          "line": "auto",
+          "rank": 4,
+          "share": 10.15
+        }
+      ],
+      "nfipWriteYourOwn": {
+        "company": "Allstate Insurance Company",
+        "source": "https://agents.floodsmart.gov/write-your-own-flood-insurance-company-list"
+      },
+      "timeLimits": [],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://www.allstate.com/claims/file-track",
+          "title": "Allstate: file or track a claim",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf",
+          "title": "NAIC: 2025 top 25 property and casualty groups by countrywide premium",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://insurance.ky.gov/ppc/Documents/P&C%20TOLL%20FREE%20CLAIMS%20NUMBERS.pdf",
+          "title": "Kentucky Department of Insurance: toll-free numbers for policyholders (undated)",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://agents.floodsmart.gov/write-your-own-flood-insurance-company-list",
+          "title": "FEMA: Write Your Own company list",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "usaa",
+      "name": "USAA",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": "United Services Automobile Association Group",
+      "ids": [
+        {
+          "scheme": "naic-group",
+          "id": "200",
+          "source": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf"
+        }
+      ],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://www.usaa.com/",
+      "domains": ["usaa.com"],
+      "lines": ["auto", "homeowners", "renters"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["auto"],
+          "claimsPage": "https://www.usaa.com/support/insurance/claims/",
+          "claimsPageVerified": true,
+          "startUrl": "https://www.usaa.com/my/auto-insurance-report-claim",
+          "startUrlVerified": true,
+          "phones": [
+            {
+              "number": "800-531-8722",
+              "label": "800-531-USAA, under 'Still need help?'",
+              "hours": null,
+              "verified": true
+            }
+          ],
+          "notes": [],
+          "checked": "2026-11-21"
+        },
+        {
+          "country": "us",
+          "lines": ["homeowners", "renters"],
+          "claimsPage": "https://www.usaa.com/support/insurance/claims/",
+          "claimsPageVerified": true,
+          "startUrl": "https://www.usaa.com/my/report-property-eclaim",
+          "startUrlVerified": true,
+          "phones": [
+            {
+              "number": "800-531-8722",
+              "label": "800-531-USAA",
+              "hours": null,
+              "verified": true
+            }
+          ],
+          "notes": [
+            "Someone who is not a USAA member can file at https://www.usaa.com/insurance/report-claim."
+          ],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [
+        {
+          "name": "USAA Mobile App",
+          "ios": "https://itunes.apple.com/app/apple-store/id312325565",
+          "android": "https://play.google.com/store/apps/details?id=com.usaa.mobile.android.usaa",
+          "page": null
+        }
+      ],
+      "catastrophePage": "https://www.usaa.com/support/insurance/claims/natural-disaster",
+      "writingCompanies": [],
+      "rankings": [
+        {
+          "report": "naic-2025-top-25",
+          "line": "homeowners",
+          "rank": 3,
+          "share": 7.02
+        },
+        {
+          "report": "naic-2025-top-25",
+          "line": "auto",
+          "rank": 5,
+          "share": 6.19
+        }
+      ],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://www.usaa.com/support/insurance/claims/",
+          "title": "USAA claims center",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf",
+          "title": "NAIC: 2025 top 25 property and casualty groups by countrywide premium",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "liberty-mutual",
+      "name": "Liberty Mutual",
+      "legalName": null,
+      "brands": ["Safeco"],
+      "parentGroup": "Liberty Mutual Group",
+      "ids": [
+        {
+          "scheme": "naic-group",
+          "id": "111",
+          "source": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf"
+        }
+      ],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://libertymutual.com/",
+      "domains": ["libertymutual.com"],
+      "lines": ["auto", "business", "homeowners", "pet"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["homeowners", "auto", "renters", "condo"],
+          "claimsPage": "https://libertymutual.com/claims-center",
+          "claimsPageVerified": true,
+          "startUrl": "https://fileaclaim.libertymutual.com/",
+          "startUrlVerified": true,
+          "phones": [
+            {
+              "number": "800-225-2467",
+              "label": "800-2CLAIMS, personal insurance claims",
+              "hours": null,
+              "verified": true
+            }
+          ],
+          "notes": [],
+          "checked": "2026-11-21"
+        },
+        {
+          "country": "us",
+          "lines": ["business"],
+          "claimsPage": "https://libertymutual.com/claims-center",
+          "claimsPageVerified": true,
+          "startUrl": null,
+          "startUrlVerified": false,
+          "phones": [
+            {
+              "number": "844-325-2467",
+              "label": "Small business claims",
+              "hours": null,
+              "verified": true
+            }
+          ],
+          "notes": [],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [],
+      "catastrophePage": null,
+      "writingCompanies": [],
+      "rankings": [
+        {
+          "report": "naic-2025-top-25",
+          "line": "homeowners",
+          "rank": 4,
+          "share": 5.51
+        },
+        {
+          "report": "naic-2025-top-25",
+          "line": "auto",
+          "rank": 7,
+          "share": 2.81
+        }
+      ],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://libertymutual.com/claims-center",
+          "title": "Liberty Mutual claims center",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf",
+          "title": "NAIC: 2025 top 25 property and casualty groups by countrywide premium",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "farmers",
+      "name": "Farmers Insurance",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": "Farmers Insurance Group",
+      "ids": [
+        {
+          "scheme": "naic-group",
+          "id": "69",
+          "source": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf"
+        }
+      ],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://www.farmers.com/",
+      "domains": ["farmers.com"],
+      "lines": ["auto", "business", "homeowners"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["homeowners", "auto", "renters", "condo"],
+          "claimsPage": "https://www.farmers.com/Claims/",
+          "claimsPageVerified": true,
+          "startUrl": "https://www.farmers.com/claims/efnol-landing/",
+          "startUrlVerified": true,
+          "phones": [
+            {
+              "number": "844-557-1662",
+              "label": null,
+              "hours": null,
+              "verified": true
+            },
+            {
+              "number": "800-435-7764",
+              "label": "Farmers Claims Center, for questions",
+              "hours": null,
+              "verified": true
+            }
+          ],
+          "notes": [],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [],
+      "catastrophePage": "https://www.farmers.com/claims/catastrophe-claims/",
+      "writingCompanies": [],
+      "rankings": [
+        {
+          "report": "naic-2025-top-25",
+          "line": "homeowners",
+          "rank": 5,
+          "share": 5.46
+        },
+        {
+          "report": "naic-2025-top-25",
+          "line": "auto",
+          "rank": 6,
+          "share": 3.57
+        }
+      ],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://www.farmers.com/Claims/",
+          "title": "Farmers claims",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf",
+          "title": "NAIC: 2025 top 25 property and casualty groups by countrywide premium",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "american-family",
+      "name": "American Family Insurance",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": "American Family Insurance Group",
+      "ids": [
+        {
+          "scheme": "naic-group",
+          "id": "473",
+          "source": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf"
+        }
+      ],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://amfam.com/",
+      "domains": ["amfam.com"],
+      "lines": ["auto", "flood", "homeowners"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["homeowners", "auto", "renters", "condo"],
+          "claimsPage": "https://amfam.com/Claims",
+          "claimsPageVerified": true,
+          "startUrl": "https://www.amfam.com/claims/guest-file-your-claim",
+          "startUrlVerified": true,
+          "phones": [
+            {
+              "number": "800-692-6326",
+              "label": "1-800-MYAMFAM, the 24-hour claims line",
+              "hours": "24/7",
+              "verified": true
+            }
+          ],
+          "notes": ["Customers can also sign in at https://myaccount.amfam.com/login to file."],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [
+        {
+          "name": "MyAmFam",
+          "ios": "https://apps.apple.com/us/app/my-amfam/id329763835",
+          "android": "https://play.google.com/store/apps/details?id=com.amfam.myamfam",
+          "page": null
+        }
+      ],
+      "catastrophePage": "https://www.amfam.com/claims/storm-claims",
+      "writingCompanies": [],
+      "rankings": [
+        {
+          "report": "naic-2025-top-25",
+          "line": "homeowners",
+          "rank": 6,
+          "share": 5.15
+        },
+        {
+          "report": "naic-2025-top-25",
+          "line": "auto",
+          "rank": 10,
+          "share": 1.53
+        }
+      ],
+      "nfipWriteYourOwn": {
+        "company": "American Family Mutual Insurance Company",
+        "source": "https://agents.floodsmart.gov/write-your-own-flood-insurance-company-list"
+      },
+      "timeLimits": [],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://amfam.com/Claims",
+          "title": "American Family claims",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf",
+          "title": "NAIC: 2025 top 25 property and casualty groups by countrywide premium",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://agents.floodsmart.gov/write-your-own-flood-insurance-company-list",
+          "title": "FEMA: Write Your Own company list",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "travelers",
+      "name": "Travelers",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": "Travelers Group",
+      "ids": [
+        {
+          "scheme": "naic-group",
+          "id": "3548",
+          "source": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf"
+        }
+      ],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://travelers.com/",
+      "domains": ["travelers.com"],
+      "lines": ["auto", "homeowners"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["homeowners", "auto", "renters", "condo"],
+          "claimsPage": "https://travelers.com/claims/file-claim/individual",
+          "claimsPageVerified": true,
+          "startUrl": "https://www.travelers.com/reportmyclaim/typeofclaim",
+          "startUrlVerified": true,
+          "phones": [
+            {
+              "number": "800-252-4633",
+              "label": "Call us",
+              "hours": "24/7",
+              "verified": true
+            }
+          ],
+          "notes": [],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [],
+      "catastrophePage": null,
+      "writingCompanies": [],
+      "rankings": [
+        {
+          "report": "naic-2025-top-25",
+          "line": "homeowners",
+          "rank": 7,
+          "share": 4.57
+        },
+        {
+          "report": "naic-2025-top-25",
+          "line": "auto",
+          "rank": 8,
+          "share": 1.93
+        }
+      ],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://travelers.com/claims/file-claim/individual",
+          "title": "Travelers: file a claim as an individual",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf",
+          "title": "NAIC: 2025 top 25 property and casualty groups by countrywide premium",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "chubb",
+      "name": "Chubb",
+      "legalName": null,
+      "brands": ["Healthy Paws"],
+      "parentGroup": "Chubb Ltd Group",
+      "ids": [
+        {
+          "scheme": "naic-group",
+          "id": "626",
+          "source": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf"
+        }
+      ],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://www.chubb.com/",
+      "domains": ["chubb.com"],
+      "lines": ["auto", "homeowners"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["homeowners", "auto"],
+          "claimsPage": "https://www.chubb.com/us-en/claims/personal-claims.html",
+          "claimsPageVerified": true,
+          "startUrl": "https://www.chubb.com/us-en/claims/personal-claims.html",
+          "startUrlVerified": true,
+          "phones": [
+            {
+              "number": "800-252-4670",
+              "label": "1-800-CLAIMS-0",
+              "hours": "24/7",
+              "verified": true
+            }
+          ],
+          "notes": [
+            "The page's online form is hosted by Chubb's claims vendor (chubb.assured.claims); we link Chubb's own page."
+          ],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [],
+      "catastrophePage": null,
+      "writingCompanies": [],
+      "rankings": [
+        {
+          "report": "naic-2025-top-25",
+          "line": "homeowners",
+          "rank": 8,
+          "share": 2.5
+        }
+      ],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://www.chubb.com/us-en/claims/personal-claims.html",
+          "title": "Chubb: report a claim",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf",
+          "title": "NAIC: 2025 top 25 property and casualty groups by countrywide premium",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "auto-owners",
+      "name": "Auto-Owners Insurance",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": "Auto-Owners Group",
+      "ids": [
+        {
+          "scheme": "naic-group",
+          "id": "280",
+          "source": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf"
+        }
+      ],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://www.auto-owners.com/",
+      "domains": ["auto-owners.com"],
+      "lines": ["auto", "flood", "homeowners"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["homeowners", "auto", "renters", "condo"],
+          "claimsPage": "https://www.auto-owners.com/claims/report-a-claim",
+          "claimsPageVerified": true,
+          "startUrl": null,
+          "startUrlVerified": false,
+          "phones": [
+            {
+              "number": "888-252-4626",
+              "label": "After hours, when your agent is not available",
+              "hours": null,
+              "verified": true
+            }
+          ],
+          "notes": ["Auto-Owners asks you to report to your local agent first."],
+          "checked": "2026-11-21"
+        },
+        {
+          "country": "us",
+          "lines": ["flood"],
+          "claimsPage": "https://www.auto-owners.com/claims/report-a-claim",
+          "claimsPageVerified": true,
+          "startUrl": null,
+          "startUrlVerified": false,
+          "phones": [
+            {
+              "number": "800-233-1131",
+              "label": "Flood claims, if your agent is not available",
+              "hours": null,
+              "verified": true
+            }
+          ],
+          "notes": ["The page links a flood policy site run by a vendor; we do not link it."],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [],
+      "catastrophePage": "https://www.auto-owners.com/claims/catastrophe-claims",
+      "writingCompanies": [],
+      "rankings": [
+        {
+          "report": "naic-2025-top-25",
+          "line": "homeowners",
+          "rank": 9,
+          "share": 2.19
+        },
+        {
+          "report": "naic-2025-top-25",
+          "line": "auto",
+          "rank": 12,
+          "share": 1.39
+        }
+      ],
+      "nfipWriteYourOwn": {
+        "company": "Auto-Owners Insurance Company",
+        "source": "https://agents.floodsmart.gov/write-your-own-flood-insurance-company-list"
+      },
+      "timeLimits": [],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://www.auto-owners.com/claims/report-a-claim",
+          "title": "Auto-Owners: report a claim",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf",
+          "title": "NAIC: 2025 top 25 property and casualty groups by countrywide premium",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://agents.floodsmart.gov/write-your-own-flood-insurance-company-list",
+          "title": "FEMA: Write Your Own company list",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "erie",
+      "name": "Erie Insurance",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": "Erie Insurance Group",
+      "ids": [
+        {
+          "scheme": "naic-group",
+          "id": "213",
+          "source": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf"
+        }
+      ],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://www.erieinsurance.com/",
+      "domains": ["erieinsurance.com"],
+      "lines": ["auto", "homeowners"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["homeowners", "auto", "renters", "condo"],
+          "claimsPage": "https://www.erieinsurance.com/support-center/claims",
+          "claimsPageVerified": false,
+          "startUrl": null,
+          "startUrlVerified": false,
+          "phones": [
+            {
+              "number": "800-367-3743",
+              "label": null,
+              "hours": null,
+              "verified": false,
+              "source": "https://insurance.ky.gov/ppc/Documents/P&C%20TOLL%20FREE%20CLAIMS%20NUMBERS.pdf",
+              "note": "From the Kentucky DOI's undated list."
+            }
+          ],
+          "notes": ["Erie's claims page loads by script; nothing could be read from it on 2026-11-21."],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [],
+      "catastrophePage": null,
+      "writingCompanies": [],
+      "rankings": [
+        {
+          "report": "naic-2025-top-25",
+          "line": "homeowners",
+          "rank": 10,
+          "share": 1.97
+        },
+        {
+          "report": "naic-2025-top-25",
+          "line": "auto",
+          "rank": 11,
+          "share": 1.42
+        }
+      ],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://www.erieinsurance.com/support-center/claims",
+          "title": "Erie: how to file and monitor your claim",
+          "status": "found",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf",
+          "title": "NAIC: 2025 top 25 property and casualty groups by countrywide premium",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://insurance.ky.gov/ppc/Documents/P&C%20TOLL%20FREE%20CLAIMS%20NUMBERS.pdf",
+          "title": "Kentucky Department of Insurance: toll-free numbers for policyholders (undated)",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "nationwide",
+      "name": "Nationwide",
+      "legalName": null,
+      "brands": ["Nationwide Pet"],
+      "parentGroup": "Nationwide Corp Group",
+      "ids": [
+        {
+          "scheme": "naic-group",
+          "id": "140",
+          "source": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf"
+        }
+      ],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://www.nationwide.com/",
+      "domains": ["nationwide.com"],
+      "lines": ["auto", "homeowners"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["homeowners", "auto", "renters", "condo"],
+          "claimsPage": "https://www.nationwide.com/insurance-claims/",
+          "claimsPageVerified": true,
+          "startUrl": "https://claimsservicing.nationwide.com/fileclaim/info/typeofclaim",
+          "startUrlVerified": true,
+          "phones": [
+            {
+              "number": "800-421-3535",
+              "label": null,
+              "hours": null,
+              "verified": false,
+              "source": "https://insurance.ky.gov/ppc/Documents/P&C%20TOLL%20FREE%20CLAIMS%20NUMBERS.pdf",
+              "note": "From the Kentucky DOI's undated list. Not shown on Nationwide's claims page."
+            }
+          ],
+          "notes": [],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [],
+      "catastrophePage": null,
+      "writingCompanies": [],
+      "rankings": [
+        {
+          "report": "naic-2025-top-25",
+          "line": "homeowners",
+          "rank": 11,
+          "share": 1.85
+        },
+        {
+          "report": "naic-2025-top-25",
+          "line": "auto",
+          "rank": 14,
+          "share": 1.1
+        }
+      ],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://www.nationwide.com/insurance-claims/",
+          "title": "Nationwide: file an insurance claim",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf",
+          "title": "NAIC: 2025 top 25 property and casualty groups by countrywide premium",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://insurance.ky.gov/ppc/Documents/P&C%20TOLL%20FREE%20CLAIMS%20NUMBERS.pdf",
+          "title": "Kentucky Department of Insurance: toll-free numbers for policyholders (undated)",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "progressive",
+      "name": "Progressive",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": "Progressive Group",
+      "ids": [
+        {
+          "scheme": "naic-group",
+          "id": "155",
+          "source": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf"
+        }
+      ],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://www.progressive.com/",
+      "domains": ["progressive.com"],
+      "lines": ["auto", "homeowners"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["auto", "homeowners", "renters", "condo"],
+          "claimsPage": "https://www.progressive.com/claims/",
+          "claimsPageVerified": true,
+          "startUrl": "https://www.progressive.com/support/report-a-claim/",
+          "startUrlVerified": true,
+          "phones": [
+            {
+              "number": "800-776-4737",
+              "label": "Claims center",
+              "hours": null,
+              "verified": true
+            }
+          ],
+          "notes": [],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [
+        {
+          "name": "Progressive Mobile App",
+          "ios": null,
+          "android": null,
+          "page": "https://www.progressive.com/mobile-app/"
+        }
+      ],
+      "catastrophePage": "https://www.progressive.com/claims/catastrophe/",
+      "writingCompanies": [],
+      "rankings": [
+        {
+          "report": "naic-2025-top-25",
+          "line": "homeowners",
+          "rank": 12,
+          "share": 1.77
+        },
+        {
+          "report": "naic-2025-top-25",
+          "line": "auto",
+          "rank": 2,
+          "share": 18.6
+        }
+      ],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://www.progressive.com/claims/",
+          "title": "Progressive claims",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf",
+          "title": "NAIC: 2025 top 25 property and casualty groups by countrywide premium",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "geico",
+      "name": "GEICO",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": "Berkshire Hathaway Group",
+      "ids": [
+        {
+          "scheme": "naic-group",
+          "id": "31",
+          "source": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf"
+        }
+      ],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://www.geico.com/",
+      "domains": ["geico.com"],
+      "lines": ["auto"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["auto"],
+          "claimsPage": "https://www.geico.com/claims/",
+          "claimsPageVerified": true,
+          "startUrl": "https://claims.geico.com/ReportClaim",
+          "startUrlVerified": true,
+          "phones": [
+            {
+              "number": "800-841-3000",
+              "label": "Under 'Still need help?' on the claims page",
+              "hours": null,
+              "verified": true
+            }
+          ],
+          "notes": [],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [
+        {
+          "name": "GEICO Mobile",
+          "ios": null,
+          "android": null,
+          "page": null
+        }
+      ],
+      "catastrophePage": "https://www.geico.com/claims/catastrophe-center/",
+      "writingCompanies": [],
+      "rankings": [
+        {
+          "report": "naic-2025-top-25",
+          "line": "auto",
+          "rank": 3,
+          "share": 11.56
+        }
+      ],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [],
+      "notes": ["The NAIC ranks the Berkshire Hathaway group, whose personal auto brand is GEICO."],
+      "sources": [
+        {
+          "url": "https://www.geico.com/claims/",
+          "title": "GEICO claims center",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf",
+          "title": "NAIC: 2025 top 25 property and casualty groups by countrywide premium",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "universal-property",
+      "name": "Universal Property & Casualty",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": "Universal Insurance Holding Group",
+      "ids": [
+        {
+          "scheme": "naic-group",
+          "id": "4663",
+          "source": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf"
+        }
+      ],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://www.universaldirect.com/",
+      "domains": ["universalproperty.com", "universaldirect.com"],
+      "lines": ["homeowners"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["homeowners"],
+          "claimsPage": "https://www.universaldirect.com/claims",
+          "claimsPageVerified": true,
+          "startUrl": "https://universalproperty.com/account/claim/file",
+          "startUrlVerified": true,
+          "phones": [
+            {
+              "number": "800-218-3206",
+              "label": "Claims Department",
+              "hours": "24/7 during high call volumes",
+              "verified": true
+            }
+          ],
+          "notes": [],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [
+        {
+          "name": "UPCIC Mobile",
+          "ios": "https://apps.apple.com/app/upcic-mobile/id1481191005",
+          "android": null,
+          "page": null
+        }
+      ],
+      "catastrophePage": null,
+      "writingCompanies": [],
+      "rankings": [
+        {
+          "report": "naic-2025-top-25",
+          "line": "homeowners",
+          "rank": 13,
+          "share": 1.07
+        }
+      ],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://es.universaldirect.com/Claims",
+          "title": "Universal Direct: claims and service",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf",
+          "title": "NAIC: 2025 top 25 property and casualty groups by countrywide premium",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "pure",
+      "name": "PURE Insurance",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": null,
+      "ids": [],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://www.pureinsurance.com/",
+      "domains": ["pureinsurance.com"],
+      "lines": ["auto", "homeowners"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["homeowners", "auto"],
+          "claimsPage": "https://www.pureinsurance.com/service/claims",
+          "claimsPageVerified": false,
+          "startUrl": null,
+          "startUrlVerified": false,
+          "phones": [],
+          "notes": [
+            "PURE's claims pages load by script; nothing could be read on 2026-11-21. Members can also use https://www.pureinsurance.com/members/claims."
+          ],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [],
+      "catastrophePage": null,
+      "writingCompanies": [],
+      "rankings": [],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [],
+      "notes": ["The research did not confirm which NAIC group PURE reports under."],
+      "sources": [
+        {
+          "url": "https://www.pureinsurance.com/service/claims",
+          "title": "PURE: insurance claims",
+          "status": "found",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "cincinnati",
+      "name": "Cincinnati Insurance",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": "Cincinnati Financial Group",
+      "ids": [
+        {
+          "scheme": "naic-group",
+          "id": "244",
+          "source": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf"
+        }
+      ],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://www.cinfin.com/",
+      "domains": ["cinfin.com"],
+      "lines": ["auto", "business", "homeowners"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["homeowners", "auto"],
+          "claimsPage": "https://www.cinfin.com/claims",
+          "claimsPageVerified": true,
+          "startUrl": "https://onlineservice.cinfin.com/b2c/Account_Self_Service/Login.aspx?redirect=REPORT_CLAIM",
+          "startUrlVerified": true,
+          "phones": [
+            {
+              "number": "877-242-2544",
+              "label": "Claims, anytime, day or night",
+              "hours": "24/7",
+              "verified": true
+            }
+          ],
+          "notes": [],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [
+        {
+          "name": "MyCincinnati",
+          "ios": null,
+          "android": null,
+          "page": "https://www.cinfin.com/mobile"
+        }
+      ],
+      "catastrophePage": null,
+      "writingCompanies": [],
+      "rankings": [
+        {
+          "report": "naic-2025-top-25",
+          "line": "homeowners",
+          "rank": 15,
+          "share": 1.01
+        }
+      ],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://www.cinfin.com/claims",
+          "title": "Cincinnati Insurance claims",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf",
+          "title": "NAIC: 2025 top 25 property and casualty groups by countrywide premium",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "aaa-auto-club-enterprises",
+      "name": "AAA (Auto Club Enterprises)",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": "Auto Club Enterprises Insurance Group",
+      "ids": [
+        {
+          "scheme": "naic-group",
+          "id": "1318",
+          "source": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf"
+        }
+      ],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://www.ace.aaa.com/",
+      "domains": ["aaa.com"],
+      "lines": ["auto", "homeowners"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["auto", "homeowners"],
+          "claimsPage": "https://www.ace.aaa.com/content/ace-www/en/insurance/claims/auto-insurance-claims.html",
+          "claimsPageVerified": true,
+          "startUrl": "https://account.app.ace.aaa.com/",
+          "startUrlVerified": true,
+          "phones": [
+            {
+              "number": "800-672-5246",
+              "label": "Claims reporting",
+              "hours": "24/7",
+              "verified": true
+            }
+          ],
+          "notes": [],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [
+        {
+          "name": "Auto Club app",
+          "ios": null,
+          "android": null,
+          "page": "https://www.ace.aaa.com/automotive/driver-resources/auto-club-app.html"
+        }
+      ],
+      "catastrophePage": "https://www.ace.aaa.com/insurance/claims/auto-insurance-claims/catastrophe.html",
+      "writingCompanies": [],
+      "rankings": [
+        {
+          "report": "naic-2025-top-25",
+          "line": "homeowners",
+          "rank": 16,
+          "share": 0.95
+        },
+        {
+          "report": "naic-2025-top-25",
+          "line": "auto",
+          "rank": 9,
+          "share": 1.9
+        }
+      ],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [],
+      "notes": ["AAA insurance is sold by regional clubs. This record is the ace.aaa.com club family."],
+      "sources": [
+        {
+          "url": "https://www.ace.aaa.com/content/ace-www/en/insurance/claims/auto-insurance-claims.html",
+          "title": "AAA auto insurance claims (ace.aaa.com)",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf",
+          "title": "NAIC: 2025 top 25 property and casualty groups by countrywide premium",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "csaa",
+      "name": "AAA (CSAA Insurance Group)",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": "CSAA Insurance Group",
+      "ids": [
+        {
+          "scheme": "naic-group",
+          "id": "1278",
+          "source": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf"
+        }
+      ],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://mwg.aaa.com/",
+      "domains": ["aaa.com"],
+      "lines": ["auto", "condo", "homeowners", "renters"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["auto", "homeowners", "renters", "condo"],
+          "claimsPage": "https://mwg.aaa.com/insurance/claims",
+          "claimsPageVerified": true,
+          "startUrl": "https://mypolicyclub.digital.csaa-insurance.aaa.com/claims",
+          "startUrlVerified": true,
+          "phones": [
+            {
+              "number": "800-922-8228",
+              "label": "Claims team: car, home, landlord, renters, condo",
+              "hours": null,
+              "verified": true
+            }
+          ],
+          "notes": [],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [],
+      "catastrophePage": null,
+      "writingCompanies": [],
+      "rankings": [
+        {
+          "report": "naic-2025-top-25",
+          "line": "homeowners",
+          "rank": 17,
+          "share": 0.91
+        },
+        {
+          "report": "naic-2025-top-25",
+          "line": "auto",
+          "rank": 13,
+          "share": 1.37
+        }
+      ],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [],
+      "notes": [
+        "Read on the AAA Mountain West Group club's page, which links CSAA's claims portal. Other clubs may show other numbers."
+      ],
+      "sources": [
+        {
+          "url": "https://mwg.aaa.com/insurance/claims",
+          "title": "AAA Mountain West Group: insurance claims",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf",
+          "title": "NAIC: 2025 top 25 property and casualty groups by countrywide premium",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "aaa-auto-club-group",
+      "name": "AAA (The Auto Club Group)",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": "Automobile Club MI Group",
+      "ids": [
+        {
+          "scheme": "naic-group",
+          "id": "55",
+          "source": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf"
+        }
+      ],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://www.acg.aaa.com/",
+      "domains": ["aaa.com"],
+      "lines": ["auto", "condo", "homeowners"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["auto", "homeowners", "condo"],
+          "claimsPage": "https://www.acg.aaa.com/insurance/claim-services.html",
+          "claimsPageVerified": true,
+          "startUrl": "https://www.acg.aaa.com/insurance/claim-services.html",
+          "startUrlVerified": true,
+          "phones": [],
+          "notes": [
+            "The page's online form is hosted by a claims vendor (acg.assured.claims); we link the club's own page.",
+            "No claims phone is labelled on the page."
+          ],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [],
+      "catastrophePage": null,
+      "writingCompanies": [
+        {
+          "name": "Auto Club Insurance Association",
+          "ids": []
+        },
+        {
+          "name": "MemberSelect Insurance Company",
+          "ids": []
+        }
+      ],
+      "rankings": [
+        {
+          "report": "naic-2025-top-25",
+          "line": "homeowners",
+          "rank": 23,
+          "share": 0.68
+        },
+        {
+          "report": "naic-2025-top-25",
+          "line": "auto",
+          "rank": 18,
+          "share": 0.71
+        }
+      ],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://www.acg.aaa.com/insurance/claim-services.html",
+          "title": "AAA (The Auto Club Group): file a claim",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf",
+          "title": "NAIC: 2025 top 25 property and casualty groups by countrywide premium",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "mercury",
+      "name": "Mercury Insurance",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": "Mercury General Group",
+      "ids": [
+        {
+          "scheme": "naic-group",
+          "id": "660",
+          "source": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf"
+        }
+      ],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://www.mercuryinsurance.com/",
+      "domains": ["mercuryinsurance.com"],
+      "lines": ["auto", "homeowners"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["auto", "homeowners"],
+          "claimsPage": "https://www.mercuryinsurance.com/claims",
+          "claimsPageVerified": true,
+          "startUrl": "https://www.mercuryinsurance.com/claims",
+          "startUrlVerified": true,
+          "phones": [
+            {
+              "number": "800-503-3724",
+              "label": "24/7 claims hotline",
+              "hours": "24/7",
+              "verified": true
+            }
+          ],
+          "notes": [],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [
+        {
+          "name": "Mercury App",
+          "ios": null,
+          "android": null,
+          "page": "https://www.mercuryinsurance.com/car-home-insurance-app/"
+        }
+      ],
+      "catastrophePage": "https://www.mercuryinsurance.com/claims/catastrophe-center.html",
+      "writingCompanies": [],
+      "rankings": [
+        {
+          "report": "naic-2025-top-25",
+          "line": "homeowners",
+          "rank": 18,
+          "share": 0.89
+        },
+        {
+          "report": "naic-2025-top-25",
+          "line": "auto",
+          "rank": 15,
+          "share": 0.96
+        }
+      ],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://www.mercuryinsurance.com/claims",
+          "title": "Mercury: file and manage a claim",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf",
+          "title": "NAIC: 2025 top 25 property and casualty groups by countrywide premium",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "florida-peninsula",
+      "name": "Florida Peninsula Insurance",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": "Florida Peninsula Holdings Group",
+      "ids": [
+        {
+          "scheme": "naic-group",
+          "id": "4769",
+          "source": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf"
+        }
+      ],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://www.floridapeninsula.com/",
+      "domains": ["floridapeninsula.com"],
+      "lines": ["homeowners"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["homeowners"],
+          "claimsPage": "https://www.floridapeninsula.com/claims",
+          "claimsPageVerified": true,
+          "startUrl": null,
+          "startUrlVerified": false,
+          "phones": [
+            {
+              "number": "866-549-9672",
+              "label": "Call us first if you have a loss",
+              "hours": null,
+              "verified": true
+            }
+          ],
+          "notes": ["The page's online links did not lead anywhere on 2026-11-21."],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [],
+      "catastrophePage": null,
+      "writingCompanies": [],
+      "rankings": [
+        {
+          "report": "naic-2025-top-25",
+          "line": "homeowners",
+          "rank": 20,
+          "share": 0.78
+        }
+      ],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://www.floridapeninsula.com/claims",
+          "title": "Florida Peninsula: claims",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf",
+          "title": "NAIC: 2025 top 25 property and casualty groups by countrywide premium",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "amica",
+      "name": "Amica",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": "Amica Mutual Group",
+      "ids": [
+        {
+          "scheme": "naic-group",
+          "id": "28",
+          "source": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf"
+        }
+      ],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://www.amica.com/",
+      "domains": ["amica.com"],
+      "lines": ["auto", "homeowners", "life", "umbrella"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["auto", "homeowners", "umbrella"],
+          "claimsPage": "https://www.amica.com/en/claim-center.html",
+          "claimsPageVerified": true,
+          "startUrl": "https://www.amica.com/customers/claims/fnol/intro",
+          "startUrlVerified": true,
+          "phones": [
+            {
+              "number": "800-242-6422",
+              "label": "Auto, home, marine and umbrella",
+              "hours": null,
+              "verified": true
+            }
+          ],
+          "notes": [],
+          "checked": "2026-11-21"
+        },
+        {
+          "country": "us",
+          "lines": ["life"],
+          "claimsPage": "https://www.amica.com/en/claim-center.html",
+          "claimsPageVerified": true,
+          "startUrl": "https://www.amica.com/customers/claims/fnol/prelogin/intro",
+          "startUrlVerified": true,
+          "phones": [
+            {
+              "number": "800-234-5433",
+              "label": "Life",
+              "hours": null,
+              "verified": true
+            }
+          ],
+          "notes": [],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [
+        {
+          "name": "Amica",
+          "ios": "https://apps.apple.com/us/app/amica/id401000907",
+          "android": "https://play.google.com/store/apps/details?id=com.fivemobile.amica.fnol",
+          "page": null
+        }
+      ],
+      "catastrophePage": "https://www.amica.com/resources/severe-weather",
+      "writingCompanies": [],
+      "rankings": [
+        {
+          "report": "naic-2025-top-25",
+          "line": "homeowners",
+          "rank": 21,
+          "share": 0.7
+        },
+        {
+          "report": "naic-2025-top-25",
+          "line": "auto",
+          "rank": 21,
+          "share": 0.44
+        }
+      ],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://www.amica.com/en/claim-center.html",
+          "title": "Amica claim center",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf",
+          "title": "NAIC: 2025 top 25 property and casualty groups by countrywide premium",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "hartford",
+      "name": "The Hartford",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": "Hartford Fire & Casualty Group",
+      "ids": [
+        {
+          "scheme": "naic-group",
+          "id": "91",
+          "source": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf"
+        }
+      ],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://www.thehartford.com/",
+      "domains": ["thehartford.com"],
+      "lines": ["auto", "business", "homeowners", "renters"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["auto"],
+          "claimsPage": "https://www.thehartford.com/claims",
+          "claimsPageVerified": true,
+          "startUrl": "https://www.thehartford.com/car-insurance/claims",
+          "startUrlVerified": true,
+          "phones": [
+            {
+              "number": "800-243-5860",
+              "label": null,
+              "hours": null,
+              "verified": false,
+              "source": "https://insurance.ky.gov/ppc/Documents/P&C%20TOLL%20FREE%20CLAIMS%20NUMBERS.pdf",
+              "note": "From the Kentucky DOI's undated list. Not shown on the claims page."
+            }
+          ],
+          "notes": [],
+          "checked": "2026-11-21"
+        },
+        {
+          "country": "us",
+          "lines": ["homeowners", "renters"],
+          "claimsPage": "https://www.thehartford.com/claims",
+          "claimsPageVerified": true,
+          "startUrl": "https://www.thehartford.com/homeowners-insurance/claims",
+          "startUrlVerified": true,
+          "phones": [],
+          "notes": [],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [
+        {
+          "name": "The Hartford",
+          "ios": "https://apps.apple.com/app/the-hartford/id6450317375",
+          "android": "https://play.google.com/store/apps/details?id=com.thehartford.mobile",
+          "page": null
+        }
+      ],
+      "catastrophePage": "https://www.thehartford.com/claims/catastrophe-claims-operation",
+      "writingCompanies": [],
+      "rankings": [
+        {
+          "report": "naic-2025-top-25",
+          "line": "homeowners",
+          "rank": 22,
+          "share": 0.69
+        },
+        {
+          "report": "naic-2025-top-25",
+          "line": "auto",
+          "rank": 19,
+          "share": 0.62
+        }
+      ],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [],
+      "notes": ["Sells the AARP auto and home programs."],
+      "sources": [
+        {
+          "url": "https://www.thehartford.com/claims",
+          "title": "The Hartford claim center",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf",
+          "title": "NAIC: 2025 top 25 property and casualty groups by countrywide premium",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://insurance.ky.gov/ppc/Documents/P&C%20TOLL%20FREE%20CLAIMS%20NUMBERS.pdf",
+          "title": "Kentucky Department of Insurance: toll-free numbers for policyholders (undated)",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "slide-insurance",
+      "name": "Slide Insurance",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": "Slide Insurance Holdings Group",
+      "ids": [
+        {
+          "scheme": "naic-group",
+          "id": "5101",
+          "source": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf"
+        }
+      ],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://www.slideinsurance.com/",
+      "domains": ["slideinsurance.com"],
+      "lines": ["homeowners"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["homeowners"],
+          "claimsPage": "https://www.slideinsurance.com/claims",
+          "claimsPageVerified": true,
+          "startUrl": "https://www.slideinsurance.com/claims",
+          "startUrlVerified": true,
+          "phones": [
+            {
+              "number": "866-230-3758",
+              "label": null,
+              "hours": null,
+              "verified": true
+            }
+          ],
+          "notes": ["The page's online form is hosted by a claims vendor; we link Slide's own page."],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [
+        {
+          "name": "Slide Insurance",
+          "ios": "https://apps.apple.com/us/app/slide-insurance/id6593688726",
+          "android": "https://play.google.com/store/apps/details?id=com.slideinsurance.myslide.portal",
+          "page": null
+        }
+      ],
+      "catastrophePage": null,
+      "writingCompanies": [],
+      "rankings": [
+        {
+          "report": "naic-2025-top-25",
+          "line": "homeowners",
+          "rank": 24,
+          "share": 0.66
+        }
+      ],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://www.slideinsurance.com/claims",
+          "title": "Slide claims center",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf",
+          "title": "NAIC: 2025 top 25 property and casualty groups by countrywide premium",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "country-financial",
+      "name": "COUNTRY Financial",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": "Country Insurance & Financial Services Group",
+      "ids": [
+        {
+          "scheme": "naic-group",
+          "id": "50",
+          "source": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf"
+        }
+      ],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://countryfinancial.com/",
+      "domains": ["countryfinancial.com"],
+      "lines": ["auto", "homeowners"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["auto", "homeowners"],
+          "claimsPage": "https://countryfinancial.com/en/claims-support.html",
+          "claimsPageVerified": true,
+          "startUrl": null,
+          "startUrlVerified": false,
+          "phones": [
+            {
+              "number": "866-268-6879",
+              "label": "866-COUNTRY",
+              "hours": null,
+              "verified": true
+            }
+          ],
+          "notes": ["To file online, sign in to your account and choose Claim."],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [],
+      "catastrophePage": null,
+      "writingCompanies": [],
+      "rankings": [
+        {
+          "report": "naic-2025-top-25",
+          "line": "homeowners",
+          "rank": 25,
+          "share": 0.65
+        },
+        {
+          "report": "naic-2025-top-25",
+          "line": "auto",
+          "rank": 23,
+          "share": 0.42
+        }
+      ],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://countryfinancial.com/en/claims-support.html",
+          "title": "COUNTRY Financial: claims overview",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf",
+          "title": "NAIC: 2025 top 25 property and casualty groups by countrywide premium",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "dairyland",
+      "name": "Dairyland (Sentry)",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": "Sentry Insurance Group",
+      "ids": [
+        {
+          "scheme": "naic-group",
+          "id": "169",
+          "source": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf"
+        }
+      ],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://dairylandinsurance.com/",
+      "domains": ["dairylandinsurance.com"],
+      "lines": ["auto", "motorcycle"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["auto", "motorcycle"],
+          "claimsPage": "https://dairylandinsurance.com/claims",
+          "claimsPageVerified": true,
+          "startUrl": "https://claims.dairylandinsurance.com/?reportaclaim&step=beforeyoubegin",
+          "startUrlVerified": true,
+          "phones": [
+            {
+              "number": "800-334-0090",
+              "label": null,
+              "hours": null,
+              "verified": true
+            }
+          ],
+          "notes": [],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [
+        {
+          "name": "Dairyland",
+          "ios": "https://apps.apple.com/us/app/dairyland-manage-policies/id1097543360",
+          "android": "https://play.google.com/store/apps/details?id=com.sentry.pl.customer.dairylandapp",
+          "page": null
+        }
+      ],
+      "catastrophePage": null,
+      "writingCompanies": [],
+      "rankings": [
+        {
+          "report": "naic-2025-top-25",
+          "line": "auto",
+          "rank": 16,
+          "share": 0.83
+        }
+      ],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [],
+      "notes": ["Underwritten by a member of the Sentry Insurance Group, the page says."],
+      "sources": [
+        {
+          "url": "https://dairylandinsurance.com/claims",
+          "title": "Dairyland insurance claims center",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf",
+          "title": "NAIC: 2025 top 25 property and casualty groups by countrywide premium",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "kemper",
+      "name": "Kemper",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": "Kemper Corp Group",
+      "ids": [
+        {
+          "scheme": "naic-group",
+          "id": "215",
+          "source": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf"
+        }
+      ],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://www.kemper.com/",
+      "domains": ["kemper.com"],
+      "lines": ["auto", "homeowners"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["auto"],
+          "claimsPage": "https://www.kemper.com/claims/report-a-claim",
+          "claimsPageVerified": true,
+          "startUrl": "https://customer.kemper.com/claims/report/auto?lang=en",
+          "startUrlVerified": true,
+          "phones": [
+            {
+              "number": "800-353-6737",
+              "label": "New auto, home and commercial auto claims",
+              "hours": "Mon to Fri 8am to 7pm CT, Sat 11am to 6pm CT",
+              "verified": true
+            }
+          ],
+          "notes": [],
+          "checked": "2026-11-21"
+        },
+        {
+          "country": "us",
+          "lines": ["homeowners"],
+          "claimsPage": "https://www.kemper.com/claims/report-a-claim",
+          "claimsPageVerified": true,
+          "startUrl": null,
+          "startUrlVerified": false,
+          "phones": [
+            {
+              "number": "800-353-6737",
+              "label": "Property claims, by phone only",
+              "hours": "Mon to Fri 8am to 7pm CT, Sat 11am to 6pm CT",
+              "verified": true
+            }
+          ],
+          "notes": [],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [],
+      "catastrophePage": null,
+      "writingCompanies": [],
+      "rankings": [
+        {
+          "report": "naic-2025-top-25",
+          "line": "auto",
+          "rank": 17,
+          "share": 0.8
+        }
+      ],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://www.kemper.com/claims/report-a-claim",
+          "title": "Kemper: report a claim",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf",
+          "title": "NAIC: 2025 top 25 property and casualty groups by countrywide premium",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "njm",
+      "name": "NJM Insurance",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": "New Jersey Manufacturers Group",
+      "ids": [
+        {
+          "scheme": "naic-group",
+          "id": "708",
+          "source": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf"
+        }
+      ],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://www.njm.com/",
+      "domains": ["njm.com"],
+      "lines": ["auto", "homeowners", "renters", "umbrella"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["auto", "homeowners", "umbrella", "renters"],
+          "claimsPage": "https://www.njm.com/contact/claims",
+          "claimsPageVerified": true,
+          "startUrl": "https://www.njm.com/insurance/claims",
+          "startUrlVerified": true,
+          "phones": [
+            {
+              "number": "800-367-6564",
+              "label": "Auto, home and umbrella",
+              "hours": "24/7",
+              "verified": true
+            }
+          ],
+          "notes": [],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [],
+      "catastrophePage": "https://www.njm.com/storm-center",
+      "writingCompanies": [],
+      "rankings": [
+        {
+          "report": "naic-2025-top-25",
+          "line": "auto",
+          "rank": 20,
+          "share": 0.47
+        }
+      ],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://www.njm.com/contact/claims",
+          "title": "NJM: claims contacts",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf",
+          "title": "NAIC: 2025 top 25 property and casualty groups by countrywide premium",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "shelter",
+      "name": "Shelter Insurance",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": "Shelter Insurance Group",
+      "ids": [
+        {
+          "scheme": "naic-group",
+          "id": "123",
+          "source": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf"
+        }
+      ],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://support.shelterinsurance.com/",
+      "domains": ["shelterinsurance.com"],
+      "lines": ["auto", "homeowners"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["auto", "homeowners"],
+          "claimsPage": "https://support.shelterinsurance.com/claims/claimscentral/",
+          "claimsPageVerified": true,
+          "startUrl": "https://www.shelterinsurance.com/CA/claims/file",
+          "startUrlVerified": true,
+          "phones": [
+            {
+              "number": "800-743-5837",
+              "label": "1-800-SHELTER",
+              "hours": null,
+              "verified": true
+            }
+          ],
+          "notes": [],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [
+        {
+          "name": "Shelter Mobile App",
+          "ios": null,
+          "android": null,
+          "page": "https://support.shelterinsurance.com/mobileapps/"
+        }
+      ],
+      "catastrophePage": "https://support.shelterinsurance.com/claims/stormclaims/",
+      "writingCompanies": [],
+      "rankings": [
+        {
+          "report": "naic-2025-top-25",
+          "line": "auto",
+          "rank": 22,
+          "share": 0.43
+        }
+      ],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://support.shelterinsurance.com/claims/claimscentral/",
+          "title": "Shelter claims central",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf",
+          "title": "NAIC: 2025 top 25 property and casualty groups by countrywide premium",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "mapfre",
+      "name": "MAPFRE Insurance",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": "MAPFRE Insurance Group",
+      "ids": [
+        {
+          "scheme": "naic-group",
+          "id": "411",
+          "source": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf"
+        }
+      ],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://www.mapfreinsurance.com/",
+      "domains": ["mapfreinsurance.com"],
+      "lines": ["auto", "homeowners"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["homeowners"],
+          "claimsPage": "https://www.mapfreinsurance.com/property-claims/",
+          "claimsPageVerified": true,
+          "startUrl": null,
+          "startUrlVerified": false,
+          "phones": [
+            {
+              "number": "877-224-5677",
+              "label": "24-hour claim reporting line",
+              "hours": "24/7",
+              "verified": true
+            }
+          ],
+          "notes": [],
+          "checked": "2026-11-21"
+        },
+        {
+          "country": "us",
+          "lines": ["auto"],
+          "claimsPage": "https://www.mapfreinsurance.com/auto-claims/",
+          "claimsPageVerified": false,
+          "startUrl": null,
+          "startUrlVerified": false,
+          "phones": [],
+          "notes": [],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [],
+      "catastrophePage": null,
+      "writingCompanies": [],
+      "rankings": [
+        {
+          "report": "naic-2025-top-25",
+          "line": "auto",
+          "rank": 24,
+          "share": 0.42
+        }
+      ],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://www.mapfreinsurance.com/property-claims/",
+          "title": "MAPFRE: property claims",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf",
+          "title": "NAIC: 2025 top 25 property and casualty groups by countrywide premium",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "hanover",
+      "name": "The Hanover",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": "The Hanover Insurance Group",
+      "ids": [
+        {
+          "scheme": "naic-group",
+          "id": "88",
+          "source": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf"
+        }
+      ],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://www.hanover.com/",
+      "domains": ["hanover.com"],
+      "lines": ["auto", "business", "homeowners"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["auto", "homeowners"],
+          "claimsPage": "https://www.hanover.com/claims",
+          "claimsPageVerified": true,
+          "startUrl": "https://www.hanover.com/report-claim-online",
+          "startUrlVerified": true,
+          "phones": [
+            {
+              "number": "800-628-0250",
+              "label": "Claims, with '24/7 access to real people'",
+              "hours": "24/7",
+              "verified": true
+            }
+          ],
+          "notes": [],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [
+        {
+          "name": "Hanover Mobile",
+          "ios": null,
+          "android": null,
+          "page": "https://www.hanover.com/hanover-mobile"
+        }
+      ],
+      "catastrophePage": null,
+      "writingCompanies": [],
+      "rankings": [
+        {
+          "report": "naic-2025-top-25",
+          "line": "auto",
+          "rank": 25,
+          "share": 0.41
+        }
+      ],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://www.hanover.com/claims",
+          "title": "The Hanover: claims",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf",
+          "title": "NAIC: 2025 top 25 property and casualty groups by countrywide premium",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "safeco",
+      "name": "Safeco",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": "Liberty Mutual Group",
+      "ids": [],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://libertymutual.com/",
+      "domains": ["safeco.com", "libertymutual.com"],
+      "lines": ["auto", "homeowners"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["homeowners", "auto"],
+          "claimsPage": "https://libertymutual.com/claims-center",
+          "claimsPageVerified": true,
+          "startUrl": "https://fileaclaim.libertymutual.com/",
+          "startUrlVerified": true,
+          "phones": [
+            {
+              "number": "800-332-3226",
+              "label": null,
+              "hours": null,
+              "verified": false,
+              "source": "https://insurance.ky.gov/ppc/Documents/P&C%20TOLL%20FREE%20CLAIMS%20NUMBERS.pdf",
+              "note": "From the Kentucky DOI's undated list."
+            }
+          ],
+          "notes": ["safeco.com/claims redirects to Liberty Mutual's claims center (checked 2026-11-21)."],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [],
+      "catastrophePage": null,
+      "writingCompanies": [],
+      "rankings": [],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://safeco.com/claims",
+          "title": "Safeco claims (redirects to Liberty Mutual)",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://libertymutual.com/claims-center",
+          "title": "Liberty Mutual claims center",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://insurance.ky.gov/ppc/Documents/P&C%20TOLL%20FREE%20CLAIMS%20NUMBERS.pdf",
+          "title": "Kentucky Department of Insurance: toll-free numbers for policyholders (undated)",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "lemonade",
+      "name": "Lemonade",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": null,
+      "ids": [],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://www.lemonade.com/",
+      "domains": ["lemonade.com"],
+      "lines": ["auto", "homeowners", "life", "pet", "renters"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["renters", "homeowners", "condo", "pet", "auto"],
+          "claimsPage": "https://www.lemonade.com/claims",
+          "claimsPageVerified": true,
+          "startUrl": "https://www.lemonade.com/claims",
+          "startUrlVerified": true,
+          "phones": [],
+          "notes": [
+            "File in the Lemonade app with the 'File a Claim' button. The page gives no claims phone."
+          ],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [
+        {
+          "name": "Lemonade",
+          "ios": "https://apps.apple.com/US/app/id1055653645",
+          "android": null,
+          "page": null
+        }
+      ],
+      "catastrophePage": null,
+      "writingCompanies": [
+        {
+          "name": "Lemonade Insurance Company",
+          "ids": []
+        },
+        {
+          "name": "Metromile Insurance Company",
+          "ids": []
+        },
+        {
+          "name": "Home State County Mutual Insurance Company (Texas car policies)",
+          "ids": []
+        },
+        {
+          "name": "Banner Life Insurance Company (life)",
+          "ids": []
+        }
+      ],
+      "rankings": [],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [],
+      "notes": ["Some home policies are written by Homesite group companies, the page says."],
+      "sources": [
+        {
+          "url": "https://www.lemonade.com/claims",
+          "title": "Lemonade: how claims work",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "hippo",
+      "name": "Hippo",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": null,
+      "ids": [],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://www.hippo.com/",
+      "domains": ["hippo.com", "myhippo.com"],
+      "lines": ["homeowners"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["homeowners"],
+          "claimsPage": "https://www.hippo.com/claim",
+          "claimsPageVerified": true,
+          "startUrl": "https://myhippo.com/account/login",
+          "startUrlVerified": true,
+          "phones": [
+            {
+              "number": "855-999-9746",
+              "label": "Claims",
+              "hours": null,
+              "verified": true
+            }
+          ],
+          "notes": ["Not insured through Hippo? The page gives (800) 585-0705 to find your carrier."],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [
+        {
+          "name": "Hippo Home",
+          "ios": "https://apps.apple.com/us/app/hippo/id1565212096",
+          "android": "https://play.google.com/store/apps/details?id=com.hippo.insurance",
+          "page": null
+        }
+      ],
+      "catastrophePage": null,
+      "writingCompanies": [],
+      "rankings": [],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://www.hippo.com/claim",
+          "title": "Hippo claims",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "kin",
+      "name": "Kin Insurance",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": null,
+      "ids": [],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://www.kin.com/",
+      "domains": ["kin.com"],
+      "lines": ["homeowners"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["homeowners"],
+          "claimsPage": "https://www.kin.com/faq/how-to-file-a-claim",
+          "claimsPageVerified": true,
+          "startUrl": null,
+          "startUrlVerified": false,
+          "phones": [
+            {
+              "number": "888-487-9048",
+              "label": "Header",
+              "hours": null,
+              "verified": true
+            },
+            {
+              "number": "855-717-0022",
+              "label": "Footer",
+              "hours": null,
+              "verified": true
+            }
+          ],
+          "notes": [
+            "The page says claims can usually be filed online and links https://www.kin.com/claims/, which was not read."
+          ],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [],
+      "catastrophePage": null,
+      "writingCompanies": [],
+      "rankings": [],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://www.kin.com/faq/how-to-file-a-claim",
+          "title": "Kin: how to file a home insurance claim",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "assurant",
+      "name": "Assurant",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": "Assurant Inc Group",
+      "ids": [
+        {
+          "scheme": "naic-group",
+          "id": "19",
+          "source": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf"
+        }
+      ],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://assurant.com/",
+      "domains": ["assurant.com"],
+      "lines": ["flood", "renters"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["renters"],
+          "claimsPage": "https://assurant.com/claims-and-support/renters-insurance",
+          "claimsPageVerified": true,
+          "startUrl": "https://assurant.com/claims-and-support/renters-insurance",
+          "startUrlVerified": true,
+          "phones": [
+            {
+              "number": "888-260-7736",
+              "label": "Renters claims",
+              "hours": "Mon to Fri 8am to 8pm ET",
+              "verified": true
+            }
+          ],
+          "notes": ["The online form is on a separate Assurant policy site; we link Assurant's own page."],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [],
+      "catastrophePage": "https://www.assurant.com/disaster-claims-support",
+      "writingCompanies": [],
+      "rankings": [],
+      "nfipWriteYourOwn": {
+        "company": "American Bankers Insurance Company of Florida, DBA: Assurant",
+        "source": "https://agents.floodsmart.gov/write-your-own-flood-insurance-company-list"
+      },
+      "timeLimits": [],
+      "notes": [
+        "The NAIC group code is from the 2025 top 25 for other liability, where Assurant ranks 23rd."
+      ],
+      "sources": [
+        {
+          "url": "https://assurant.com/claims-and-support/renters-insurance",
+          "title": "Assurant: file a renters claim",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf",
+          "title": "NAIC: 2025 top 25 property and casualty groups by countrywide premium",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://agents.floodsmart.gov/write-your-own-flood-insurance-company-list",
+          "title": "FEMA: Write Your Own company list",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "trupanion",
+      "name": "Trupanion",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": null,
+      "ids": [],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://trupanion.com/",
+      "domains": ["trupanion.com"],
+      "lines": ["pet"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["pet"],
+          "claimsPage": "https://trupanion.com/site/download/claim-form",
+          "claimsPageVerified": true,
+          "startUrl": null,
+          "startUrlVerified": false,
+          "phones": [],
+          "notes": [
+            "If your vet takes Trupanion's VetDirect Pay, the vet sends the invoice. Otherwise upload it in your account, or email the claim form."
+          ],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [
+        {
+          "name": "Trupanion",
+          "ios": "https://apps.apple.com/us/app/id1510455128",
+          "android": null,
+          "page": null
+        }
+      ],
+      "catastrophePage": null,
+      "writingCompanies": [],
+      "rankings": [],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://trupanion.com/site/download/claim-form",
+          "title": "Trupanion: pet insurance claims",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "healthy-paws",
+      "name": "Healthy Paws",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": null,
+      "ids": [],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://healthypawspetinsurance.com/",
+      "domains": ["healthypawspetinsurance.com"],
+      "lines": ["pet"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["pet"],
+          "claimsPage": "https://healthypawspetinsurance.com/pet-insurance-claims",
+          "claimsPageVerified": true,
+          "startUrl": "https://myaccount.healthypawspetinsurance.com/login",
+          "startUrlVerified": true,
+          "phones": [
+            {
+              "number": "855-898-8991",
+              "label": null,
+              "hours": null,
+              "verified": true
+            }
+          ],
+          "notes": ["Photograph the invoice and upload it; no form is needed."],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [
+        {
+          "name": "Healthy Paws Pet Insurance",
+          "ios": "https://itunes.apple.com/us/app/healthy-paws-pet-insurance/id849105071",
+          "android": "https://play.google.com/store/apps/details?id=com.healthypaws.android",
+          "page": null
+        }
+      ],
+      "catastrophePage": null,
+      "writingCompanies": [],
+      "rankings": [],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [
+        {
+          "text": "Submit the claim within 90 days of the invoice date.",
+          "source": "https://healthypawspetinsurance.com/pet-insurance-claims"
+        }
+      ],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://healthypawspetinsurance.com/pet-insurance-claims",
+          "title": "Healthy Paws: pet insurance claims",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "embrace",
+      "name": "Embrace",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": null,
+      "ids": [],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://www.embracepetinsurance.com/",
+      "domains": ["embracepetinsurance.com"],
+      "lines": ["pet"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["pet"],
+          "claimsPage": "https://www.embracepetinsurance.com/claims",
+          "claimsPageVerified": true,
+          "startUrl": "https://my.embracepetinsurance.com/#/Login",
+          "startUrlVerified": true,
+          "phones": [
+            {
+              "number": "800-511-9172",
+              "label": null,
+              "hours": null,
+              "verified": true
+            }
+          ],
+          "notes": [],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [
+        {
+          "name": "Embrace Pet Insurance",
+          "ios": "https://apps.apple.com/us/app/embrace-pet-insurance/id1446529885",
+          "android": "https://play.google.com/store/apps/details?id=com.embracepetinsurance.embracepetinsurance",
+          "page": null
+        }
+      ],
+      "catastrophePage": null,
+      "writingCompanies": [],
+      "rankings": [],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [
+        {
+          "text": "Submit within your policy term plus 60 days after renewal.",
+          "source": "https://www.embracepetinsurance.com/claims"
+        }
+      ],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://www.embracepetinsurance.com/claims",
+          "title": "Embrace: pet insurance claims",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "pets-best",
+      "name": "Pets Best",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": null,
+      "ids": [],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://petsbest.com/",
+      "domains": ["petsbest.com"],
+      "lines": ["pet"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["pet"],
+          "claimsPage": "https://petsbest.com/claims",
+          "claimsPageVerified": true,
+          "startUrl": "https://petsbest.com/customerportal/claim/SubmitClaimStep1",
+          "startUrlVerified": true,
+          "phones": [
+            {
+              "number": "877-738-7237",
+              "label": "Customer care",
+              "hours": "Mon to Fri 6am to 7pm, Sat 6am to 2pm MT",
+              "verified": true
+            }
+          ],
+          "notes": [],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [
+        {
+          "name": "Pets Best",
+          "ios": null,
+          "android": null,
+          "page": "https://petsbest.com/pet-insurance-mobile-app"
+        }
+      ],
+      "catastrophePage": null,
+      "writingCompanies": [],
+      "rankings": [],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://petsbest.com/claims",
+          "title": "Pets Best: pet insurance claims",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "nationwide-pet",
+      "name": "Nationwide Pet Insurance",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": "Nationwide",
+      "ids": [],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://www.petinsurance.com/",
+      "domains": ["petinsurance.com"],
+      "lines": ["pet"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["pet"],
+          "claimsPage": "https://www.petinsurance.com/submit-claim",
+          "claimsPageVerified": true,
+          "startUrl": "https://my.petinsurance.com/",
+          "startUrlVerified": true,
+          "phones": [
+            {
+              "number": "800-540-2016",
+              "label": "Main number",
+              "hours": null,
+              "verified": true
+            }
+          ],
+          "notes": [],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [],
+      "catastrophePage": null,
+      "writingCompanies": [],
+      "rankings": [],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://www.petinsurance.com/submit-claim",
+          "title": "Nationwide Pet Insurance: pet insurance claims",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "fetch",
+      "name": "Fetch Pet Insurance",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": null,
+      "ids": [],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://fetchpet.com/",
+      "domains": ["fetchpet.com"],
+      "lines": ["pet"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["pet"],
+          "claimsPage": "https://fetchpet.com/claims",
+          "claimsPageVerified": true,
+          "startUrl": "https://my.fetchpet.com/",
+          "startUrlVerified": true,
+          "phones": [
+            {
+              "number": "866-509-0163",
+              "label": null,
+              "hours": null,
+              "verified": true
+            }
+          ],
+          "notes": [],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [
+        {
+          "name": "Fetch Pet Insurance",
+          "ios": "https://apps.apple.com/us/app/fetch-pet-insurance/id925165009",
+          "android": "https://play.google.com/store/apps/details?id=com.gopetplan.petplanclaims",
+          "page": null
+        }
+      ],
+      "catastrophePage": null,
+      "writingCompanies": [],
+      "rankings": [],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [
+        {
+          "text": "Submit claims within 90 days of the vet visit.",
+          "source": "https://fetchpet.com/claims"
+        }
+      ],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://fetchpet.com/claims",
+          "title": "Fetch Pet Insurance: pet insurance claims",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "figo",
+      "name": "Figo Pet Insurance",
+      "legalName": null,
+      "brands": [],
+      "parentGroup": null,
+      "ids": [],
+      "domicile": null,
+      "licensed": [
+        {
+          "country": "us",
+          "regions": null
+        }
+      ],
+      "website": "https://figopetinsurance.com/",
+      "domains": ["figopetinsurance.com"],
+      "lines": ["pet"],
+      "claims": [
+        {
+          "country": "us",
+          "lines": ["pet"],
+          "claimsPage": "https://figopetinsurance.com/blog/figo-guide-claims",
+          "claimsPageVerified": true,
+          "startUrl": null,
+          "startUrlVerified": false,
+          "phones": [
+            {
+              "number": "844-738-3446",
+              "label": "Customer service",
+              "hours": null,
+              "verified": true
+            }
+          ],
+          "notes": ["Claims are filed in Figo's Pet Cloud (mypetcloud.com)."],
+          "checked": "2026-11-21"
+        }
+      ],
+      "apps": [],
+      "catastrophePage": null,
+      "writingCompanies": [],
+      "rankings": [],
+      "nfipWriteYourOwn": null,
+      "timeLimits": [],
+      "notes": [],
+      "sources": [
+        {
+          "url": "https://figopetinsurance.com/blog/figo-guide-claims",
+          "title": "Figo Pet Insurance: pet insurance claims",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    }
+  ]
+}

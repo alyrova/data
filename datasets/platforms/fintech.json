@@ -1,0 +1,1811 @@
+{
+  "run": "fintech",
+  "doc": "fintech-connectors.md",
+  "note": "Records whose base run is this one. A record listed by several runs is here once; its `runs` lists them all.",
+  "records": [
+    {
+      "id": "akoya",
+      "name": "Akoya Data Access Network",
+      "vendor": "Akoya",
+      "audiences": ["consumer", "business"],
+      "category": "aggregators",
+      "subcategory": "FDX API network",
+      "url": "https://akoya.com",
+      "apiReference": "https://docs.akoya.com/docs",
+      "standards": ["fdx"],
+      "auth": ["oauth2"],
+      "changeFeed": "Notifications API",
+      "sandbox": "sandbox data and test users",
+      "access": "Data Recipient Hub; production access guide (not opened)",
+      "pricing": {
+        "model": null,
+        "notes": "Fees for data recipients not on the docs page.",
+        "source": {
+          "url": "https://docs.akoya.com/docs",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "note": "No count read."
+      },
+      "regions": ["US", "us"],
+      "dataProvided": [
+        "accounts",
+        "balances",
+        "transactions",
+        "investments with holdings, vesting, tax lots",
+        "customers",
+        "payments (ACH, RTP)",
+        "statement PDFs",
+        "tax forms (JSON or PDF)",
+        "investments",
+        "statements",
+        "tax documents"
+      ],
+      "alyrovaUse": [
+        "statements and tax documents",
+        "investment data at member institutions",
+        "a bank-owned, FDX route that avoids credential sharing; Capital One is an owner"
+      ],
+      "vision": "next",
+      "buildPhase": 6,
+      "recommendation": "Reach through an aggregator first; consider direct data-recipient access at volume.",
+      "connectorStatus": "not planned",
+      "risks": [
+        "fees unknown",
+        "coverage limited to member institutions",
+        "coverage per institution not confirmed"
+      ],
+      "sources": [
+        {
+          "url": "https://docs.akoya.com/docs",
+          "title": "Akoya docs",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://www.emarketer.com/content/jpmorgan-open-banking-fees-plaid-yodlee-morningstar",
+          "title": "eMarketer: JPMorgan open banking fees (third-party)",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://akoya.com/fintechs",
+          "title": "Akoya for fintechs",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://www.businesswire.com/news/home/20200220005175/en/",
+          "title": "Business Wire: Akoya launch and owners (2020)",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "depth": "deep",
+      "mergeNote": "Listed by 2 research runs (fintech, consumer); merged into one record on import (2026-11-21), with the fintech record as the base.",
+      "runs": ["consumer", "fintech"]
+    },
+    {
+      "id": "belvo",
+      "name": "Belvo",
+      "vendor": "Belvo",
+      "audiences": ["consumer", "business"],
+      "category": "aggregators",
+      "subcategory": "Open Finance Brasil, Mexico, Colombia",
+      "url": "https://belvo.com",
+      "apiReference": null,
+      "standards": ["open finance brasil"],
+      "auth": ["api-key"],
+      "changeFeed": "not checked",
+      "sandbox": null,
+      "access": "sales",
+      "pricing": {
+        "model": "plan-based",
+        "notes": "Third-party forum post (2026-05-21): about R$6,000 per month entry. Not from Belvo.",
+        "source": {
+          "url": "https://www.tabnews.com.br/GuilhermeVieira/estou-desenvolvendo-um-app-de-financas-pessoais-e-nao-consigo-pagar-o-open-finance-pluggy-r2-5k-mes-belvo-r6k-mes-tecnospeed-r1-5k-de-entrada-r540",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "note": "No count read."
+      },
+      "regions": ["BR", "MX", "CO"],
+      "dataProvided": [
+        "regulated Open Finance data",
+        "enrichment (categorisation, income verification)",
+        "payment initiation (Brazil licence)"
+      ],
+      "alyrovaUse": ["Brazil failover"],
+      "vision": "later",
+      "buildPhase": 4,
+      "recommendation": "Brazil failover.",
+      "connectorStatus": "not planned",
+      "risks": ["prices unpublished"],
+      "sources": [
+        {
+          "url": "https://belvo.com/blog/belvo-launches-official-open-finance-solution-regulated-institutions-brazil/",
+          "title": "Belvo regulated Open Finance in Brazil",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://www.tabnews.com.br/GuilhermeVieira/estou-desenvolvendo-um-app-de-financas-pessoais-e-nao-consigo-pagar-o-open-finance-pluggy-r2-5k-mes-belvo-r6k-mes-tecnospeed-r1-5k-de-entrada-r540",
+          "title": "TabNews forum post (third-party)",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["fintech"]
+    },
+    {
+      "id": "datev",
+      "name": "DATEV online APIs",
+      "vendor": "DATEV eG",
+      "audiences": ["business"],
+      "category": "accounting",
+      "subcategory": null,
+      "url": "https://www.datev.de",
+      "apiReference": "https://developer.datev.de/datev/platform/en/online-apis",
+      "standards": ["rest"],
+      "auth": ["openid-connect (PKCE)", "oauth2 / OIDC ('Login with DATEV', page title only)"],
+      "changeFeed": "not checked",
+      "sandbox": "not confirmed (pages did not render)",
+      "access": "technical review before go-live; Marketplace listing needs a data service used by 25+ customers; access via tax advisers",
+      "pricing": {
+        "model": null,
+        "notes": "Costs not stated (Apideck, third-party).",
+        "source": {
+          "url": "https://www.apideck.com/blog/accounting-integrations-european-fintechs",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "note": "No count read."
+      },
+      "regions": ["DE", "de"],
+      "dataProvided": [
+        "accounting data (GL read access not confirmed)",
+        "accounting:documents upload",
+        "bookkeeping data services"
+      ],
+      "alyrovaUse": [
+        "mode 2 shadow ledger in Europe",
+        "send receipts and invoices to the German tax adviser's DATEV"
+      ],
+      "vision": "later",
+      "buildPhase": 6,
+      "recommendation": "EU mode-2 source when we serve companies in that country.",
+      "connectorStatus": "not planned",
+      "risks": [
+        "GL read access not confirmed",
+        "developer pages did not render twice; access rules unconfirmed"
+      ],
+      "sources": [
+        {
+          "url": "https://www.apideck.com/blog/accounting-integrations-european-fintechs",
+          "title": "Apideck: accounting integrations for European fintechs (third-party)",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://developer.datev.de/datev/platform/en/online-api-integration-process",
+          "title": "DATEV API integration process",
+          "status": "found",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://developer.datev.de/datev/platform/en/online-apis",
+          "title": "DATEV Online APIs",
+          "status": "found",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://developer.datev.de/datev/platform/en/support",
+          "title": "DATEV developer support (did not render)",
+          "status": "found",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "group": 2,
+      "depth": "deep",
+      "mergeNote": "Listed by 2 research runs (fintech, business); merged into one record on import (2026-11-21), with the fintech record as the base.",
+      "runs": ["business", "fintech"]
+    },
+    {
+      "id": "enable-banking",
+      "name": "Enable Banking",
+      "vendor": "Enable Banking Oy",
+      "audiences": ["consumer", "business"],
+      "category": "aggregators",
+      "subcategory": "EU account information and payments",
+      "url": "https://enablebanking.com",
+      "apiReference": "https://enablebanking.com/docs/faq",
+      "standards": ["psd2", "eidas"],
+      "auth": ["jwt (application key)"],
+      "changeFeed": "not checked",
+      "sandbox": "sandbox; restricted production mode on your own linked accounts before a contract",
+      "access": "contract and KYB for public apps; licensed TPPs may use own eIDAS certificates",
+      "pricing": {
+        "model": "volume-based with a monthly minimum",
+        "notes": "Cost depends on accounts accessed and payments per month; minimum monthly invoice; amounts not published (info@enablebanking.com).",
+        "source": {
+          "url": "https://enablebanking.com/docs/faq",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "note": "No count read."
+      },
+      "regions": ["EU"],
+      "dataProvided": ["accounts", "balances", "transactions", "payments"],
+      "alyrovaUse": ["founder's own EU accounts now", "lean EU provider"],
+      "vision": "next",
+      "buildPhase": 4,
+      "recommendation": "Use restricted mode for the founder's own EU accounts now; EU failover later.",
+      "connectorStatus": "not planned",
+      "risks": ["own licence status not stated on FAQ"],
+      "sources": [
+        {
+          "url": "https://enablebanking.com/docs/faq",
+          "title": "Enable Banking FAQ",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["fintech"]
+    },
+    {
+      "id": "fatture-in-cloud",
+      "name": "Fatture in Cloud",
+      "vendor": "TeamSystem",
+      "audiences": ["business"],
+      "category": "accounting",
+      "subcategory": null,
+      "url": "https://www.fattureincloud.it",
+      "apiReference": "https://developers.fattureincloud.it/docs/authentication/",
+      "standards": ["rest"],
+      "auth": ["oauth2", "oauth2 code flow", "device code", "manual token"],
+      "changeFeed": "not checked",
+      "sandbox": null,
+      "access": "self-service OAuth apps",
+      "pricing": {
+        "model": null,
+        "notes": "Costs not stated (Apideck, third-party).",
+        "source": {
+          "url": "https://www.apideck.com/blog/accounting-integrations-european-fintechs",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "note": "No count read."
+      },
+      "regions": ["IT", "it"],
+      "dataProvided": [
+        "accounting data (GL read access not confirmed)",
+        "invoices (incl. SdI status)",
+        "clients",
+        "suppliers"
+      ],
+      "alyrovaUse": ["mode 2 shadow ledger in Europe", "Italian SMEs; e-invoices already passed through SdI"],
+      "vision": "later",
+      "buildPhase": 5,
+      "recommendation": "EU mode-2 source when we serve companies in that country.",
+      "connectorStatus": "not planned",
+      "risks": ["GL read access not confirmed"],
+      "sources": [
+        {
+          "url": "https://www.apideck.com/blog/accounting-integrations-european-fintechs",
+          "title": "Apideck: accounting integrations for European fintechs (third-party)",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://developers.fattureincloud.it/docs/authentication/",
+          "title": "Fatture in Cloud authentication",
+          "status": "read",
+          "checked": "2026-11-20"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "vendorNote": "Owner not checked today.",
+      "group": 2,
+      "depth": "breadth",
+      "mergeNote": "Listed by 2 research runs (fintech, business); merged into one record on import (2026-11-21), with the fintech record as the base.",
+      "runs": ["business", "fintech"]
+    },
+    {
+      "id": "frappe-erpnext",
+      "name": "ERPNext",
+      "vendor": "Frappe Technologies",
+      "audiences": ["business"],
+      "category": "erp",
+      "subcategory": null,
+      "url": "https://erpnext.com",
+      "apiReference": "https://docs.frappe.io/",
+      "standards": ["rest"],
+      "auth": ["api-key", "token api_key:api_secret", "oauth2"],
+      "changeFeed": "not checked",
+      "sandbox": "self-hosted",
+      "access": "customer API key (GPL-3.0 software)",
+      "pricing": {
+        "model": "free open source (GPL-3.0)",
+        "notes": "Hosting cost only.",
+        "source": {
+          "url": "https://docs.frappe.io/erpnext/open-source.md",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "note": "No count read."
+      },
+      "regions": ["global"],
+      "dataProvided": [
+        "companies",
+        "accounts",
+        "invoices",
+        "journal entries",
+        "any DocType: GL, invoices, customers, suppliers, items, employees"
+      ],
+      "alyrovaUse": [
+        "mode 2 books of record",
+        "mode 1 candidate: open-source ledger we could run for new companies",
+        "mode 2 for ERPNext users"
+      ],
+      "vision": "next",
+      "buildPhase": 5,
+      "recommendation": "Keep as planned read-only books-of-record connector.",
+      "connectorStatus": "planned",
+      "risks": [],
+      "sources": [
+        {
+          "url": "https://docs.frappe.io/erpnext/open-source.md",
+          "title": "ERPNext open source licence",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://docs.frappe.io/framework/user/en/api/rest",
+          "title": "Frappe REST API",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://docs.frappe.io/framework/user/en/guides/integration/rest_api/oauth-2",
+          "title": "Frappe OAuth 2",
+          "status": "found",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "group": 2,
+      "depth": "deep",
+      "mergeNote": "Listed by 2 research runs (fintech, business); merged into one record on import (2026-11-21), with the fintech record as the base.",
+      "runs": ["business", "fintech"]
+    },
+    {
+      "id": "gocardless-bank-account-data",
+      "name": "GoCardless Bank Account Data",
+      "vendor": "GoCardless",
+      "audiences": ["consumer", "business"],
+      "category": "aggregators",
+      "subcategory": "EU account information (ex-Nordigen)",
+      "url": "https://gocardless.com/bank-account-data",
+      "apiReference": null,
+      "standards": ["psd2"],
+      "auth": ["api-key"],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "new sign-ups reportedly disabled (third-party)",
+      "pricing": {
+        "model": null,
+        "notes": "Not checked; sign-ups reportedly closed.",
+        "source": {
+          "url": "https://dev.to/johnfrandsen/gocardless-bank-account-data-alternatives-what-to-use-when-signups-are-disabled-326d",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "note": "Not applicable."
+      },
+      "regions": ["EU", "GB"],
+      "dataProvided": ["accounts", "balances", "transactions"],
+      "alyrovaUse": ["none for now"],
+      "vision": "watch",
+      "buildPhase": null,
+      "recommendation": "Do not plan on it until GoCardless confirms sign-ups are open.",
+      "connectorStatus": "not planned",
+      "risks": ["closed to new integrations (third-party report, author affiliated with a competitor)"],
+      "sources": [
+        {
+          "url": "https://dev.to/johnfrandsen/gocardless-bank-account-data-alternatives-what-to-use-when-signups-are-disabled-326d",
+          "title": "DEV Community: GoCardless BAD alternatives (third-party)",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://gocardless.com/bank-account-data",
+          "title": "GoCardless open banking page",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2026-12-21",
+      "runs": ["fintech"]
+    },
+    {
+      "id": "holded",
+      "name": "Holded",
+      "vendor": "Holded (Visma)",
+      "audiences": ["business"],
+      "category": "accounting",
+      "subcategory": null,
+      "url": "https://www.holded.com",
+      "apiReference": "https://www.holded.com/developers",
+      "standards": ["rest"],
+      "auth": ["api-key (bearer)", "API key (bearer)"],
+      "changeFeed": "not checked",
+      "sandbox": null,
+      "access": "customer API key",
+      "pricing": {
+        "model": null,
+        "notes": "Costs not stated (Apideck, third-party).",
+        "source": {
+          "url": "https://www.apideck.com/blog/accounting-integrations-european-fintechs",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "note": "No count read."
+      },
+      "regions": ["ES", "es"],
+      "dataProvided": [
+        "accounting data (GL read access not confirmed)",
+        "invoices",
+        "contacts",
+        "accounting",
+        "CRM",
+        "HR"
+      ],
+      "alyrovaUse": ["mode 2 shadow ledger in Europe", "Spanish SMEs"],
+      "vision": "later",
+      "buildPhase": 5,
+      "recommendation": "EU mode-2 source when we serve companies in that country.",
+      "connectorStatus": "not planned",
+      "risks": ["GL read access not confirmed"],
+      "sources": [
+        {
+          "url": "https://www.apideck.com/blog/accounting-integrations-european-fintechs",
+          "title": "Apideck: accounting integrations for European fintechs (third-party)",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://www.holded.com/developers",
+          "title": "Holded developers",
+          "status": "read",
+          "checked": "2026-11-20"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "vendorNote": "Owner not checked today.",
+      "group": 2,
+      "depth": "breadth",
+      "mergeNote": "Listed by 2 research runs (fintech, business); merged into one record on import (2026-11-21), with the fintech record as the base.",
+      "runs": ["business", "fintech"]
+    },
+    {
+      "id": "intuit-quickbooks-online",
+      "name": "QuickBooks Online Accounting API",
+      "vendor": "Intuit",
+      "audiences": ["business"],
+      "category": "accounting",
+      "subcategory": null,
+      "url": "https://quickbooks.intuit.com",
+      "apiReference": "https://developer.intuit.com/app/developer/qbo/docs/get-started",
+      "standards": ["rest"],
+      "auth": ["oauth2"],
+      "changeFeed": "change data capture; webhooks (not checked today)",
+      "sandbox": "developer sandbox companies (not checked today)",
+      "access": "Intuit App Partner Program tiers",
+      "pricing": {
+        "model": "tiered partner programme; reads (CorePlus) metered, writes (Core) free",
+        "notes": "Third-party (Apideck): Builder $0 with 500,000 CorePlus calls/month; Silver $300 with 1M, overage $3.50 per 1,000; Gold $1,700; Platinum $4,500 with up to 75M, overage $0.25 per 1,000; full fees from 2025-11-01. Intuit release (2025-07-28) confirms tiers, no amounts.",
+        "source": {
+          "url": "https://www.apideck.com/blog/quickbooks-api-pricing-and-the-intuit-app-partner-program",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "note": "No count read."
+      },
+      "regions": ["US", "global", "us", "ca", "uk", "au"],
+      "dataProvided": [
+        "chart of accounts",
+        "journal entries",
+        "invoices and bills",
+        "bank transactions",
+        "reports",
+        "invoices, bills, payments",
+        "customers and vendors",
+        "reports (P&L, balance sheet)"
+      ],
+      "alyrovaUse": [
+        "mode 2 shadow ledger",
+        "mode 1 export target",
+        "mode 2 ledger for small companies already on QBO",
+        "reconcile bank feeds against books",
+        "1099 vendor list"
+      ],
+      "vision": "next",
+      "buildPhase": 5,
+      "recommendation": "First mode-2 accounting source; use change data capture to stay in Builder or Silver.",
+      "connectorStatus": "not planned",
+      "risks": [
+        "tier eligibility depends on adoption",
+        "reads metered",
+        "read metering can block a free-tier app mid-month",
+        "Premium APIs need paid tiers"
+      ],
+      "sources": [
+        {
+          "url": "https://www.apideck.com/blog/quickbooks-api-pricing-and-the-intuit-app-partner-program",
+          "title": "Apideck: QuickBooks API pricing (third-party)",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://investors.intuit.com/_assets/_08ee5483ec4c057568cc8774f3fd6aad/intuit/news/2025-07-28_Intuit_Launches_New_App_Partner_Program_to_Drive_1261.pdf",
+          "title": "Intuit App Partner Program release",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://developer.intuit.com/app/developer/qbo/docs/get-started/partner-faq",
+          "title": "Intuit App Partner Program FAQ",
+          "status": "found",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://blogs.a.intuit.com/?p=34971",
+          "title": "Intuit App Partner Program",
+          "status": "read",
+          "checked": "2026-11-20"
+        },
+        {
+          "url": "https://developer.intuit.com/app/developer/qbo/docs/develop/webhooks",
+          "title": "QBO webhooks (page did not render)",
+          "status": "found",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://developer.intuit.com/app/developer/qbo/docs/learn/explore-the-quickbooks-online-api/change-data-capture",
+          "title": "QBO change data capture (page did not render)",
+          "status": "found",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "group": 2,
+      "depth": "deep",
+      "mergeNote": "Listed by 2 research runs (fintech, business); merged into one record on import (2026-11-21), with the fintech record as the base.",
+      "runs": ["business", "fintech"]
+    },
+    {
+      "id": "lean-technologies",
+      "name": "Lean Technologies",
+      "vendor": "Lean Technologies",
+      "audiences": ["consumer", "business"],
+      "category": "aggregators",
+      "subcategory": "UAE and Saudi open finance",
+      "url": "https://www.leantech.me",
+      "apiReference": null,
+      "standards": ["uae open finance (altareq)"],
+      "auth": ["api-key"],
+      "changeFeed": "not checked",
+      "sandbox": null,
+      "access": "sales; CBUAE In-Principle Approval as TPP",
+      "pricing": {
+        "model": null,
+        "notes": "No prices found.",
+        "source": {
+          "url": "https://www.zawya.com/en/press-release/companies-news/lean-technologies-receives-key-regulatory-approval-under-uaes-open-finance-framework-usvuh2xi",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "note": "No count read."
+      },
+      "regions": ["AE", "SA"],
+      "dataProvided": ["consent-driven data access", "payment initiation"],
+      "alyrovaUse": ["UAE accounts"],
+      "vision": "later",
+      "buildPhase": 4,
+      "recommendation": "First UAE provider.",
+      "connectorStatus": "not planned",
+      "risks": ["IPA, not confirmed as full licence"],
+      "sources": [
+        {
+          "url": "https://www.zawya.com/en/press-release/companies-news/lean-technologies-receives-key-regulatory-approval-under-uaes-open-finance-framework-usvuh2xi",
+          "title": "Zawya: Lean receives CBUAE approval",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://www.zawya.com/en/press-release/companies-news/lean-among-the-first-to-graduate-from-live-proving-under-the-uaes-open-finance-framework-tv9dl71v",
+          "title": "Zawya: Lean graduates Live Proving",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2026-12-21",
+      "runs": ["fintech"]
+    },
+    {
+      "id": "lexware-office",
+      "name": "Lexware Office",
+      "vendor": "Haufe-Lexware",
+      "audiences": ["business"],
+      "category": "accounting",
+      "subcategory": null,
+      "url": "https://www.lexware.de",
+      "apiReference": "https://www.lexware.de/partner/public-api/",
+      "standards": ["rest"],
+      "auth": ["api-key", "API key"],
+      "changeFeed": "not checked",
+      "sandbox": null,
+      "access": "private API key from the XL plan upward",
+      "pricing": {
+        "model": null,
+        "notes": "Requires the customer's XL plan; price not stated (Apideck, third-party).",
+        "source": {
+          "url": "https://www.apideck.com/blog/accounting-integrations-european-fintechs",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "note": "No count read."
+      },
+      "regions": ["DE", "de"],
+      "dataProvided": ["accounting data (GL read access not confirmed)", "vouchers", "invoices", "contacts"],
+      "alyrovaUse": ["mode 2 shadow ledger in Europe", "German SMEs"],
+      "vision": "later",
+      "buildPhase": 5,
+      "recommendation": "EU mode-2 source when we serve companies in that country.",
+      "connectorStatus": "not planned",
+      "risks": ["GL read access not confirmed", "XL plan required"],
+      "sources": [
+        {
+          "url": "https://www.apideck.com/blog/accounting-integrations-european-fintechs",
+          "title": "Apideck: accounting integrations for European fintechs (third-party)",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://www.lexware.de/partner/public-api/",
+          "title": "Lexware Office Public API",
+          "status": "found",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "vendorNote": "Owner not checked today.",
+      "group": 2,
+      "depth": "breadth",
+      "mergeNote": "Listed by 2 research runs (fintech, business); merged into one record on import (2026-11-21), with the fintech record as the base.",
+      "runs": ["business", "fintech"]
+    },
+    {
+      "id": "mastercard-open-finance-us",
+      "name": "Mastercard Open Finance US (Finicity)",
+      "vendor": "Mastercard",
+      "audiences": ["consumer", "business"],
+      "category": "aggregators",
+      "subcategory": "bank data, verification and lending reports",
+      "url": "https://www.mastercard.com/us/en/business/open-finance/developer.html",
+      "apiReference": "https://developer.mastercard.com/open-finance-us/documentation/",
+      "standards": ["api (direct agreements, e.g. Schwab 2020)"],
+      "auth": ["api-key"],
+      "changeFeed": "webhooks for Data Connect, TxPUSH transaction notifications, reports",
+      "sandbox": null,
+      "access": "sales (OFin.contactsales@mastercard.com)",
+      "pricing": {
+        "model": "contract",
+        "notes": "Not published on the docs; contact sales.",
+        "source": {
+          "url": "https://developer.mastercard.com/open-finance-us/documentation/",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "note": "No count read."
+      },
+      "regions": ["US"],
+      "dataProvided": [
+        "accounts",
+        "transactions",
+        "balances",
+        "account ownership",
+        "statements",
+        "income and employment reports",
+        "assets",
+        "payment success prediction",
+        "deposit switching"
+      ],
+      "alyrovaUse": ["failover", "income and asset verification"],
+      "vision": "later",
+      "buildPhase": 4,
+      "recommendation": "Hold in reserve as a failover and for verification reports.",
+      "connectorStatus": "not planned",
+      "risks": ["prices unpublished"],
+      "sources": [
+        {
+          "url": "https://developer.mastercard.com/open-finance-us/documentation/",
+          "title": "Mastercard Open Finance US docs",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://newsroom.mastercard.com/news/press/2020/november/mastercard-extends-open-banking-efforts-with-close-of-finicity-acquisition/",
+          "title": "Mastercard closes Finicity acquisition 2020-11-19",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://businesswire.com/news/home/20200918005073/en/Finicity-Finalizes-Secure-Direct-Data-Agreement-with-Charles-Schwab",
+          "title": "Finicity direct data agreement with Charles Schwab",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["fintech"]
+    },
+    {
+      "id": "modernfi",
+      "name": "ModernFi",
+      "vendor": "ModernFi",
+      "audiences": ["business"],
+      "category": "banking",
+      "subcategory": "deposit networks for banks and credit unions",
+      "url": "https://www.modernfi.com",
+      "apiReference": null,
+      "standards": [],
+      "auth": [],
+      "changeFeed": null,
+      "sandbox": null,
+      "access": "not applicable: sells to banks and credit unions",
+      "pricing": {
+        "model": null,
+        "notes": "Not an aggregator; no consumer data API.",
+        "source": {
+          "url": "https://www.finextra.com/pressarticle/106919/us-deposit-network-modernfi-raises-30-million",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "note": "Powers NBID, whose banks hold over 40% of the reciprocal deposit market (Finextra, read); not a user count."
+      },
+      "regions": ["US"],
+      "dataProvided": ["none for Alyrova"],
+      "alyrovaUse": ["none"],
+      "vision": "avoid",
+      "buildPhase": null,
+      "recommendation": "Do not integrate; it is deposit technology for banks, not account aggregation.",
+      "connectorStatus": "not planned",
+      "risks": ["category mismatch"],
+      "sources": [
+        {
+          "url": "https://www.finextra.com/pressarticle/106919/us-deposit-network-modernfi-raises-30-million",
+          "title": "Finextra: ModernFi raises $30 million",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["fintech"]
+    },
+    {
+      "id": "mx-platform-api",
+      "name": "MX Platform API",
+      "vendor": "MX Technologies",
+      "audiences": ["consumer", "business"],
+      "category": "aggregators",
+      "subcategory": "bank aggregation and data enhancement",
+      "url": "https://www.mx.com",
+      "apiReference": "https://docs.mx.com/api-reference/platform-api/overview/",
+      "standards": ["fdx (MX Data Access for institutions)"],
+      "auth": ["api-key", "oauth2 (where institutions offer it)"],
+      "changeFeed": "22 webhook types incl. Accounts, Transactions, Holdings, Statement, Members",
+      "sandbox": "integration environment",
+      "access": "sales contract",
+      "pricing": {
+        "model": "contract",
+        "notes": "No public pricing; Vendr page had no MX figures.",
+        "source": {
+          "url": "https://docs.mx.com/products/connectivity/overview.md",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "note": "No count read; MX says it connects to 'thousands of financial institutions'."
+      },
+      "regions": ["US"],
+      "dataProvided": [
+        "accounts",
+        "balances",
+        "transactions (24 months extended)",
+        "account owner identification",
+        "instant account verification",
+        "statements (bank and card)",
+        "investment holdings (announced 2024-10-08)"
+      ],
+      "alyrovaUse": ["second US bank source", "failover"],
+      "vision": "next",
+      "buildPhase": 4,
+      "recommendation": "Second US bank source for failover; ask whether it receives Akoya data.",
+      "connectorStatus": "not planned",
+      "risks": ["prices unpublished", "credential-based connections where no direct feed"],
+      "sources": [
+        {
+          "url": "https://docs.mx.com/products/connectivity/overview.md",
+          "title": "MX connectivity overview",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://www.mx.com/news/mx-announces-investment-data-solution/",
+          "title": "MX investment data solution",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://www.mx.com/news/mx-delivers-free-data-access-solution/",
+          "title": "MX Data Access free for institutions",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://docs.mx.com/resources/webhooks",
+          "title": "MX webhooks",
+          "status": "found",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["fintech"]
+    },
+    {
+      "id": "oracle-netsuite",
+      "name": "NetSuite SuiteTalk",
+      "vendor": "Oracle",
+      "audiences": ["business"],
+      "category": "erp",
+      "subcategory": null,
+      "url": "https://www.netsuite.com",
+      "apiReference": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/",
+      "standards": ["rest", "soap", "sql (SuiteQL)"],
+      "auth": ["oauth2", "token-based auth"],
+      "changeFeed": "not checked",
+      "sandbox": "customer sandbox accounts (customer licence)",
+      "access": "customer-granted integration access",
+      "pricing": {
+        "model": "no per-call fee found; customer licence and SuiteCloud Plus licences set concurrency",
+        "notes": "Concurrency base limit Standard 5, Premium 15, Enterprise/Ultimate 20, plus 10 per SuiteCloud Plus licence.",
+        "source": {
+          "url": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/bridgehead_1500275603.html",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "note": "No count read."
+      },
+      "regions": ["global"],
+      "dataProvided": [
+        "subsidiaries",
+        "chart of accounts",
+        "journals",
+        "transactions",
+        "GL, transactions",
+        "vendors, customers",
+        "intercompany"
+      ],
+      "alyrovaUse": [
+        "mode 2 for larger companies",
+        "mode 2 for multi-entity groups",
+        "entity list from subsidiaries",
+        "consolidation views"
+      ],
+      "vision": "later",
+      "buildPhase": 5,
+      "recommendation": "Read-only for larger mode-2 companies, on the customer's licence.",
+      "connectorStatus": "not planned",
+      "risks": ["concurrency limits", "100,000 results per query", "no push feed"],
+      "sources": [
+        {
+          "url": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/bridgehead_1500275603.html",
+          "title": "Oracle NetSuite concurrency governance",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_157909186990.html",
+          "title": "Executing SuiteQL through REST",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/chapter_1540391670.html",
+          "title": "SuiteTalk REST overview",
+          "status": "read",
+          "checked": "2026-11-20"
+        },
+        {
+          "url": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_157780312610.html",
+          "title": "NetSuite OAuth 2.0 for REST",
+          "status": "found",
+          "checked": "2026-11-20"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "group": 2,
+      "depth": "deep",
+      "mergeNote": "Listed by 2 research runs (fintech, business); merged into one record on import (2026-11-21), with the fintech record as the base.",
+      "runs": ["business", "fintech"]
+    },
+    {
+      "id": "pennylane",
+      "name": "Pennylane",
+      "vendor": "Pennylane",
+      "audiences": ["business"],
+      "category": "accounting",
+      "subcategory": null,
+      "url": "https://www.pennylane.com",
+      "apiReference": "https://pennylane.readme.io/docs/what-apis-are-available",
+      "standards": ["rest"],
+      "auth": ["oauth2", "token"],
+      "changeFeed": "not checked",
+      "sandbox": null,
+      "access": "register the app with Pennylane's Partnerships team",
+      "pricing": {
+        "model": null,
+        "notes": "Costs not stated (Apideck, third-party).",
+        "source": {
+          "url": "https://www.apideck.com/blog/accounting-integrations-european-fintechs",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "note": "No count read."
+      },
+      "regions": ["FR", "fr"],
+      "dataProvided": [
+        "accounting data (GL read access not confirmed)",
+        "ledger",
+        "invoices",
+        "suppliers",
+        "bank"
+      ],
+      "alyrovaUse": [
+        "mode 2 shadow ledger in Europe",
+        "French SMEs; Pennylane is also a candidate plateforme agréée link"
+      ],
+      "vision": "later",
+      "buildPhase": 5,
+      "recommendation": "EU mode-2 source when we serve companies in that country.",
+      "connectorStatus": "not planned",
+      "risks": ["GL read access not confirmed"],
+      "sources": [
+        {
+          "url": "https://www.apideck.com/blog/accounting-integrations-european-fintechs",
+          "title": "Apideck: accounting integrations for European fintechs (third-party)",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://pennylane.readme.io/docs/what-apis-are-available",
+          "title": "Pennylane APIs",
+          "status": "read",
+          "checked": "2026-11-20"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "group": 2,
+      "depth": "breadth",
+      "mergeNote": "Listed by 2 research runs (fintech, business); merged into one record on import (2026-11-21), with the fintech record as the base.",
+      "runs": ["business", "fintech"]
+    },
+    {
+      "id": "plaid",
+      "name": "Plaid",
+      "vendor": "Plaid Inc.",
+      "audiences": ["consumer", "business"],
+      "category": "aggregators",
+      "subcategory": "bank, card, loan and investment aggregation",
+      "url": "https://plaid.com",
+      "apiReference": "https://plaid.com/docs/account/billing/",
+      "standards": ["oauth2 (bank OAuth where offered)", "oauth2 (bank side)", "fdx (where banks use it)"],
+      "auth": ["api-key (client id and secret)", "plaid-link", "link token", "access token"],
+      "changeFeed": "webhooks (e.g. HOLDINGS DEFAULT_UPDATE, INVESTMENTS_TRANSACTIONS updates); transactions sync cursor",
+      "sandbox": "free Sandbox; Trial plan limited to 10 Production Items (US/CA teams created on or after 2026-04-15)",
+      "access": "self-serve Dashboard for Trial and Pay-as-you-go; Production application; Custom plans via sales; EU/UK customers only on Custom plans",
+      "pricing": {
+        "model": "one-time per Item, monthly subscription per Item, or per request, by product; plans Pay as You Go, Growth (12-month), Custom",
+        "notes": "No dollar amounts on Plaid's pages. Third-party (Activepieces, Nov 2026): Transactions $0.25 per account per month, Balance $0.05 per request, Auth $1.00-1.25 one-time. Third-party (Vendr): median contract $9,000 per year.",
+        "source": {
+          "url": "https://plaid.com/docs/account/billing/",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "note": "No user or customer count read today. Coverage claim: 12,000+ global financial institutions (plaid.com/global, read)."
+      },
+      "regions": ["US", "CA", "EU", "GB", "us", "ca", "uk", "eu"],
+      "dataProvided": [
+        "accounts",
+        "balances (cached and real-time)",
+        "transactions (24 months for investments)",
+        "investment holdings, securities, tax lots",
+        "liabilities",
+        "identity",
+        "bank statement PDFs (US depository, up to 2 years)",
+        "income",
+        "payments (Transfer, Payment Initiation on Custom plans)",
+        "balances",
+        "transactions",
+        "investments",
+        "statements"
+      ],
+      "alyrovaUse": [
+        "onboarding account discovery",
+        "daily sync",
+        "expected-deposit checks",
+        "brokerage holdings for a person",
+        "one ledger across banks and cards",
+        "match payments the person made in their own bill pay (CF-14)",
+        "expected deposit checks (CF-15)"
+      ],
+      "vision": "core",
+      "buildPhase": 4,
+      "recommendation": "Keep as the first US provider; move off Trial; use cached balances; get real prices via Production application.",
+      "connectorStatus": "exists",
+      "risks": [
+        "prices unpublished",
+        "EU and UK data stored in the US",
+        "bank data fees (JPMorgan agreement with a pricing structure, 2025-09-16)",
+        "$58M privacy settlement in 2021",
+        "bank fees passed through (JPMorgan now charges Plaid under a 2025 pricing structure)",
+        "1033 rule stayed; no bank must offer APIs"
+      ],
+      "sources": [
+        {
+          "url": "https://plaid.com/pricing",
+          "title": "Plaid pricing",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://plaid.com/docs/account/billing/",
+          "title": "Plaid pricing and billing docs",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://plaid.com/docs/investments/",
+          "title": "Plaid Investments docs",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://plaid.com/global/",
+          "title": "Plaid global coverage",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://plaid.com/docs/statements",
+          "title": "Plaid Statements docs",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://plaid.com/developer-policy/",
+          "title": "Plaid Developer Policy",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://plaid.com/en-eu/overview-privacy/",
+          "title": "Plaid EU privacy overview",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://www.jpmorganchase.com/newsroom/press-releases/2025/jpmc-plaid-renewed-data-access-agreement",
+          "title": "JPMorganChase and Plaid renewed data access agreement",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://www.jurist.org/news/2021/08/plaid-agrees-to-pay-58-million-in-data-privacy-class-action-lawsuit/",
+          "title": "JURIST: Plaid $58M settlement",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://www.activepieces.com/blog/plaid-pricing-2026-cost-per-connection-and-request",
+          "title": "Activepieces Plaid pricing 2026 (third-party)",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://www.vendr.com/marketplace/plaid",
+          "title": "Vendr Plaid (third-party)",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://plaid.com/docs/",
+          "title": "Plaid docs",
+          "status": "read",
+          "checked": "2026-11-20"
+        },
+        {
+          "url": "https://plaid.com/docs/sandbox",
+          "title": "Plaid sandbox",
+          "status": "read",
+          "checked": "2026-11-20"
+        },
+        {
+          "url": "https://www.plaid.com/docs/link/oauth",
+          "title": "Plaid OAuth guide",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://www.consumerfinance.gov/compliance/compliance-resources/other-applicable-requirements/personal-financial-data-rights/",
+          "title": "CFPB personal financial data rights",
+          "status": "read",
+          "checked": "2026-11-20"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "depth": "deep",
+      "mergeNote": "Listed by 2 research runs (fintech, consumer); merged into one record on import (2026-11-21), with the fintech record as the base.",
+      "runs": ["consumer", "fintech"]
+    },
+    {
+      "id": "pluggy",
+      "name": "Pluggy",
+      "vendor": "Pluggy",
+      "audiences": ["consumer", "business"],
+      "category": "aggregators",
+      "subcategory": "Open Finance Brasil",
+      "url": "https://pluggy.ai",
+      "apiReference": "https://docs.pluggy.ai/docs/open-finance-regulated",
+      "standards": ["open finance brasil"],
+      "auth": ["api-key", "pluggy connect"],
+      "changeFeed": "not checked",
+      "sandbox": null,
+      "access": "Open Finance connectors are a premium feature enabled by sales",
+      "pricing": {
+        "model": "plan-based",
+        "notes": "Third-party forum post (2026-05-21): about R$2,500 per month entry. Not from Pluggy.",
+        "source": {
+          "url": "https://www.tabnews.com.br/GuilhermeVieira/estou-desenvolvendo-um-app-de-financas-pessoais-e-nao-consigo-pagar-o-open-finance-pluggy-r2-5k-mes-belvo-r6k-mes-tecnospeed-r1-5k-de-entrada-r540",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "note": "No count read."
+      },
+      "regions": ["BR"],
+      "dataProvided": [
+        "accounts",
+        "credit cards",
+        "transactions",
+        "identity",
+        "loans",
+        "investments incl. brokerage notes",
+        "FX operations"
+      ],
+      "alyrovaUse": ["Brazil accounts and investments"],
+      "vision": "later",
+      "buildPhase": 4,
+      "recommendation": "First Brazil provider.",
+      "connectorStatus": "not planned",
+      "risks": ["licence route not stated on docs page"],
+      "sources": [
+        {
+          "url": "https://docs.pluggy.ai/docs/open-finance-regulated",
+          "title": "Pluggy Open Finance regulated docs",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://www.tabnews.com.br/GuilhermeVieira/estou-desenvolvendo-um-app-de-financas-pessoais-e-nao-consigo-pagar-o-open-finance-pluggy-r2-5k-mes-belvo-r6k-mes-tecnospeed-r1-5k-de-entrada-r540",
+          "title": "TabNews forum post (third-party)",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["fintech"]
+    },
+    {
+      "id": "sage-intacct",
+      "name": "Sage Intacct",
+      "vendor": "Sage",
+      "audiences": ["business"],
+      "category": "accounting",
+      "subcategory": null,
+      "url": "https://www.sage.com/en-us/sage-business-cloud/intacct/",
+      "apiReference": "https://developer.sage.com/intacct/docs/developer-portal/getting-started/quick-start",
+      "standards": ["rest", "xml web services", "xml web services (legacy)"],
+      "auth": ["oauth2"],
+      "changeFeed": "not checked",
+      "sandbox": "non-production client scope",
+      "access": "app approval for client id and secret",
+      "pricing": {
+        "model": null,
+        "notes": "Not checked today.",
+        "source": {
+          "url": "https://developer.sage.com/intacct/docs/developer-portal/getting-started/quick-start",
+          "status": "found",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "note": "No count read."
+      },
+      "regions": ["US", "GB", "global"],
+      "dataProvided": ["multi-entity books", "journals", "entities", "GL", "AP, AR", "dimensions"],
+      "alyrovaUse": ["mode 2 multi-entity companies", "mode 2 for multi-entity US groups"],
+      "vision": "later",
+      "buildPhase": 5,
+      "recommendation": "Mode-2 source for multi-entity companies.",
+      "connectorStatus": "not planned",
+      "risks": [],
+      "sources": [
+        {
+          "url": "https://developer.sage.com/intacct/docs/developer-portal/getting-started/quick-start",
+          "title": "Sage Intacct REST quick start",
+          "status": "found",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "group": 2,
+      "depth": "deep",
+      "mergeNote": "Listed by 2 research runs (fintech, business); merged into one record on import (2026-11-21), with the fintech record as the base.",
+      "runs": ["business", "fintech"]
+    },
+    {
+      "id": "salt-edge",
+      "name": "Salt Edge Account Information",
+      "vendor": "Salt Edge",
+      "audiences": ["consumer", "business"],
+      "category": "aggregators",
+      "subcategory": "global account information",
+      "url": "https://saltedge.com",
+      "apiReference": null,
+      "standards": ["psd2"],
+      "auth": ["api-key"],
+      "changeFeed": "not checked",
+      "sandbox": null,
+      "access": "demo and quote; Partner Program for unlicensed companies",
+      "pricing": {
+        "model": "quote",
+        "notes": "No prices on the page.",
+        "source": {
+          "url": "https://saltedge.com/products/spectre",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "note": "Claims 5,000+ banks in over 50 countries (coverage, not users)."
+      },
+      "regions": ["EU", "global"],
+      "dataProvided": [
+        "accounts (incl. investment, loan, mortgage)",
+        "holder details",
+        "balances",
+        "transactions"
+      ],
+      "alyrovaUse": ["EU failover", "countries outside EU"],
+      "vision": "later",
+      "buildPhase": 4,
+      "recommendation": "EU failover with wider country reach.",
+      "connectorStatus": "not planned",
+      "risks": ["prices unpublished"],
+      "sources": [
+        {
+          "url": "https://saltedge.com/products/spectre",
+          "title": "Salt Edge account information",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["fintech"]
+    },
+    {
+      "id": "snaptrade",
+      "name": "SnapTrade",
+      "vendor": "SnapTrade",
+      "audiences": ["consumer", "business"],
+      "category": "brokerage-and-retirement",
+      "subcategory": "brokerage API",
+      "url": "https://snaptrade.com",
+      "apiReference": "https://docs.snaptrade.com/",
+      "standards": ["api"],
+      "auth": ["api-key", "brokerage oauth"],
+      "changeFeed": "real-time or daily data; manual sync",
+      "sandbox": "Build plan $0, up to 5 brokerage connections",
+      "access": "self-serve",
+      "pricing": {
+        "model": "monthly base plus per connected user",
+        "notes": "Build $0 (5 connections); Launch $100/month plus $2 per connected user per month (real-time) or $1 (daily); Custom by quote; personal/OAuth users free for a limited time. Trading included (we keep it off).",
+        "source": {
+          "url": "https://snaptrade.com/pricing",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "note": "No user count read."
+      },
+      "regions": ["US", "CA (not verified)", "us"],
+      "dataProvided": ["holdings", "balances", "transactions", "orders (trading, not used)"],
+      "alyrovaUse": ["brokerage holdings for a person"],
+      "vision": "next",
+      "buildPhase": 4,
+      "recommendation": "Add for retail brokerage data with trading disabled; check Schwab, Fidelity, Vanguard on its list.",
+      "connectorStatus": "not planned",
+      "risks": ["trading capability must be disabled", "brokerage list not checked"],
+      "sources": [
+        {
+          "url": "https://snaptrade.com/pricing",
+          "title": "SnapTrade pricing",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://snaptrade.com/brokerage-integrations",
+          "title": "SnapTrade brokerage integrations",
+          "status": "found",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://docs.snaptrade.com/docs/broker-access-guide",
+          "title": "SnapTrade broker access guide",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "depth": "brief",
+      "mergeNote": "Listed by 2 research runs (fintech, consumer); merged into one record on import (2026-11-21), with the fintech record as the base.",
+      "runs": ["consumer", "fintech"]
+    },
+    {
+      "id": "stripe-financial-connections",
+      "name": "Stripe Financial Connections",
+      "vendor": "Stripe",
+      "audiences": ["consumer", "business"],
+      "category": "aggregators",
+      "subcategory": "US bank account data",
+      "url": "https://stripe.com/financial-connections",
+      "apiReference": "https://docs.stripe.com/financial-connections",
+      "standards": ["oauth2 (bank-hosted, default where available)"],
+      "auth": ["api-key"],
+      "changeFeed": "Financial Connections webhooks; server-initiated refreshes",
+      "sandbox": "Stripe test mode",
+      "access": "self-serve Stripe account",
+      "pricing": {
+        "model": "per call and per account-month, published",
+        "notes": "Instant verification $1.50 per success; balances $0.10 per successful call; account owners $1.50 per call; transactions $0.30 per institution per account holder per month. ACH Direct Debit 0.8% capped at $5.",
+        "source": {
+          "url": "https://stripe.com/pricing?tp=1",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "note": "No usage count read; supports 'more than 12,000' banks (coverage, not popularity)."
+      },
+      "regions": ["US (US bank accounts; business may be in US, UK, most EU)"],
+      "dataProvided": [
+        "balances",
+        "ownership (names, mailing addresses)",
+        "transactions",
+        "tokenised account and routing numbers"
+      ],
+      "alyrovaUse": ["price benchmark", "second US bank source", "approval-gated pay-by-bank (ACH)"],
+      "vision": "next",
+      "buildPhase": 4,
+      "recommendation": "Use as price benchmark and second US bank source; Stripe ACH for approval-gated payments.",
+      "connectorStatus": "planned",
+      "risks": ["no investments, liabilities detail or statements"],
+      "sources": [
+        {
+          "url": "https://docs.stripe.com/financial-connections",
+          "title": "Stripe Financial Connections docs",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://docs.stripe.com/financial-connections/fundamentals.md",
+          "title": "Stripe Financial Connections fundamentals",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://stripe.com/pricing?tp=1",
+          "title": "Stripe pricing",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["fintech"]
+    },
+    {
+      "id": "tarabut",
+      "name": "Tarabut",
+      "vendor": "Tarabut",
+      "audiences": ["consumer", "business"],
+      "category": "aggregators",
+      "subcategory": "GCC open finance",
+      "url": "https://tarabut.com",
+      "apiReference": null,
+      "standards": ["uae open finance", "bahrain and saudi open banking"],
+      "auth": ["api-key"],
+      "changeFeed": "not checked",
+      "sandbox": null,
+      "access": "sales; CBUAE in-principle approval (2025-08-05)",
+      "pricing": {
+        "model": null,
+        "notes": "No prices found.",
+        "source": {
+          "url": "https://www.businesswire.com/news/home/20250805004046/en/Tarabut-Secures-In-Principle-Approval-from-the-Central-Bank-of-the-UAE-Marking-a-Milestone-for-Embedded-Finance-and-Financial-Inclusion",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "note": "No count read."
+      },
+      "regions": ["AE", "SA", "BH"],
+      "dataProvided": ["customer-permissioned financial data", "income verification"],
+      "alyrovaUse": ["UAE failover", "Saudi Arabia and Bahrain"],
+      "vision": "later",
+      "buildPhase": 4,
+      "recommendation": "UAE failover and route to Saudi Arabia and Bahrain.",
+      "connectorStatus": "not planned",
+      "risks": ["IPA, not confirmed as full licence"],
+      "sources": [
+        {
+          "url": "https://www.businesswire.com/news/home/20250805004046/en/Tarabut-Secures-In-Principle-Approval-from-the-Central-Bank-of-the-UAE-Marking-a-Milestone-for-Embedded-Finance-and-Financial-Inclusion",
+          "title": "Business Wire: Tarabut CBUAE approval",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2026-12-21",
+      "runs": ["fintech"]
+    },
+    {
+      "id": "truelayer",
+      "name": "TrueLayer",
+      "vendor": "TrueLayer",
+      "audiences": ["consumer", "business"],
+      "category": "aggregators",
+      "subcategory": "UK and EU open banking and payments",
+      "url": "https://truelayer.com",
+      "apiReference": "https://docs.truelayer.com/docs/data-api-basics",
+      "standards": ["uk open banking", "psd2"],
+      "auth": ["oauth2"],
+      "changeFeed": "not checked",
+      "sandbox": "free development tier (third-party)",
+      "access": "sales; non-regulated customers act as agents and use TrueLayer's auth flow",
+      "pricing": {
+        "model": "contact sales",
+        "notes": "No official price page opened. Third-party (Finexer, competitor): dev tier free, then base fee plus usage, no amounts.",
+        "source": {
+          "url": "https://blog.finexer.com/truelayer-pricing-uk/",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "note": "No user count read. Coverage: UK about 98%, Spain about 99%, Ireland about 95% of bank accounts."
+      },
+      "regions": ["GB", "EU"],
+      "dataProvided": [
+        "accounts (holder name, number, IBAN)",
+        "cards",
+        "transactions",
+        "balances",
+        "standing orders and direct debits",
+        "payments"
+      ],
+      "alyrovaUse": ["UK bank accounts", "Spain failover"],
+      "vision": "later",
+      "buildPhase": 4,
+      "recommendation": "UK provider when we launch there; Spain failover.",
+      "connectorStatus": "not planned",
+      "risks": ["prices unpublished"],
+      "sources": [
+        {
+          "url": "https://docs.truelayer.com/docs/data-api-basics",
+          "title": "TrueLayer Data API",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://truelayer.com/buyers-guide/coverage",
+          "title": "TrueLayer coverage",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://blog.finexer.com/truelayer-pricing-uk/",
+          "title": "Finexer: TrueLayer pricing (third-party, competitor)",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["fintech"]
+    },
+    {
+      "id": "visa-tink",
+      "name": "Tink",
+      "vendor": "Visa",
+      "audiences": ["consumer", "business"],
+      "category": "aggregators",
+      "subcategory": "European open banking",
+      "url": "https://tink.com",
+      "apiReference": null,
+      "standards": ["psd2 berlin group / bank apis"],
+      "auth": ["oauth2"],
+      "changeFeed": "background refresh up to 4 times a day",
+      "sandbox": null,
+      "access": "Standard via 'Get Started' on Tink's licence (agent model); Enterprise via sales",
+      "pricing": {
+        "model": "contact sales",
+        "notes": "Standard 'Contact us', Enterprise custom. Third-party (Finexer, a competitor): from EUR 0.50 per user per month; EUR 0.25 per account verification.",
+        "source": {
+          "url": "https://tink.com/pricing/",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": 3400,
+        "unit": "connected financial institutions in Europe",
+        "asOf": "2026-11-21",
+        "source": {
+          "url": "https://tink.com/account-aggregation/",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        "note": "Coverage across 18 markets; Visa's 2022 release cites reach to over 250 million bank customers."
+      },
+      "regions": ["EU", "GB"],
+      "dataProvided": [
+        "accounts",
+        "transactions",
+        "balances",
+        "account check (ownership)",
+        "income check (Enterprise)",
+        "payment initiation (Enterprise)"
+      ],
+      "alyrovaUse": ["EU bank accounts for Spain, Italy, Germany, France"],
+      "vision": "next",
+      "buildPhase": 4,
+      "recommendation": "First EU provider as Tink's agent; get country list, residency and a written price.",
+      "connectorStatus": "not planned",
+      "risks": ["prices unpublished", "residency not stated"],
+      "sources": [
+        {
+          "url": "https://tink.com/pricing/",
+          "title": "Tink pricing",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://tink.com/account-aggregation/",
+          "title": "Tink account aggregation",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseid.18881.html",
+          "title": "Visa completes acquisition of Tink",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://blog.finexer.com/tink-pricing/",
+          "title": "Finexer: Tink pricing (third-party, competitor)",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["fintech"]
+    },
+    {
+      "id": "xero-accounting-api",
+      "name": "Xero Accounting API",
+      "vendor": "Xero",
+      "audiences": ["business"],
+      "category": "accounting",
+      "subcategory": null,
+      "url": "https://www.xero.com",
+      "apiReference": "https://developer.xero.com/",
+      "standards": ["rest"],
+      "auth": ["oauth2"],
+      "changeFeed": "webhooks (not checked today)",
+      "sandbox": "Starter tier (5 connections, free)",
+      "access": "self-serve developer tiers",
+      "pricing": {
+        "model": "monthly tier by connections and egress",
+        "notes": "Starter free (5 connections); Core AUD 35 (50, 10 GB); Plus AUD 245 (1,000, 50 GB); Advanced AUD 1,445 (10,000, 250 GB); Enterprise on application; overage AUD 2.40/GB; ingress unlimited; tax exclusive.",
+        "source": {
+          "url": "https://developer.xero.com/pricing",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      },
+      "popularity": {
+        "value": null,
+        "unit": null,
+        "asOf": null,
+        "note": "No count read."
+      },
+      "regions": ["global"],
+      "dataProvided": ["chart of accounts", "journals", "invoices and bills", "bank transactions", "reports"],
+      "alyrovaUse": ["mode 2 shadow ledger", "mode 1 export target"],
+      "vision": "next",
+      "buildPhase": 5,
+      "recommendation": "First mode-2 source alongside QuickBooks.",
+      "connectorStatus": "not planned",
+      "risks": ["egress metering"],
+      "sources": [
+        {
+          "url": "https://developer.xero.com/pricing",
+          "title": "Xero developer pricing",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-21",
+      "runs": ["fintech"]
+    }
+  ]
+}

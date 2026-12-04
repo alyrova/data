@@ -1,0 +1,578 @@
+{
+  "version": "2026.12.03-1",
+  "country": "ch",
+  "name": "Switzerland",
+  "localName": "Schweiz · Suisse · Svizzera",
+  "region": "europe",
+  "eu": false,
+  "languages": ["de", "fr", "it", "rm"],
+  "checked": "2026-12-03",
+  "levels": [
+    {
+      "level": "national",
+      "localName": "Bund · Confédération",
+      "holds": [
+        "federal taxes, VAT and withholding tax (ESTV)",
+        "financial market supervision (FINMA)",
+        "the central company name index (Zefix)",
+        "civil aviation (FOCA) and roads (FEDRO)"
+      ]
+    },
+    {
+      "level": "region",
+      "localName": "Kanton · Canton",
+      "holds": [
+        "most income and wealth tax",
+        "health insurance oversight and premium subsidies",
+        "commercial registers",
+        "driving licences and vehicle registration",
+        "courts and police"
+      ]
+    },
+    {
+      "level": "city",
+      "localName": "Gemeinde · Commune",
+      "holds": ["the residents' register and registration on arrival", "municipal tax rates"]
+    }
+  ],
+  "registries": [
+    {
+      "id": "ch-estv",
+      "name": "Federal Tax Administration (ESTV · AFC)",
+      "localName": "Federal Tax Administration (ESTV · AFC)",
+      "kind": "tax",
+      "holds": "Federal direct tax, VAT and withholding tax. Cantons collect most income tax.",
+      "url": "https://www.estv.admin.ch/",
+      "verified": true,
+      "found": false,
+      "checked": "2026-12-03",
+      "aliases": ["ESTV", "AFC", "FTA"],
+      "matters": ["personal-tax", "business-tax"],
+      "types": ["tax-authority"],
+      "source": "Checked: opened this page this session (German). States ESTV is responsible for VAT, direct federal tax and withholding/stamp tax (cantons collect most income tax, unchanged from before)."
+    },
+    {
+      "id": "ch-kmu",
+      "name": "SME Portal (KMU · PME)",
+      "localName": "SME Portal (KMU · PME)",
+      "kind": "portal",
+      "holds": "The federal portal for businesses, including how the commercial register works.",
+      "url": "https://www.kmu.admin.ch/",
+      "verified": true,
+      "found": false,
+      "checked": "2026-12-03",
+      "matters": ["form-company"],
+      "types": [],
+      "source": "Checked: opened this page this session (German). Confirms the SME portal is run by SECO and covers company formation, including commercial-register entry (Handelsregister)."
+    },
+    {
+      "id": "ch-finma",
+      "name": "Swiss Financial Market Supervisory Authority (FINMA)",
+      "localName": "Swiss Financial Market Supervisory Authority (FINMA)",
+      "kind": "securities",
+      "holds": "Supervises banks, insurers, financial markets and their institutions.",
+      "url": "https://www.finma.ch/",
+      "verified": true,
+      "found": false,
+      "checked": "2026-12-03",
+      "aliases": ["FINMA"],
+      "matters": ["investing", "banking", "insurance"],
+      "types": ["banking-supervisor", "insurance-supervisor", "securities-regulator"],
+      "source": "Checked: opened this page this session (German, canonical /de/). Self-describes as the independent supervisory authority over the Swiss financial market, with banking/securities-firm and insurance supervision sections."
+    },
+    {
+      "id": "ch-snb",
+      "name": "Swiss National Bank (SNB)",
+      "localName": "Swiss National Bank (SNB)",
+      "kind": "money",
+      "holds": "The central bank.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["SNB", "BNS"],
+      "matters": ["banking"],
+      "types": ["central-bank"]
+    },
+    {
+      "id": "ch-fdpic",
+      "name": "Federal Data Protection and Information Commissioner (FDPIC · EDÖB)",
+      "localName": "Federal Data Protection and Information Commissioner (FDPIC · EDÖB)",
+      "kind": "data-protection",
+      "holds": "The federal data protection authority.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["EDÖB", "PFPDT", "FDPIC"],
+      "types": ["data-protection"]
+    },
+    {
+      "id": "ch-zefix",
+      "name": "Zefix, Central Business Name Index (Federal Commercial Registry Office)",
+      "localName": "Zefix, Central Business Name Index (Federal Commercial Registry Office)",
+      "kind": "company",
+      "holds": "Search across the cantonal commercial registers.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["Zefix"],
+      "matters": ["form-company", "annual-filings"],
+      "types": ["business-registry"]
+    },
+    {
+      "id": "ch-comcom",
+      "name": "Federal Communications Commission (ComCom)",
+      "localName": "Federal Communications Commission (ComCom)",
+      "kind": "telecoms",
+      "holds": "Regulates the telecoms market.",
+      "url": "https://www.comcom.admin.ch/",
+      "verified": true,
+      "found": false,
+      "checked": "2026-12-03",
+      "aliases": ["ComCom"],
+      "types": ["telecoms-regulator"],
+      "source": "Checked: opened this page this session (German). Self-describes as the independent licensing and regulatory authority for telecoms."
+    },
+    {
+      "id": "ch-comco",
+      "name": "Competition Commission (WEKO · COMCO)",
+      "localName": "Competition Commission (WEKO · COMCO)",
+      "kind": "competition",
+      "holds": "The competition authority.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["WEKO", "COMCO"],
+      "types": ["competition-authority"]
+    },
+    {
+      "id": "ch-foca",
+      "name": "Federal Office of Civil Aviation (BAZL · OFAC · FOCA)",
+      "localName": "Federal Office of Civil Aviation (BAZL · OFAC · FOCA)",
+      "kind": "aviation",
+      "holds": "Civil aviation, pilot licences, aircraft and drones.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["BAZL", "OFAC", "FOCA"],
+      "types": ["aviation-safety"]
+    },
+    {
+      "id": "ch-fedro",
+      "name": "Federal Roads Office (ASTRA · OFROU · FEDRO)",
+      "localName": "Federal Roads Office (ASTRA · OFROU · FEDRO)",
+      "kind": "drive",
+      "holds": "Federal rules for roads, vehicles and driving licences; cantons issue them.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["ASTRA", "OFROU"],
+      "types": []
+    },
+    {
+      "id": "ch-foph",
+      "name": "Federal Office of Public Health (BAG · OFSP · FOPH)",
+      "localName": "Federal Office of Public Health (BAG · OFSP · FOPH)",
+      "kind": "health",
+      "holds": "Public health and oversight of compulsory health insurance.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["BAG", "OFSP"],
+      "matters": ["health-cover"],
+      "types": ["health-cover"]
+    },
+    {
+      "id": "ch-fedlex",
+      "name": "Fedlex",
+      "localName": "Fedlex",
+      "kind": "law",
+      "holds": "The publication platform for federal law.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "types": ["official-journal"]
+    },
+    {
+      "id": "ch-swissmedic",
+      "name": "Swissmedic, Swiss Agency for Therapeutic Products",
+      "localName": "Swissmedic, Swiss Agency for Therapeutic Products",
+      "kind": "health",
+      "holds": "Medicines regulator: Approves medicines and medical devices and watches their safety.",
+      "url": "https://www.swissmedic.ch/swissmedic/en/home/about-us/swissmedic--swiss-agency-for-therapeutic-products.html",
+      "verified": false,
+      "found": true,
+      "checked": "2026-12-03",
+      "types": ["medicines-regulator"],
+      "source": "Checked: opened this page this session. States Swissmedic is the Swiss authority for authorisation and supervision of therapeutic products; medical-device wording is market surveillance rather than approval, slightly weaker than recorded."
+    },
+    {
+      "id": "ch-fsvo",
+      "name": "Federal Food Safety and Veterinary Office (FSVO · BLV · OSAV)",
+      "localName": "Federal Food Safety and Veterinary Office (FSVO · BLV · OSAV)",
+      "kind": "health",
+      "holds": "Food safety authority: Sets and enforces food safety rules, and registers food businesses. Animal health authority: Runs veterinary services, pet travel and animal disease control.",
+      "url": "https://www.blv.admin.ch/blv/en/home/das-blv/auftrag.html",
+      "verified": false,
+      "found": true,
+      "checked": "2026-12-03",
+      "types": ["food-safety", "animal-health"],
+      "source": "Checked: opened this page this session. States the office ensures food safety and animal health and controls animal diseases; food-business registration and pet travel are not spelled out on this page."
+    },
+    {
+      "id": "ch-bazg",
+      "name": "Federal Office for Customs and Border Security (BAZG · OFDF)",
+      "localName": "Federal Office for Customs and Border Security (BAZG · OFDF)",
+      "kind": "tax",
+      "holds": "Customs authority: Controls goods crossing the border and collects duties.",
+      "url": "https://www.bazg.admin.ch/en/trade-pharmaceutical-products-in-switzerland",
+      "verified": false,
+      "found": true,
+      "checked": "2026-12-03",
+      "types": ["customs-authority"],
+      "source": "Found: the recorded URL (a pharmaceutical-trade sub-page) loads and is on the bazg.admin.ch domain, but its content is about pharmaceutical trade and Swissmedic, not customs control/duties directly — kept at found pending a better BAZG page.",
+      "matters": ["business-tax"]
+    },
+    {
+      "id": "ch-sem",
+      "name": "State Secretariat for Migration (SEM)",
+      "localName": "State Secretariat for Migration (SEM)",
+      "kind": "identity",
+      "holds": "Immigration authority: Decides visas, residence permits and citizenship.",
+      "url": "https://www.sem.admin.ch/sem/en/home/sem.html",
+      "verified": false,
+      "found": true,
+      "checked": "2026-12-03",
+      "types": ["immigration-authority"],
+      "source": "Found: the recorded URL loads, but the fetched text was navigation labels only (\"Entry, residence & working\", \"Integration & naturalization\") with no body content confirming visas, permits or citizenship — kept at found."
+    },
+    {
+      "id": "ch-elcom",
+      "name": "Federal Electricity Commission (ElCom)",
+      "localName": "Federal Electricity Commission (ElCom)",
+      "kind": "energy",
+      "holds": "Energy and utilities regulator: Regulates electricity, gas and often water prices and providers.",
+      "url": "https://www.elcom.admin.ch/elcom/en/home.html",
+      "verified": false,
+      "found": true,
+      "checked": "2026-12-03",
+      "types": ["energy-regulator"],
+      "source": "Found: opened this page this session. Confirms ElCom is the independent regulator for electricity prices and tariffs; gas and water regulation (both hedged as \"often\" in our text) are not mentioned on this page — kept at found.",
+      "matters": ["energy", "local-services"]
+    },
+    {
+      "id": "ch-ncsc",
+      "name": "Federal Office for Cybersecurity (NCSC · BACS)",
+      "localName": "Federal Office for Cybersecurity (NCSC · BACS)",
+      "kind": "public-safety",
+      "holds": "National cyber security agency: Warns the public about online threats and takes reports of cyber incidents.",
+      "url": "https://www.ncsc.admin.ch/ncsc/en/home/ueber-ncsc/das-ncsc.html",
+      "verified": true,
+      "found": false,
+      "checked": "2026-12-03",
+      "types": ["cyber-security-agency"],
+      "source": "Checked: opened this page this session. Confirms the NCSC raises awareness, warns the public about cyberthreats, and receives reports of cyber incidents."
+    },
+    {
+      "id": "ch-esisuisse",
+      "name": "esisuisse (depositor protection of Swiss banks and securities firms)",
+      "localName": "esisuisse (depositor protection of Swiss banks and securities firms)",
+      "kind": "money",
+      "holds": "Deposit insurer: Pays back insured deposits if a bank fails.",
+      "url": "https://www.esisuisse.ch/en/deposit-insurance/the-swiss-system",
+      "verified": true,
+      "found": false,
+      "checked": "2026-12-03",
+      "types": ["deposit-insurer"],
+      "source": "Checked: opened this page this session. Confirms esisuisse protects client deposits up to CHF 100,000 if a bank fails.",
+      "matters": ["deposit-insurance"]
+    },
+    {
+      "id": "ch-seco",
+      "name": "State Secretariat for Economic Affairs (SECO), Labour Directorate",
+      "localName": "State Secretariat for Economic Affairs (SECO), Labour Directorate",
+      "kind": "work",
+      "holds": "Labour authority or inspectorate: Enforces pay, hours and workplace safety rules.",
+      "url": "https://www.seco.admin.ch/en/labour-directorate",
+      "verified": false,
+      "found": true,
+      "checked": "2026-12-03",
+      "types": ["labour-inspectorate"],
+      "source": "Checked: opened this page this session. Covers working conditions, labour-market supervision and statutory working time/rest periods; workplace-safety enforcement is only implied (\"protecting health is one of SECO's core tasks\").",
+      "matters": ["employ-people"]
+    },
+    {
+      "id": "ch-fsio",
+      "name": "Federal Social Insurance Office (FSIO · BSV · OFAS)",
+      "localName": "Federal Social Insurance Office (FSIO · BSV · OFAS)",
+      "kind": "work",
+      "holds": "Social security institution: Runs public pensions and benefits, and collects contributions. Pensions supervisor: Supervises private and workplace pension funds.",
+      "url": "https://www.bsv.admin.ch/bsv/en/home/fsio.html",
+      "verified": false,
+      "found": true,
+      "checked": "2026-12-03",
+      "types": ["social-security", "pensions-regulator"],
+      "source": "Found: the recorded URL loads, but the fetched text was navigation labels only (\"Social Insurance\", \"Financial Support\", \"Tasks\") with no body content on pensions, contributions or pension-fund supervision — kept at found.",
+      "matters": ["employ-people", "benefits-pensions"]
+    }
+  ],
+  "legal": {
+    "status": "outline",
+    "checked": "2026-11-20",
+    "system": "civil law",
+    "systemNote": "From general reference. Not yet checked on an official page.",
+    "government": "A federal state of 26 cantons with a two-chamber Federal Assembly, a seven-member Federal Council as government, and direct democracy through referendums. Not yet checked on an official page.",
+    "constitution": "Federal Constitution of the Swiss Confederation (1999).",
+    "courts": [],
+    "lawsPublishedIn": null,
+    "sources": []
+  },
+  "culture": {
+    "status": "not-started",
+    "checked": "2026-11-20",
+    "items": []
+  },
+  "regions": [
+    {
+      "code": "CH-AG",
+      "name": "Aargau",
+      "kind": "canton",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "CH-AI",
+      "name": "Appenzell Innerrhoden",
+      "kind": "canton",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "CH-AR",
+      "name": "Appenzell Ausserrhoden",
+      "kind": "canton",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "CH-BE",
+      "name": "Bern",
+      "kind": "canton",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "CH-BL",
+      "name": "Basel-Landschaft",
+      "kind": "canton",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "CH-BS",
+      "name": "Basel-Stadt",
+      "kind": "canton",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "CH-FR",
+      "name": "Fribourg",
+      "kind": "canton",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "CH-GE",
+      "name": "Geneva",
+      "kind": "canton",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "CH-GL",
+      "name": "Glarus",
+      "kind": "canton",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "CH-GR",
+      "name": "Graubünden",
+      "kind": "canton",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "CH-JU",
+      "name": "Jura",
+      "kind": "canton",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "CH-LU",
+      "name": "Lucerne",
+      "kind": "canton",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "CH-NE",
+      "name": "Neuchâtel",
+      "kind": "canton",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "CH-NW",
+      "name": "Nidwalden",
+      "kind": "canton",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "CH-OW",
+      "name": "Obwalden",
+      "kind": "canton",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "CH-SG",
+      "name": "St. Gallen",
+      "kind": "canton",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "CH-SH",
+      "name": "Schaffhausen",
+      "kind": "canton",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "CH-SO",
+      "name": "Solothurn",
+      "kind": "canton",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "CH-SZ",
+      "name": "Schwyz",
+      "kind": "canton",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "CH-TG",
+      "name": "Thurgau",
+      "kind": "canton",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "CH-TI",
+      "name": "Ticino",
+      "kind": "canton",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "CH-UR",
+      "name": "Uri",
+      "kind": "canton",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "CH-VD",
+      "name": "Vaud",
+      "kind": "canton",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "CH-VS",
+      "name": "Valais",
+      "kind": "canton",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "CH-ZG",
+      "name": "Zug",
+      "kind": "canton",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "CH-ZH",
+      "name": "Zürich",
+      "kind": "canton",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    }
+  ]
+}
