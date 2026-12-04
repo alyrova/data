@@ -51,7 +51,7 @@ for (const [pid, byCriterion] of Object.entries(us.values)) {
         if (!re.test(text)) throw new Error(`scrub pattern not found: ${pid} ${m}`);
         text = text.replace(re, JSON.stringify(to).slice(1, -1));
       }
-      byCriterion[m] = JSON.parse(text);
+      byCriterion[m] = { ...JSON.parse(text), checkedBy: ledger.checkedBy };
       stats.scrubbed += 1;
       continue;
     }
