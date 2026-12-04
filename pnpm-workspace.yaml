@@ -1,0 +1,26 @@
+# @purpose One version of each shared tool, the same pins as alyrova/cloud.
+# @why     A package asks for `catalog:`. New releases wait 3 days before install, the same rule as
+#          our other repositories. A version taken sooner is listed by exact name below.
+packages: []
+catalog:
+  "typescript": 7.1.0-beta
+  "@types/node": ^26.6.11
+  "vitest": 5.2.0-beta.1
+  "@biomejs/biome": 2.6.10
+minimumReleaseAge: 4320
+# Bleeding edge (4 Dec 2026): these exact versions are newer than the release-age gate, the same ones alyrova/cloud
+# lists. Remove an entry once the wait has passed.
+minimumReleaseAgeExclude:
+  - '@vitest/mocker@5.2.0-beta.1'
+  - '@vitest/spy@5.2.0-beta.1'
+  - '@biomejs/biome@2.6.10'
+  - '@biomejs/cli-android-arm64@2.6.10'
+  - '@biomejs/cli-android-x64@2.6.10'
+  - '@biomejs/cli-darwin-arm64@2.6.10'
+  - '@biomejs/cli-darwin-x64@2.6.10'
+  - '@biomejs/cli-linux-arm64-musl@2.6.10'
+  - '@biomejs/cli-linux-arm64@2.6.10'
+  - '@biomejs/cli-linux-x64-musl@2.6.10'
+  - '@biomejs/cli-linux-x64@2.6.10'
+  - '@biomejs/cli-win32-arm64@2.6.10'
+  - '@biomejs/cli-win32-x64@2.6.10'
