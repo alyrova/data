@@ -1,0 +1,530 @@
+{
+  "version": "2026.12.03-1",
+  "country": "nl",
+  "name": "Netherlands",
+  "localName": "Nederland",
+  "region": "europe",
+  "eu": true,
+  "languages": ["nl"],
+  "checked": "2026-12-03",
+  "levels": [
+    {
+      "level": "national",
+      "localName": "Rijk",
+      "holds": [
+        "national taxes and benefits allowances (Belastingdienst)",
+        "vehicle registration (RDW) and driving tests (CBR)",
+        "the company register (KVK)",
+        "bank, insurance and market supervision (DNB, AFM)",
+        "the land register (Kadaster)"
+      ]
+    },
+    {
+      "level": "region",
+      "localName": "Provincie",
+      "holds": ["spatial planning, regional roads and public transport, nature and environment permits"]
+    },
+    {
+      "level": "city",
+      "localName": "Gemeente",
+      "holds": [
+        "the population register (BRP) and registering an address",
+        "passports and identity cards",
+        "local taxes such as property tax (OZB)",
+        "housing permits in some cities",
+        "waste collection"
+      ]
+    }
+  ],
+  "registries": [
+    {
+      "id": "nl-belastingdienst",
+      "name": "Belastingdienst",
+      "localName": "Belastingdienst",
+      "kind": "tax",
+      "holds": "National taxes, and allowances such as health care and rent allowance (toeslagen).",
+      "url": "https://www.belastingdienst.nl/wps/wcm/connect/en/home/home-en",
+      "verified": true,
+      "found": false,
+      "checked": "2026-12-03",
+      "aliases": ["de Belastingdienst"],
+      "matters": ["personal-tax", "business-tax"],
+      "types": ["tax-authority", "charity-regulator"],
+      "typesNote": "The Belastingdienst grants ANBI status to charities.",
+      "source": "Checked: opened this page this session; self-describes as the tax administration of the Netherlands."
+    },
+    {
+      "id": "nl-rdw",
+      "name": "RDW (Rijksdienst voor het Wegverkeer)",
+      "localName": "RDW (Rijksdienst voor het Wegverkeer)",
+      "kind": "drive",
+      "holds": "Vehicle registration and the driving licence register.",
+      "url": "https://www.rdw.nl/en/driving-licence/your-data-in-the-driving-licence-register",
+      "verified": true,
+      "found": false,
+      "checked": "2026-12-03",
+      "aliases": ["RDW"],
+      "matters": ["register-vehicle", "drive"],
+      "types": ["vehicle-registry", "driving-licensing"],
+      "source": "Checked: opened the driving-licence register page and the vehicle-registration-certificate page (https://www.rdw.nl/en/vehicle-registration-certificate/about-the-registration-certificate) this session; both confirm RDW as the Netherlands Vehicle Authority for driving-licence data and vehicle registration certificates."
+    },
+    {
+      "id": "nl-cbr",
+      "name": "CBR (Centraal Bureau Rijvaardigheidsbewijzen)",
+      "localName": "CBR (Centraal Bureau Rijvaardigheidsbewijzen)",
+      "kind": "drive",
+      "holds": "Driving tests and medical fitness to drive. Named in the government's contact guide; own site not yet seen.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["CBR"],
+      "types": []
+    },
+    {
+      "id": "nl-rijksoverheid",
+      "name": "Rijksoverheid.nl",
+      "localName": "Rijksoverheid.nl",
+      "kind": "portal",
+      "holds": "The central government's site, with a contact guide to every national organisation.",
+      "url": "https://www.rijksoverheid.nl/service/contact/contactgids",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": []
+    },
+    {
+      "id": "nl-kvk",
+      "name": "Kamer van Koophandel (KVK)",
+      "localName": "Kamer van Koophandel (KVK)",
+      "kind": "company",
+      "holds": "The Business Register (Handelsregister): registration for new companies and businesses in the Netherlands, by self-registration (sole proprietorships, VOF, maatschap, CV and others) or through a civil-law notary (BV, NV, stichting and others).",
+      "url": "https://www.kvk.nl/en/registration/new-business/",
+      "verified": true,
+      "found": false,
+      "checked": "2026-12-03",
+      "aliases": ["KVK", "de Kamer van Koophandel"],
+      "matters": ["form-company", "annual-filings"],
+      "types": ["business-registry"],
+      "source": "Checked: re-opened https://www.kvk.nl/en/registration/new-business/ this session (live fetch, HTTP 200) after an earlier pass this session had only opened KVK's foreign-companies page. Title 'Register a new company or business | KVK'; confirms this is KVK's general registration page (a 'Foreign situations' section links out to the foreign-companies flow as a side case, not the page's focus)."
+    },
+    {
+      "id": "nl-dnb",
+      "name": "De Nederlandsche Bank (DNB)",
+      "localName": "De Nederlandsche Bank (DNB)",
+      "kind": "money",
+      "holds": "The central bank and the supervisor of banks, insurers and pension funds. Named in the government's contact guide.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["DNB"],
+      "matters": ["banking", "insurance", "deposit-insurance"],
+      "types": [
+        "central-bank",
+        "banking-supervisor",
+        "insurance-supervisor",
+        "pensions-regulator",
+        "deposit-insurer"
+      ]
+    },
+    {
+      "id": "nl-afm",
+      "name": "Autoriteit Financiële Markten (AFM)",
+      "localName": "Autoriteit Financiële Markten (AFM)",
+      "kind": "securities",
+      "holds": "Supervises financial markets and the conduct of financial firms. Named in the government's contact guide.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["AFM"],
+      "matters": ["investing", "consumer-finance"],
+      "types": ["securities-regulator", "consumer-finance-regulator"]
+    },
+    {
+      "id": "nl-ap",
+      "name": "Autoriteit Persoonsgegevens (AP)",
+      "localName": "Autoriteit Persoonsgegevens (AP)",
+      "kind": "data-protection",
+      "holds": "The data protection authority. Named in the government's contact guide.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["AP"],
+      "types": ["data-protection"]
+    },
+    {
+      "id": "nl-acm",
+      "name": "Autoriteit Consument & Markt (ACM)",
+      "localName": "Autoriteit Consument & Markt (ACM)",
+      "kind": "competition",
+      "holds": "Competition, consumer protection, and regulation of telecoms, energy and post. Named in the government's contact guide.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["ACM"],
+      "matters": ["competition", "consumer-protection", "telecoms", "energy"],
+      "types": ["competition-authority", "consumer-protection", "telecoms-regulator", "energy-regulator"]
+    },
+    {
+      "id": "nl-kadaster",
+      "name": "Kadaster",
+      "localName": "Kadaster",
+      "kind": "property",
+      "holds": "The land register and cadastral map. Named in the government's contact guide.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "matters": ["property-records", "real-estate"],
+      "types": ["land-registry"]
+    },
+    {
+      "id": "nl-svb",
+      "name": "Sociale Verzekeringsbank (SVB)",
+      "localName": "Sociale Verzekeringsbank (SVB)",
+      "kind": "work",
+      "holds": "The state pension (AOW) and child benefit. Named in the government's contact guide.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["SVB"],
+      "matters": ["benefits-pensions"],
+      "types": ["social-security"]
+    },
+    {
+      "id": "nl-uwv",
+      "name": "UWV (Uitvoeringsinstituut Werknemersverzekeringen)",
+      "localName": "UWV (Uitvoeringsinstituut Werknemersverzekeringen)",
+      "kind": "work",
+      "holds": "Unemployment and disability benefits for employees. Named in the government's contact guide.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["UWV"],
+      "matters": ["benefits-pensions", "employ-people"],
+      "types": ["social-security"]
+    },
+    {
+      "id": "nl-ilt",
+      "name": "Inspectie Leefomgeving en Transport (ILT)",
+      "localName": "Inspectie Leefomgeving en Transport (ILT)",
+      "kind": "aviation",
+      "holds": "Supervision of transport, including aviation licences. Named in the government's contact guide; its exact role in licensing not yet read.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["ILT"],
+      "types": ["aviation-safety", "maritime-authority", "travel-consumer-protection"],
+      "typesNote": "The ILT inspects shipping and enforces air passenger rights."
+    },
+    {
+      "id": "nl-officiele-bekendmakingen",
+      "name": "Officiële bekendmakingen (overheid.nl)",
+      "localName": "Officiële bekendmakingen (overheid.nl)",
+      "kind": "law",
+      "holds": "Official publication of laws, regulations and municipal notices.",
+      "url": "https://zoek.officielebekendmakingen.nl/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["official-journal"]
+    },
+    {
+      "id": "nl-nvwa",
+      "name": "Nederlandse Voedsel- en Warenautoriteit (NVWA)",
+      "localName": "Nederlandse Voedsel- en Warenautoriteit (NVWA)",
+      "kind": "health",
+      "holds": "Food safety authority: Sets and enforces food safety rules, and registers food businesses. Animal health authority: Runs veterinary services, pet travel and animal disease control.",
+      "url": "https://nvwa.nl/onderwerpen/themas/levensmiddelen-en-voedselveiligheid",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["food-safety", "animal-health"],
+      "source": "Found: search result."
+    },
+    {
+      "id": "nl-cbg",
+      "name": "College ter Beoordeling van Geneesmiddelen (CBG-MEB)",
+      "localName": "College ter Beoordeling van Geneesmiddelen (CBG-MEB)",
+      "kind": "health",
+      "holds": "Medicines regulator: Approves medicines and medical devices and watches their safety.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "types": ["medicines-regulator"],
+      "source": "Named only: listed in the Rijksoverheid contact guide and organisaties.overheid.nl; its own site not seen in search results."
+    },
+    {
+      "id": "nl-ind",
+      "name": "Immigratie- en Naturalisatiedienst (IND)",
+      "localName": "Immigratie- en Naturalisatiedienst (IND)",
+      "kind": "identity",
+      "holds": "Immigration authority: Decides visas, residence permits and citizenship.",
+      "url": "https://ind.nl/nl/service-en-contact",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["immigration-authority"],
+      "source": "Found: search result."
+    },
+    {
+      "id": "nl-kiesraad",
+      "name": "Kiesraad (Electoral Council)",
+      "localName": "Kiesraad (Electoral Council)",
+      "kind": "vote",
+      "holds": "Election management body: Runs elections and the voter roll.",
+      "url": "https://english.kiesraad.nl/about-us",
+      "verified": true,
+      "found": false,
+      "checked": "2026-12-03",
+      "types": ["election-body"],
+      "source": "Checked: opened this page this session; Kiesraad self-describes as the Netherlands' central electoral committee and advisory body. Caveat: this is the national coordinating/information body, not a voter-registration office — Dutch citizens are registered to vote automatically via their municipal BRP record.",
+      "matters": ["vote"]
+    },
+    {
+      "id": "nl-arbeidsinspectie",
+      "name": "Nederlandse Arbeidsinspectie",
+      "localName": "Nederlandse Arbeidsinspectie",
+      "kind": "work",
+      "holds": "Labour authority or inspectorate: Enforces pay, hours and workplace safety rules.",
+      "url": "https://nlarbeidsinspectie.nl/melden",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["labour-inspectorate"],
+      "source": "Found: search result.",
+      "matters": ["employ-people"]
+    },
+    {
+      "id": "nl-kifid",
+      "name": "Klachteninstituut Financiële Dienstverlening (Kifid)",
+      "localName": "Klachteninstituut Financiële Dienstverlening (Kifid)",
+      "kind": "money",
+      "holds": "Financial ombudsman or complaints body: Settles complaints between customers and banks, insurers or other financial firms.",
+      "url": "https://www.kifid.nl/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["financial-ombudsman"],
+      "source": "Found: documents on kifid.nl in a search result; listed by the European Commission as the Dutch FIN-NET member.",
+      "matters": ["consumer-finance"]
+    },
+    {
+      "id": "nl-rechtspraak",
+      "name": "De Rechtspraak (the Dutch judiciary), including the kantonrechter",
+      "localName": "De Rechtspraak (the Dutch judiciary), including the kantonrechter",
+      "kind": "courts",
+      "holds": "Courts service: Runs the courts, including small claims and probate. Employment tribunal or labour court: Decides disputes between workers and employers. Tenancy board or rent tribunal: Holds deposits, sets rent rules or decides disputes between landlords and tenants.",
+      "url": "https://www.rechtspraak.nl/organisatie-en-contact/rechtsgebieden/civiel-recht/kantonrechter",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["courts", "employment-tribunal", "tenancy-body"],
+      "source": "Found: search result; the kantonrechter hears employment and rent cases.",
+      "matters": ["employ-people", "small-claims", "probate", "local-services"]
+    },
+    {
+      "id": "nl-ncsc",
+      "name": "Nationaal Cyber Security Centrum (NCSC)",
+      "localName": "Nationaal Cyber Security Centrum (NCSC)",
+      "kind": "public-safety",
+      "holds": "National cyber security agency: Warns the public about online threats and takes reports of cyber incidents.",
+      "url": "https://www.ncsc.nl/en/about-us",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["cyber-security-agency"],
+      "source": "Found: search result."
+    },
+    {
+      "id": "nl-big-register",
+      "name": "BIG-register (register of health care professionals)",
+      "localName": "BIG-register (register of health care professionals)",
+      "kind": "health",
+      "holds": "Health professional regulator: Registers doctors, nurses and other health professionals.",
+      "url": "https://bigregister.nl",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["health-professional-regulator"],
+      "source": "Found: search result."
+    }
+  ],
+  "legal": {
+    "status": "outline",
+    "checked": "2026-11-20",
+    "system": "civil law",
+    "systemNote": "From general reference. Not yet checked on an official page.",
+    "government": "A constitutional monarchy and parliamentary democracy, with a two-chamber States General. Not yet checked on an official page.",
+    "constitution": "Grondwet voor het Koninkrijk der Nederlanden.",
+    "courts": [],
+    "lawsPublishedIn": null,
+    "sources": []
+  },
+  "culture": {
+    "status": "not-started",
+    "checked": "2026-11-20",
+    "items": []
+  },
+  "regions": [
+    {
+      "code": "NL-DR",
+      "name": "Drenthe",
+      "kind": "provincie",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "NL-FL",
+      "name": "Flevoland",
+      "kind": "provincie",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "NL-FR",
+      "name": "Fryslân",
+      "kind": "provincie",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "NL-GE",
+      "name": "Gelderland",
+      "kind": "provincie",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "NL-GR",
+      "name": "Groningen",
+      "kind": "provincie",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "NL-LI",
+      "name": "Limburg",
+      "kind": "provincie",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "NL-NB",
+      "name": "Noord-Brabant",
+      "kind": "provincie",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "NL-NH",
+      "name": "Noord-Holland",
+      "kind": "provincie",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline",
+      "cities": [
+        {
+          "code": "GM0363",
+          "codeScheme": "CBS gemeentecode",
+          "codeVerified": false,
+          "name": "Amsterdam",
+          "kind": "gemeente",
+          "portal": "https://www.amsterdam.nl/",
+          "status": "outline",
+          "agencies": [
+            {
+              "role": "local",
+              "name": "Gemeente Amsterdam",
+              "url": "https://www.amsterdam.nl/",
+              "verified": false,
+              "found": true
+            },
+            {
+              "role": "identity",
+              "name": "Gemeente Amsterdam, Burgerzaken (passports, ID cards, registering an address in the BRP)",
+              "url": null,
+              "verified": false,
+              "found": false
+            },
+            {
+              "role": "local-tax",
+              "name": "Gemeente Amsterdam, Belastingen (local taxes such as property tax, OZB)",
+              "url": null,
+              "verified": false,
+              "found": false
+            },
+            {
+              "role": "housing",
+              "name": "Gemeente Amsterdam, housing permit (huisvestingsvergunning)",
+              "url": null,
+              "verified": false,
+              "found": false
+            }
+          ],
+          "note": "The municipality's general site is listed in the government's directory of organisations (organisaties.overheid.nl). The pages for each desk are not yet read.",
+          "checked": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "code": "NL-OV",
+      "name": "Overijssel",
+      "kind": "provincie",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "NL-UT",
+      "name": "Utrecht",
+      "kind": "provincie",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "NL-ZE",
+      "name": "Zeeland",
+      "kind": "provincie",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "NL-ZH",
+      "name": "Zuid-Holland",
+      "kind": "provincie",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    }
+  ]
+}

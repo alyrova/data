@@ -1,0 +1,148 @@
+{
+  "country": "au",
+  "name": "Australia",
+  "checked": "2026-11-20",
+  "documents": [
+    {
+      "id": "au.passport",
+      "region": null,
+      "name": "Australian passport",
+      "category": "identity",
+      "issuer": "au-dfat-passports",
+      "issuedBy": "Australian Passport Office, DFAT",
+      "appliesTo": ["person"],
+      "identifiers": [
+        {
+          "name": "Machine-readable zone check digits",
+          "pattern": null,
+          "patternVerified": false,
+          "check": "icao-9303",
+          "checkVerified": true,
+          "note": "The zone at the foot of the photo page. Each field ends in a check digit, computed as ICAO Doc 9303 part 3 sets out."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": true,
+        "terms": [
+          {
+            "years": 10,
+            "who": "adults"
+          },
+          {
+            "years": 5,
+            "who": "15 or under"
+          },
+          {
+            "years": 5,
+            "who": "75 or over, if chosen"
+          }
+        ],
+        "statement": "At most 10 years for an adult and 5 years for a child 15 or under. An adult aged 75 or over may choose 5 or 10 years. These are maximums and can be shorter.",
+        "verified": true
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.passports.gov.au/",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "DFAT: passport policy",
+          "url": "https://www.dfat.gov.au/about-us/publications/corporate/passports/passport-policy",
+          "checked": "2026-11-20"
+        },
+        {
+          "label": "ICAO Doc 9303, part 3: check digits in the machine-readable zone",
+          "url": "https://icao.int/publications/Documents/9303_p3_cons_en.pdf",
+          "checked": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "au.tax-file-number",
+      "region": null,
+      "name": "Tax file number notice",
+      "category": "tax",
+      "issuer": "au-ato",
+      "issuedBy": "Australian Taxation Office",
+      "appliesTo": ["person"],
+      "identifiers": [
+        {
+          "name": "Tax file number",
+          "pattern": null,
+          "patternVerified": false,
+          "check": null,
+          "checkVerified": false,
+          "note": "Usually 9 digits, the ATO says. The check method is not published on its page."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": false,
+        "terms": [],
+        "statement": "Your TFN is yours for life. You keep it if you change jobs or name. It is free to apply.",
+        "verified": true
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.ato.gov.au/individuals-and-families/tax-file-number/what-is-a-tax-file-number",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "ATO: what is a tax file number",
+          "url": "https://www.ato.gov.au/individuals-and-families/tax-file-number/what-is-a-tax-file-number",
+          "checked": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "au.abn",
+      "region": null,
+      "name": "Australian Business Number registration",
+      "category": "company",
+      "issuer": "au-abr",
+      "issuedBy": "Australian Business Register",
+      "appliesTo": ["company"],
+      "identifiers": [
+        {
+          "name": "ABN",
+          "pattern": "^\\d{11}$",
+          "patternVerified": true,
+          "check": "au-abn",
+          "checkVerified": true,
+          "note": "11 digits: a 9-digit identifier with two leading check digits, tested with weights and modulus 89."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "We have not read how long it lasts on an official page.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://abr.business.gov.au/Help/AbnFormat",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "ABR: format of the ABN",
+          "url": "https://abr.business.gov.au/Help/AbnFormat",
+          "checked": "2026-11-20"
+        }
+      ]
+    }
+  ]
+}

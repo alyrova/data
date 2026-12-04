@@ -1,0 +1,1014 @@
+{
+  "country": "it",
+  "name": "Italy",
+  "checked": "2026-11-20",
+  "documents": [
+    {
+      "id": "it.codice-fiscale",
+      "region": null,
+      "name": "Tax code card",
+      "localName": "Codice fiscale",
+      "category": "tax",
+      "issuer": "it-agenzia-entrate",
+      "issuedBy": "Agenzia delle Entrate",
+      "appliesTo": ["person"],
+      "identifiers": [
+        {
+          "name": "Codice fiscale",
+          "localName": "Codice fiscale",
+          "pattern": "^[A-Z0-9]{15}[A-Z]$",
+          "patternVerified": true,
+          "check": "it-codice-fiscale",
+          "checkVerified": false,
+          "note": "16 characters: surname, name, year, month letter, day (plus 40 for women), place of birth and a check character. When two people would share a code, the agency changes one of them, so treat the pattern as a first test only."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": false,
+        "terms": [],
+        "statement": "The code stays the same for life. Only the Agenzia delle Entrate assigns it; a code worked out on a website is not official.",
+        "verified": true
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.agenziaentrate.gov.it/portale/codice-fiscale-tessera-sanitaria-partita-iva",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Agenzia delle Entrate: codice fiscale brochure for citizens",
+          "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/233505/BrochureCF_Cittadini.pdf/a92a77e5-0427-ef5f-541a-3f07cdceb2a5",
+          "checked": "2026-11-20"
+        },
+        {
+          "label": "Agenzia delle Entrate: codice fiscale, tessera sanitaria and partita IVA",
+          "url": "https://www.agenziaentrate.gov.it/portale/codice-fiscale-tessera-sanitaria-partita-iva",
+          "checked": "2026-11-19"
+        }
+      ],
+      "note": "The strict pattern is shown in the identifier note; the pattern here also accepts the changed codes the agency gives in rare cases."
+    },
+    {
+      "id": "it.tessera-sanitaria",
+      "region": null,
+      "name": "Health card",
+      "localName": "Tessera sanitaria",
+      "category": "health-cover",
+      "issuer": "it-sistema-ts",
+      "issuedBy": "Agenzia delle Entrate, through the Sistema Tessera Sanitaria",
+      "appliesTo": ["person"],
+      "identifiers": [
+        {
+          "name": "Codice fiscale",
+          "localName": "Codice fiscale",
+          "pattern": "^[A-Z]{6}\\d{2}[A-Z]\\d{2}[A-Z]\\d{3}[A-Z]$",
+          "patternVerified": true,
+          "check": "it-codice-fiscale",
+          "checkVerified": false,
+          "note": "16 characters: surname, name, year, month letter, day (plus 40 for women), place of birth and a check character. When two people would share a code, the agency changes one of them, so treat the pattern as a first test only."
+        }
+      ],
+      "fields": ["tax code", "expiry date"],
+      "fieldsVerified": true,
+      "validity": {
+        "expires": true,
+        "terms": [
+          {
+            "years": 6,
+            "who": "everyone"
+          }
+        ],
+        "statement": "A standard card lasts six years. The new card is posted without a request to the address the tax registry holds. The back is the European Health Insurance Card.",
+        "verified": true
+      },
+      "related": [
+        {
+          "kind": "carries",
+          "id": "it.codice-fiscale"
+        }
+      ],
+      "howToGet": {
+        "url": "https://sistemats1.sanita.finanze.it/portale/it/richiedere-il-duplicato-cittadini-ts",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-19",
+      "sources": [
+        {
+          "label": "Agenzia delle Entrate: guide to the tessera sanitaria",
+          "url": "https://www1.agenziaentrate.gov.it/web_app_entrate/tessera_sanitaria.html",
+          "checked": "2026-11-19"
+        },
+        {
+          "label": "Sistema Tessera Sanitaria: request a new card",
+          "url": "https://sistemats1.sanita.finanze.it/portale/it/richiedere-il-duplicato-cittadini-ts",
+          "checked": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "id": "it.carta-identita-elettronica",
+      "region": null,
+      "name": "Electronic identity card",
+      "localName": "Carta d'identità elettronica (CIE)",
+      "category": "identity",
+      "issuer": "it-cie",
+      "issuedBy": "Ministero dell'Interno, through the comune",
+      "appliesTo": ["person"],
+      "identifiers": [
+        {
+          "name": "Codice fiscale",
+          "localName": "Codice fiscale",
+          "pattern": "^[A-Z]{6}\\d{2}[A-Z]\\d{2}[A-Z]\\d{3}[A-Z]$",
+          "patternVerified": true,
+          "check": "it-codice-fiscale",
+          "checkVerified": false,
+          "note": "16 characters: surname, name, year, month letter, day (plus 40 for women), place of birth and a check character. When two people would share a code, the agency changes one of them, so treat the pattern as a first test only."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": true,
+        "terms": [
+          {
+            "years": 10,
+            "who": "adults"
+          },
+          {
+            "years": 5,
+            "who": "a card issued to a minor"
+          }
+        ],
+        "renewFromDaysBefore": 180,
+        "statement": "For an adult the card lasts 10 years. A card issued to a minor lasts 5 years. You can ask for a new card from 180 days before the old one expires.",
+        "verified": true
+      },
+      "related": [
+        {
+          "kind": "carries",
+          "id": "it.codice-fiscale"
+        }
+      ],
+      "howToGet": {
+        "url": "https://www.cartaidentita.interno.gov.it/en/request-cie/release-and-renew-in-italy/",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-19",
+      "sources": [
+        {
+          "label": "Ministry of the Interior: issue and renewal of the CIE in Italy",
+          "url": "https://www.cartaidentita.interno.gov.it/en/request-cie/release-and-renew-in-italy/",
+          "checked": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "id": "it.passaporto",
+      "region": null,
+      "name": "Passport",
+      "localName": "Passaporto",
+      "category": "identity",
+      "issuer": "it-passaporto",
+      "issuedBy": "Polizia di Stato, at the Questura",
+      "appliesTo": ["person"],
+      "identifiers": [
+        {
+          "name": "Machine-readable zone check digits",
+          "pattern": null,
+          "patternVerified": false,
+          "check": "icao-9303",
+          "checkVerified": true,
+          "note": "The zone at the foot of the photo page. Each field ends in a check digit, computed as ICAO Doc 9303 part 3 sets out."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": true,
+        "terms": [
+          {
+            "years": 10,
+            "who": "adults"
+          }
+        ],
+        "statement": "An adult passport is reported to last 10 years and cannot be extended. We did not read the term on the police's own page.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.poliziadistato.it/articolo/il-rilascio",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-19",
+      "sources": [
+        {
+          "label": "Polizia di Stato: passport issue",
+          "url": "https://www.poliziadistato.it/articolo/il-rilascio",
+          "checked": "2026-11-19"
+        },
+        {
+          "label": "ICAO Doc 9303, part 3: check digits in the machine-readable zone",
+          "url": "https://icao.int/publications/Documents/9303_p3_cons_en.pdf",
+          "checked": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "it.patente-b",
+      "region": null,
+      "name": "Driving licence, category B",
+      "localName": "Patente di guida B",
+      "category": "licence-and-certificate",
+      "issuer": "it-patente",
+      "issuedBy": "Motorizzazione Civile, Ministero delle Infrastrutture e dei Trasporti",
+      "appliesTo": ["person"],
+      "identifiers": [],
+      "fields": ["expiry date (point 4b)"],
+      "fieldsVerified": true,
+      "validity": {
+        "expires": true,
+        "terms": [],
+        "statement": "A licence expires. You renew it with a medical visit, and how often depends on your age and licence category. The date is printed on the card at point 4b.",
+        "verified": true
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.ilportaledellautomobilista.it/web/portale-automobilista/la-patente-di-guida",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-19",
+      "sources": [
+        {
+          "label": "Ministry of Infrastructure and Transport: getting a category B licence",
+          "url": "https://mit.gov.it/conseguimento-patente-b",
+          "checked": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "id": "it.foglio-rosa",
+      "region": null,
+      "name": "Learner's permit",
+      "localName": "Foglio rosa",
+      "category": "licence-and-certificate",
+      "issuer": "it-patente",
+      "issuedBy": "Motorizzazione Civile",
+      "appliesTo": ["person"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": true,
+        "terms": [
+          {
+            "years": 1,
+            "who": "everyone"
+          }
+        ],
+        "statement": "It is valid for one year. The road test cannot take place until a month and a day after it was issued, and you get three tries while it is valid.",
+        "verified": true
+      },
+      "related": [
+        {
+          "kind": "required-for",
+          "id": "it.patente-b"
+        }
+      ],
+      "howToGet": {
+        "url": "https://mit.gov.it/conseguimento-patente-b",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-19",
+      "sources": [
+        {
+          "label": "Ministry of Infrastructure and Transport: getting a category B licence",
+          "url": "https://mit.gov.it/conseguimento-patente-b",
+          "checked": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "id": "it.certificato-anagrafico",
+      "region": null,
+      "name": "Certificate from the national register of residents",
+      "localName": "Certificato anagrafico (nascita, residenza, stato di famiglia)",
+      "category": "civil-record",
+      "issuer": "it-anpr",
+      "issuedBy": "Ministero dell'Interno, through ANPR",
+      "appliesTo": ["person"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": true,
+        "terms": [],
+        "statement": "ANPR says its certificates are valid for three months. A real one carries a QR code and the Ministry's electronic seal.",
+        "verified": true
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.anagrafenazionale.interno.it/",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-19",
+      "sources": [
+        {
+          "label": "ANPR: frequently asked questions on certificates",
+          "url": "https://www.anagrafenazionale.interno.it/domande-frequenti/",
+          "checked": "2026-11-19"
+        }
+      ],
+      "note": "Three months is not a whole number of years, so the product counts it in days from the issue date."
+    },
+    {
+      "id": "it.isee",
+      "region": null,
+      "name": "ISEE statement",
+      "localName": "Attestazione ISEE",
+      "category": "benefits",
+      "issuer": "it-inps",
+      "issuedBy": "INPS, from the household's DSU declaration",
+      "appliesTo": ["person"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": true,
+        "terms": [],
+        "statement": "It is valid from the day you file until 31 December. The 2026 form looks at income and balances from two years before.",
+        "verified": true
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://servizi2.inps.it/servizi/ISEEPrecompilato/home.aspx",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-19",
+      "sources": [
+        {
+          "label": "Ministry of Labour: ISEE",
+          "url": "https://www.lavoro.gov.it/strumenti-e-servizi/isee/pagine/default",
+          "checked": "2026-11-19"
+        },
+        {
+          "label": "INPS: pre-filled ISEE",
+          "url": "https://servizi2.inps.it/servizi/ISEEPrecompilato/home.aspx",
+          "checked": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "id": "it.partita-iva",
+      "region": null,
+      "name": "VAT number registration",
+      "localName": "Partita IVA",
+      "category": "company",
+      "issuer": "it-agenzia-entrate",
+      "issuedBy": "Agenzia delle Entrate",
+      "appliesTo": ["person", "company"],
+      "identifiers": [
+        {
+          "name": "Partita IVA",
+          "pattern": null,
+          "patternVerified": false,
+          "check": null,
+          "checkVerified": false,
+          "note": "We have not read the format on the agency's page."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "We have not read how long it lasts on an official page.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.agenziaentrate.gov.it/portale/codice-fiscale-tessera-sanitaria-partita-iva",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-19",
+      "sources": [
+        {
+          "label": "Agenzia delle Entrate: codice fiscale, tessera sanitaria and partita IVA",
+          "url": "https://www.agenziaentrate.gov.it/portale/codice-fiscale-tessera-sanitaria-partita-iva",
+          "checked": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "id": "it.visura-camerale",
+      "region": null,
+      "name": "Company register extract",
+      "localName": "Visura camerale",
+      "category": "company",
+      "issuer": "it-registro-imprese",
+      "issuedBy": "The Camera di Commercio, through the Registro delle Imprese",
+      "appliesTo": ["company"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "We have not read how long it lasts on an official page.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.registroimprese.it/it-IT/web/guest/il-registro-imprese",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-19",
+      "sources": [
+        {
+          "label": "Registro Imprese: the register",
+          "url": "https://www.registroimprese.it/it-IT/web/guest/il-registro-imprese",
+          "checked": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "id": "it.casellario-giudiziale",
+      "region": null,
+      "name": "Criminal record certificate",
+      "localName": "Certificato del casellario giudiziale",
+      "category": "court",
+      "issuer": "it-giustizia",
+      "issuedBy": "Ministero della Giustizia",
+      "appliesTo": ["person"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "We have not read how long it lasts on an official page.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.giustizia.it/giustizia/it/mg_3_3_2.page",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-19",
+      "sources": [
+        {
+          "label": "Ministero della Giustizia: criminal record certificates",
+          "url": "https://www.giustizia.it/giustizia/it/mg_3_3_2.page",
+          "checked": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "id": "it.visura-catastale",
+      "region": null,
+      "name": "Land and building register extract",
+      "localName": "Visura catastale",
+      "category": "property",
+      "issuer": "it-catasto",
+      "issuedBy": "Agenzia delle Entrate, catasto",
+      "appliesTo": ["person", "company"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "We have not read how long it lasts on an official page.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.agenziaentrate.gov.it/portale/schede/fabbricatiterreni/visura-catastale/risultanze-catastali-cittadini",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-19",
+      "sources": [
+        {
+          "label": "Agenzia delle Entrate: visura catastale",
+          "url": "https://www.agenziaentrate.gov.it/portale/schede/fabbricatiterreni/visura-catastale/risultanze-catastali-cittadini",
+          "checked": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "id": "it.certificato-di-proprieta",
+      "region": null,
+      "name": "Vehicle ownership certificate",
+      "localName": "Certificato di proprietà",
+      "category": "vehicle",
+      "issuer": "it-pra",
+      "issuedBy": "ACI, Pubblico Registro Automobilistico",
+      "appliesTo": ["person", "company"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "We have not read how long it lasts on an official page.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://aci.gov.it/servizi/pratiche-auto/",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-19",
+      "sources": [
+        {
+          "label": "ACI: vehicle paperwork",
+          "url": "https://aci.gov.it/servizi/pratiche-auto/",
+          "checked": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "id": "it.redditi-pf-quadro-rw",
+      "region": null,
+      "name": "Quadro RW (investimenti e attività finanziarie all'estero – monitoraggio), Redditi PF",
+      "category": "civil-record",
+      "issuer": "it-agenzia-entrate",
+      "issuedBy": "it-ade",
+      "appliesTo": ["person", "company"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://telematici.agenziaentrate.gov.it/webuni/pdf/help/15/Quadro_RW.pdf",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"cross-border\", read",
+          "url": "https://telematici.agenziaentrate.gov.it/webuni/pdf/help/15/Quadro_RW.pdf",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "a section of the annual income return (Redditi PF), filed with the Agenzia delle Entrate",
+      "transacts": {
+        "kind": "records-an-event",
+        "text": "records foreign investments and financial assets held by an Italian resident, and works out IVIE and IVAFE"
+      },
+      "entities": ["person", "partnership", "nonprofit"],
+      "learnedFrom": "research:cross-border"
+    },
+    {
+      "id": "it.f24-ivie",
+      "region": null,
+      "name": "F24 payment of IVIE (codes 4042 balance, 4046 advance)",
+      "category": "trust-and-estate",
+      "issuer": "it-agenzia-entrate",
+      "issuedBy": "it-ade",
+      "appliesTo": ["person"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www1.agenziaentrate.gov.it/servizi/scadenzario/main.php?op=4&chi=3990&cosa=11514&come=507&entroil=30-06-2026&vista=0",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"cross-border\", read",
+          "url": "https://www1.agenziaentrate.gov.it/servizi/scadenzario/main.php?op=4&chi=3990&cosa=11514&come=507&entroil=30-06-2026&vista=0",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "paid by F24 by 30 June (2026 deadline read)",
+      "transacts": {
+        "kind": "proves-a-fact",
+        "text": "pays the tax on foreign real estate (1.06%)"
+      },
+      "entities": ["person"],
+      "learnedFrom": "research:cross-border"
+    },
+    {
+      "id": "it.f24-ivafe",
+      "region": null,
+      "name": "F24 payment of IVAFE",
+      "category": "tax",
+      "issuer": "it-agenzia-entrate",
+      "issuedBy": "it-ade",
+      "appliesTo": ["person"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.normattiva.it/eli/stato/LEGGE/2023/12/30/213/CONSOLIDATED",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"cross-border\", read",
+          "url": "https://www.normattiva.it/eli/stato/LEGGE/2023/12/30/213/CONSOLIDATED",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "paid by F24 with the income taxes",
+      "transacts": {
+        "kind": "proves-a-fact",
+        "text": "pays the tax on foreign financial assets (0.2%; 0.4% in privileged-tax states from 2024; €34.20 for accounts)"
+      },
+      "entities": ["person"],
+      "learnedFrom": "research:cross-border"
+    },
+    {
+      "id": "it.opzione-24-bis",
+      "region": null,
+      "name": "Option for the substitute tax for new residents (art. 24-bis TUIR)",
+      "category": "tax",
+      "issuer": "it-agenzia-entrate",
+      "issuedBy": "it-ade",
+      "appliesTo": ["person"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.wfw.com/articles/the-italian-2026-non-domiciled-tax-regime/?l=it",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"cross-border\", read",
+          "url": "https://www.wfw.com/articles/the-italian-2026-non-domiciled-tax-regime/?l=it",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "made in the income return (or by an advance ruling request) for the first year of residence",
+      "transacts": {
+        "kind": "creates-or-changes-a-right",
+        "text": "creates the right to pay a fixed yearly tax on foreign income (€300,000 for moves after 1 Jan 2026; €50,000 per family member) for up to 15 years"
+      },
+      "entities": ["person"],
+      "learnedFrom": "research:cross-border"
+    },
+    {
+      "id": "it.opzione-cfc-4-ter",
+      "region": null,
+      "name": "Option for the 15% CFC substitute tax (art. 167, comma 4-ter TUIR)",
+      "category": "tax",
+      "issuer": "it-agenzia-entrate",
+      "issuedBy": "it-ade",
+      "appliesTo": ["person", "company"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.assolombarda.it/servizi/fisco/riforma-fiscale/fiscalita-internazionale/cfc",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"cross-border\", read",
+          "url": "https://www.assolombarda.it/servizi/fisco/riforma-fiscale/fiscalita-internazionale/cfc",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "exercised as set out in Agenzia measure no. 213637 of 30 April 2024",
+      "transacts": {
+        "kind": "authorises",
+        "text": "authorises paying 15% on the foreign subsidiary's net book profit in place of CFC transparency"
+      },
+      "entities": ["person", "corporation"],
+      "learnedFrom": "research:cross-border"
+    },
+    {
+      "id": "it.circolare-34e-2022",
+      "region": null,
+      "name": "Agenzia delle Entrate, Circolare 34/E of 20 October 2022 (taxation of trusts)",
+      "category": "tax",
+      "issuer": "it-agenzia-entrate",
+      "issuedBy": "it-ade",
+      "appliesTo": ["person"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://agenziaentrate.gov.it/portale/documents/20143/4723057/079_Com.+st.+Circolare+Trust+20.10.2022/ee8ce864-b79b-97c0-b0d9-c8c0751fa147",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"cross-border\", found",
+          "url": "https://agenziaentrate.gov.it/portale/documents/20143/4723057/079_Com.+st.+Circolare+Trust+20.10.2022/ee8ce864-b79b-97c0-b0d9-c8c0751fa147",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "published by the Agenzia delle Entrate",
+      "transacts": {
+        "kind": "proves-a-fact",
+        "text": "sets the Agenzia's reading of direct, indirect and RW rules for trusts"
+      },
+      "entities": ["trust", "person"],
+      "learnedFrom": "research:cross-border"
+    },
+    {
+      "id": "it.circolare-3e-2025",
+      "region": null,
+      "name": "Agenzia delle Entrate, Circolare 3/E of 16 April 2025 (inheritance and gift tax reform, D.Lgs. 139/2024)",
+      "category": "tax",
+      "issuer": "it-agenzia-entrate",
+      "issuedBy": "it-ade",
+      "appliesTo": ["person"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://lavoripubblici.it/documenti2025/lvpb2/circolare-ade-16042025-3.pdf",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"cross-border\", read",
+          "url": "https://lavoripubblici.it/documenti2025/lvpb2/circolare-ade-16042025-3.pdf",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "published by the Agenzia delle Entrate",
+      "transacts": {
+        "kind": "creates-or-changes-a-right",
+        "text": "explains the reform that covers transfers from trusts, from 1 January 2025"
+      },
+      "entities": ["trust", "person", "estate"],
+      "learnedFrom": "research:cross-border"
+    },
+    {
+      "id": "it.atto-costitutivo-srl",
+      "region": null,
+      "name": "Atto costitutivo di srl / srls (public act, in person or by videoconference)",
+      "category": "licence-and-certificate",
+      "issuer": null,
+      "issuedBy": "notary, filed at it-registro-imprese",
+      "appliesTo": ["company"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.osborneclarke.com/it/insights/costituzione-di-societa-mediante-videoconferenza-registrazione-online-di-sedi-secondarie",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"structure-studio\", read",
+          "url": "https://www.osborneclarke.com/it/insights/costituzione-di-societa-mediante-videoconferenza-registrazione-online-di-sedi-secondarie",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "Notary's records; filed at the Registro delle Imprese",
+      "transacts": {
+        "kind": "creates-or-changes-a-right",
+        "text": "Creates an Italian srl or srls"
+      },
+      "entities": ["corporation"],
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "it.comunica",
+      "region": null,
+      "name": "Comunicazione Unica (ComUnica) with model AA7",
+      "category": "company",
+      "issuer": "it-registro-imprese",
+      "issuedBy": "it-registro-imprese",
+      "appliesTo": ["company"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.registroimprese.it/documents/20195/0/GuidaComUnica.pdf/1b08e205-33ed-43ad-b667-76627bab4d38",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"structure-studio\", read",
+          "url": "https://www.registroimprese.it/documents/20195/0/GuidaComUnica.pdf/1b08e205-33ed-43ad-b667-76627bab4d38",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "Filed digitally via Telemaco to the Registro delle Imprese, forwarded to Agenzia delle Entrate, INPS, INAIL",
+      "transacts": {
+        "kind": "records-an-event",
+        "text": "Registers the company and obtains codice fiscale and partita IVA"
+      },
+      "entities": ["corporation", "partnership"],
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "it.atto-trasferimento-quote",
+      "region": null,
+      "name": "Srl quota transfer act with authenticated signature",
+      "category": "licence-and-certificate",
+      "issuer": null,
+      "issuedBy": "notary (or qualified intermediary by digital signature), filed at it-registro-imprese",
+      "appliesTo": ["company"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.brocardi.it/codice-civile/libro-quinto/titolo-v/capo-vii/sezione-ii/art2470.html",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"structure-studio\", read",
+          "url": "https://www.brocardi.it/codice-civile/libro-quinto/titolo-v/capo-vii/sezione-ii/art2470.html",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "Filed at the Registro delle Imprese within 30 days",
+      "transacts": {
+        "kind": "creates-or-changes-a-right",
+        "text": "Transfers quotas of an Italian srl (c.c. art. 2470)"
+      },
+      "entities": ["corporation"],
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "it.atto-istitutivo-trust",
+      "region": null,
+      "name": "Trust deed (trust interno) under a foreign governing law",
+      "category": "trust-and-estate",
+      "issuer": null,
+      "issuedBy": "settlor and trustee",
+      "appliesTo": ["person"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.diritto.it/il-trust-interno/",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"structure-studio\", read",
+          "url": "https://www.diritto.it/il-trust-interno/",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "Usually a notarial act; private",
+      "transacts": {
+        "kind": "creates-or-changes-a-right",
+        "text": "Creates a trust recognised in Italy under the Hague Convention (Law 364/1989)"
+      },
+      "entities": ["trust"],
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "it.pec-ricevute",
+      "region": null,
+      "name": "PEC acceptance and delivery receipts",
+      "category": "licence-and-certificate",
+      "issuer": null,
+      "issuedBy": "certified e-mail providers supervised by it-agid",
+      "appliesTo": ["person", "company"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.agid.gov.it/index.php/it/piattaforme/posta-elettronica-certificata",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"structure-studio\", read",
+          "url": "https://www.agid.gov.it/index.php/it/piattaforme/posta-elettronica-certificata",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "Held by sender (receipts) and providers",
+      "transacts": {
+        "kind": "proves-a-fact",
+        "text": "Proof of sending and delivery with the legal value of a raccomandata con avviso di ricevimento"
+      },
+      "entities": ["person", "corporation", "trust"],
+      "learnedFrom": "research:structure-studio"
+    }
+  ]
+}

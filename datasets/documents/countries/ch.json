@@ -1,0 +1,209 @@
+{
+  "country": "ch",
+  "name": "Switzerland",
+  "checked": "2026-11-20",
+  "documents": [
+    {
+      "id": "ch.pass",
+      "region": null,
+      "name": "Swiss passport",
+      "localName": "Schweizer Pass",
+      "category": "identity",
+      "issuer": "ch-fedpol",
+      "issuedBy": "fedpol; cantons and representations abroad take applications",
+      "appliesTo": ["person"],
+      "identifiers": [
+        {
+          "name": "Machine-readable zone check digits",
+          "pattern": null,
+          "patternVerified": false,
+          "check": "icao-9303",
+          "checkVerified": true,
+          "note": "The zone at the foot of the photo page. Each field ends in a check digit, computed as ICAO Doc 9303 part 3 sets out."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": true,
+        "terms": [
+          {
+            "years": 10,
+            "who": "adults"
+          },
+          {
+            "years": 5,
+            "who": "under 18"
+          }
+        ],
+        "statement": "Passports and identity cards are valid 10 years for adults and 5 years for children and adolescents under 18.",
+        "verified": true
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.ch-edoc-passantrag.admin.ch",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "ch.ch: applying for a Swiss passport or identity card",
+          "url": "https://www.ch.ch/en/passport-id-card",
+          "checked": "2026-11-20"
+        },
+        {
+          "label": "ICAO Doc 9303, part 3: check digits in the machine-readable zone",
+          "url": "https://icao.int/publications/Documents/9303_p3_cons_en.pdf",
+          "checked": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "ch.identitaetskarte",
+      "region": null,
+      "name": "Swiss identity card",
+      "localName": "Identitätskarte",
+      "category": "identity",
+      "issuer": "ch-fedpol",
+      "issuedBy": "fedpol; cantons and representations abroad take applications",
+      "appliesTo": ["person"],
+      "identifiers": [
+        {
+          "name": "Machine-readable zone check digits",
+          "pattern": null,
+          "patternVerified": false,
+          "check": "icao-9303",
+          "checkVerified": true,
+          "note": "The zone at the foot of the photo page. Each field ends in a check digit, computed as ICAO Doc 9303 part 3 sets out."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": true,
+        "terms": [
+          {
+            "years": 10,
+            "who": "adults"
+          },
+          {
+            "years": 5,
+            "who": "under 18"
+          }
+        ],
+        "statement": "Passports and identity cards are valid 10 years for adults and 5 years for children and adolescents under 18.",
+        "verified": true
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.ch-edoc-passantrag.admin.ch",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "ch.ch: applying for a Swiss passport or identity card",
+          "url": "https://www.ch.ch/en/passport-id-card",
+          "checked": "2026-11-20"
+        },
+        {
+          "label": "ICAO Doc 9303, part 3: check digits in the machine-readable zone",
+          "url": "https://icao.int/publications/Documents/9303_p3_cons_en.pdf",
+          "checked": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "ch.ahv-ausweis",
+      "region": null,
+      "name": "AHV insurance card",
+      "localName": "AHV-Versicherungsausweis",
+      "category": "benefits",
+      "issuer": "ch-zas",
+      "issuedBy": "Zentrale Ausgleichsstelle",
+      "appliesTo": ["person"],
+      "identifiers": [
+        {
+          "name": "AHV number",
+          "localName": "AHV-Nummer",
+          "pattern": "^756\\d{10}$",
+          "patternVerified": true,
+          "check": "ch-ahv-ean13",
+          "checkVerified": false,
+          "note": "13 digits starting with 756, the code for Switzerland. It is random and says nothing about the person. Its check digit catches typing errors; the pages we read do not give the method."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "We have not read how long it lasts on an official page.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.bsv.admin.ch/de/ahv-nummer",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Federal Social Insurance Office: the AHV number",
+          "url": "https://www.bsv.admin.ch/de/ahv-nummer",
+          "checked": "2026-11-20"
+        },
+        {
+          "label": "ZAS: UPI handbook",
+          "url": "https://www.zas.admin.ch/dam/de/sd-web/Ivf0gI31cqvU/upi%20-%20handbook%20v3.2de.pdf",
+          "checked": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "ch.uid",
+      "region": null,
+      "name": "Enterprise identification number (UID)",
+      "localName": "Unternehmens-Identifikationsnummer",
+      "category": "company",
+      "issuer": "ch-bfs",
+      "issuedBy": "Bundesamt für Statistik",
+      "appliesTo": ["company"],
+      "identifiers": [
+        {
+          "name": "UID",
+          "pattern": null,
+          "patternVerified": false,
+          "check": null,
+          "checkVerified": false,
+          "note": "Commonly written CHE-123.456.789. We did not read the format on an official page."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "We have not read how long it lasts on an official page.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.bfs.admin.ch/de/unternehmensidentifikation-uid",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Federal Statistical Office: enterprise identification",
+          "url": "https://www.bfs.admin.ch/de/unternehmensidentifikation-uid",
+          "checked": "2026-11-20"
+        }
+      ]
+    }
+  ]
+}

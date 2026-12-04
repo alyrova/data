@@ -1,0 +1,126 @@
+{
+  "country": "pt",
+  "name": "Portugal",
+  "checked": "2026-11-20",
+  "documents": [
+    {
+      "id": "pt.cartao-de-cidadao",
+      "region": null,
+      "name": "Citizen Card",
+      "localName": "Cartão de Cidadão",
+      "category": "identity",
+      "issuer": "pt-irn",
+      "issuedBy": "Instituto dos Registos e do Notariado",
+      "appliesTo": ["person"],
+      "identifiers": [
+        {
+          "name": "NIF (tax number)",
+          "localName": "Número de Identificação Fiscal",
+          "pattern": "^\\d{9}$",
+          "patternVerified": true,
+          "check": "pt-nif-11",
+          "checkVerified": false,
+          "note": "9 digits, the last a control digit. Numbers for people start with 1 or 2; for companies with 5. The tax office's sheet does not give the control method."
+        },
+        {
+          "name": "Machine-readable zone check digits",
+          "pattern": null,
+          "patternVerified": false,
+          "check": "icao-9303",
+          "checkVerified": true,
+          "note": "The zone at the foot of the photo page. Each field ends in a check digit, computed as ICAO Doc 9303 part 3 sets out."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": true,
+        "terms": [
+          {
+            "years": 5,
+            "who": "under 25"
+          },
+          {
+            "years": 10,
+            "who": "25 and older"
+          }
+        ],
+        "renewFromDaysBefore": 180,
+        "statement": "It is valid 5 years under 25 and 10 years from 25. Cards issued from 13 August 2021 to 9 June 2024 are valid only until 3 August 2031. You can renew from 6 months before it ends. Holders have a NIF given automatically.",
+        "verified": true
+      },
+      "related": [
+        {
+          "kind": "carries",
+          "id": "pt.nif"
+        }
+      ],
+      "howToGet": {
+        "url": "https://www.gov.pt/en/servicos/renovar-o-cartao-de-cidadao",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "gov.pt: renew the Citizen Card",
+          "url": "https://www.gov.pt/en/servicos/renovar-o-cartao-de-cidadao",
+          "checked": "2026-11-20"
+        },
+        {
+          "label": "gov.pt: ask for a NIF",
+          "url": "https://www.gov.pt/en/servicos/pedir-o-numero-de-identificacao-fiscal-para-pessoa-singular",
+          "checked": "2026-11-20"
+        },
+        {
+          "label": "ICAO Doc 9303, part 3: check digits in the machine-readable zone",
+          "url": "https://icao.int/publications/Documents/9303_p3_cons_en.pdf",
+          "checked": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "pt.nif",
+      "region": null,
+      "name": "Tax number certificate",
+      "localName": "Número de Identificação Fiscal",
+      "category": "tax",
+      "issuer": "pt-at",
+      "issuedBy": "Autoridade Tributária e Aduaneira",
+      "appliesTo": ["person", "company"],
+      "identifiers": [
+        {
+          "name": "NIF (tax number)",
+          "localName": "Número de Identificação Fiscal",
+          "pattern": "^\\d{9}$",
+          "patternVerified": true,
+          "check": "pt-nif-11",
+          "checkVerified": false,
+          "note": "9 digits, the last a control digit. Numbers for people start with 1 or 2; for companies with 5. The tax office's sheet does not give the control method."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "We have not read how long it lasts on an official page.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.gov.pt/en/servicos/pedir-o-numero-de-identificacao-fiscal-para-pessoa-singular",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "OECD: Portugal, tax identification numbers (supplied by the tax office)",
+          "url": "https://www.oecd.org/tax/automatic-exchange/crs-implementation-and-assistance/tax-identification-numbers/Portugal-TIN.pdf",
+          "checked": "2026-11-20"
+        }
+      ]
+    }
+  ]
+}

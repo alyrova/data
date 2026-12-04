@@ -1,0 +1,791 @@
+{
+  "version": "2026.12.03-1",
+  "country": "fr",
+  "name": "France",
+  "localName": "France",
+  "region": "europe",
+  "eu": true,
+  "languages": ["fr"],
+  "checked": "2026-12-03",
+  "levels": [
+    {
+      "level": "national",
+      "localName": "État",
+      "holds": [
+        "income tax, VAT and property tax notices (DGFiP)",
+        "passports, identity cards, driving licences and vehicle registration certificates (France Titres, formerly ANTS)",
+        "health insurance (Assurance Maladie)",
+        "family benefits (CAF) and social contributions (Urssaf)",
+        "the company register and the single online desk for company formalities (INPI)",
+        "financial, banking and insurance supervision (AMF, ACPR, Banque de France)",
+        "civil aviation (DGAC) and pleasure-boat licences (the ministry for the sea)"
+      ]
+    },
+    {
+      "level": "region",
+      "localName": "Région",
+      "holds": [
+        "regional transport, upper secondary school buildings, economic development and job training",
+        "the 5 overseas regions are also departments"
+      ]
+    },
+    {
+      "level": "county",
+      "localName": "Département",
+      "holds": [
+        "the préfecture, the State's office in the department",
+        "social welfare such as the RSA and support for elderly and disabled people",
+        "departmental roads and lower secondary school buildings"
+      ]
+    },
+    {
+      "level": "city",
+      "localName": "Commune",
+      "holds": [
+        "civil status records (état civil): births, marriages and deaths, kept by the mairie",
+        "electoral lists",
+        "the request desk for identity cards and passports in many mairies",
+        "local planning and building permits",
+        "schools' primary buildings, local police and waste collection (often through a group of communes)"
+      ]
+    }
+  ],
+  "registries": [
+    {
+      "id": "fr-dgfip",
+      "name": "Direction générale des Finances publiques (DGFiP)",
+      "localName": "Direction générale des Finances publiques (DGFiP)",
+      "kind": "tax",
+      "holds": "Income tax, VAT, property taxes and other national taxes, through impots.gouv.fr.",
+      "url": "https://www.impots.gouv.fr/portail/particulier/declarer-mes-revenus",
+      "verified": true,
+      "found": false,
+      "checked": "2026-12-03",
+      "aliases": ["le fisc", "les impôts", "DGFiP", "impots.gouv.fr"],
+      "matters": ["personal-tax", "business-tax", "property-tax"],
+      "types": ["tax-authority", "land-registry"],
+      "typesNote": "The DGFiP runs the land publicity service (publicité foncière).",
+      "source": "Checked: opened this page this session. Title: 'Déclarer mes revenus.' Official DGFiP hub for individual income-tax declaration, including online filing."
+    },
+    {
+      "id": "fr-france-titres",
+      "name": "France Titres, Agence nationale des titres sécurisés (formerly ANTS)",
+      "localName": "France Titres, Agence nationale des titres sécurisés (formerly ANTS)",
+      "kind": "identity",
+      "holds": "Online requests for passports, identity cards, driving licences and vehicle registration certificates (certificat d'immatriculation).",
+      "url": "https://ants.gouv.fr/",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["ANTS", "France Titres", "la carte grise"],
+      "matters": ["identity-documents", "drive", "register-vehicle"],
+      "types": ["identity-documents", "driving-licensing", "vehicle-registry"]
+    },
+    {
+      "id": "fr-service-public",
+      "name": "Service-Public.fr",
+      "localName": "Service-Public.fr",
+      "kind": "portal",
+      "holds": "The government's official guide to rights and procedures, with links to each office.",
+      "url": "https://www.service-public.gouv.fr/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["Service-Public.fr", "service-public"],
+      "types": []
+    },
+    {
+      "id": "fr-assurance-maladie",
+      "name": "Assurance Maladie (ameli.fr)",
+      "localName": "Assurance Maladie (ameli.fr)",
+      "kind": "health",
+      "holds": "Public health insurance: the carte Vitale, reimbursements and the local CPAM offices.",
+      "url": "https://www.ameli.fr/",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["l'Assurance Maladie", "la Sécu", "la Sécurité sociale", "CPAM", "ameli"],
+      "types": ["health-cover"]
+    },
+    {
+      "id": "fr-caf",
+      "name": "Caisse d'allocations familiales (CAF)",
+      "localName": "Caisse d'allocations familiales (CAF)",
+      "kind": "work",
+      "holds": "Family benefits, housing benefit and some minimum income payments.",
+      "url": "https://www.caf.fr/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["la CAF", "CAF", "les allocations familiales"],
+      "matters": ["benefits-pensions"],
+      "types": ["social-security"]
+    },
+    {
+      "id": "fr-urssaf",
+      "name": "Urssaf",
+      "localName": "Urssaf",
+      "kind": "work",
+      "holds": "Collects social security contributions from employers and the self-employed.",
+      "url": "https://www.urssaf.fr/",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["l'Urssaf"],
+      "matters": ["employ-people"],
+      "types": ["social-security"]
+    },
+    {
+      "id": "fr-france-travail",
+      "name": "France Travail",
+      "localName": "France Travail",
+      "kind": "work",
+      "holds": "The public employment service (formerly Pôle emploi): job search and unemployment benefits.",
+      "url": "https://www.francetravail.fr/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["Pôle emploi", "France Travail"],
+      "matters": ["benefits-pensions"],
+      "types": []
+    },
+    {
+      "id": "fr-inpi",
+      "name": "Institut national de la propriété industrielle (INPI)",
+      "localName": "Institut national de la propriété industrielle (INPI)",
+      "kind": "company",
+      "holds": "Runs the Guichet unique, the single online desk for company formalities, and the national register of companies (RNE). Also patents and trademarks.",
+      "url": "https://www.inpi.fr/formalites-entreprises/guichet-unique",
+      "verified": true,
+      "found": false,
+      "checked": "2026-12-03",
+      "aliases": ["INPI", "le guichet unique", "guichet unique des formalités d'entreprises", "RNE"],
+      "matters": ["form-company", "annual-filings"],
+      "types": ["business-registry"],
+      "source": "Checked: opened this page this session. Title: 'Le Guichet unique des formalités d'entreprises et le Registre national des entreprises.' Confirms INPI operates the single national one-stop portal for all business-registration formalities, linking through to the filing tool at procedures.inpi.fr."
+    },
+    {
+      "id": "fr-amf",
+      "name": "Autorité des marchés financiers (AMF)",
+      "localName": "Autorité des marchés financiers (AMF)",
+      "kind": "securities",
+      "holds": "Regulates financial markets, listed companies and investment advisers.",
+      "url": "https://www.amf-france.org/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["AMF"],
+      "types": ["securities-regulator"]
+    },
+    {
+      "id": "fr-acpr",
+      "name": "Autorité de contrôle prudentiel et de résolution (ACPR)",
+      "localName": "Autorité de contrôle prudentiel et de résolution (ACPR)",
+      "kind": "insurance",
+      "holds": "Supervises banks and insurers, attached to the Banque de France. It also keeps customers informed and lists authorised firms.",
+      "url": "https://acpr.banque-france.fr/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["ACPR"],
+      "matters": ["insurance", "banking"],
+      "types": ["banking-supervisor", "insurance-supervisor", "consumer-finance-regulator"]
+    },
+    {
+      "id": "fr-banque-de-france",
+      "name": "Banque de France",
+      "localName": "Banque de France",
+      "kind": "money",
+      "holds": "The central bank, within the euro system. It also handles household over-indebtedness cases and bank account rights.",
+      "url": "https://www.banque-france.fr/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["la Banque de France", "BdF"],
+      "matters": ["banking", "consumer-finance"],
+      "types": ["central-bank"]
+    },
+    {
+      "id": "fr-cnil",
+      "name": "Commission nationale de l'informatique et des libertés (CNIL)",
+      "localName": "Commission nationale de l'informatique et des libertés (CNIL)",
+      "kind": "data-protection",
+      "holds": "The data protection authority.",
+      "url": "https://www.cnil.fr/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["CNIL"],
+      "types": ["data-protection"]
+    },
+    {
+      "id": "fr-adlc",
+      "name": "Autorité de la concurrence",
+      "localName": "Autorité de la concurrence",
+      "kind": "competition",
+      "holds": "The competition authority.",
+      "url": "https://www.autoritedelaconcurrence.fr/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["competition-authority"]
+    },
+    {
+      "id": "fr-dgccrf",
+      "name": "Direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF)",
+      "localName": "Direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF)",
+      "kind": "consumer",
+      "holds": "Consumer protection and product safety, including banking and insurance practices towards consumers.",
+      "url": "https://www.economie.gouv.fr/dgccrf",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["DGCCRF", "la répression des fraudes"],
+      "types": ["consumer-protection"]
+    },
+    {
+      "id": "fr-arcep",
+      "name": "Autorité de régulation des communications électroniques, des postes et de la distribution de la presse (Arcep)",
+      "localName": "Autorité de régulation des communications électroniques, des postes et de la distribution de la presse (Arcep)",
+      "kind": "telecoms",
+      "holds": "Regulates telecoms and post.",
+      "url": "https://www.arcep.fr/",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["Arcep"],
+      "types": ["telecoms-regulator"]
+    },
+    {
+      "id": "fr-cre",
+      "name": "Commission de régulation de l'énergie (CRE)",
+      "localName": "Commission de régulation de l'énergie (CRE)",
+      "kind": "energy",
+      "holds": "Regulates the electricity and gas markets.",
+      "url": "https://www.cre.fr/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["CRE"],
+      "types": ["energy-regulator"]
+    },
+    {
+      "id": "fr-dgac",
+      "name": "Direction générale de l'Aviation civile (DGAC)",
+      "localName": "Direction générale de l'Aviation civile (DGAC)",
+      "kind": "aviation",
+      "holds": "The civil aviation authority, within the ministry for ecological transition: pilot licences, aircraft registration and air navigation.",
+      "url": "https://www.ecologie.gouv.fr/politiques/navigation-aerienne",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["DGAC", "l'Aviation civile"],
+      "types": ["aviation-safety"]
+    },
+    {
+      "id": "fr-alphatango",
+      "name": "AlphaTango (DGAC drone registration)",
+      "localName": "AlphaTango (DGAC drone registration)",
+      "kind": "aviation",
+      "holds": "The DGAC's public portal for registering drones and their operators.",
+      "url": "https://www.ecologie.gouv.fr/politiques-publiques/alphatango",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["AlphaTango"],
+      "types": []
+    },
+    {
+      "id": "fr-plaisance",
+      "name": "Permis plaisance (ministère de la Mer)",
+      "localName": "Permis plaisance (ministère de la Mer)",
+      "kind": "maritime",
+      "holds": "The licence to drive a motor pleasure boat. The ministry publishes the local offices (services instructeurs) that handle licences and boat registration.",
+      "url": "https://mer.gouv.fr/le-permis-plaisance-permis-de-conduire-les-bateaux-de-plaisance-moteur",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["les Affaires maritimes", "DDTM", "permis bateau"],
+      "types": ["maritime-authority"]
+    },
+    {
+      "id": "fr-legifrance",
+      "name": "Légifrance",
+      "localName": "Légifrance",
+      "kind": "law",
+      "holds": "The official site for French law: the Journal officiel, codes and court decisions.",
+      "url": "https://www.legifrance.gouv.fr/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["Légifrance", "le JO"],
+      "types": ["official-journal"]
+    },
+    {
+      "id": "fr-justice",
+      "name": "Justice.fr (ministère de la Justice)",
+      "localName": "Justice.fr (ministère de la Justice)",
+      "kind": "courts",
+      "holds": "The justice ministry's guide for court users, including small claims and family matters.",
+      "url": "https://www.justice.fr/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "matters": ["small-claims", "probate"],
+      "types": ["courts"]
+    },
+    {
+      "id": "fr-conseil-etat",
+      "name": "Conseil d'État",
+      "localName": "Conseil d'État",
+      "kind": "courts",
+      "holds": "The highest administrative court, and adviser to the government on draft laws.",
+      "url": "https://www.conseil-etat.fr/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": []
+    },
+    {
+      "id": "fr-etat-civil",
+      "name": "Mairie (état civil); Service central d'état civil for French people born abroad",
+      "localName": "Mairie (état civil); Service central d'état civil for French people born abroad",
+      "kind": "civil",
+      "holds": "Birth, marriage and death records are kept by the mairie where the event took place. Not yet read on an official page.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["l'état civil", "la mairie"],
+      "types": ["civil-registry"]
+    },
+    {
+      "id": "fr-cadastre",
+      "name": "Cadastre (DGFiP)",
+      "localName": "Cadastre (DGFiP)",
+      "kind": "property",
+      "holds": "The land survey map and parcel records.",
+      "url": "https://www.cadastre.gouv.fr/",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["le cadastre"],
+      "types": []
+    },
+    {
+      "id": "fr-ansm",
+      "name": "Agence nationale de sécurité du médicament et des produits de santé (ANSM)",
+      "localName": "Agence nationale de sécurité du médicament et des produits de santé (ANSM)",
+      "kind": "health",
+      "holds": "Medicines regulator: Approves medicines and medical devices and watches their safety.",
+      "url": "https://ansm.sante.fr/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["medicines-regulator"],
+      "source": "Found: pages on ansm.sante.fr in a search result."
+    },
+    {
+      "id": "fr-anssi",
+      "name": "Agence nationale de la sécurité des systèmes d'information (ANSSI)",
+      "localName": "Agence nationale de la sécurité des systèmes d'information (ANSSI)",
+      "kind": "public-safety",
+      "holds": "National cyber security agency: Warns the public about online threats and takes reports of cyber incidents.",
+      "url": "https://cyber.gouv.fr/missions",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["cyber-security-agency"],
+      "source": "Found: search result."
+    },
+    {
+      "id": "fr-douane",
+      "name": "Direction générale des douanes et droits indirects (DGDDI)",
+      "localName": "Direction générale des douanes et droits indirects (DGDDI)",
+      "kind": "tax",
+      "holds": "Customs authority: Controls goods crossing the border and collects duties.",
+      "url": "https://www.douane.gouv.fr/la-douane/qui-sommes-nous/organisation-de-la-direction-generale-des-douanes-et-droits-indirects",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["customs-authority"],
+      "source": "Found: search result.",
+      "matters": ["business-tax"]
+    },
+    {
+      "id": "fr-inspection-travail",
+      "name": "Ministère du Travail, inspection du travail",
+      "localName": "Ministère du Travail, inspection du travail",
+      "kind": "work",
+      "holds": "Labour authority or inspectorate: Enforces pay, hours and workplace safety rules.",
+      "url": "https://travail-emploi.gouv.fr/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["labour-inspectorate"],
+      "source": "Found: a document on travail-emploi.gouv.fr in a search result.",
+      "matters": ["employ-people"]
+    },
+    {
+      "id": "fr-anef",
+      "name": "Ministère de l'Intérieur, Administration numérique pour les étrangers en France (ANEF)",
+      "localName": "Ministère de l'Intérieur, Administration numérique pour les étrangers en France (ANEF)",
+      "kind": "identity",
+      "holds": "Immigration authority: Decides visas, residence permits and citizenship.",
+      "url": "https://www.immigration.interieur.gouv.fr/limmigration-en-france/ladministration-numerique-pour-etrangers-en-france",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["immigration-authority"],
+      "source": "Found: search result."
+    },
+    {
+      "id": "fr-dgal",
+      "name": "Ministère de l'Agriculture, Direction générale de l'alimentation (DGAL)",
+      "localName": "Ministère de l'Agriculture, Direction générale de l'alimentation (DGAL)",
+      "kind": "health",
+      "holds": "Food safety authority: Sets and enforces food safety rules, and registers food businesses. Animal health authority: Runs veterinary services, pet travel and animal disease control.",
+      "url": "https://agriculture.gouv.fr/securite-des-aliments-qui-controle-quoi",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["food-safety", "animal-health"],
+      "source": "Found: search result."
+    },
+    {
+      "id": "fr-ofb",
+      "name": "Office français de la biodiversité (OFB)",
+      "localName": "Office français de la biodiversité (OFB)",
+      "kind": "wildlife",
+      "holds": "Wildlife, hunting and fishing authority: Issues hunting and fishing licences and protects wildlife.",
+      "url": "https://ofb.gouv.fr/le-permis-de-chasser",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["wildlife-authority"],
+      "source": "Found: search result.",
+      "matters": ["fish", "hunt"]
+    },
+    {
+      "id": "fr-dinum-data-gouv",
+      "name": "data.gouv.fr (French government open data), API Recherche d'entreprises",
+      "localName": "data.gouv.fr (French government open data), API Recherche d'entreprises",
+      "kind": "company",
+      "holds": "Business register data service.",
+      "url": "https://www.data.gouv.fr/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "source": "Found: named by the research run \"integrations\" on 2026-11-20, from https://www.data.gouv.fr/fr/dataservices/api-recherche-dentreprises/. The page itself was not opened for this entry."
+    },
+    {
+      "id": "fr-laposte",
+      "name": "La Poste",
+      "localName": "La Poste",
+      "kind": "post",
+      "holds": "Postal service.",
+      "url": "https://www.laposte.fr/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "source": "Found: named by the research run \"structure-studio\" on 2026-11-20, from https://www.laposte.fr/entreprise-collectivites/vos-envois-facilites-avec-api. The page itself was not opened for this entry."
+    }
+  ],
+  "requirements": [
+    {
+      "activity": "fly",
+      "agency": "Direction générale de l'Aviation civile (DGAC)",
+      "url": "https://www.ecologie.gouv.fr/politiques/navigation-aerienne",
+      "verified": false,
+      "found": true,
+      "summary": null,
+      "status": "outline",
+      "checked": "2026-11-20",
+      "authority": "fr-dgac"
+    },
+    {
+      "activity": "register-aircraft",
+      "agency": "Direction générale de l'Aviation civile (DGAC)",
+      "url": "https://www.ecologie.gouv.fr/politiques/navigation-aerienne",
+      "verified": false,
+      "found": true,
+      "summary": null,
+      "status": "outline",
+      "checked": "2026-11-20",
+      "authority": "fr-dgac"
+    },
+    {
+      "activity": "fly-drone",
+      "agency": "DGAC, AlphaTango portal",
+      "url": "https://www.ecologie.gouv.fr/politiques-publiques/alphatango",
+      "verified": false,
+      "found": true,
+      "summary": null,
+      "status": "outline",
+      "checked": "2026-11-20",
+      "authority": "fr-alphatango"
+    },
+    {
+      "activity": "paraglide",
+      "agency": "Direction générale de l'Aviation civile (DGAC); the Fédération française de vol libre is the sports federation",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "summary": null,
+      "status": "outline",
+      "checked": "2026-11-20",
+      "authority": "fr-dgac",
+      "note": "The government rule for hang gliders and paragliders is not yet read."
+    },
+    {
+      "activity": "boat",
+      "agency": "Ministère de la Mer, permis plaisance (local services instructeurs)",
+      "url": "https://mer.gouv.fr/le-permis-plaisance-permis-de-conduire-les-bateaux-de-plaisance-moteur",
+      "verified": false,
+      "found": true,
+      "summary": null,
+      "status": "outline",
+      "checked": "2026-11-20",
+      "authority": "fr-plaisance"
+    },
+    {
+      "activity": "sail",
+      "agency": "Ministère de la Mer (the permis plaisance covers motor boats; rules for sailing boats not yet read)",
+      "url": "https://mer.gouv.fr/le-permis-plaisance-permis-de-conduire-les-bateaux-de-plaisance-moteur",
+      "verified": false,
+      "found": true,
+      "summary": null,
+      "status": "outline",
+      "checked": "2026-11-20",
+      "authority": "fr-plaisance"
+    },
+    {
+      "activity": "dive",
+      "agency": "Not named yet: we have not found a national licensing office",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "summary": null,
+      "status": "outline",
+      "checked": "2026-11-20",
+      "note": "The sports code sets rules for diving schools; not researched yet."
+    },
+    {
+      "activity": "climb",
+      "agency": "Not named yet: we have not found a national licensing office",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "summary": null,
+      "status": "outline",
+      "checked": "2026-11-20"
+    }
+  ],
+  "legal": {
+    "status": "researched",
+    "checked": "2026-11-20",
+    "system": "civil law",
+    "systemNote": "Not yet checked on an official page.",
+    "government": "A semi-presidential republic: an elected President, a Prime Minister and government, and a two-chamber Parliament (Assemblée nationale and Sénat). Not yet checked on an official page.",
+    "constitution": "Constitution de la Ve République (1958).",
+    "courts": [
+      "Judicial courts: first-instance courts such as the tribunal judiciaire and criminal courts; courts of appeal (cours d'appel); the Cour de cassation at the top.",
+      "Administrative courts: tribunaux administratifs; administrative courts of appeal; the Conseil d'État at the top.",
+      "The Conseil constitutionnel: not yet read on an official page."
+    ],
+    "lawsPublishedIn": {
+      "name": "Journal officiel, on Légifrance",
+      "url": "https://www.legifrance.gouv.fr/",
+      "verified": false,
+      "found": true
+    },
+    "sources": [
+      {
+        "title": "National justice systems: France (European e-Justice Portal)",
+        "url": "https://e-justice.europa.eu/topics/taking-legal-action/legal-systems-eu-and-national/national-justice-systems/fr_en",
+        "verified": false,
+        "found": true
+      }
+    ]
+  },
+  "culture": {
+    "status": "outline",
+    "checked": "2026-11-20",
+    "items": [
+      {
+        "topic": "holidays",
+        "text": "The labour code lists 11 public holidays: 1 January, Easter Monday, 1 May, 8 May, Ascension Day, Whit Monday, 14 July, 15 August, 1 November, 11 November and 25 December. Alsace-Moselle adds Good Friday (in some communes) and 26 December. Each overseas department adds a day marking the abolition of slavery. Only 1 May must be a day off for every employee; for the others it depends on the employer or the collective agreement.",
+        "source": {
+          "title": "Jours fériés et ponts dans le secteur privé (Service-Public.fr)",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2405?annee=2027",
+          "verified": false,
+          "found": true
+        }
+      }
+    ]
+  },
+  "regions": [
+    {
+      "code": "FR-ARA",
+      "name": "Auvergne-Rhône-Alpes",
+      "kind": "région",
+      "capital": "Lyon",
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "FR-BFC",
+      "name": "Bourgogne-Franche-Comté",
+      "kind": "région",
+      "capital": "Dijon",
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "FR-BRE",
+      "name": "Bretagne",
+      "kind": "région",
+      "capital": "Rennes",
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "FR-CVL",
+      "name": "Centre-Val de Loire",
+      "kind": "région",
+      "capital": "Orléans",
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "FR-20R",
+      "name": "Corse",
+      "kind": "région",
+      "capital": "Ajaccio",
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "FR-GES",
+      "name": "Grand Est",
+      "kind": "région",
+      "capital": "Strasbourg",
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "FR-HDF",
+      "name": "Hauts-de-France",
+      "kind": "région",
+      "capital": "Lille",
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "FR-IDF",
+      "name": "Île-de-France",
+      "kind": "région",
+      "capital": "Paris",
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "FR-NOR",
+      "name": "Normandie",
+      "kind": "région",
+      "capital": "Rouen",
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "FR-NAQ",
+      "name": "Nouvelle-Aquitaine",
+      "kind": "région",
+      "capital": "Bordeaux",
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "FR-OCC",
+      "name": "Occitanie",
+      "kind": "région",
+      "capital": "Toulouse",
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "FR-PDL",
+      "name": "Pays de la Loire",
+      "kind": "région",
+      "capital": "Nantes",
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "FR-PAC",
+      "name": "Provence-Alpes-Côte d'Azur",
+      "kind": "région",
+      "capital": "Marseille",
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "FR-971",
+      "name": "Guadeloupe",
+      "kind": "région d'outre-mer",
+      "capital": "Basse-Terre",
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "FR-972",
+      "name": "Martinique",
+      "kind": "région d'outre-mer",
+      "capital": "Fort-de-France",
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "FR-973",
+      "name": "Guyane",
+      "kind": "région d'outre-mer",
+      "capital": "Cayenne",
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "FR-974",
+      "name": "La Réunion",
+      "kind": "région d'outre-mer",
+      "capital": "Saint-Denis",
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "FR-976",
+      "name": "Mayotte",
+      "kind": "région d'outre-mer",
+      "capital": "Mamoudzou",
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    }
+  ]
+}

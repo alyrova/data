@@ -1,0 +1,1028 @@
+{
+  "name": "Alyrova open cloud costs",
+  "version": "2026.12.03-2",
+  "updated": "2026-12-03",
+  "licence": "CC BY 4.0 for our compilation (decision D-73). Each source keeps its own terms: see LICENSES/ in the data repository.",
+  "note": "What a person, a family and a small company pay a month for email, storage, backups, passwords, AI and hosting, at free, budget and self-hosted tiers. Core lines rebuild the cost table in our guide The price of free; add-ons are optional. Prices without VAT or sales tax. Hosting and platform lines for the stack-by-stage guides are listed as items only; no bundle uses them.",
+  "assumptions": {
+    "usdPerEur": 1.15,
+    "hourValueUsd": 50,
+    "sizes": {
+      "personal": "one person, about 200 GB",
+      "family": "up to six people, about 1 TB",
+      "company": "ten people, about 3 TB"
+    },
+    "tiers": {
+      "free": "free tiers only; a company of ten has no real free option, so its line is the mainstream suite it would buy",
+      "budget": "own the keys: your domain, paid email, a password manager and a raw archive on cheap object storage",
+      "self-hosted": "own the keys and the box: the budget path plus a small server, your own S3 store and a backup box; email stays hosted"
+    }
+  },
+  "sources": [
+    {
+      "id": "essay",
+      "title": "The price of free and the cost of owning it (Alyrova guide, prices read 3 December 2026)",
+      "publisher": "Alyrova",
+      "url": "https://alyrova.com/resources/the-price-of-free/",
+      "kind": "ours",
+      "year": 2026,
+      "read": "2026-12-03",
+      "status": "verified",
+      "note": "Our own guide. Each price below links to the provider page the guide read."
+    },
+    {
+      "id": "cloudflare-registrar",
+      "title": "Cloudflare Registrar: .com prices",
+      "publisher": "Cloudflare",
+      "url": "https://www.cloudflare.com/application-services/products/registrar/buy-com-domains",
+      "kind": "provider",
+      "year": 2026,
+      "read": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "fastmail",
+      "title": "Fastmail pricing",
+      "publisher": "Fastmail",
+      "url": "https://www.fastmail.com/pricing/",
+      "kind": "provider",
+      "year": 2026,
+      "read": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "workspace",
+      "title": "Google Workspace price increase, January 2025",
+      "publisher": "9to5Google",
+      "url": "https://9to5google.com/2025/01/15/google-workspace-price-increase-2025/",
+      "kind": "press",
+      "year": 2025,
+      "read": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "bitwarden",
+      "title": "Bitwarden pricing",
+      "publisher": "Bitwarden",
+      "url": "https://go.bitwarden.com/pricing/",
+      "kind": "provider",
+      "year": 2026,
+      "read": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "b2",
+      "title": "Backblaze B2 pricing",
+      "publisher": "Backblaze",
+      "url": "https://www.backblaze.com/cloud-storage/pricing",
+      "kind": "provider",
+      "year": 2026,
+      "read": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "hetzner-servers",
+      "title": "Hetzner price adjustment",
+      "publisher": "Hetzner",
+      "url": "https://docs.hetzner.com/general/infrastructure-and-availability/price-adjustment/",
+      "kind": "provider",
+      "year": 2026,
+      "read": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "hetzner-object",
+      "title": "Hetzner Object Storage",
+      "publisher": "Hetzner",
+      "url": "https://www.hetzner.com/storage/object-storage/",
+      "kind": "provider",
+      "year": 2026,
+      "read": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "hetzner-box",
+      "title": "Hetzner Storage Box",
+      "publisher": "Hetzner",
+      "url": "https://www.hetzner.com/storage/storage-box/",
+      "kind": "provider",
+      "year": 2026,
+      "read": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "icloud",
+      "title": "iCloud+ plans and pricing (United States)",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/en-us/108047",
+      "kind": "provider",
+      "year": 2026,
+      "read": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "google-one",
+      "title": "Google One plans",
+      "publisher": "Google",
+      "url": "https://one.google.com/about/plans",
+      "kind": "provider",
+      "year": 2026,
+      "read": "2026-12-03",
+      "status": "verified",
+      "note": "The page confirmed 15 GB free; paid prices did not show to our reader, so none are listed."
+    },
+    {
+      "id": "backblaze-personal",
+      "title": "Backblaze Computer Backup pricing",
+      "publisher": "Backblaze",
+      "url": "https://www.backblaze.com/cloud-backup/personal/pricing",
+      "kind": "provider",
+      "year": 2026,
+      "read": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "claude-pricing",
+      "title": "Claude plans",
+      "publisher": "Anthropic",
+      "url": "https://claude.com/pricing",
+      "kind": "provider",
+      "year": 2026,
+      "read": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "chatgpt-prices",
+      "title": "ChatGPT plan prices (TechCrunch, 9 April 2026)",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/04/09/chatgpt-pro-plan-100-month-codex/",
+      "kind": "press",
+      "year": 2026,
+      "read": "2026-12-03",
+      "status": "lead",
+      "note": "OpenAI's own pricing page showed no figures to our reader on the day."
+    },
+    {
+      "id": "vercel-pricing",
+      "title": "Pricing on Vercel",
+      "publisher": "Vercel",
+      "url": "https://vercel.com/docs/pricing",
+      "kind": "provider",
+      "year": 2026,
+      "read": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "supabase-pricing",
+      "title": "Supabase pricing",
+      "publisher": "Supabase",
+      "url": "https://supabase.com/pricing",
+      "kind": "provider",
+      "year": 2026,
+      "read": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "github-pricing",
+      "title": "GitHub pricing",
+      "publisher": "GitHub",
+      "url": "https://github.com/pricing",
+      "kind": "provider",
+      "year": 2026,
+      "read": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "hetzner-regular",
+      "title": "Hetzner Cloud, Regular Performance",
+      "publisher": "Hetzner",
+      "url": "https://www.hetzner.com/cloud/regular-performance",
+      "kind": "provider",
+      "year": 2026,
+      "read": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "hetzner-lb",
+      "title": "Hetzner Load Balancer",
+      "publisher": "Hetzner",
+      "url": "https://www.hetzner.com/cloud/load-balancer",
+      "kind": "provider",
+      "year": 2026,
+      "read": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "hetzner-gex44",
+      "title": "Hetzner GEX45 dedicated GPU server",
+      "publisher": "Hetzner",
+      "url": "https://www.hetzner.com/dedicated-rootserver/gex44/",
+      "kind": "provider",
+      "year": 2026,
+      "read": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "n8n-pricing",
+      "title": "n8n pricing",
+      "publisher": "n8n",
+      "url": "https://n8n.io/pricing",
+      "kind": "provider",
+      "year": 2026,
+      "read": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "gke-pricing",
+      "title": "Google Kubernetes Engine pricing",
+      "publisher": "Google Cloud",
+      "url": "https://cloud.google.com/kubernetes-engine/pricing",
+      "kind": "provider",
+      "year": 2026,
+      "read": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "eks-pricing",
+      "title": "Amazon EKS pricing",
+      "publisher": "Amazon Web Services",
+      "url": "https://aws.amazon.com/eks/pricing/",
+      "kind": "provider",
+      "year": 2026,
+      "read": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "aws-elb-pricing",
+      "title": "Elastic Load Balancing pricing",
+      "publisher": "Amazon Web Services",
+      "url": "https://aws.amazon.com/elasticloadbalancing/pricing/",
+      "kind": "provider",
+      "year": 2026,
+      "read": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "aws-vpc-pricing",
+      "title": "Amazon VPC pricing",
+      "publisher": "Amazon Web Services",
+      "url": "https://aws.amazon.com/en/vpc/pricing/",
+      "kind": "provider",
+      "year": 2026,
+      "read": "2026-12-03",
+      "status": "verified"
+    }
+  ],
+  "items": [
+    {
+      "id": "domain-com",
+      "category": "domain",
+      "name": "A .com domain at an at-cost registrar",
+      "price": 11,
+      "currency": "USD",
+      "per": "year",
+      "unit": "domain",
+      "source": "cloudflare-registrar",
+      "checked": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "free-email",
+      "category": "email",
+      "name": "A free email account (Google: 15 GB shared with Drive and Photos)",
+      "price": 0,
+      "currency": "USD",
+      "per": "month",
+      "unit": "person",
+      "source": "google-one",
+      "checked": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "fastmail-individual",
+      "category": "email",
+      "name": "Fastmail Individual",
+      "price": 5,
+      "currency": "USD",
+      "per": "month",
+      "unit": "person",
+      "source": "fastmail",
+      "checked": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "fastmail-family",
+      "category": "email",
+      "name": "Fastmail Family, up to six",
+      "price": 11,
+      "currency": "USD",
+      "per": "month",
+      "unit": "family",
+      "source": "fastmail",
+      "checked": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "fastmail-business",
+      "category": "email",
+      "name": "Fastmail Business Standard, billed yearly",
+      "price": 5,
+      "currency": "USD",
+      "per": "month",
+      "unit": "person",
+      "source": "fastmail",
+      "checked": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "workspace-standard",
+      "category": "email",
+      "name": "Google Workspace Business Standard, annual plan",
+      "price": 14,
+      "currency": "USD",
+      "per": "month",
+      "unit": "person",
+      "source": "workspace",
+      "checked": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "bitwarden-premium",
+      "category": "passwords",
+      "name": "Bitwarden Premium",
+      "price": 10,
+      "currency": "USD",
+      "per": "year",
+      "unit": "person",
+      "source": "bitwarden",
+      "checked": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "bitwarden-families",
+      "category": "passwords",
+      "name": "Bitwarden Families, six people",
+      "price": 40,
+      "currency": "USD",
+      "per": "year",
+      "unit": "family",
+      "source": "bitwarden",
+      "checked": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "bitwarden-teams",
+      "category": "passwords",
+      "name": "Bitwarden Teams",
+      "price": 4,
+      "currency": "USD",
+      "per": "month",
+      "unit": "person",
+      "source": "bitwarden",
+      "checked": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "b2-tb",
+      "category": "backup",
+      "name": "Backblaze B2 object storage (raw archive or offsite copy)",
+      "price": 6.95,
+      "currency": "USD",
+      "per": "month",
+      "unit": "TB",
+      "source": "b2",
+      "checked": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "icloud-200",
+      "category": "storage",
+      "name": "iCloud+ 200 GB",
+      "price": 2.99,
+      "currency": "USD",
+      "per": "month",
+      "unit": "account",
+      "source": "icloud",
+      "checked": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "icloud-2tb",
+      "category": "storage",
+      "name": "iCloud+ 2 TB",
+      "price": 9.99,
+      "currency": "USD",
+      "per": "month",
+      "unit": "account",
+      "source": "icloud",
+      "checked": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "backblaze-personal",
+      "category": "backup",
+      "name": "Backblaze Computer Backup",
+      "price": 99,
+      "currency": "USD",
+      "per": "year",
+      "unit": "computer",
+      "source": "backblaze-personal",
+      "checked": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "hetzner-cx23",
+      "category": "hosting",
+      "name": "Hetzner CX23 server (Germany or Finland, before a public IPv4 address)",
+      "price": 6.49,
+      "currency": "USD",
+      "per": "month",
+      "unit": "server",
+      "source": "hetzner-servers",
+      "checked": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "hetzner-cx33",
+      "category": "hosting",
+      "name": "Hetzner CX33 server (Germany or Finland, before a public IPv4 address)",
+      "price": 9.99,
+      "currency": "USD",
+      "per": "month",
+      "unit": "server",
+      "source": "hetzner-servers",
+      "checked": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "hetzner-object-base",
+      "category": "storage",
+      "name": "Hetzner Object Storage, your own S3 store (1 TB stored and 1 TB out included)",
+      "price": 6.49,
+      "currency": "EUR",
+      "per": "month",
+      "unit": "account",
+      "source": "hetzner-object",
+      "checked": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "hetzner-object-extra-tb",
+      "category": "storage",
+      "name": "Hetzner Object Storage, each extra TB (0.0087 EUR per TB-hour, 730 hours)",
+      "price": 6.351,
+      "currency": "EUR",
+      "per": "month",
+      "unit": "TB",
+      "source": "hetzner-object",
+      "checked": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "hetzner-box-1tb",
+      "category": "backup",
+      "name": "Hetzner Storage Box, 1 TB backup box",
+      "price": 3.2,
+      "currency": "EUR",
+      "per": "month",
+      "unit": "box",
+      "source": "hetzner-box",
+      "checked": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "hetzner-box-5tb",
+      "category": "backup",
+      "name": "Hetzner Storage Box, 5 TB backup box",
+      "price": 10.9,
+      "currency": "EUR",
+      "per": "month",
+      "unit": "box",
+      "source": "hetzner-box",
+      "checked": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "ai-free",
+      "category": "ai",
+      "name": "A free AI assistant plan (for example Claude Free)",
+      "price": 0,
+      "currency": "USD",
+      "per": "month",
+      "unit": "person",
+      "source": "claude-pricing",
+      "checked": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "ai-paid",
+      "category": "ai",
+      "name": "A paid AI assistant plan (Claude Pro and ChatGPT Plus were both 20 USD a month)",
+      "price": 20,
+      "currency": "USD",
+      "per": "month",
+      "unit": "person",
+      "source": "claude-pricing",
+      "checked": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "vercel-pro",
+      "category": "hosting",
+      "name": "Vercel Pro (one paid seat and $20 of usage credit)",
+      "price": 20,
+      "currency": "USD",
+      "per": "month",
+      "unit": "team",
+      "source": "vercel-pricing",
+      "checked": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "vercel-seat",
+      "category": "hosting",
+      "name": "Vercel Pro, each extra paid developer seat",
+      "price": 20,
+      "currency": "USD",
+      "per": "month",
+      "unit": "person",
+      "source": "vercel-pricing",
+      "checked": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "supabase-pro",
+      "category": "hosting",
+      "name": "Supabase Pro (8 GB disk, 100,000 monthly users, 250 GB egress)",
+      "price": 25,
+      "currency": "USD",
+      "per": "month",
+      "unit": "project",
+      "source": "supabase-pricing",
+      "checked": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "github-team",
+      "category": "hosting",
+      "name": "GitHub Team",
+      "price": 4,
+      "currency": "USD",
+      "per": "month",
+      "unit": "person",
+      "source": "github-pricing",
+      "checked": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "hetzner-cpx32-hel",
+      "category": "hosting",
+      "name": "Hetzner CPX32 server, 4 vCPU and 8 GB, Helsinki (before the June 2026 rise, EUR 13.99)",
+      "price": 30.49,
+      "currency": "EUR",
+      "per": "month",
+      "unit": "server",
+      "source": "hetzner-regular",
+      "checked": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "hetzner-cpx42-hel",
+      "category": "hosting",
+      "name": "Hetzner CPX42 server, 8 vCPU and 16 GB, Helsinki",
+      "price": 59.49,
+      "currency": "EUR",
+      "per": "month",
+      "unit": "server",
+      "source": "hetzner-regular",
+      "checked": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "hetzner-lb11",
+      "category": "hosting",
+      "name": "Hetzner Load Balancer LB11 (1 TB traffic, 25 targets)",
+      "price": 7.49,
+      "currency": "EUR",
+      "per": "month",
+      "unit": "load balancer",
+      "source": "hetzner-lb",
+      "checked": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "hetzner-gex44",
+      "category": "hosting",
+      "name": "Hetzner GEX45 dedicated GPU server, 24 GB GPU (plus EUR 209 once)",
+      "price": 214,
+      "currency": "EUR",
+      "per": "month",
+      "unit": "server",
+      "source": "hetzner-gex44",
+      "checked": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "n8n-cloud-starter",
+      "category": "ai",
+      "name": "n8n Cloud Starter, 2,500 executions a month, billed yearly",
+      "price": 20,
+      "currency": "EUR",
+      "per": "month",
+      "unit": "account",
+      "source": "n8n-pricing",
+      "checked": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "gke-cluster",
+      "category": "hosting",
+      "name": "Google GKE cluster management fee (USD 0.10 an hour, 730 hours; a USD 74.40 monthly credit covers one cluster)",
+      "price": 73,
+      "currency": "USD",
+      "per": "month",
+      "unit": "cluster",
+      "source": "gke-pricing",
+      "checked": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "eks-cluster",
+      "category": "hosting",
+      "name": "Amazon EKS cluster, standard support (USD 0.10 an hour, 730 hours)",
+      "price": 73,
+      "currency": "USD",
+      "per": "month",
+      "unit": "cluster",
+      "source": "eks-pricing",
+      "checked": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "aws-alb",
+      "category": "hosting",
+      "name": "AWS Application Load Balancer, hourly charge only (USD 0.0225 an hour, 730 hours)",
+      "price": 16.43,
+      "currency": "USD",
+      "per": "month",
+      "unit": "load balancer",
+      "source": "aws-elb-pricing",
+      "checked": "2026-12-03",
+      "status": "verified"
+    },
+    {
+      "id": "aws-nat",
+      "category": "hosting",
+      "name": "AWS NAT gateway, hourly charge only (USD 0.045 an hour, 730 hours)",
+      "price": 32.85,
+      "currency": "USD",
+      "per": "month",
+      "unit": "gateway",
+      "source": "aws-vpc-pricing",
+      "checked": "2026-12-03",
+      "status": "verified"
+    }
+  ],
+  "bundles": [
+    {
+      "size": "personal",
+      "tier": "free",
+      "lines": [
+        {
+          "item": "free-email",
+          "qty": 1,
+          "core": true
+        },
+        {
+          "item": "ai-free",
+          "qty": 1,
+          "core": false
+        }
+      ],
+      "essayCashPerYearUsd": 0,
+      "essayAllIn5YearsUsd": 550,
+      "setupHours": 1,
+      "hoursPerYear": 2
+    },
+    {
+      "size": "personal",
+      "tier": "budget",
+      "lines": [
+        {
+          "item": "domain-com",
+          "qty": 1,
+          "core": true
+        },
+        {
+          "item": "fastmail-individual",
+          "qty": 1,
+          "core": true
+        },
+        {
+          "item": "bitwarden-premium",
+          "qty": 1,
+          "core": true
+        },
+        {
+          "item": "b2-tb",
+          "qty": 0.2,
+          "core": true
+        },
+        {
+          "item": "icloud-200",
+          "qty": 1,
+          "core": false
+        },
+        {
+          "item": "backblaze-personal",
+          "qty": 1,
+          "core": false
+        },
+        {
+          "item": "ai-paid",
+          "qty": 1,
+          "core": false
+        }
+      ],
+      "essayCashPerYearUsd": 98,
+      "essayAllIn5YearsUsd": 2288,
+      "setupHours": 6,
+      "hoursPerYear": 6
+    },
+    {
+      "size": "personal",
+      "tier": "self-hosted",
+      "lines": [
+        {
+          "item": "domain-com",
+          "qty": 1,
+          "core": true
+        },
+        {
+          "item": "fastmail-individual",
+          "qty": 1,
+          "core": true
+        },
+        {
+          "item": "bitwarden-premium",
+          "qty": 1,
+          "core": true
+        },
+        {
+          "item": "b2-tb",
+          "qty": 0.2,
+          "core": true
+        },
+        {
+          "item": "hetzner-cx23",
+          "qty": 1,
+          "core": true
+        },
+        {
+          "item": "hetzner-object-base",
+          "qty": 1,
+          "core": true
+        },
+        {
+          "item": "hetzner-box-1tb",
+          "qty": 1,
+          "core": true
+        },
+        {
+          "item": "ai-paid",
+          "qty": 1,
+          "core": false
+        }
+      ],
+      "essayCashPerYearUsd": 309,
+      "essayAllIn5YearsUsd": 8346,
+      "setupHours": 16,
+      "hoursPerYear": 24
+    },
+    {
+      "size": "family",
+      "tier": "free",
+      "lines": [
+        {
+          "item": "free-email",
+          "qty": 6,
+          "core": true
+        },
+        {
+          "item": "ai-free",
+          "qty": 2,
+          "core": false
+        }
+      ],
+      "essayCashPerYearUsd": 0,
+      "essayAllIn5YearsUsd": 1100,
+      "setupHours": 2,
+      "hoursPerYear": 4
+    },
+    {
+      "size": "family",
+      "tier": "budget",
+      "lines": [
+        {
+          "item": "domain-com",
+          "qty": 1,
+          "core": true
+        },
+        {
+          "item": "fastmail-family",
+          "qty": 1,
+          "core": true
+        },
+        {
+          "item": "bitwarden-families",
+          "qty": 1,
+          "core": true
+        },
+        {
+          "item": "b2-tb",
+          "qty": 1,
+          "core": true
+        },
+        {
+          "item": "icloud-2tb",
+          "qty": 1,
+          "core": false
+        },
+        {
+          "item": "backblaze-personal",
+          "qty": 2,
+          "core": false
+        },
+        {
+          "item": "ai-paid",
+          "qty": 2,
+          "core": false
+        }
+      ],
+      "essayCashPerYearUsd": 266,
+      "essayAllIn5YearsUsd": 4932,
+      "setupHours": 12,
+      "hoursPerYear": 12
+    },
+    {
+      "size": "family",
+      "tier": "self-hosted",
+      "lines": [
+        {
+          "item": "domain-com",
+          "qty": 1,
+          "core": true
+        },
+        {
+          "item": "fastmail-family",
+          "qty": 1,
+          "core": true
+        },
+        {
+          "item": "bitwarden-families",
+          "qty": 1,
+          "core": true
+        },
+        {
+          "item": "b2-tb",
+          "qty": 1,
+          "core": true
+        },
+        {
+          "item": "hetzner-cx33",
+          "qty": 1,
+          "core": true
+        },
+        {
+          "item": "hetzner-object-base",
+          "qty": 1,
+          "core": true
+        },
+        {
+          "item": "hetzner-box-1tb",
+          "qty": 1,
+          "core": true
+        },
+        {
+          "item": "ai-paid",
+          "qty": 2,
+          "core": false
+        }
+      ],
+      "essayCashPerYearUsd": 520,
+      "essayAllIn5YearsUsd": 12800,
+      "setupHours": 24,
+      "hoursPerYear": 36
+    },
+    {
+      "size": "company",
+      "tier": "free",
+      "lines": [
+        {
+          "item": "workspace-standard",
+          "qty": 10,
+          "core": true
+        },
+        {
+          "item": "ai-free",
+          "qty": 10,
+          "core": false
+        }
+      ],
+      "essayCashPerYearUsd": 1680,
+      "essayAllIn5YearsUsd": 10600,
+      "setupHours": 4,
+      "hoursPerYear": 8
+    },
+    {
+      "size": "company",
+      "tier": "budget",
+      "lines": [
+        {
+          "item": "workspace-standard",
+          "qty": 10,
+          "core": true
+        },
+        {
+          "item": "bitwarden-teams",
+          "qty": 10,
+          "core": true
+        },
+        {
+          "item": "domain-com",
+          "qty": 1,
+          "core": true
+        },
+        {
+          "item": "b2-tb",
+          "qty": 3,
+          "core": true
+        },
+        {
+          "item": "ai-paid",
+          "qty": 10,
+          "core": false
+        }
+      ],
+      "essayCashPerYearUsd": 2421,
+      "essayAllIn5YearsUsd": 19106,
+      "setupHours": 20,
+      "hoursPerYear": 24
+    },
+    {
+      "size": "company",
+      "tier": "self-hosted",
+      "lines": [
+        {
+          "item": "fastmail-business",
+          "qty": 10,
+          "core": true
+        },
+        {
+          "item": "bitwarden-teams",
+          "qty": 10,
+          "core": true
+        },
+        {
+          "item": "domain-com",
+          "qty": 1,
+          "core": true
+        },
+        {
+          "item": "hetzner-cx33",
+          "qty": 2,
+          "core": true
+        },
+        {
+          "item": "hetzner-object-base",
+          "qty": 1,
+          "core": true
+        },
+        {
+          "item": "hetzner-object-extra-tb",
+          "qty": 2,
+          "core": true
+        },
+        {
+          "item": "hetzner-box-5tb",
+          "qty": 1,
+          "core": true
+        },
+        {
+          "item": "b2-tb",
+          "qty": 3,
+          "core": true
+        },
+        {
+          "item": "ai-paid",
+          "qty": 10,
+          "core": false
+        }
+      ],
+      "essayCashPerYearUsd": 2000,
+      "essayAllIn5YearsUsd": 29998,
+      "setupHours": 40,
+      "hoursPerYear": 72
+    }
+  ]
+}

@@ -1,0 +1,657 @@
+{
+  "country": "fr",
+  "name": "France",
+  "checked": "2026-11-20",
+  "documents": [
+    {
+      "id": "fr.carte-nationale-identite",
+      "region": null,
+      "name": "National identity card",
+      "localName": "Carte nationale d'identité",
+      "category": "identity",
+      "issuer": "fr-france-titres",
+      "issuedBy": "The State, through France Titres; you apply at an equipped town hall",
+      "appliesTo": ["person"],
+      "identifiers": [
+        {
+          "name": "Machine-readable zone check digits",
+          "pattern": null,
+          "patternVerified": false,
+          "check": "icao-9303",
+          "checkVerified": true,
+          "note": "The zone at the foot of the photo page. Each field ends in a check digit, computed as ICAO Doc 9303 part 3 sets out."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": true,
+        "terms": [
+          {
+            "years": 10,
+            "who": "credit-card format"
+          },
+          {
+            "years": 15,
+            "who": "old format, issued to an adult from 2014"
+          },
+          {
+            "years": 10,
+            "who": "issued to a minor"
+          }
+        ],
+        "statement": "The credit-card format lasts 10 years. The old large format issued from 2014 to an adult lasts 15 years. An adult card issued from 2004 to 2013 gets 5 more years than the date printed on it. A card issued to a minor lasts 10 years. You do not need a new card until the validity has passed.",
+        "verified": true
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://passeport.ants.gouv.fr/services/geolocaliser-une-mairie-habilitee",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Service-Public: how long is an identity card valid",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35005?lang=en",
+          "checked": "2026-11-20"
+        },
+        {
+          "label": "ICAO Doc 9303, part 3: check digits in the machine-readable zone",
+          "url": "https://icao.int/publications/Documents/9303_p3_cons_en.pdf",
+          "checked": "2026-11-20"
+        }
+      ],
+      "note": "The extra five years for older cards is a rule on top of the printed date. The product uses the printed date unless a person confirms the longer one."
+    },
+    {
+      "id": "fr.passeport",
+      "region": null,
+      "name": "Passport",
+      "localName": "Passeport",
+      "category": "identity",
+      "issuer": "fr-france-titres",
+      "issuedBy": "The State, through France Titres; you apply at an equipped town hall",
+      "appliesTo": ["person"],
+      "identifiers": [
+        {
+          "name": "Machine-readable zone check digits",
+          "pattern": null,
+          "patternVerified": false,
+          "check": "icao-9303",
+          "checkVerified": true,
+          "note": "The zone at the foot of the photo page. Each field ends in a check digit, computed as ICAO Doc 9303 part 3 sets out."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": true,
+        "terms": [
+          {
+            "years": 10,
+            "who": "adults"
+          }
+        ],
+        "renewFromDaysBefore": 365,
+        "statement": "The passport is valid 10 years. You can apply to renew in the year before it expires. We did not read the term for minors.",
+        "verified": true
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://passeport.ants.gouv.fr/services/geolocaliser-une-mairie-habilitee",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Service-Public: renewing an adult's passport",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21091?lang=en",
+          "checked": "2026-11-20"
+        },
+        {
+          "label": "ICAO Doc 9303, part 3: check digits in the machine-readable zone",
+          "url": "https://icao.int/publications/Documents/9303_p3_cons_en.pdf",
+          "checked": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "fr.permis-de-conduire",
+      "region": null,
+      "name": "Driving licence",
+      "localName": "Permis de conduire",
+      "category": "licence-and-certificate",
+      "issuer": "fr-france-titres",
+      "issuedBy": "France Titres",
+      "appliesTo": ["person"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": true,
+        "terms": [
+          {
+            "years": 15,
+            "who": "credit-card format"
+          }
+        ],
+        "statement": "The credit-card licence is generally valid 15 years; renewal for a car licence is an administrative step that updates the photo and address. Old pink paper licences are generally valid until 19 January 2033.",
+        "verified": true
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://permisdeconduire.ants.gouv.fr/",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Service-Public: how long is a driving licence valid",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31133?lang=en",
+          "checked": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "fr.avis-impot",
+      "region": null,
+      "name": "Income tax notice",
+      "localName": "Avis d'imposition",
+      "category": "tax",
+      "issuer": "fr-dgfip",
+      "issuedBy": "Direction générale des Finances publiques",
+      "appliesTo": ["person"],
+      "identifiers": [
+        {
+          "name": "Tax number",
+          "localName": "Numéro fiscal",
+          "pattern": "^[0-3]\\d{12}$",
+          "patternVerified": true,
+          "check": null,
+          "checkVerified": false,
+          "note": "13 digits; the first is 0, 1, 2 or 3. Printed on the first page of the pre-filled return and of the tax notices. Not on the identity card or passport."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "A yearly notice. It has no expiry of its own.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.impots.gouv.fr/",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "OECD: France, tax identification numbers (supplied by the French tax office)",
+          "url": "https://www.oecd.org/tax/automatic-exchange/crs-implementation-and-assistance/tax-identification-numbers/France-TIN-Fr.pdf",
+          "checked": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "fr.carte-vitale",
+      "region": null,
+      "name": "Health insurance card",
+      "localName": "Carte Vitale",
+      "category": "health-cover",
+      "issuer": "fr-assurance-maladie",
+      "issuedBy": "Assurance Maladie",
+      "appliesTo": ["person"],
+      "identifiers": [
+        {
+          "name": "NIR (social security number)",
+          "localName": "Numéro d'inscription au répertoire",
+          "pattern": "^[12]\\d{4}(\\d{2}|2A|2B)\\d{6}\\d{2}$",
+          "patternVerified": true,
+          "check": "fr-nir-key",
+          "checkVerified": false,
+          "note": "13 digits (sex, year and month of birth, place of birth, order number) and a 2-digit key, as Insee describes it. Insee does not state how the key is worked out on the page we read."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "We have not read how long it lasts on an official page.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.ameli.fr/",
+        "verified": false,
+        "found": false
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Insee: numéro d'inscription au répertoire",
+          "url": "https://www.insee.fr/fr/metadonnees/definition/c1409",
+          "checked": "2026-11-20"
+        },
+        {
+          "label": "Insee: the RNIPP",
+          "url": "https://www.insee.fr/fr/information/6665188",
+          "checked": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "fr.avis-situation-sirene",
+      "region": null,
+      "name": "Sirene registration notice",
+      "localName": "Avis de situation au répertoire Sirene",
+      "category": "company",
+      "issuer": "fr-insee",
+      "issuedBy": "Insee, Sirene directory",
+      "appliesTo": ["company"],
+      "identifiers": [
+        {
+          "name": "Siren",
+          "pattern": "^\\d{9}$",
+          "patternVerified": true,
+          "check": "luhn",
+          "checkVerified": false,
+          "note": "9 digits. The Luhn check is widely used but we did not read it on an official page."
+        },
+        {
+          "name": "Siret",
+          "pattern": "^\\d{14}$",
+          "patternVerified": true,
+          "check": null,
+          "checkVerified": false,
+          "note": "The 9-digit Siren plus 5 digits for each establishment (NIC)."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "We have not read how long it lasts on an official page.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F32135",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Service-Public Entreprendre: getting a Siren or Siret number",
+          "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F32135",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "INSEE Sirene register",
+      "transacts": {
+        "kind": "proves-a-fact",
+        "text": "Gives the company (SIREN) and each establishment (SIRET) an identifier"
+      },
+      "entities": ["corporation", "partnership", "person"]
+    },
+    {
+      "id": "fr.3916",
+      "region": null,
+      "name": "Form 3916 / 3916-bis, declaration of accounts, life insurance and digital-asset accounts held abroad",
+      "category": "health-cover",
+      "issuer": "fr-dgfip",
+      "issuedBy": "fr-dgfip",
+      "appliesTo": ["person"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.impots.gouv.fr/international-particulier/questions/declaring-foreign-bank-accounts-and-life-insurance-policies-held",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"cross-border\", read",
+          "url": "https://www.impots.gouv.fr/international-particulier/questions/declaring-foreign-bank-accounts-and-life-insurance-policies-held",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "attached to the yearly income tax return (online or paper)",
+      "transacts": {
+        "kind": "records-an-event",
+        "text": "records each foreign account or contract opened, held, used or closed in the year"
+      },
+      "entities": ["person"],
+      "learnedFrom": "research:cross-border"
+    },
+    {
+      "id": "fr.2181-trust-1",
+      "region": null,
+      "name": "Form 2181-TRUST 1, event return of a trust",
+      "category": "trust-and-estate",
+      "issuer": "fr-dgfip",
+      "issuedBy": "fr-sie-nonresidents",
+      "appliesTo": ["person"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://bofip.impots.gouv.fr/bofip/7886-PGP.html/identifiant=BOI-DJC-TRUST-20220330",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"cross-border\", read",
+          "url": "https://bofip.impots.gouv.fr/bofip/7886-PGP.html/identifiant=BOI-DJC-TRUST-20220330",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "filed by the trustee with the tax office for non-residents within one month of the event",
+      "transacts": {
+        "kind": "records-an-event",
+        "text": "records the creation, change or end of a trust"
+      },
+      "entities": ["trust"],
+      "learnedFrom": "research:cross-border"
+    },
+    {
+      "id": "fr.2181-trust-2",
+      "region": null,
+      "name": "Form 2181-TRUST 2, annual value return of a trust",
+      "category": "trust-and-estate",
+      "issuer": "fr-dgfip",
+      "issuedBy": "fr-sie-nonresidents",
+      "appliesTo": ["person"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://bofip.impots.gouv.fr/bofip/7886-PGP.html/identifiant=BOI-DJC-TRUST-20220330",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"cross-border\", read",
+          "url": "https://bofip.impots.gouv.fr/bofip/7886-PGP.html/identifiant=BOI-DJC-TRUST-20220330",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "filed by the trustee with the tax office for non-residents by 15 June each year",
+      "transacts": {
+        "kind": "records-an-event",
+        "text": "records the market value of trust assets at 1 January"
+      },
+      "entities": ["trust"],
+      "learnedFrom": "research:cross-border"
+    },
+    {
+      "id": "fr.2042-ifi",
+      "region": null,
+      "name": "Form 2042-IFI, impôt sur la fortune immobilière",
+      "category": "trust-and-estate",
+      "issuer": "fr-dgfip",
+      "issuedBy": "fr-dgfip",
+      "appliesTo": ["person"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.impots.gouv.fr/sites/default/files/formulaires/2042-ifi/2026/2042-ifi_5480.pdf",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"cross-border\", found",
+          "url": "https://www.impots.gouv.fr/sites/default/files/formulaires/2042-ifi/2026/2042-ifi_5480.pdf",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "filed with the yearly income tax return",
+      "transacts": {
+        "kind": "proves-a-fact",
+        "text": "assesses IFI on net real-estate wealth over €1,300,000 (worldwide for residents)"
+      },
+      "entities": ["person"],
+      "learnedFrom": "research:cross-border"
+    },
+    {
+      "id": "fr.sirene-record",
+      "region": null,
+      "name": "Sirene record (SIREN and SIRET)",
+      "category": "company",
+      "issuer": "fr-insee",
+      "issuedBy": "fr-insee",
+      "appliesTo": ["company"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.data.gouv.fr/fr/dataservices/api-recherche-dentreprises/",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"integrations\", read",
+          "url": "https://www.data.gouv.fr/fr/dataservices/api-recherche-dentreprises/",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "Held in INSEE's Sirene register. Searchable free, with no key, through API Recherche d'entreprises (7 calls per second).",
+      "transacts": {
+        "kind": "proves-a-fact",
+        "text": "Identifies a French company and its establishments, with name and NAF activity code. Some units are not included (non-diffusible, refused RCS)."
+      },
+      "entities": ["corporation", "llc", "partnership", "nonprofit"],
+      "learnedFrom": "research:integrations"
+    },
+    {
+      "id": "fr.statuts-et-depot-gu",
+      "region": null,
+      "name": "Company articles and registration filing via the guichet unique",
+      "category": "company",
+      "issuer": "fr-inpi",
+      "issuedBy": "fr-inpi",
+      "appliesTo": ["company"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.inpi.fr/formalites-entreprises/guichet-unique",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"structure-studio\", read",
+          "url": "https://www.inpi.fr/formalites-entreprises/guichet-unique",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "Filed on the guichet unique; data in the RNE; validated by greffe and INSEE",
+      "transacts": {
+        "kind": "records-an-event",
+        "text": "Registers a French company"
+      },
+      "entities": ["corporation"],
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "fr.declaration-beneficiaires-effectifs",
+      "region": null,
+      "name": "Beneficial owners declaration",
+      "category": "company",
+      "issuer": "fr-inpi",
+      "issuedBy": "fr-inpi",
+      "appliesTo": ["company"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.service-public.gouv.fr/entreprendre/vosdroits/F36703",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"structure-studio\", read",
+          "url": "https://www.service-public.gouv.fr/entreprendre/vosdroits/F36703",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "Filed via the guichet unique; held in the RNE",
+      "transacts": {
+        "kind": "records-an-event",
+        "text": "Declares a company's beneficial owners; changes within 30 days"
+      },
+      "entities": ["corporation", "partnership"],
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "fr.acte-cession-droits-sociaux",
+      "region": null,
+      "name": "Share transfer act and form 2759",
+      "category": "licence-and-certificate",
+      "issuer": "fr-dgfip",
+      "issuedBy": "fr-dgfip",
+      "appliesTo": ["company"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.impots.gouv.fr/professionnel/cession-de-droits-sociaux",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"structure-studio\", read",
+          "url": "https://www.impots.gouv.fr/professionnel/cession-de-droits-sociaux",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "Registered with the tax office within one month",
+      "transacts": {
+        "kind": "creates-or-changes-a-right",
+        "text": "Transfers actions or parts sociales; triggers registration duty (0.1%, 3% or 5%)"
+      },
+      "entities": ["corporation"],
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "fr.lre-preuves",
+      "region": null,
+      "name": "Lettre recommandée électronique proofs",
+      "category": "licence-and-certificate",
+      "issuer": null,
+      "issuedBy": "qualified providers listed by fr-anssi",
+      "appliesTo": ["person", "company"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://cyber.gouv.fr/lenvoi-recommande-electronique",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"structure-studio\", read",
+          "url": "https://cyber.gouv.fr/lenvoi-recommande-electronique",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "Held by the qualified provider and the parties",
+      "transacts": {
+        "kind": "records-an-event",
+        "text": "Qualified e-registered delivery, equivalent to paper registered letter when qualified under eIDAS art. 44 (CPCE L100)"
+      },
+      "entities": ["person", "corporation", "trust"],
+      "learnedFrom": "research:structure-studio"
+    }
+  ]
+}

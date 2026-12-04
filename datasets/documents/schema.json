@@ -1,0 +1,496 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://alyrova.com/open/data/schemas/documents.json",
+  "title": "Alyrova data: Documents",
+  "description": "Structural schema for the files in this dataset. Each file names the definition it must match in x-files.",
+  "x-licence": "CC-BY-4.0",
+  "x-upstream": [
+    "us-government-works",
+    "publishers-link-only"
+  ],
+  "x-files": [
+    {
+      "path": "authorities.json",
+      "def": "Authorities",
+      "unique": [
+        {
+          "at": "authorities",
+          "key": "id"
+        }
+      ]
+    },
+    {
+      "path": "countries/au.json",
+      "def": "DocumentsCountry",
+      "unique": [
+        {
+          "at": "documents",
+          "key": "id"
+        }
+      ]
+    },
+    {
+      "path": "countries/ca.json",
+      "def": "DocumentsCountry",
+      "unique": [
+        {
+          "at": "documents",
+          "key": "id"
+        }
+      ]
+    },
+    {
+      "path": "countries/ch.json",
+      "def": "DocumentsCountry",
+      "unique": [
+        {
+          "at": "documents",
+          "key": "id"
+        }
+      ]
+    },
+    {
+      "path": "countries/de.json",
+      "def": "DocumentsCountry",
+      "unique": [
+        {
+          "at": "documents",
+          "key": "id"
+        }
+      ]
+    },
+    {
+      "path": "countries/es.json",
+      "def": "DocumentsCountry",
+      "unique": [
+        {
+          "at": "documents",
+          "key": "id"
+        }
+      ]
+    },
+    {
+      "path": "countries/fr.json",
+      "def": "DocumentsCountry",
+      "unique": [
+        {
+          "at": "documents",
+          "key": "id"
+        }
+      ]
+    },
+    {
+      "path": "countries/hk.json",
+      "def": "DocumentsCountry",
+      "unique": [
+        {
+          "at": "documents",
+          "key": "id"
+        }
+      ]
+    },
+    {
+      "path": "countries/it.json",
+      "def": "DocumentsCountry",
+      "unique": [
+        {
+          "at": "documents",
+          "key": "id"
+        }
+      ]
+    },
+    {
+      "path": "countries/mx.json",
+      "def": "DocumentsCountry",
+      "unique": [
+        {
+          "at": "documents",
+          "key": "id"
+        }
+      ]
+    },
+    {
+      "path": "countries/nl.json",
+      "def": "DocumentsCountry",
+      "unique": [
+        {
+          "at": "documents",
+          "key": "id"
+        }
+      ]
+    },
+    {
+      "path": "countries/pt.json",
+      "def": "DocumentsCountry",
+      "unique": [
+        {
+          "at": "documents",
+          "key": "id"
+        }
+      ]
+    },
+    {
+      "path": "countries/sg.json",
+      "def": "DocumentsCountry",
+      "unique": [
+        {
+          "at": "documents",
+          "key": "id"
+        }
+      ]
+    },
+    {
+      "path": "countries/us.json",
+      "def": "DocumentsCountry",
+      "unique": [
+        {
+          "at": "documents",
+          "key": "id"
+        }
+      ]
+    }
+  ],
+  "$defs": {
+    "DocumentsCountry": {
+      "type": "object",
+      "properties": {
+        "checked": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "country": {
+          "type": "string"
+        },
+        "documents": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "appliesTo": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "category": {
+                "type": "string"
+              },
+              "checked": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              },
+              "entities": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "fields": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "fieldsVerified": {
+                "type": "boolean"
+              },
+              "howToGet": {
+                "type": "object",
+                "properties": {
+                  "found": {
+                    "type": "boolean"
+                  },
+                  "url": {
+                    "type": [
+                      "null",
+                      "string"
+                    ]
+                  },
+                  "verified": {
+                    "type": "boolean"
+                  }
+                },
+                "required": [
+                  "found",
+                  "url",
+                  "verified"
+                ]
+              },
+              "id": {
+                "type": "string"
+              },
+              "identifiers": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "check": {
+                      "type": [
+                        "null",
+                        "string"
+                      ]
+                    },
+                    "checkVerified": {
+                      "type": "boolean"
+                    },
+                    "localName": {
+                      "type": "string"
+                    },
+                    "name": {
+                      "type": "string"
+                    },
+                    "note": {
+                      "type": "string"
+                    },
+                    "pattern": {
+                      "type": [
+                        "null",
+                        "string"
+                      ]
+                    },
+                    "patternVerified": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "check",
+                    "checkVerified",
+                    "name",
+                    "note",
+                    "pattern",
+                    "patternVerified"
+                  ]
+                }
+              },
+              "issuedBy": {
+                "type": "string"
+              },
+              "issuer": {
+                "type": [
+                  "null",
+                  "string"
+                ]
+              },
+              "issuerRole": {
+                "type": "string"
+              },
+              "learnedFrom": {
+                "type": "string"
+              },
+              "localName": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              },
+              "note": {
+                "type": "string"
+              },
+              "originalAt": {
+                "type": "string"
+              },
+              "region": {
+                "type": [
+                  "null",
+                  "string"
+                ]
+              },
+              "related": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "kind": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "kind"
+                  ]
+                }
+              },
+              "sources": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "checked": {
+                      "type": "string",
+                      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                    },
+                    "label": {
+                      "type": "string"
+                    },
+                    "url": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "checked",
+                    "label",
+                    "url"
+                  ]
+                }
+              },
+              "transacts": {
+                "type": "object",
+                "properties": {
+                  "kind": {
+                    "type": "string"
+                  },
+                  "text": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "kind",
+                  "text"
+                ]
+              },
+              "validity": {
+                "type": "object",
+                "properties": {
+                  "expires": {
+                    "type": [
+                      "boolean",
+                      "null"
+                    ]
+                  },
+                  "renewFromDaysBefore": {
+                    "type": "integer"
+                  },
+                  "statement": {
+                    "type": "string"
+                  },
+                  "terms": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "who": {
+                          "type": "string"
+                        },
+                        "years": {
+                          "type": "integer"
+                        }
+                      },
+                      "required": [
+                        "who",
+                        "years"
+                      ]
+                    }
+                  },
+                  "verified": {
+                    "type": "boolean"
+                  }
+                },
+                "required": [
+                  "expires",
+                  "statement",
+                  "terms",
+                  "verified"
+                ]
+              }
+            },
+            "required": [
+              "appliesTo",
+              "category",
+              "checked",
+              "fields",
+              "fieldsVerified",
+              "howToGet",
+              "id",
+              "identifiers",
+              "issuedBy",
+              "issuer",
+              "name",
+              "region",
+              "related",
+              "sources",
+              "validity"
+            ]
+          }
+        },
+        "name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "checked",
+        "country",
+        "documents",
+        "name"
+      ]
+    },
+    "Authorities": {
+      "type": "object",
+      "properties": {
+        "about": {
+          "type": "string"
+        },
+        "authorities": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "checked": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              },
+              "country": {
+                "type": "string"
+              },
+              "found": {
+                "type": "boolean"
+              },
+              "holds": {
+                "type": "string"
+              },
+              "id": {
+                "type": "string"
+              },
+              "localName": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              },
+              "url": {
+                "type": [
+                  "null",
+                  "string"
+                ]
+              },
+              "verified": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "checked",
+              "country",
+              "found",
+              "holds",
+              "id",
+              "name",
+              "url",
+              "verified"
+            ]
+          }
+        },
+        "checked": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        }
+      },
+      "required": [
+        "about",
+        "authorities",
+        "checked"
+      ]
+    }
+  }
+}

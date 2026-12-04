@@ -1,0 +1,579 @@
+{
+  "version": "2026.12.03-1",
+  "country": "mx",
+  "name": "Mexico",
+  "localName": "México",
+  "region": "americas",
+  "eu": false,
+  "languages": ["es"],
+  "checked": "2026-12-03",
+  "levels": [
+    {
+      "level": "national",
+      "localName": "Federación",
+      "holds": [
+        "federal taxes and the RFC taxpayer number (SAT)",
+        "the CURP population code (RENAPO)",
+        "passports (Secretaría de Relaciones Exteriores)",
+        "bank and securities supervision (CNBV)"
+      ]
+    },
+    {
+      "level": "region",
+      "localName": "Estado (and Mexico City)",
+      "holds": ["civil registry", "driving licences and vehicle registration", "state taxes"]
+    }
+  ],
+  "registries": [
+    {
+      "id": "mx-sat",
+      "name": "Servicio de Administración Tributaria (SAT)",
+      "localName": "Servicio de Administración Tributaria (SAT)",
+      "kind": "tax",
+      "holds": "Federal taxes and the taxpayer register (RFC).",
+      "url": "https://www.sat.gob.mx/gobmx/Paginas/Ficha_39_cff.html",
+      "verified": false,
+      "found": true,
+      "checked": "2026-12-03",
+      "aliases": ["SAT", "el RFC"],
+      "matters": ["personal-tax", "business-tax"],
+      "types": ["tax-authority"],
+      "source": "Found: search results return SAT's own page sat.gob.mx/gobmx/Paginas/Ficha_39_cff.html titled 'Inscripción en el RFC', consistent with SAT being the federal tax authority nationwide; page not opened directly this session (WebFetch rate-limited), so left as found, not verified."
+    },
+    {
+      "id": "mx-gob-mx",
+      "name": "gob.mx",
+      "localName": "gob.mx",
+      "kind": "portal",
+      "holds": "The federal government's single portal for procedures.",
+      "url": "https://www.gob.mx/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": []
+    },
+    {
+      "id": "mx-renapo",
+      "name": "Registro Nacional de Población (RENAPO), CURP",
+      "localName": "Registro Nacional de Población (RENAPO), CURP",
+      "kind": "identity",
+      "holds": "The CURP population code. Not yet read on its own page.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["CURP", "RENAPO"],
+      "types": ["identity-documents"]
+    },
+    {
+      "id": "mx-sre",
+      "name": "Secretaría de Relaciones Exteriores (SRE), passports",
+      "localName": "Secretaría de Relaciones Exteriores (SRE), passports",
+      "kind": "identity",
+      "holds": "Mexican passports, at SRE offices in Mexico and at consulates abroad.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["SRE"],
+      "types": ["identity-documents"]
+    },
+    {
+      "id": "mx-cnbv",
+      "name": "Comisión Nacional Bancaria y de Valores (CNBV)",
+      "localName": "Comisión Nacional Bancaria y de Valores (CNBV)",
+      "kind": "money",
+      "holds": "Supervises banks, securities markets and other financial entities, and lists supervised entities.",
+      "url": "https://www.cnbv.gob.mx/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["CNBV"],
+      "matters": ["banking", "investing"],
+      "types": ["banking-supervisor", "securities-regulator"]
+    },
+    {
+      "id": "mx-banxico",
+      "name": "Banco de México (Banxico)",
+      "localName": "Banco de México (Banxico)",
+      "kind": "money",
+      "holds": "The central bank.",
+      "url": "https://www.banxico.org.mx/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["Banxico"],
+      "matters": ["banking"],
+      "types": ["central-bank"]
+    },
+    {
+      "id": "mx-condusef",
+      "name": "Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros (CONDUSEF)",
+      "localName": "Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros (CONDUSEF)",
+      "kind": "consumer",
+      "holds": "Complaints and information for users of financial services.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["CONDUSEF"],
+      "matters": ["consumer-finance"],
+      "types": ["consumer-finance-regulator"]
+    },
+    {
+      "id": "mx-cnsf",
+      "name": "Comisión Nacional de Seguros y Fianzas (CNSF)",
+      "localName": "Comisión Nacional de Seguros y Fianzas (CNSF)",
+      "kind": "insurance",
+      "holds": "Supervises insurance and bonding companies.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["CNSF"],
+      "types": ["insurance-supervisor"]
+    },
+    {
+      "id": "mx-ipab",
+      "name": "Instituto para la Protección al Ahorro Bancario (IPAB)",
+      "localName": "Instituto para la Protección al Ahorro Bancario (IPAB)",
+      "kind": "money",
+      "holds": "Bank deposit insurance.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["IPAB"],
+      "matters": ["deposit-insurance"],
+      "types": ["deposit-insurer"]
+    },
+    {
+      "id": "mx-imss",
+      "name": "Instituto Mexicano del Seguro Social (IMSS)",
+      "localName": "Instituto Mexicano del Seguro Social (IMSS)",
+      "kind": "health",
+      "holds": "Social security and health care for private-sector workers.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["IMSS"],
+      "matters": ["health-cover", "benefits-pensions", "employ-people"],
+      "types": ["social-security", "health-cover"]
+    },
+    {
+      "id": "mx-afac",
+      "name": "Agencia Federal de Aviación Civil (AFAC)",
+      "localName": "Agencia Federal de Aviación Civil (AFAC)",
+      "kind": "aviation",
+      "holds": "The civil aviation authority. Not yet read on its own page.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["AFAC"],
+      "types": ["aviation-safety"]
+    },
+    {
+      "id": "mx-dof",
+      "name": "Diario Oficial de la Federación (DOF)",
+      "localName": "Diario Oficial de la Federación (DOF)",
+      "kind": "law",
+      "holds": "The official federal gazette.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["DOF"],
+      "types": ["official-journal"]
+    },
+    {
+      "id": "mx-cofepris",
+      "name": "Comisión Federal para la Protección contra Riesgos Sanitarios (COFEPRIS)",
+      "localName": "Comisión Federal para la Protección contra Riesgos Sanitarios (COFEPRIS)",
+      "kind": "health",
+      "holds": "Medicines regulator: Approves medicines and medical devices and watches their safety. Food safety authority: Sets and enforces food safety rules, and registers food businesses.",
+      "url": "https://www.gob.mx/cofepris",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["medicines-regulator", "food-safety"],
+      "source": "Found: documents on www.gob.mx in a search result; this path itself not seen."
+    },
+    {
+      "id": "mx-profeco",
+      "name": "Procuraduría Federal del Consumidor (PROFECO)",
+      "localName": "Procuraduría Federal del Consumidor (PROFECO)",
+      "kind": "consumer",
+      "holds": "Consumer protection authority: Enforces consumer law and takes complaints about businesses.",
+      "url": "https://www.gob.mx/profeco",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["consumer-protection"],
+      "source": "Found: documents on www.gob.mx in a search result; this path itself not seen.",
+      "matters": ["consumer-protection"]
+    },
+    {
+      "id": "mx-ine",
+      "name": "Instituto Nacional Electoral (INE)",
+      "localName": "Instituto Nacional Electoral (INE)",
+      "kind": "vote",
+      "holds": "Election management body: Runs elections and the voter roll.",
+      "url": "https://ine.mx/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-12-03",
+      "types": ["election-body"],
+      "source": "Found: multiple INE-hosted PDFs and consular-site pages consistently name INE as the single national institute issuing the Credencial para Votar across Mexico and abroad; domain not opened directly this session (WebFetch rate-limited), so left as found, not verified.",
+      "matters": ["vote"]
+    },
+    {
+      "id": "mx-consar",
+      "name": "Comisión Nacional del Sistema de Ahorro para el Retiro (CONSAR)",
+      "localName": "Comisión Nacional del Sistema de Ahorro para el Retiro (CONSAR)",
+      "kind": "work",
+      "holds": "Pensions supervisor: Supervises private and workplace pension funds.",
+      "url": "https://www.gob.mx/consar",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["pensions-regulator"],
+      "source": "Found: documents on www.gob.mx in a search result; this path itself not seen.",
+      "matters": ["benefits-pensions"]
+    },
+    {
+      "id": "mx-inm",
+      "name": "Instituto Nacional de Migración (INM)",
+      "localName": "Instituto Nacional de Migración (INM)",
+      "kind": "identity",
+      "holds": "Immigration authority: Decides visas, residence permits and citizenship.",
+      "url": "https://www.gob.mx/inm",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["immigration-authority"],
+      "source": "Found: documents on www.gob.mx in a search result; this path itself not seen."
+    },
+    {
+      "id": "mx-stps",
+      "name": "Secretaría del Trabajo y Previsión Social (STPS)",
+      "localName": "Secretaría del Trabajo y Previsión Social (STPS)",
+      "kind": "work",
+      "holds": "Labour authority or inspectorate: Enforces pay, hours and workplace safety rules.",
+      "url": "https://www.gob.mx/stps",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["labour-inspectorate"],
+      "source": "Found: documents on www.gob.mx in a search result; this path itself not seen.",
+      "matters": ["employ-people"]
+    }
+  ],
+  "legal": {
+    "status": "outline",
+    "checked": "2026-11-20",
+    "system": "civil law",
+    "systemNote": "From general reference. Not yet checked on an official page.",
+    "government": "A federal presidential republic of 31 states and Mexico City, with a two-chamber Congress. Not yet checked on an official page.",
+    "constitution": "Constitución Política de los Estados Unidos Mexicanos (1917).",
+    "courts": [],
+    "lawsPublishedIn": null,
+    "sources": []
+  },
+  "culture": {
+    "status": "not-started",
+    "checked": "2026-11-20",
+    "items": []
+  },
+  "regions": [
+    {
+      "code": "MX-AGU",
+      "name": "Aguascalientes",
+      "kind": "estado",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "MX-BCN",
+      "name": "Baja California",
+      "kind": "estado",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "MX-BCS",
+      "name": "Baja California Sur",
+      "kind": "estado",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "MX-CAM",
+      "name": "Campeche",
+      "kind": "estado",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "MX-CHH",
+      "name": "Chihuahua",
+      "kind": "estado",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "MX-CHP",
+      "name": "Chiapas",
+      "kind": "estado",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "MX-CMX",
+      "name": "Ciudad de México",
+      "kind": "entidad federativa",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "MX-COA",
+      "name": "Coahuila",
+      "kind": "estado",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "MX-COL",
+      "name": "Colima",
+      "kind": "estado",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "MX-DUR",
+      "name": "Durango",
+      "kind": "estado",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "MX-GRO",
+      "name": "Guerrero",
+      "kind": "estado",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "MX-GUA",
+      "name": "Guanajuato",
+      "kind": "estado",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "MX-HID",
+      "name": "Hidalgo",
+      "kind": "estado",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "MX-JAL",
+      "name": "Jalisco",
+      "kind": "estado",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "MX-MEX",
+      "name": "Mexico State",
+      "kind": "estado",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "MX-MIC",
+      "name": "Michoacán",
+      "kind": "estado",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "MX-MOR",
+      "name": "Morelos",
+      "kind": "estado",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "MX-NAY",
+      "name": "Nayarit",
+      "kind": "estado",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "MX-NLE",
+      "name": "Nuevo León",
+      "kind": "estado",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "MX-OAX",
+      "name": "Oaxaca",
+      "kind": "estado",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "MX-PUE",
+      "name": "Puebla",
+      "kind": "estado",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "MX-QUE",
+      "name": "Querétaro",
+      "kind": "estado",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "MX-ROO",
+      "name": "Quintana Roo",
+      "kind": "estado",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "MX-SIN",
+      "name": "Sinaloa",
+      "kind": "estado",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "MX-SLP",
+      "name": "San Luis Potosí",
+      "kind": "estado",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "MX-SON",
+      "name": "Sonora",
+      "kind": "estado",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "MX-TAB",
+      "name": "Tabasco",
+      "kind": "estado",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "MX-TAM",
+      "name": "Tamaulipas",
+      "kind": "estado",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "MX-TLA",
+      "name": "Tlaxcala",
+      "kind": "estado",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "MX-VER",
+      "name": "Veracruz",
+      "kind": "estado",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "MX-YUC",
+      "name": "Yucatán",
+      "kind": "estado",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    },
+    {
+      "code": "MX-ZAC",
+      "name": "Zacatecas",
+      "kind": "estado",
+      "capital": null,
+      "portal": null,
+      "agencies": [],
+      "status": "outline"
+    }
+  ]
+}

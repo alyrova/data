@@ -1,0 +1,1337 @@
+{
+  "version": "2026.11.20-5",
+  "country": "es",
+  "name": "Spain",
+  "localName": "España",
+  "region": "europe",
+  "eu": true,
+  "languages": ["es"],
+  "checked": "2026-11-20",
+  "levels": [
+    {
+      "level": "national",
+      "localName": "Estado",
+      "holds": [
+        "the national identity card (DNI) and passports (Policía Nacional)",
+        "foreigner identity numbers (NIE) and residence cards",
+        "the Civil Registry (Registro Civil): births, marriages, deaths and nationality",
+        "national taxes such as income tax (IRPF) and VAT (Agencia Tributaria); in País Vasco and Navarra the foral treasuries collect most taxes",
+        "Social Security numbers, contributions and work history (Tesorería General de la Seguridad Social)",
+        "pensions (Instituto Nacional de la Seguridad Social) and unemployment benefits (SEPE)",
+        "driving licences and vehicle registration (Dirección General de Tráfico)",
+        "the property cadastre (Catastro); Navarra and the Basque provinces keep their own",
+        "property and company registries, kept by registrars under the justice ministry",
+        "the electoral roll (Oficina del Censo Electoral, INE)",
+        "criminal record certificates (justice ministry)",
+        "digital identity: Cl@ve and the electronic DNI",
+        "rules for electricity and gas, including the regulated electricity price; private supply companies sell both and each household chooses one"
+      ]
+    },
+    {
+      "level": "region",
+      "localName": "Comunidad autónoma",
+      "holds": [
+        "public health care and the health card (tarjeta sanitaria)",
+        "schools and universities",
+        "social services, and disability and large-family certificates",
+        "regional taxes such as inheritance and gift tax and the tax on property transfers, run by the regional tax agency",
+        "job centres, shared with the national employment service (SEPE)",
+        "registers of unmarried couples (parejas de hecho); some town halls keep one too",
+        "housing support and rented-home deposits",
+        "in Ceuta and Melilla the State runs health care through INGESA"
+      ]
+    },
+    {
+      "level": "county",
+      "localName": "Provincia",
+      "holds": [
+        "the Diputación Provincial, which supports small towns and often collects local taxes for them",
+        "State offices are set up by province: Subdelegación del Gobierno, Jefatura Provincial de Tráfico, tax and Social Security offices",
+        "the voting district for national elections",
+        "in País Vasco the three Diputaciones Forales collect most taxes",
+        "in Canarias and Illes Balears each island has its own council (cabildo or consell insular)",
+        "regions with a single province have no Diputación; the regional government does that work"
+      ]
+    },
+    {
+      "level": "city",
+      "localName": "Municipio",
+      "holds": [
+        "the register of residents (padrón municipal) and the certificate of registration (empadronamiento)",
+        "local taxes: property tax (IBI), vehicle tax (IVTM) and the tax on the rise in urban land value (plusvalía municipal)",
+        "water supply and sewerage, run by the town hall, a municipal company or a private company under contract",
+        "waste collection and the waste fee",
+        "building and business licences",
+        "local police, cemeteries, local roads and parking",
+        "public transport in larger towns and cities"
+      ]
+    }
+  ],
+  "registries": [
+    {
+      "id": "es-policia-dni",
+      "name": "National Police (DNI and passport)",
+      "localName": "Policía Nacional (DNI y pasaporte)",
+      "kind": "identity",
+      "holds": "The national identity card (DNI, also an electronic ID) and passports. Appointments are booked online. The Policía Nacional also issues foreigner identity cards.",
+      "url": "https://www.policia.es/",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-19",
+      "types": ["identity-documents"]
+    },
+    {
+      "id": "es-registro-civil",
+      "name": "Civil Registry (Ministry of the Presidency, Justice and Relations with the Cortes)",
+      "localName": "Registro Civil (Ministerio de la Presidencia, Justicia y Relaciones con las Cortes)",
+      "kind": "civil",
+      "holds": "Births, marriages, deaths, name changes and nationality. Certificates can be requested online from the ministry. The ministry also issues criminal record certificates.",
+      "url": "https://www.mjusticia.gob.es/",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-19",
+      "types": ["civil-registry"]
+    },
+    {
+      "id": "es-aeat",
+      "name": "State Tax Agency",
+      "localName": "Agencia Estatal de Administración Tributaria (Agencia Tributaria)",
+      "kind": "tax",
+      "holds": "Tax identification numbers (NIF), income tax returns (Renta), VAT and other national taxes. País Vasco and Navarra have their own foral treasuries.",
+      "url": "https://sede.agenciatributaria.gob.es/",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-19",
+      "types": ["tax-authority", "customs-authority"]
+    },
+    {
+      "id": "es-tgss",
+      "name": "General Treasury of the Social Security",
+      "localName": "Tesorería General de la Seguridad Social (TGSS)",
+      "kind": "work",
+      "holds": "Social Security numbers, registration of workers and the self-employed, contributions and the work history report (vida laboral).",
+      "url": "https://www.seg-social.es/",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-19",
+      "types": ["social-security"]
+    },
+    {
+      "id": "es-importass",
+      "name": "Import@ss, Social Security portal",
+      "localName": "Import@ss, Portal de la Tesorería General de la Seguridad Social",
+      "kind": "work",
+      "holds": "The online portal of the Tesorería General de la Seguridad Social: get a Social Security number, download the work history report, and register as self-employed or as a home employer.",
+      "url": "https://portal.seg-social.gob.es/wps/portal/importass/importass",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-19",
+      "types": []
+    },
+    {
+      "id": "es-inss",
+      "name": "National Social Security Institute",
+      "localName": "Instituto Nacional de la Seguridad Social (INSS)",
+      "kind": "work",
+      "holds": "Pensions, sick pay, birth and childcare leave pay, and the right to public health care, including the European Health Insurance Card.",
+      "url": "https://www.seg-social.es/",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-19",
+      "types": ["social-security"]
+    },
+    {
+      "id": "es-clave",
+      "name": "Cl@ve",
+      "localName": "Cl@ve",
+      "kind": "identity",
+      "holds": "The public digital identity for logging in to government services online, with a PIN, a permanent password or a mobile app.",
+      "url": "https://clave.gob.es/",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-19",
+      "types": []
+    },
+    {
+      "id": "es-fnmt",
+      "name": "FNMT-RCM (digital certificates)",
+      "localName": "Fábrica Nacional de Moneda y Timbre - Real Casa de la Moneda (FNMT-RCM)",
+      "kind": "identity",
+      "holds": "Digital certificates for people and companies, used to sign and to log in to public services. The FNMT is a public body; it also makes coins, banknotes and identity documents.",
+      "url": "https://www.sede.fnmt.gob.es/",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-19",
+      "types": []
+    },
+    {
+      "id": "es-dgt",
+      "name": "Directorate-General for Traffic",
+      "localName": "Dirección General de Tráfico (DGT)",
+      "kind": "drive",
+      "holds": "Driving licences and points, the register of vehicles and their owners, and traffic fines.",
+      "url": "https://www.dgt.es/",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-19",
+      "types": ["driving-licensing", "vehicle-registry"]
+    },
+    {
+      "id": "es-ine",
+      "name": "National Statistics Institute",
+      "localName": "Instituto Nacional de Estadística (INE)",
+      "kind": "vote",
+      "holds": "The electoral roll, through its Oficina del Censo Electoral, and official population figures drawn from each town's padrón. Also official statistics and codes for provinces and municipalities.",
+      "url": "https://www.ine.es/",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-19",
+      "types": []
+    },
+    {
+      "id": "es-sepe",
+      "name": "State Public Employment Service",
+      "localName": "Servicio Público de Empleo Estatal (SEPE)",
+      "kind": "work",
+      "holds": "Unemployment benefits and the national record of job contracts. The regions run the job centres.",
+      "url": "https://www.sepe.es/",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-19",
+      "types": []
+    },
+    {
+      "id": "es-rmc",
+      "name": "Central Mercantile Registry",
+      "localName": "Registro Mercantil Central",
+      "kind": "company",
+      "holds": "Company name reservations and a central index of companies registered in the provincial mercantile registries.",
+      "url": "https://www.rmc.es/",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-19",
+      "types": ["business-registry"]
+    },
+    {
+      "id": "es-registradores",
+      "name": "College of Registrars (property and company registries)",
+      "localName": "Colegio de Registradores de la Propiedad, Mercantiles y de Bienes Muebles de España",
+      "kind": "property",
+      "holds": "The property registries (ownership and mortgages) and the provincial mercantile registries (companies and their accounts). Registrars are public officials; the Colegio is their public-law body and runs the online service for extracts (nota simple).",
+      "url": "https://www.registradores.org/",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-19",
+      "types": ["land-registry"]
+    },
+    {
+      "id": "es-catastro",
+      "name": "Cadastre",
+      "localName": "Dirección General del Catastro",
+      "kind": "property",
+      "holds": "The record of every plot and building: location, size, use and cadastral value, which is the base for local property tax. Navarra and the Basque provinces keep their own cadastres.",
+      "url": "https://www.sedecatastro.gob.es/",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-19",
+      "types": []
+    },
+    {
+      "id": "es-cirbe",
+      "name": "Bank of Spain, Central Credit Register (CIRBE)",
+      "localName": "Banco de España, Central de Información de Riesgos (CIRBE)",
+      "kind": "money",
+      "holds": "The record of loans, credit and guarantees that banks and lenders have given to people and companies. Anyone can ask for their own report free of charge.",
+      "url": "https://www.bde.es/",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-19",
+      "types": []
+    },
+    {
+      "id": "es-correos",
+      "name": "Correos",
+      "localName": "Sociedad Estatal Correos y Telégrafos (Correos)",
+      "kind": "post",
+      "holds": "The postal service. Correos is a State-owned company and the appointed provider of the universal postal service. Its offices also handle some public paperwork.",
+      "url": "https://www.correos.es/",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-19",
+      "types": ["postal-service"]
+    },
+    {
+      "id": "es-sanidad",
+      "name": "Ministry of Health",
+      "localName": "Ministerio de Sanidad",
+      "kind": "health",
+      "holds": "National health rules and coordination of the Sistema Nacional de Salud. The regions deliver care and issue the health card.",
+      "url": "https://www.sanidad.gob.es/",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-19",
+      "types": ["health-cover"],
+      "typesNote": "The Ministry of Health oversees the national health system."
+    },
+    {
+      "id": "es-pag",
+      "name": "General Access Point",
+      "localName": "Punto de Acceso General (administracion.gob.es)",
+      "kind": "portal",
+      "holds": "The government's single entry point to public services and procedures at all levels. Run by the Ministerio para la Transformación Digital y de la Función Pública.",
+      "url": "https://administracion.gob.es/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-19",
+      "types": []
+    },
+    {
+      "id": "es-carpeta-ciudadana",
+      "name": "Citizen Folder",
+      "localName": "Mi Carpeta Ciudadana",
+      "kind": "portal",
+      "holds": "One place to see your own data and open cases held by public bodies: notifications, appointments, certificates, qualifications and vehicle data.",
+      "url": "https://carpetaciudadana.gob.es/",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-19",
+      "types": []
+    },
+    {
+      "id": "es-bizum",
+      "name": "Bizum",
+      "localName": "Bizum",
+      "kind": "money",
+      "holds": "A private mobile payment scheme run by Spanish banks, not a public body and not a record keeper by law. It sends instant payments between bank accounts using a phone number.",
+      "url": "https://bizum.es/",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-19",
+      "types": []
+    },
+    {
+      "id": "es-aesa",
+      "name": "Agencia Estatal de Seguridad Aérea (AESA)",
+      "localName": "Agencia Estatal de Seguridad Aérea (AESA)",
+      "kind": "aviation",
+      "holds": "The state aviation safety agency: pilot licences, aircraft and drone operators.",
+      "url": "https://www.seguridadaerea.gob.es/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["AESA"],
+      "types": ["aviation-safety", "travel-consumer-protection"],
+      "typesNote": "AESA enforces air passenger rights in Spain."
+    },
+    {
+      "id": "es-aesa-drones",
+      "name": "AESA, drone operator register",
+      "localName": "AESA, drone operator register",
+      "kind": "aviation",
+      "holds": "Registration of drone (UAS) operators under the European rules.",
+      "url": "https://www.seguridadaerea.gob.es/es/ambitos/drones/registro-de-operador-de-drones-uas",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": []
+    },
+    {
+      "id": "es-aesa-vuelo-libre",
+      "name": "AESA, hang gliding, paragliding and paramotor",
+      "localName": "AESA, hang gliding, paragliding and paramotor",
+      "kind": "aviation",
+      "holds": "AESA's page on the rules for hang gliders, paragliders and paramotors.",
+      "url": "https://www.seguridadaerea.gob.es/es/node/1890",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": []
+    },
+    {
+      "id": "es-dgmm",
+      "name": "Dirección General de la Marina Mercante",
+      "localName": "Dirección General de la Marina Mercante",
+      "kind": "maritime",
+      "holds": "Recreational boating titles (titulaciones náuticas de recreo) at national level. Several autonomous communities have taken on the exams and titles; which ones is not yet read.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "types": ["maritime-authority"]
+    },
+    {
+      "id": "es-bde",
+      "name": "Banco de España",
+      "localName": "Banco de España",
+      "kind": "money",
+      "holds": "The central bank, within the euro system, and the supervisor of banks' conduct towards customers. It also keeps the credit register (CIRBE).",
+      "url": "https://www.bde.es/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "matters": ["banking", "consumer-finance"],
+      "types": ["central-bank", "banking-supervisor", "consumer-finance-regulator"]
+    },
+    {
+      "id": "es-cnmv",
+      "name": "Comisión Nacional del Mercado de Valores (CNMV)",
+      "localName": "Comisión Nacional del Mercado de Valores (CNMV)",
+      "kind": "securities",
+      "holds": "Supervises securities markets and investment firms.",
+      "url": "https://www.cnmv.es/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["CNMV"],
+      "types": ["securities-regulator"]
+    },
+    {
+      "id": "es-dgsfp",
+      "name": "Dirección General de Seguros y Fondos de Pensiones (DGSFP)",
+      "localName": "Dirección General de Seguros y Fondos de Pensiones (DGSFP)",
+      "kind": "insurance",
+      "holds": "Supervises insurance companies, insurance intermediaries and pension funds.",
+      "url": "https://www.dgsfp.mineco.es/",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["DGSFP", "DGSyFP"],
+      "matters": ["insurance", "benefits-pensions"],
+      "types": ["insurance-supervisor", "pensions-regulator"]
+    },
+    {
+      "id": "es-ccs",
+      "name": "Consorcio de Compensación de Seguros",
+      "localName": "Consorcio de Compensación de Seguros",
+      "kind": "insurance",
+      "holds": "A public body that covers some risks that private insurers do not, such as extraordinary events. Not yet read on its own site.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "types": []
+    },
+    {
+      "id": "es-fgd",
+      "name": "Fondo de Garantía de Depósitos de Entidades de Crédito (FGD)",
+      "localName": "Fondo de Garantía de Depósitos de Entidades de Crédito (FGD)",
+      "kind": "money",
+      "holds": "The deposit guarantee fund for banks. Not yet read on its own site.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "matters": ["deposit-insurance"],
+      "types": ["deposit-insurer"]
+    },
+    {
+      "id": "es-aepd",
+      "name": "Agencia Española de Protección de Datos (AEPD)",
+      "localName": "Agencia Española de Protección de Datos (AEPD)",
+      "kind": "data-protection",
+      "holds": "The data protection authority. Cataluña and País Vasco also have their own for their public bodies.",
+      "url": "https://www.aepd.es/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["AEPD"],
+      "types": ["data-protection"]
+    },
+    {
+      "id": "es-cnmc",
+      "name": "Comisión Nacional de los Mercados y la Competencia (CNMC)",
+      "localName": "Comisión Nacional de los Mercados y la Competencia (CNMC)",
+      "kind": "competition",
+      "holds": "The competition authority, and the regulator for energy, telecoms, post and transport markets.",
+      "url": "https://www.cnmc.es/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["CNMC"],
+      "matters": ["competition", "telecoms", "energy"],
+      "types": ["competition-authority", "telecoms-regulator", "energy-regulator"]
+    },
+    {
+      "id": "es-boe",
+      "name": "Boletín Oficial del Estado (BOE)",
+      "localName": "Boletín Oficial del Estado (BOE)",
+      "kind": "law",
+      "holds": "The official state gazette, with laws and their consolidated texts.",
+      "url": "https://www.boe.es/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["BOE"],
+      "types": ["official-journal"]
+    },
+    {
+      "id": "es-aemps",
+      "name": "Agencia Española de Medicamentos y Productos Sanitarios (AEMPS)",
+      "localName": "Agencia Española de Medicamentos y Productos Sanitarios (AEMPS)",
+      "kind": "health",
+      "holds": "Medicines regulator: Approves medicines and medical devices and watches their safety.",
+      "url": "https://www.aemps.gob.es/la-aemps/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["medicines-regulator"],
+      "source": "Found: search result."
+    },
+    {
+      "id": "es-aesan",
+      "name": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
+      "localName": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
+      "kind": "health",
+      "holds": "Food safety authority: Sets and enforces food safety rules, and registers food businesses.",
+      "url": "https://www.aesan.gob.es/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["food-safety"],
+      "source": "Found: a page on aesan.gob.es in a search result."
+    },
+    {
+      "id": "es-itss",
+      "name": "Inspección de Trabajo y Seguridad Social (ITSS)",
+      "localName": "Inspección de Trabajo y Seguridad Social (ITSS)",
+      "kind": "work",
+      "holds": "Labour authority or inspectorate: Enforces pay, hours and workplace safety rules.",
+      "url": "https://www.oeitss.gob.es/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["labour-inspectorate"],
+      "source": "Found: a document on oeitss.gob.es in a search result.",
+      "matters": ["employ-people"]
+    },
+    {
+      "id": "es-incibe",
+      "name": "Instituto Nacional de Ciberseguridad (INCIBE), help line 017",
+      "localName": "Instituto Nacional de Ciberseguridad (INCIBE), help line 017",
+      "kind": "public-safety",
+      "holds": "National cyber security agency: Warns the public about online threats and takes reports of cyber incidents.",
+      "url": "https://www.incibe.es/linea-de-ayuda-en-ciberseguridad",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["cyber-security-agency"],
+      "source": "Found: search result."
+    },
+    {
+      "id": "es-jec",
+      "name": "Junta Electoral Central",
+      "localName": "Junta Electoral Central",
+      "kind": "vote",
+      "holds": "Election management body: Runs elections and the voter roll.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "types": ["election-body"],
+      "source": "Named only: no page on its own site in search results.",
+      "matters": ["vote"]
+    },
+    {
+      "id": "es-consumo",
+      "name": "Ministerio de Derechos Sociales, Consumo y Agenda 2030, consumer affairs",
+      "localName": "Ministerio de Derechos Sociales, Consumo y Agenda 2030, consumer affairs",
+      "kind": "consumer",
+      "holds": "Consumer protection authority: Enforces consumer law and takes complaints about businesses.",
+      "url": "https://www.dsca.gob.es/es/consumo/preguntas-frecuentes",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["consumer-protection"],
+      "source": "Found: search result.",
+      "matters": ["consumer-protection"]
+    },
+    {
+      "id": "es-cgpj",
+      "name": "Consejo General del Poder Judicial (CGPJ)",
+      "localName": "Consejo General del Poder Judicial (CGPJ)",
+      "kind": "courts",
+      "holds": "Courts service: Runs the courts, including small claims and probate.",
+      "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/ch.En-Portada.formato1/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["courts"],
+      "source": "Found: search result.",
+      "matters": ["small-claims", "probate"]
+    },
+    {
+      "id": "es-armas",
+      "name": "Guardia Civil, Intervención de Armas (firearm licences, as listed by the Ministry of the Interior)",
+      "localName": "Guardia Civil, Intervención de Armas (firearm licences, as listed by the Ministry of the Interior)",
+      "kind": "public-safety",
+      "holds": "Firearms licensing: Licenses firearm owners and dealers under the law.",
+      "url": "https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/seguridad/armas-y-explosivos/licencias-y-pruebas-de-capacitacion/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["firearms-licensing"],
+      "source": "Found: search result.",
+      "matters": ["hunt", "own-firearm", "carry-concealed"]
+    },
+    {
+      "id": "es-migraciones",
+      "name": "Secretaría de Estado de Migraciones",
+      "localName": "Secretaría de Estado de Migraciones",
+      "kind": "identity",
+      "holds": "Immigration authority: Decides visas, residence permits and citizenship.",
+      "url": "https://inclusion.gob.es/web/guest/organizacion/se-migraciones",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["immigration-authority"],
+      "source": "Found: search result."
+    },
+    {
+      "id": "es-rctir",
+      "name": "Registro Central de Titularidades Reales (Ministerio de Justicia)",
+      "localName": "Registro Central de Titularidades Reales (Ministerio de Justicia)",
+      "kind": "company",
+      "holds": "Beneficial-ownership register.",
+      "url": "https://www.mjusticia.gob.es/es/entidad/registros/registro-central-titularidades-reales",
+      "verified": true,
+      "found": false,
+      "checked": "2026-11-20",
+      "source": "Checked: the research run \"structure-studio\" opened this page on the checked date."
+    },
+    {
+      "id": "es-mjusticia-apostille",
+      "name": "Ministerio de Justicia, Apostille service (Spain)",
+      "localName": "Ministerio de Justicia, Apostille service (Spain)",
+      "kind": "law",
+      "holds": "Apostille authority.",
+      "url": "https://sede.mjusticia.gob.es/en/tramites/apostilla-electronica",
+      "verified": true,
+      "found": false,
+      "checked": "2026-11-20",
+      "source": "Checked: the research run \"structure-studio\" opened this page on the checked date."
+    }
+  ],
+  "requirements": [
+    {
+      "activity": "fly",
+      "agency": "Agencia Estatal de Seguridad Aérea (AESA)",
+      "url": "https://www.seguridadaerea.gob.es/",
+      "verified": false,
+      "found": true,
+      "summary": null,
+      "status": "outline",
+      "checked": "2026-11-20",
+      "authority": "es-aesa"
+    },
+    {
+      "activity": "register-aircraft",
+      "agency": "Agencia Estatal de Seguridad Aérea (AESA)",
+      "url": "https://www.seguridadaerea.gob.es/",
+      "verified": false,
+      "found": true,
+      "summary": null,
+      "status": "outline",
+      "checked": "2026-11-20",
+      "authority": "es-aesa",
+      "note": "We have not yet read which AESA office keeps the aircraft register."
+    },
+    {
+      "activity": "fly-drone",
+      "agency": "AESA, drone operator register",
+      "url": "https://www.seguridadaerea.gob.es/es/ambitos/drones/registro-de-operador-de-drones-uas",
+      "verified": false,
+      "found": true,
+      "summary": null,
+      "status": "outline",
+      "checked": "2026-11-20",
+      "authority": "es-aesa-drones"
+    },
+    {
+      "activity": "paraglide",
+      "agency": "Agencia Estatal de Seguridad Aérea (AESA)",
+      "url": "https://www.seguridadaerea.gob.es/es/node/1890",
+      "verified": false,
+      "found": true,
+      "summary": "AESA says no aviation law sets a pilot licence, or the papers to carry on board, for hang gliders, paragliders and paramotors. Depending on the autonomous community and the sports federation, some document may be required.",
+      "status": "researched",
+      "checked": "2026-11-20",
+      "authority": "es-aesa-vuelo-libre"
+    },
+    {
+      "activity": "boat",
+      "agency": "Dirección General de la Marina Mercante, and the autonomous community where it has taken on nautical titles",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "summary": null,
+      "status": "outline",
+      "checked": "2026-11-20",
+      "authority": "es-dgmm"
+    },
+    {
+      "activity": "sail",
+      "agency": "Dirección General de la Marina Mercante, and the autonomous community where it has taken on nautical titles",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "summary": null,
+      "status": "outline",
+      "checked": "2026-11-20",
+      "authority": "es-dgmm"
+    },
+    {
+      "activity": "dive",
+      "agency": "Not named yet: we have not found a national licensing office",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "summary": null,
+      "status": "outline",
+      "checked": "2026-11-20",
+      "note": "Some autonomous communities regulate recreational diving; not researched yet."
+    },
+    {
+      "activity": "climb",
+      "agency": "Not named yet: we have not found a national licensing office",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "summary": null,
+      "status": "outline",
+      "checked": "2026-11-20"
+    }
+  ],
+  "legal": {
+    "status": "researched",
+    "checked": "2026-11-20",
+    "system": "civil law",
+    "systemNote": "Not yet checked on an official page. Some regions keep their own civil law (derecho foral), for example on inheritance.",
+    "government": "A parliamentary monarchy with a two-chamber Cortes Generales and a government led by the President of the Government. Not yet checked on an official page.",
+    "constitution": "Constitución Española (1978).",
+    "courts": [
+      "The Supreme Court (Tribunal Supremo), with nationwide jurisdiction, is the top of the appeal ladder. It has civil, criminal, administrative, labour and military divisions.",
+      "The National High Court (Audiencia Nacional) also has nationwide jurisdiction.",
+      "Each autonomous community has a High Court of Justice (Tribunal Superior de Justicia).",
+      "Provincial courts (Audiencias Provinciales) hear civil and criminal cases.",
+      "Local first-instance and investigation courts (Juzgados de Primera Instancia e Instrucción), with a single judge.",
+      "The Constitutional Court (Tribunal Constitucional): not yet read on an official page."
+    ],
+    "lawsPublishedIn": {
+      "name": "Boletín Oficial del Estado (BOE)",
+      "url": "https://www.boe.es/",
+      "verified": false,
+      "found": true
+    },
+    "sources": [
+      {
+        "title": "National justice systems: Spain (European e-Justice Portal)",
+        "url": "https://e-justice.europa.eu/topics/taking-legal-action/legal-systems-eu-and-national/national-justice-systems/es_en",
+        "verified": false,
+        "found": true
+      }
+    ]
+  },
+  "culture": {
+    "status": "not-started",
+    "checked": "2026-11-20",
+    "items": []
+  },
+  "regions": [
+    {
+      "code": "ES-AN",
+      "name": "Andalucía",
+      "kind": "comunidad autónoma",
+      "capital": "Sevilla",
+      "portal": "https://www.juntadeandalucia.es/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Servicio Andaluz de Salud (SAS)",
+          "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "tax",
+          "name": "Agencia Tributaria de Andalucía",
+          "url": "https://www.juntadeandalucia.es/agenciatributariadeandalucia/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Junta de Andalucía",
+          "url": "https://www.juntadeandalucia.es/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "ES-AR",
+      "name": "Aragón",
+      "kind": "comunidad autónoma",
+      "capital": "Zaragoza",
+      "portal": "https://www.aragon.es/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Servicio Aragonés de Salud (Salud Informa)",
+          "url": "https://www.saludinforma.es/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "tax",
+          "name": "Gobierno de Aragón, Dirección General de Tributos",
+          "url": null,
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Gobierno de Aragón",
+          "url": "https://www.aragon.es/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "ES-AS",
+      "name": "Principado de Asturias",
+      "kind": "comunidad autónoma",
+      "capital": "Oviedo",
+      "portal": "https://www.asturias.es/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Servicio de Salud del Principado de Asturias (SESPA), Astursalud",
+          "url": "https://www.astursalud.es/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "tax",
+          "name": "Ente Público de Servicios Tributarios del Principado de Asturias",
+          "url": "https://www.tributasenasturias.es/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Gobierno del Principado de Asturias",
+          "url": "https://www.asturias.es/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "ES-IB",
+      "name": "Illes Balears",
+      "kind": "comunidad autónoma",
+      "capital": "Palma",
+      "portal": "https://www.caib.es/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Servei de Salut de les Illes Balears (IB-Salut)",
+          "url": "https://www.ibsalut.es/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "tax",
+          "name": "Agència Tributària de les Illes Balears (ATIB)",
+          "url": "https://www.atib.es/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Govern de les Illes Balears",
+          "url": "https://www.caib.es/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "ES-CN",
+      "name": "Canarias",
+      "kind": "comunidad autónoma",
+      "capital": "Las Palmas de Gran Canaria and Santa Cruz de Tenerife (shared)",
+      "portal": "https://www.gobiernodecanarias.org/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Servicio Canario de la Salud",
+          "url": "https://www3.gobiernodecanarias.org/sanidad/scs/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "tax",
+          "name": "Agencia Tributaria Canaria",
+          "url": "https://www.gobiernodecanarias.org/tributos/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Gobierno de Canarias",
+          "url": "https://www.gobiernodecanarias.org/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "ES-CB",
+      "name": "Cantabria",
+      "kind": "comunidad autónoma",
+      "capital": "Santander",
+      "portal": "https://www.cantabria.es/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Servicio Cántabro de Salud",
+          "url": "https://www.scsalud.es/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "tax",
+          "name": "Agencia Cántabra de Administración Tributaria (ACAT)",
+          "url": "https://www.agenciacantabratributaria.es/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Gobierno de Cantabria",
+          "url": "https://www.cantabria.es/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "ES-CM",
+      "name": "Castilla-La Mancha",
+      "kind": "comunidad autónoma",
+      "capital": "Toledo",
+      "portal": "https://www.castillalamancha.es/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Servicio de Salud de Castilla-La Mancha (SESCAM)",
+          "url": "https://sanidad.castillalamancha.es/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "tax",
+          "name": "Junta de Comunidades de Castilla-La Mancha, Portal Tributario",
+          "url": "https://portaltributario.jccm.es/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Junta de Comunidades de Castilla-La Mancha",
+          "url": "https://www.castillalamancha.es/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "ES-CL",
+      "name": "Castilla y León",
+      "kind": "comunidad autónoma",
+      "capital": "Valladolid",
+      "portal": "https://www.jcyl.es/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Gerencia Regional de Salud de Castilla y León (Sacyl)",
+          "url": "https://www.saludcastillayleon.es/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "tax",
+          "name": "Junta de Castilla y León, Portal Tributario",
+          "url": "https://tributos.jcyl.es/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Junta de Castilla y León",
+          "url": "https://www.jcyl.es/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "ES-CT",
+      "name": "Cataluña / Catalunya",
+      "kind": "comunidad autónoma",
+      "capital": "Barcelona",
+      "portal": "https://web.gencat.cat/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Servei Català de la Salut (CatSalut)",
+          "url": "https://catsalut.gencat.cat/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "tax",
+          "name": "Agència Tributària de Catalunya (ATC)",
+          "url": "https://atc.gencat.cat/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Generalitat de Catalunya",
+          "url": "https://web.gencat.cat/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "ES-EX",
+      "name": "Extremadura",
+      "kind": "comunidad autónoma",
+      "capital": "Mérida",
+      "portal": "https://www.juntaex.es/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Servicio Extremeño de Salud (SES)",
+          "url": "https://saludextremadura.ses.es/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "tax",
+          "name": "Junta de Extremadura, Portal Tributario",
+          "url": "https://portaltributario.juntaex.es/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Junta de Extremadura",
+          "url": "https://www.juntaex.es/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "ES-GA",
+      "name": "Galicia",
+      "kind": "comunidad autónoma",
+      "capital": "Santiago de Compostela",
+      "portal": "https://www.xunta.gal/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Servizo Galego de Saúde (SERGAS)",
+          "url": "https://www.sergas.es/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "tax",
+          "name": "Axencia Tributaria de Galicia (ATRIGA)",
+          "url": "https://www.atriga.gal/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Xunta de Galicia",
+          "url": "https://www.xunta.gal/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "ES-MD",
+      "name": "Comunidad de Madrid",
+      "kind": "comunidad autónoma",
+      "capital": "Madrid",
+      "portal": "https://www.comunidad.madrid/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Servicio Madrileño de Salud (SERMAS)",
+          "url": "https://www.comunidad.madrid/servicios/salud",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "tax",
+          "name": "Comunidad de Madrid, Dirección General de Tributos",
+          "url": null,
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Comunidad de Madrid",
+          "url": "https://www.comunidad.madrid/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "ES-MC",
+      "name": "Región de Murcia",
+      "kind": "comunidad autónoma",
+      "capital": "Murcia",
+      "portal": "https://www.carm.es/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Servicio Murciano de Salud (MurciaSalud)",
+          "url": "https://www.murciasalud.es/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "tax",
+          "name": "Agencia Tributaria de la Región de Murcia",
+          "url": "https://agenciatributaria.carm.es/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Comunidad Autónoma de la Región de Murcia",
+          "url": "https://www.carm.es/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "ES-NC",
+      "name": "Comunidad Foral de Navarra",
+      "kind": "comunidad autónoma",
+      "capital": "Pamplona / Iruña",
+      "portal": "https://www.navarra.es/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Servicio Navarro de Salud - Osasunbidea",
+          "url": null,
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "tax",
+          "name": "Hacienda Foral de Navarra",
+          "url": "https://hacienda.navarra.es/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Gobierno de Navarra",
+          "url": "https://www.navarra.es/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "ES-PV",
+      "name": "País Vasco / Euskadi",
+      "kind": "comunidad autónoma",
+      "capital": "Vitoria-Gasteiz",
+      "portal": "https://www.euskadi.eus/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Osakidetza - Servicio Vasco de Salud",
+          "url": "https://www.osakidetza.euskadi.eus/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "tax",
+          "name": "Diputación Foral de Álava, Hacienda",
+          "url": "https://web.araba.eus/es/hacienda",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "tax",
+          "name": "Diputación Foral de Bizkaia, Hacienda y Finanzas",
+          "url": "https://www.bizkaia.eus/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "tax",
+          "name": "Diputación Foral de Gipuzkoa, Hacienda y Finanzas",
+          "url": "https://www.gipuzkoa.eus/es/web/ogasuna",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Gobierno Vasco / Eusko Jaurlaritza",
+          "url": "https://www.euskadi.eus/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "ES-RI",
+      "name": "La Rioja",
+      "kind": "comunidad autónoma",
+      "capital": "Logroño",
+      "portal": "https://www.larioja.org/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Servicio Riojano de Salud (Rioja Salud)",
+          "url": "https://www.riojasalud.es/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "tax",
+          "name": "Gobierno de La Rioja, Dirección General de Tributos",
+          "url": "https://www.larioja.org/tributos",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Gobierno de La Rioja",
+          "url": "https://www.larioja.org/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "ES-VC",
+      "name": "Comunitat Valenciana",
+      "kind": "comunidad autónoma",
+      "capital": "València",
+      "portal": "https://www.gva.es/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Conselleria de Sanitat, Generalitat Valenciana",
+          "url": "https://www.san.gva.es/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "tax",
+          "name": "Agència Tributària Valenciana (ATV)",
+          "url": "https://atv.gva.es/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Generalitat Valenciana",
+          "url": "https://www.gva.es/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "ES-CE",
+      "name": "Ceuta",
+      "kind": "ciudad autónoma",
+      "capital": "Ceuta",
+      "portal": "https://www.ceuta.es/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Instituto Nacional de Gestión Sanitaria (INGESA)",
+          "url": "https://ingesa.sanidad.gob.es/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "tax",
+          "name": "Organismo Autónomo Servicios Tributarios de Ceuta",
+          "url": null,
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Ciudad Autónoma de Ceuta",
+          "url": "https://www.ceuta.es/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "ES-ML",
+      "name": "Melilla",
+      "kind": "ciudad autónoma",
+      "capital": "Melilla",
+      "portal": "https://www.melilla.es/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Instituto Nacional de Gestión Sanitaria (INGESA)",
+          "url": "https://ingesa.sanidad.gob.es/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Ciudad Autónoma de Melilla",
+          "url": "https://www.melilla.es/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    }
+  ]
+}

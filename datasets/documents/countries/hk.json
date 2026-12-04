@@ -1,0 +1,164 @@
+{
+  "country": "hk",
+  "name": "Hong Kong",
+  "checked": "2026-11-20",
+  "documents": [
+    {
+      "id": "hk.identity-card",
+      "region": null,
+      "name": "Hong Kong identity card",
+      "category": "identity",
+      "issuer": "hk-immd",
+      "issuedBy": "Immigration Department",
+      "appliesTo": ["person"],
+      "identifiers": [
+        {
+          "name": "HKID number",
+          "pattern": null,
+          "patternVerified": false,
+          "check": null,
+          "checkVerified": false,
+          "note": "Letters and numerals with a check character shown in brackets. The tax office uses all of them, without the brackets, as the tax number. We did not read the exact format."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "All residents aged 11 or over must register for an identity card.",
+        "verified": true
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.immd.gov.hk/eng/services/hkid/general_info.html",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "ImmD: identity card, general information",
+          "url": "https://www.immd.gov.hk/eng/services/hkid/general_info.html",
+          "checked": "2026-11-20"
+        },
+        {
+          "label": "IRD: tax residency and TIN",
+          "url": "https://www.ird.gov.hk/eng/tax/aeoi/res_tin.htm",
+          "checked": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "hk.passport",
+      "region": null,
+      "name": "HKSAR passport",
+      "category": "identity",
+      "issuer": "hk-immd",
+      "issuedBy": "Immigration Department",
+      "appliesTo": ["person"],
+      "identifiers": [
+        {
+          "name": "Machine-readable zone check digits",
+          "pattern": null,
+          "patternVerified": false,
+          "check": "icao-9303",
+          "checkVerified": true,
+          "note": "The zone at the foot of the photo page. Each field ends in a check digit, computed as ICAO Doc 9303 part 3 sets out."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": true,
+        "terms": [
+          {
+            "years": 10,
+            "who": "16 or above"
+          },
+          {
+            "years": 5,
+            "who": "under 16"
+          }
+        ],
+        "statement": "The passport is normally valid for 10 years. A passport for children under 16 is normally valid for 5 years.",
+        "verified": true
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.immd.gov.hk/eng/service/travel_document/apply_for_hksar_passport.html",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "ImmD: applying for an HKSAR passport",
+          "url": "https://www.immd.gov.hk/eng/service/travel_document/apply_for_hksar_passport.html",
+          "checked": "2026-11-20"
+        },
+        {
+          "label": "ICAO Doc 9303, part 3: check digits in the machine-readable zone",
+          "url": "https://icao.int/publications/Documents/9303_p3_cons_en.pdf",
+          "checked": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "hk.business-registration-certificate",
+      "region": null,
+      "name": "Business Registration Certificate",
+      "category": "company",
+      "issuer": "hk-ird",
+      "issuedBy": "Inland Revenue Department",
+      "appliesTo": ["company"],
+      "identifiers": [
+        {
+          "name": "Business registration number",
+          "pattern": "^\\d{8}$",
+          "patternVerified": true,
+          "check": null,
+          "checkVerified": false,
+          "note": "The 8 numerals at the front of the certificate number."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": true,
+        "terms": [
+          {
+            "years": 1,
+            "who": "one-year certificate"
+          },
+          {
+            "years": 3,
+            "who": "three-year certificate"
+          }
+        ],
+        "renewFromDaysBefore": 30,
+        "statement": "A certificate is valid for one year, or three if the business chooses. The three-year choice must be made at least one month before the current certificate expires.",
+        "verified": true
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.ird.gov.hk/eng/tax/bre_brc.htm",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "IRD: business registration certificate for 3 years",
+          "url": "https://www.ird.gov.hk/eng/tax/bre_brc.htm",
+          "checked": "2026-11-20"
+        },
+        {
+          "label": "IRD: tax residency and TIN",
+          "url": "https://www.ird.gov.hk/eng/tax/aeoi/res_tin.htm",
+          "checked": "2026-11-20"
+        }
+      ]
+    }
+  ]
+}

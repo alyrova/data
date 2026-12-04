@@ -1,0 +1,946 @@
+{
+  "version": "2026.11.20-4",
+  "country": "ae",
+  "name": "United Arab Emirates",
+  "localName": "الإمارات العربية المتحدة",
+  "region": "asia",
+  "eu": false,
+  "languages": ["ar", "en"],
+  "checked": "2026-11-20",
+  "levels": [
+    {
+      "level": "national",
+      "localName": "Federal",
+      "holds": [
+        "Emirates ID and residence permits (ICP)",
+        "value added tax, excise and corporate tax (FTA)",
+        "banking and insurance supervision (Central Bank)",
+        "capital markets (CMA)",
+        "labour law and work permits (MOHRE)",
+        "Federal National Council elections"
+      ]
+    },
+    {
+      "level": "region",
+      "localName": "Emirate",
+      "holds": [
+        "driving licences and vehicle registration",
+        "tenancy registers (Ejari in Dubai, Tawtheeq in Abu Dhabi)",
+        "mainland trade licences",
+        "health authorities in Abu Dhabi and Dubai",
+        "local courts in Abu Dhabi, Dubai and Ras Al Khaimah"
+      ]
+    }
+  ],
+  "registries": [
+    {
+      "id": "ae-icp",
+      "name": "Federal Authority for Identity, Citizenship, Customs and Port Security (ICP)",
+      "localName": "الهيئة الاتحادية للهوية والجنسية والجمارك وأمن المنافذ",
+      "kind": "identity",
+      "holds": "Emirates ID cards, residence permits and entry visas, Emirati passports and family records, and customs and port security. Residents of Dubai deal with GDRFA Dubai for residence permits.",
+      "url": "https://icp.gov.ae/en/",
+      "verified": true,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["ICP", "Emirates ID"],
+      "matters": ["identity-documents", "civil-records"],
+      "types": ["identity-documents", "immigration-authority", "customs-authority"]
+    },
+    {
+      "id": "ae-uaepass",
+      "name": "UAE PASS",
+      "localName": "الهوية الرقمية",
+      "kind": "identity",
+      "holds": "The national digital identity: one sign-in for government and many private services, digital signatures and a store of official documents.",
+      "url": "https://uaepass.ae/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["UAE Pass", "UAE PASS"],
+      "matters": ["identity-documents"],
+      "types": []
+    },
+    {
+      "id": "ae-portal",
+      "name": "The official portal of the UAE Government (u.ae)",
+      "localName": "البوابة الرسمية لحكومة الإمارات",
+      "kind": "portal",
+      "holds": "The federal government's guide to services, rights and duties, with links to each federal and emirate office.",
+      "url": "https://u.ae/en",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["u.ae"],
+      "types": []
+    },
+    {
+      "id": "ae-fta",
+      "name": "Federal Tax Authority (FTA)",
+      "localName": "الهيئة الاتحادية للضرائب",
+      "kind": "tax",
+      "holds": "Value added tax, excise tax and corporate tax: registration, returns and payment, through EmaraTax. The UAE does not tax individuals' income.",
+      "url": "https://tax.gov.ae/en/default.aspx",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["FTA", "EmaraTax"],
+      "matters": ["personal-tax", "business-tax"],
+      "types": ["tax-authority"]
+    },
+    {
+      "id": "ae-mof",
+      "name": "Ministry of Finance",
+      "localName": "وزارة المالية",
+      "kind": "tax",
+      "holds": "Federal tax policy and the federal budget.",
+      "url": "https://mof.gov.ae/en/public-finance/tax/corporate-tax-in-the-uae/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "matters": ["business-tax"],
+      "types": []
+    },
+    {
+      "id": "ae-cbuae",
+      "name": "Central Bank of the UAE (CBUAE)",
+      "localName": "مصرف الإمارات العربية المتحدة المركزي",
+      "kind": "money",
+      "holds": "The central bank. It licenses and supervises banks, exchange houses, finance companies and the insurance sector.",
+      "url": "https://www.centralbank.ae/en/about/about-cbuae/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["CBUAE", "the Central Bank"],
+      "matters": ["banking", "insurance", "consumer-finance"],
+      "types": ["central-bank", "banking-supervisor", "insurance-supervisor", "consumer-finance-regulator"]
+    },
+    {
+      "id": "ae-sanadak",
+      "name": "Sanadak",
+      "localName": "سندك",
+      "kind": "consumer",
+      "holds": "The banking and insurance ombudsman unit for customer complaints a bank or insurer has not resolved.",
+      "url": "https://www.sanadak.gov.ae/en/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["Sanadak"],
+      "matters": ["banking", "insurance", "consumer-protection"],
+      "types": ["financial-ombudsman"]
+    },
+    {
+      "id": "ae-cma",
+      "name": "Capital Market Authority (CMA)",
+      "localName": "هيئة سوق رأس المال",
+      "kind": "securities",
+      "holds": "The federal capital markets regulator, under two 2025 federal decree-laws. Its site still uses the address of the Securities and Commodities Authority (SCA). It licenses financial services firms, oversees listed companies and approves local investment funds.",
+      "url": "https://sca.gov.ae/en/home",
+      "verified": true,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["CMA", "SCA", "Securities and Commodities Authority"],
+      "matters": ["investing"],
+      "types": ["securities-regulator"]
+    },
+    {
+      "id": "ae-dfsa",
+      "name": "Dubai Financial Services Authority (DFSA)",
+      "localName": "سلطة دبي للخدمات المالية",
+      "kind": "securities",
+      "holds": "The independent regulator of financial services conducted in or from the Dubai International Financial Centre (DIFC), including banking, insurance, funds and its exchanges.",
+      "url": "https://www.dfsa.ae/about-dfsa",
+      "verified": true,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["DFSA"],
+      "matters": ["investing", "banking", "insurance"],
+      "types": []
+    },
+    {
+      "id": "ae-fsra",
+      "name": "Financial Services Regulatory Authority (FSRA) of Abu Dhabi Global Market",
+      "localName": "سلطة تنظيم الخدمات المالية",
+      "kind": "securities",
+      "holds": "The financial services regulator of the Abu Dhabi Global Market (ADGM) financial free zone. Its own pages are not yet read.",
+      "url": "https://www.adgm.com/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["FSRA"],
+      "matters": ["investing", "banking", "insurance"],
+      "types": []
+    },
+    {
+      "id": "ae-moet",
+      "name": "Ministry of Economy and Tourism",
+      "localName": "وزارة الاقتصاد والسياحة",
+      "kind": "company",
+      "holds": "Federal rules for companies, commercial registration, consumer protection, competition and intellectual property. Mainland trade licences are issued by each emirate's economic department.",
+      "url": "https://www.moet.gov.ae/en/home",
+      "verified": true,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["Ministry of Economy"],
+      "matters": ["form-company", "annual-filings", "consumer-protection", "competition"],
+      "types": ["business-registry", "consumer-protection", "competition-authority"]
+    },
+    {
+      "id": "ae-mohre",
+      "name": "Ministry of Human Resources and Emiratisation (MOHRE)",
+      "localName": "وزارة الموارد البشرية والتوطين",
+      "kind": "work",
+      "holds": "Work permits and labour contracts in the private sector on the mainland, and the labour law.",
+      "url": "https://www.mohre.gov.ae/en/home.aspx",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["MOHRE"],
+      "matters": ["employ-people"],
+      "types": ["labour-inspectorate"]
+    },
+    {
+      "id": "ae-mohap",
+      "name": "Ministry of Health and Prevention (MOHAP)",
+      "localName": "وزارة الصحة ووقاية المجتمع",
+      "kind": "health",
+      "holds": "Federal health policy, and birth certificates and health services in the emirates without their own health authority. Abu Dhabi and Dubai have their own health authorities.",
+      "url": "https://mohap.gov.ae/en",
+      "verified": true,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["MOHAP"],
+      "matters": ["health-cover", "birth-record"],
+      "types": []
+    },
+    {
+      "id": "ae-moi",
+      "name": "Ministry of Interior (MOI)",
+      "localName": "وزارة الداخلية",
+      "kind": "drive",
+      "holds": "Police and traffic services, including licence and vehicle eServices in the emirates without their own transport authority.",
+      "url": "https://moi.gov.ae/en/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["MOI", "Ministry of Interior"],
+      "matters": ["drive", "register-vehicle"],
+      "types": []
+    },
+    {
+      "id": "ae-mofa",
+      "name": "Ministry of Foreign Affairs (MOFA)",
+      "localName": "وزارة الخارجية",
+      "kind": "identity",
+      "holds": "Embassies abroad, travel advisories, document attestation, and Twajudi travel registration for Emirati citizens.",
+      "url": "https://www.mofa.gov.ae/en/services/twajudi",
+      "verified": true,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["MOFA", "Twajudi"],
+      "types": []
+    },
+    {
+      "id": "ae-nec",
+      "name": "National Election Committee",
+      "localName": "اللجنة الوطنية للانتخابات",
+      "kind": "vote",
+      "holds": "Runs the elections for half the seats of the Federal National Council. Voters are the members of each emirate's electoral college, who are Emirati citizens.",
+      "url": "https://uaenec.ae/en/about-us/previous-fnc-elections/federal-national-council-elections-2011",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["National Election Committee", "NEC"],
+      "matters": ["vote"],
+      "types": ["election-body"]
+    },
+    {
+      "id": "ae-fnc",
+      "name": "Federal National Council (FNC)",
+      "localName": "المجلس الوطني الاتحادي",
+      "kind": "law",
+      "holds": "The federal parliamentary and consultative body: 40 members, 20 elected by electoral colleges and 20 appointed by the rulers of the emirates.",
+      "url": "https://www.almajles.gov.ae/AboutTheFNC/UndertheFNC/Pages/55Previous-Members-aspx.aspx",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["FNC", "Federal National Council"],
+      "matters": ["vote", "laws"],
+      "types": []
+    },
+    {
+      "id": "ae-legislation",
+      "name": "UAE Legislation",
+      "localName": "التشريعات الإماراتية",
+      "kind": "law",
+      "holds": "The official platform for federal laws, their executive regulations and amendments, run by the General Secretariat of the UAE Cabinet.",
+      "url": "https://uaelegislation.gov.ae/en/about-us",
+      "verified": true,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["UAE Legislation"],
+      "matters": ["laws"],
+      "types": ["official-journal"]
+    },
+    {
+      "id": "ae-moj",
+      "name": "Ministry of Justice",
+      "localName": "وزارة العدل",
+      "kind": "courts",
+      "holds": "The federal judiciary: federal courts of first instance and appeal, and the Federal Supreme Court. Sharjah, Ajman, Umm Al Quwain and Fujairah follow the federal system.",
+      "url": "https://www.moj.gov.ae/en/home.aspx",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["Ministry of Justice"],
+      "matters": ["small-claims", "probate"],
+      "types": ["courts"]
+    },
+    {
+      "id": "ae-difc-courts",
+      "name": "DIFC Courts",
+      "localName": "محاكم مركز دبي المالي العالمي",
+      "kind": "courts",
+      "holds": "The courts of the Dubai International Financial Centre, which apply common law.",
+      "url": "https://www.difccourts.ae/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["DIFC Courts"],
+      "matters": ["small-claims"],
+      "types": []
+    },
+    {
+      "id": "ae-adgm-courts",
+      "name": "ADGM Courts",
+      "localName": "محاكم سوق أبوظبي العالمي",
+      "kind": "courts",
+      "holds": "The courts of Abu Dhabi Global Market. ADGM applies English common law directly.",
+      "url": "https://www.adgm.com/adgm-courts",
+      "verified": true,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["ADGM Courts"],
+      "matters": ["small-claims"],
+      "types": []
+    },
+    {
+      "id": "ae-data-office",
+      "name": "UAE Data Office",
+      "localName": "مكتب الإمارات للبيانات",
+      "kind": "data-protection",
+      "holds": "The federal data regulator under the Personal Data Protection Law (Federal Decree-Law No. 45 of 2021). Its own site is not yet found.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["UAE Data Office"],
+      "matters": ["data-protection"],
+      "types": ["data-protection"]
+    },
+    {
+      "id": "ae-difc-dp",
+      "name": "DIFC Commissioner of Data Protection",
+      "localName": "مفوض حماية البيانات في مركز دبي المالي العالمي",
+      "kind": "data-protection",
+      "holds": "Oversees and enforces the DIFC Data Protection Law (DIFC Law No. 5 of 2020) inside the DIFC.",
+      "url": "https://www.difc.com/business/registrars-and-commissioners/commissioner-of-data-protection",
+      "verified": true,
+      "found": false,
+      "checked": "2026-11-20",
+      "matters": ["data-protection"],
+      "types": []
+    },
+    {
+      "id": "ae-adgm-odp",
+      "name": "ADGM Office of Data Protection",
+      "localName": "مكتب حماية البيانات في سوق أبوظبي العالمي",
+      "kind": "data-protection",
+      "holds": "Administers the ADGM Data Protection Regulations 2021 and keeps the register of data controllers inside ADGM.",
+      "url": "https://www.adgm.com/operating-in-adgm/office-of-data-protection",
+      "verified": true,
+      "found": false,
+      "checked": "2026-11-20",
+      "matters": ["data-protection"],
+      "types": []
+    },
+    {
+      "id": "ae-tdra",
+      "name": "Telecommunications and Digital Government Regulatory Authority (TDRA)",
+      "localName": "هيئة تنظيم الاتصالات والحكومة الرقمية",
+      "kind": "telecoms",
+      "holds": "Regulates telecoms and digital government, and runs aeCERT, the national computer emergency response team.",
+      "url": "https://tdra.gov.ae/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["TDRA", "aeCERT"],
+      "matters": ["telecoms"],
+      "types": ["telecoms-regulator"]
+    },
+    {
+      "id": "ae-gcaa",
+      "name": "General Civil Aviation Authority (GCAA)",
+      "localName": "General Civil Aviation Authority (GCAA)",
+      "kind": "aviation",
+      "holds": "Civil aviation authority: Licenses pilots, registers aircraft and regulates drones.",
+      "url": "https://www.gcaa.gov.ae/en/about-gcaa/about-us",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["aviation-safety"],
+      "source": "Found: search result.",
+      "matters": ["fly", "register-aircraft", "fly-drone", "paraglide"]
+    },
+    {
+      "id": "ae-gpssa",
+      "name": "General Pension and Social Security Authority (GPSSA)",
+      "localName": "General Pension and Social Security Authority (GPSSA)",
+      "kind": "work",
+      "holds": "Social security institution: Runs public pensions and benefits, and collects contributions.",
+      "url": "https://gpssa.gov.ae/pages/en/about-us",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["social-security"],
+      "source": "Found: search result.",
+      "matters": ["employ-people", "benefits-pensions"]
+    },
+    {
+      "id": "ae-ede",
+      "name": "Emirates Drug Establishment (EDE)",
+      "localName": "Emirates Drug Establishment (EDE)",
+      "kind": "health",
+      "holds": "Medicines regulator: Approves medicines and medical devices and watches their safety.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "types": ["medicines-regulator"],
+      "source": "Named only: named on the official UAE portal's health authorities page; its own site not seen in search results."
+    }
+  ],
+  "requirements": [
+    {
+      "activity": "vote",
+      "agency": "National Election Committee. Only members of the electoral colleges, who are Emirati citizens, vote for the 20 elected seats of the Federal National Council",
+      "url": "https://uaenec.ae/en/about-us/previous-fnc-elections/federal-national-council-elections-2011",
+      "verified": false,
+      "found": true,
+      "summary": null,
+      "status": "outline",
+      "checked": "2026-11-20",
+      "authority": "ae-nec"
+    }
+  ],
+  "legal": {
+    "status": "researched",
+    "checked": "2026-11-20",
+    "system": "civil law",
+    "systemNote": "Two systems sit side by side. Federal law and the civil law courts apply across the country. The Constitution names Islam as the official religion of the federation and Islamic Sharia as a main source of its legislation, and personal status matters such as marriage, divorce and inheritance go to dedicated courts. Two financial free zones run their own common law courts: the DIFC Courts in Dubai and the ADGM Courts in Abu Dhabi, where English common law applies directly.",
+    "government": "A federation of seven emirates, formed on 2 December 1971; Ras Al Khaimah joined in February 1972. The federal bodies are the Federal Supreme Council of the rulers, the President, the Cabinet, the Federal National Council (40 members: 20 elected by electoral colleges of Emirati citizens and 20 appointed by the rulers) and the federal judiciary. Each emirate keeps its own government for matters the Constitution does not give the federation.",
+    "constitution": "The Constitution of the United Arab Emirates (1971), 152 articles.",
+    "courts": [
+      "Federal judiciary: federal courts of first instance and appeal, with the Federal Supreme Court at the top. Sharjah, Ajman, Umm Al Quwain and Fujairah use it.",
+      "Local judiciaries: Abu Dhabi (Abu Dhabi Judicial Department), Dubai (Dubai Courts) and Ras Al Khaimah (RAK Courts) run their own courts of first instance, appeal and cassation for matters not given to the federal courts.",
+      "Common law courts in two financial free zones: the DIFC Courts (Dubai) and the ADGM Courts (Abu Dhabi)."
+    ],
+    "lawsPublishedIn": {
+      "name": "UAE Legislation, the official platform for federal laws",
+      "url": "https://uaelegislation.gov.ae/en/about-us",
+      "verified": true,
+      "found": false
+    },
+    "sources": [
+      {
+        "title": "The Federal Judiciary (u.ae)",
+        "url": "https://u.ae/en/about-the-uae/the-uae-government/the-federal-judiciary",
+        "verified": true,
+        "found": false
+      },
+      {
+        "title": "The political system (u.ae)",
+        "url": "https://u.ae/en/about-the-uae/the-uae-government/political-system-and-government",
+        "verified": true,
+        "found": false
+      },
+      {
+        "title": "The Federal National Council (u.ae)",
+        "url": "https://u.ae/en/about-the-uae/the-uae-government/the-federal-national-council-",
+        "verified": true,
+        "found": false
+      },
+      {
+        "title": "The local governments of the seven emirates (u.ae)",
+        "url": "https://u.ae/en/about-the-uae/the-uae-government/the-local-governments-of-the-seven-emirates",
+        "verified": true,
+        "found": false
+      },
+      {
+        "title": "ADGM Courts",
+        "url": "https://www.adgm.com/adgm-courts",
+        "verified": true,
+        "found": false
+      }
+    ]
+  },
+  "culture": {
+    "status": "researched",
+    "checked": "2026-11-20",
+    "items": [
+      {
+        "topic": "hours",
+        "text": "Federal government offices work Monday to Friday; Sharjah government entities work Monday to Thursday. Most private companies close on Sunday, and some on Saturday and Sunday.",
+        "source": {
+          "title": "Fact sheet (u.ae)",
+          "url": "https://u.ae/en/about-the-uae/fact-sheet",
+          "verified": true,
+          "found": false
+        }
+      },
+      {
+        "topic": "holidays",
+        "text": "Public holidays, the same for the public and private sectors: New Year's Day (1 January), Eid Al Fitr, Arafah Day, Eid Al Adha, the Hijri New Year, the Prophet Mohammed's birthday and National Day (2 and 3 December). All but New Year's Day and National Day follow the Hijri lunar calendar, so their dates move each year and are confirmed close to the day.",
+        "source": {
+          "title": "Public holidays (u.ae)",
+          "url": "https://u.ae/en/information-and-services/public-holidays-and-religious-affairs/public-holidays",
+          "verified": true,
+          "found": false
+        }
+      },
+      {
+        "topic": "everyday-rules",
+        "text": "During the month of Ramadan the labour law shortens the working day by two hours for all employees, with no cut in pay. Some restaurants change their daytime hours in that month.",
+        "source": {
+          "title": "Ramadan (u.ae)",
+          "url": "https://u.ae/en/information-and-services/public-holidays-and-religious-affairs/ramadan",
+          "verified": true,
+          "found": false
+        }
+      },
+      {
+        "topic": "everyday-rules",
+        "text": "Dress: swimwear is fine on beaches; malls and resorts are relaxed; in government offices, cover shoulders and legs. The official Abu Dhabi visitor guide asks people to dress more modestly during Ramadan.",
+        "source": {
+          "title": "Climate and what to wear (Visit Abu Dhabi)",
+          "url": "https://visitabudhabi.ae/en/plan-your-trip/essential-info/climate-and-what-to-wear",
+          "verified": true,
+          "found": false
+        }
+      },
+      {
+        "topic": "business",
+        "text": "Greetings are often warm and unhurried. A man should not offer to shake hands with an Emirati woman unless she offers first; when unsure, a smile is always welcome.",
+        "source": {
+          "title": "Greeting (Visit Abu Dhabi, business culture)",
+          "url": "https://visitabudhabi.ae/en/abu-dhabi-convention-and-exhibition-bureau/business-culture/greeting",
+          "verified": true,
+          "found": false
+        }
+      },
+      {
+        "topic": "business",
+        "text": "Meetings in person are preferred for negotiating, often with some small talk first. Be on time, and patient if the meeting starts late. Dress modestly. A spoken commitment is taken seriously.",
+        "source": {
+          "title": "Meetings (Visit Abu Dhabi, business culture)",
+          "url": "https://visitabudhabi.ae/en/abu-dhabi-convention-and-exhibition-bureau/business-culture/meetings",
+          "verified": true,
+          "found": false
+        }
+      }
+    ]
+  },
+  "regions": [
+    {
+      "code": "AE-AZ",
+      "name": "Abu Dhabi",
+      "kind": "emirate",
+      "capital": "Abu Dhabi",
+      "portal": "https://www.tamm.abudhabi/",
+      "agencies": [
+        {
+          "role": "portal",
+          "name": "TAMM, Abu Dhabi Government services",
+          "url": "https://www.tamm.abudhabi/",
+          "verified": false,
+          "found": true
+        },
+        {
+          "role": "health",
+          "name": "Department of Health – Abu Dhabi (DoH)",
+          "url": "https://www.doh.gov.ae/en/about",
+          "verified": true,
+          "found": false
+        },
+        {
+          "role": "companies",
+          "name": "Abu Dhabi Department of Economic Development (ADDED)",
+          "url": "https://www.added.gov.ae/en",
+          "verified": false,
+          "found": true
+        },
+        {
+          "role": "driving",
+          "name": "Driving licences through TAMM",
+          "url": "https://www.tamm.abudhabi/en/aspects-of-life/vehiclestransportation/drivingservices",
+          "verified": false,
+          "found": true
+        },
+        {
+          "role": "courts",
+          "name": "Abu Dhabi Judicial Department (ADJD)",
+          "url": "https://www.adjd.gov.ae/EN",
+          "verified": false,
+          "found": true
+        },
+        {
+          "role": "housing",
+          "name": "Tawtheeq, the Abu Dhabi tenancy register",
+          "url": null,
+          "verified": false,
+          "found": false
+        }
+      ],
+      "requirements": [
+        {
+          "activity": "drive",
+          "agency": "Driving licences are applied for and renewed through TAMM",
+          "url": "https://www.tamm.abudhabi/en/aspects-of-life/vehiclestransportation/drivingservices",
+          "verified": false,
+          "found": true,
+          "summary": null,
+          "status": "outline",
+          "checked": "2026-11-20"
+        },
+        {
+          "activity": "register-vehicle",
+          "agency": "Abu Dhabi Police traffic services",
+          "url": "https://es.adpolice.gov.ae/trafficservices/PublicServices/Introduction.aspx?Culture=en",
+          "verified": false,
+          "found": true,
+          "summary": null,
+          "status": "outline",
+          "checked": "2026-11-20"
+        },
+        {
+          "activity": "form-company",
+          "agency": "Abu Dhabi Department of Economic Development (mainland); ADGM, KEZAD, Masdar City and other free zone authorities",
+          "url": "https://www.added.gov.ae/en",
+          "verified": false,
+          "found": true,
+          "summary": null,
+          "status": "outline",
+          "checked": "2026-11-20"
+        }
+      ],
+      "status": "outline"
+    },
+    {
+      "code": "AE-DU",
+      "name": "Dubai",
+      "kind": "emirate",
+      "capital": "Dubai",
+      "portal": "https://grpportal.dubai.gov.ae/en/AboutGRP/Connected/Pages/default.aspx",
+      "agencies": [
+        {
+          "role": "driving",
+          "name": "Roads and Transport Authority (RTA)",
+          "url": "https://rta.ae/wps/portal/rta/ae/driver-and-carowner/drivers-licensing",
+          "verified": true,
+          "found": false
+        },
+        {
+          "role": "health",
+          "name": "Dubai Health Authority (DHA)",
+          "url": "https://www.dha.gov.ae/en",
+          "verified": false,
+          "found": true
+        },
+        {
+          "role": "companies",
+          "name": "Dubai Department of Economy and Tourism (DET)",
+          "url": "https://www.dubaidet.gov.ae/en/",
+          "verified": false,
+          "found": true
+        },
+        {
+          "role": "housing",
+          "name": "Dubai Land Department (DLD): Ejari tenancy register and RERA",
+          "url": "https://dubailand.gov.ae/en/",
+          "verified": true,
+          "found": false
+        },
+        {
+          "role": "property",
+          "name": "Dubai Land Department (DLD)",
+          "url": "https://dubailand.gov.ae/en/",
+          "verified": true,
+          "found": false
+        },
+        {
+          "role": "courts",
+          "name": "Dubai Courts",
+          "url": "https://www.dc.gov.ae/PublicServices/",
+          "verified": false,
+          "found": true
+        },
+        {
+          "role": "identity",
+          "name": "General Directorate of Identity and Foreigners Affairs – Dubai (GDRFA Dubai)",
+          "url": "https://www.gdrfad.gov.ae/en",
+          "verified": false,
+          "found": true
+        }
+      ],
+      "requirements": [
+        {
+          "activity": "drive",
+          "agency": "Roads and Transport Authority (RTA)",
+          "url": "https://rta.ae/wps/portal/rta/ae/driver-and-carowner/drivers-licensing",
+          "verified": true,
+          "found": false,
+          "summary": "Residents train at an RTA-approved driving institute, pass an eye test, a theory test, a yard test and a road test, and are issued a licence from age 18. Some foreign licences can be exchanged; the RTA page does not list which.",
+          "status": "researched",
+          "checked": "2026-11-20"
+        },
+        {
+          "activity": "register-vehicle",
+          "agency": "Roads and Transport Authority (RTA)",
+          "url": "https://www.rta.ae/wps/portal/rta/ae/home/rta-services/service-details?serviceId=516",
+          "verified": false,
+          "found": true,
+          "summary": null,
+          "status": "outline",
+          "checked": "2026-11-20"
+        },
+        {
+          "activity": "form-company",
+          "agency": "Dubai Department of Economy and Tourism (mainland); DIFC, DMCC, JAFZA and other free zone authorities",
+          "url": "https://www.dubaidet.gov.ae/en/",
+          "verified": false,
+          "found": true,
+          "summary": null,
+          "status": "outline",
+          "checked": "2026-11-20"
+        }
+      ],
+      "status": "outline"
+    },
+    {
+      "code": "AE-SH",
+      "name": "Sharjah",
+      "kind": "emirate",
+      "capital": "Sharjah",
+      "portal": null,
+      "agencies": [
+        {
+          "role": "local",
+          "name": "Sharjah Executive Council",
+          "url": "https://ec.shj.ae/",
+          "verified": false,
+          "found": true
+        },
+        {
+          "role": "companies",
+          "name": "Sharjah Economic Development Department (SEDD)",
+          "url": "https://www.sedd.ae/en/web/sedd/home",
+          "verified": false,
+          "found": true
+        },
+        {
+          "role": "housing",
+          "name": "Sharjah Municipality (registers leases)",
+          "url": null,
+          "verified": false,
+          "found": false
+        }
+      ],
+      "requirements": [
+        {
+          "activity": "form-company",
+          "agency": "Sharjah Economic Development Department (mainland); SAIF Zone, Hamriyah and Shams free zone authorities",
+          "url": "https://www.sedd.ae/en/web/sedd/home",
+          "verified": false,
+          "found": true,
+          "summary": null,
+          "status": "outline",
+          "checked": "2026-11-20"
+        },
+        {
+          "activity": "drive",
+          "agency": "Traffic department of the emirate, with Ministry of Interior eServices",
+          "url": "https://moi.gov.ae/en/",
+          "verified": false,
+          "found": true,
+          "summary": null,
+          "status": "outline",
+          "checked": "2026-11-20"
+        }
+      ],
+      "status": "outline"
+    },
+    {
+      "code": "AE-AJ",
+      "name": "Ajman",
+      "kind": "emirate",
+      "capital": "Ajman",
+      "portal": "https://www.ajman.ae/en/entities",
+      "agencies": [
+        {
+          "role": "companies",
+          "name": "Ajman Department of Economic Development",
+          "url": "https://www.ajmanded.ae/en/home",
+          "verified": false,
+          "found": true
+        }
+      ],
+      "requirements": [
+        {
+          "activity": "form-company",
+          "agency": "Ajman Department of Economic Development (mainland); Ajman Free Zone and Ajman Media City",
+          "url": "https://www.ajmanded.ae/en/home",
+          "verified": false,
+          "found": true,
+          "summary": null,
+          "status": "outline",
+          "checked": "2026-11-20"
+        },
+        {
+          "activity": "drive",
+          "agency": "Traffic department of the emirate, with Ministry of Interior eServices",
+          "url": "https://moi.gov.ae/en/",
+          "verified": false,
+          "found": true,
+          "summary": null,
+          "status": "outline",
+          "checked": "2026-11-20"
+        }
+      ],
+      "status": "outline"
+    },
+    {
+      "code": "AE-UQ",
+      "name": "Umm Al Quwain",
+      "kind": "emirate",
+      "capital": "Umm Al Quwain",
+      "portal": "https://www.uaq.ae/en/umm-al-quwain/department.html",
+      "agencies": [
+        {
+          "role": "companies",
+          "name": "Umm Al Quwain Department of Economic Development",
+          "url": "https://ded.uaq.ae/en/home.html",
+          "verified": false,
+          "found": true
+        }
+      ],
+      "requirements": [
+        {
+          "activity": "form-company",
+          "agency": "Umm Al Quwain Department of Economic Development (mainland); Umm Al Quwain Free Trade Zone",
+          "url": "https://ded.uaq.ae/en/home.html",
+          "verified": false,
+          "found": true,
+          "summary": null,
+          "status": "outline",
+          "checked": "2026-11-20"
+        },
+        {
+          "activity": "drive",
+          "agency": "Traffic department of the emirate, with Ministry of Interior eServices",
+          "url": "https://moi.gov.ae/en/",
+          "verified": false,
+          "found": true,
+          "summary": null,
+          "status": "outline",
+          "checked": "2026-11-20"
+        }
+      ],
+      "status": "outline"
+    },
+    {
+      "code": "AE-RK",
+      "name": "Ras Al Khaimah",
+      "kind": "emirate",
+      "capital": "Ras Al Khaimah",
+      "portal": null,
+      "agencies": [
+        {
+          "role": "companies",
+          "name": "Ras Al Khaimah Department of Economic Development",
+          "url": "https://ded.rak.ae/ar/Pages/default.aspx",
+          "verified": false,
+          "found": true
+        },
+        {
+          "role": "courts",
+          "name": "Ras Al Khaimah Courts",
+          "url": "https://courts.rak.ae/en/Pages/default.aspx",
+          "verified": false,
+          "found": true
+        }
+      ],
+      "requirements": [
+        {
+          "activity": "form-company",
+          "agency": "Ras Al Khaimah Department of Economic Development (mainland); RAKEZ and other free zone authorities",
+          "url": "https://ded.rak.ae/ar/Pages/default.aspx",
+          "verified": false,
+          "found": true,
+          "summary": null,
+          "status": "outline",
+          "checked": "2026-11-20"
+        },
+        {
+          "activity": "drive",
+          "agency": "Traffic department of the emirate, with Ministry of Interior eServices",
+          "url": "https://moi.gov.ae/en/",
+          "verified": false,
+          "found": true,
+          "summary": null,
+          "status": "outline",
+          "checked": "2026-11-20"
+        }
+      ],
+      "status": "outline"
+    },
+    {
+      "code": "AE-FU",
+      "name": "Fujairah",
+      "kind": "emirate",
+      "capital": "Fujairah",
+      "portal": "https://fujairah.ae/en/pages/fujairah_government.aspx",
+      "agencies": [
+        {
+          "role": "companies",
+          "name": "Fujairah Municipality (mainland trade licences)",
+          "url": "https://www.fujmun.gov.ae/default.aspx",
+          "verified": false,
+          "found": true
+        }
+      ],
+      "requirements": [
+        {
+          "activity": "form-company",
+          "agency": "Fujairah Municipality (mainland); Fujairah Free Zone and Creative City",
+          "url": "https://www.fujmun.gov.ae/default.aspx",
+          "verified": false,
+          "found": true,
+          "summary": null,
+          "status": "outline",
+          "checked": "2026-11-20"
+        },
+        {
+          "activity": "drive",
+          "agency": "Traffic department of the emirate, with Ministry of Interior eServices",
+          "url": "https://moi.gov.ae/en/",
+          "verified": false,
+          "found": true,
+          "summary": null,
+          "status": "outline",
+          "checked": "2026-11-20"
+        }
+      ],
+      "status": "outline"
+    }
+  ]
+}

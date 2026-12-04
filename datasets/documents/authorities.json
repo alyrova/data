@@ -1,0 +1,881 @@
+{
+  "checked": "2026-11-20",
+  "about": "Issuers of government documents in countries the open atlas does not cover yet. Each id is stable. When a country joins the atlas, its authorities move there with the same id.",
+  "authorities": [
+    {
+      "id": "fr-france-titres",
+      "country": "fr",
+      "name": "France Titres (formerly ANTS)",
+      "localName": "France Titres",
+      "holds": "Identity cards, passports and driving licences. Applications for the card and the passport are made at an equipped town hall.",
+      "url": "https://passeport.ants.gouv.fr/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "fr-dgfip",
+      "country": "fr",
+      "name": "Directorate General of Public Finances",
+      "localName": "Direction générale des Finances publiques",
+      "holds": "The tax number of each person (numéro fiscal) and the yearly tax notices.",
+      "url": "https://www.impots.gouv.fr/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "fr-insee",
+      "country": "fr",
+      "name": "National Institute of Statistics and Economic Studies",
+      "localName": "Insee",
+      "holds": "The national register of people (RNIPP), which gives the NIR, and the Sirene directory of companies.",
+      "url": "https://www.insee.fr/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "fr-assurance-maladie",
+      "country": "fr",
+      "name": "French national health insurance",
+      "localName": "Assurance Maladie",
+      "holds": "The carte Vitale, which uses the NIR.",
+      "url": "https://www.ameli.fr/",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "ca-ircc",
+      "country": "ca",
+      "name": "Immigration, Refugees and Citizenship Canada",
+      "holds": "Canadian passports and other travel documents.",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports.html",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "ca-esdc",
+      "country": "ca",
+      "name": "Employment and Social Development Canada (Service Canada)",
+      "holds": "Social Insurance Numbers.",
+      "url": "https://www.canada.ca/en/employment-social-development/services/sin.html",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "ca-cra",
+      "country": "ca",
+      "name": "Canada Revenue Agency",
+      "holds": "Business numbers and program accounts.",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/business-registration/business-number-program-account.html",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "mx-renapo",
+      "country": "mx",
+      "name": "National Population Registry (Ministry of the Interior)",
+      "localName": "Registro Nacional de Población, Secretaría de Gobernación",
+      "holds": "The CURP, the population code of each person.",
+      "url": "https://www.gob.mx/curp/",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "mx-sat",
+      "country": "mx",
+      "name": "Tax Administration Service",
+      "localName": "Servicio de Administración Tributaria",
+      "holds": "The federal taxpayer register (RFC).",
+      "url": "https://www.sat.gob.mx/",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "mx-ine",
+      "country": "mx",
+      "name": "National Electoral Institute",
+      "localName": "Instituto Nacional Electoral",
+      "holds": "The voter credential, which is also the usual identity card.",
+      "url": "https://www.ine.mx/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "mx-sre",
+      "country": "mx",
+      "name": "Ministry of Foreign Affairs",
+      "localName": "Secretaría de Relaciones Exteriores",
+      "holds": "Mexican passports, at its passport offices and consulates.",
+      "url": "https://www.gob.mx/sre",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "nl-rvig",
+      "country": "nl",
+      "name": "National Office for Identity Data",
+      "localName": "Rijksdienst voor Identiteitsgegevens",
+      "holds": "The personal records database (BRP), the BSN, and the rules for passports and identity cards, which the municipality issues.",
+      "url": "https://www.rvig.nl/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "nl-kvk",
+      "country": "nl",
+      "name": "Netherlands Chamber of Commerce",
+      "localName": "Kamer van Koophandel",
+      "holds": "The business register (Handelsregister) and the KVK number.",
+      "url": "https://www.kvk.nl/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "pt-irn",
+      "country": "pt",
+      "name": "Institute of Registries and Notary",
+      "localName": "Instituto dos Registos e do Notariado",
+      "holds": "The Citizen Card (Cartão de Cidadão).",
+      "url": "https://irn.justica.gov.pt/",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "pt-at",
+      "country": "pt",
+      "name": "Tax and Customs Authority",
+      "localName": "Autoridade Tributária e Aduaneira",
+      "holds": "Tax numbers (NIF).",
+      "url": "https://info.portaldasfinancas.gov.pt/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "ch-fedpol",
+      "country": "ch",
+      "name": "Federal Office of Police",
+      "localName": "Bundesamt für Polizei (fedpol)",
+      "holds": "The rules for Swiss passports and identity cards. Cantons and representations abroad take applications.",
+      "url": "https://www.fedpol.admin.ch/en/passport-and-identity-card",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "ch-zas",
+      "country": "ch",
+      "name": "Central Compensation Office",
+      "localName": "Zentrale Ausgleichsstelle (ZAS)",
+      "holds": "AHV numbers, the social security number used across Swiss public services.",
+      "url": "https://www.zas.admin.ch/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "ch-bfs",
+      "country": "ch",
+      "name": "Federal Statistical Office",
+      "localName": "Bundesamt für Statistik",
+      "holds": "The enterprise identification number (UID) and its register.",
+      "url": "https://www.bfs.admin.ch/de/unternehmensidentifikation-uid",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "sg-ica",
+      "country": "sg",
+      "name": "Immigration & Checkpoints Authority",
+      "holds": "Identity cards (NRIC) and Singapore passports.",
+      "url": "https://www.ica.gov.sg/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "sg-acra",
+      "country": "sg",
+      "name": "Accounting and Corporate Regulatory Authority",
+      "holds": "Business and company registration, and the Unique Entity Number (UEN).",
+      "url": "https://www.acra.gov.sg/",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "hk-immd",
+      "country": "hk",
+      "name": "Immigration Department",
+      "holds": "Hong Kong identity cards and HKSAR passports.",
+      "url": "https://www.immd.gov.hk/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "hk-ird",
+      "country": "hk",
+      "name": "Inland Revenue Department",
+      "holds": "Business registration certificates, and tax numbers.",
+      "url": "https://www.ird.gov.hk/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "au-dfat-passports",
+      "country": "au",
+      "name": "Australian Passport Office (Department of Foreign Affairs and Trade)",
+      "holds": "Australian passports.",
+      "url": "https://www.passports.gov.au/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "au-ato",
+      "country": "au",
+      "name": "Australian Taxation Office",
+      "holds": "Tax file numbers.",
+      "url": "https://www.ato.gov.au/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "au-abr",
+      "country": "au",
+      "name": "Australian Business Register",
+      "holds": "Australian Business Numbers (ABN).",
+      "url": "https://abr.business.gov.au/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "eu-edpb",
+      "country": "global",
+      "name": "European Data Protection Board",
+      "holds": "Data protection board.",
+      "url": "https://www.edpb.europa.eu/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "eu-ec-dma",
+      "country": "global",
+      "name": "European Commission, Digital Markets Act enforcement team (DG COMP and DG CNECT)",
+      "holds": "Competition and digital markets regulator.",
+      "url": "https://digital-markets-act.ec.europa.eu/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "eu-ec-data-act",
+      "country": "global",
+      "name": "European Commission, DG CNECT (Data Act)",
+      "holds": "Digital policy directorate.",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/data-act",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "uk-ico",
+      "country": "gb",
+      "name": "Information Commissioner's Office",
+      "holds": "Data protection authority.",
+      "url": "https://ico.org.uk/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-ca-cppa",
+      "country": "us",
+      "name": "California Privacy Protection Agency",
+      "holds": "Privacy regulator, US-CA.",
+      "url": "https://cppa.ca.gov/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-wa-ago",
+      "country": "us",
+      "name": "Washington State Office of the Attorney General",
+      "holds": "Attorney general (enforces My Health My Data Act), US-WA.",
+      "url": "https://atg.wa.gov/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-state-workforce-agency",
+      "country": "us",
+      "name": "State workforce agency (role; runs state unemployment insurance tax, one per state and DC)",
+      "holds": "Unemployment insurance tax office, US-*.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-fbi-cjis-ucr",
+      "country": "us",
+      "name": "FBI Criminal Justice Information Services, Uniform Crime Reporting Program (Crime Data Explorer)",
+      "holds": "Crime data program.",
+      "url": "https://cde.ucr.cjis.gov/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-epa-airdata",
+      "country": "us",
+      "name": "U.S. Environmental Protection Agency, AirData (AQS)",
+      "holds": "Environmental data service.",
+      "url": "https://www.epa.gov/outdoor-air-quality-data",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-mtc",
+      "country": "us",
+      "name": "Multistate Tax Commission",
+      "holds": "Intergovernmental tax body.",
+      "url": "https://mtc.gov/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-tn-county-clerk",
+      "country": "us",
+      "name": "Tennessee county and municipal clerks (role; issue business licenses)",
+      "holds": "Licensing office, US-TN.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-nj-newark.finance",
+      "country": "us",
+      "name": "City of Newark, NJ (payroll tax under city code Ch. 10:6)",
+      "holds": "Tax office, US-NJ.",
+      "url": "https://ecode360.com/36680222",
+      "verified": true,
+      "found": false,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-pa-philadelphia.revenue",
+      "country": "us",
+      "name": "City of Philadelphia Department of Revenue",
+      "holds": "Tax office, US-PA.",
+      "url": "https://www.phila.gov/departments/department-of-revenue/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-de-wilmington.finance",
+      "country": "us",
+      "name": "City of Wilmington, DE (earned income and net profits taxes)",
+      "holds": "Tax office, US-DE.",
+      "url": "https://wilmingtonde.gov/residents/earned-income-tax-and-net-profits-tax",
+      "verified": true,
+      "found": false,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-md-dls",
+      "country": "us",
+      "name": "Maryland Department of Legislative Services",
+      "holds": "Legislative research office, US-MD.",
+      "url": "https://dls.maryland.gov/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-mi-detroit.income-tax",
+      "country": "us",
+      "name": "City of Detroit Income Tax",
+      "holds": "Tax office, US-MI.",
+      "url": "https://detroitmi.gov/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-mo-stlouis.collector",
+      "country": "us",
+      "name": "City of St. Louis Collector of Revenue (earnings tax)",
+      "holds": "Tax office, US-MO.",
+      "url": "https://www.stlouis-mo.gov/government/departments/collector/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-co-denver.treasury",
+      "country": "us",
+      "name": "City and County of Denver, Treasury Division",
+      "holds": "Tax office, US-CO.",
+      "url": "https://denvergov.org/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-or-portland.revenue",
+      "country": "us",
+      "name": "City of Portland Revenue Division (administers Metro SHS and Multnomah County PFA taxes)",
+      "holds": "Tax office, US-OR.",
+      "url": "https://www.portland.gov/revenue",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-or-metro",
+      "country": "us",
+      "name": "Metro (Portland-area regional government; levies the Supportive Housing Services tax)",
+      "holds": "Regional government, US-OR.",
+      "url": "https://www.oregonmetro.gov/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-or-multnomah",
+      "country": "us",
+      "name": "Multnomah County, OR (levies the Preschool for All tax)",
+      "holds": "County government, US-OR.",
+      "url": "https://www.multco.us/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "de-bmj-gii",
+      "country": "de",
+      "name": "Gesetze im Internet (Bundesministerium der Justiz)",
+      "holds": "Official legislation portal.",
+      "url": "https://www.gesetze-im-internet.de/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "de-finanzamt",
+      "country": "de",
+      "name": "Finanzamt (local tax office; responsible office under §§18-20 AO)",
+      "holds": "Tax office.",
+      "url": "https://www.bundesfinanzministerium.de/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "de-bmf",
+      "country": "de",
+      "name": "Bundesministerium der Finanzen",
+      "holds": "Finance ministry; publishes the Basiszins for the Vorabpauschale.",
+      "url": "https://www.bundesfinanzministerium.de/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "intl-oecd-gf",
+      "country": "global",
+      "name": "OECD Global Forum on Transparency and Exchange of Information for Tax Purposes",
+      "holds": "Standard setter (CRS).",
+      "url": "https://www.oecd.org/tax/transparency/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-sd-dot-aero",
+      "country": "us",
+      "name": "South Dakota Department of Transportation, Office of Aeronautics Services",
+      "holds": "Aircraft registration, US-SD.",
+      "url": "https://dot.sd.gov/transportation/aviation/office-of-aeronautics-services/",
+      "verified": true,
+      "found": false,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-tx-county-tac",
+      "country": "us",
+      "name": "Texas county tax assessor-collector offices",
+      "holds": "Vehicle registration office, US-TX.",
+      "url": "https://www.txdmv.gov/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-fl-county-clerk",
+      "country": "us",
+      "name": "Florida clerks of the circuit court",
+      "holds": "Court clerk and recorder, US-FL.",
+      "url": "https://flsenate.gov/Laws/Statutes/2025/222.17",
+      "verified": true,
+      "found": false,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-or-odav",
+      "country": "us",
+      "name": "Oregon Department of Aviation",
+      "holds": "Aircraft registration, US-OR.",
+      "url": "https://www.oregon.gov/aviation/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-mt-county-treasurer",
+      "country": "us",
+      "name": "Montana county treasurers (boat registration)",
+      "holds": "Vessel registration office, US-MT.",
+      "url": "https://fwp.mt.gov/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-nh-dot-aero",
+      "country": "us",
+      "name": "New Hampshire aircraft registration (RSA 422:31)",
+      "holds": "Aircraft registration, US-NH.",
+      "url": "https://gc.nh.gov/rsa/html/XXXIX/422/422-31.htm",
+      "verified": true,
+      "found": false,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-doc-selectusa",
+      "country": "us",
+      "name": "SelectUSA (U.S. Department of Commerce, ITA)",
+      "holds": "Investment promotion.",
+      "url": "https://www.trade.gov/selectusa",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-acl",
+      "country": "us",
+      "name": "Administration for Community Living (HHS)",
+      "holds": "Guidance on legal planning.",
+      "url": "https://acl.gov/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-fl-legislature",
+      "country": "us",
+      "name": "Florida Legislature (Florida Statutes)",
+      "holds": "Legislature; statute publisher, US-FL.",
+      "url": "https://www.flsenate.gov/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-fl-local-tax-collector",
+      "country": "us",
+      "name": "Florida county and municipal local business tax offices (role)",
+      "holds": "Local tax office, US-FL.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-fl-clerk-circuit-court",
+      "country": "us",
+      "name": "Clerk of the Circuit Court (each Florida county)",
+      "holds": "County recorder, US-FL.",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2025/222.17",
+      "verified": true,
+      "found": false,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-fl-county-tax-collector",
+      "country": "us",
+      "name": "County Tax Collector (each Florida county)",
+      "holds": "Motor vehicle agent, US-FL.",
+      "url": "https://flhsmv.gov/new-resident",
+      "verified": true,
+      "found": false,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-sd-county-treasurer",
+      "country": "us",
+      "name": "County Treasurer (each South Dakota county)",
+      "holds": "Motor vehicle agent, US-SD.",
+      "url": "https://dor.sd.gov/government/county-treasurers/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-sd-legislature",
+      "country": "us",
+      "name": "South Dakota Legislature",
+      "holds": "Legislature (statutes), US-SD.",
+      "url": "https://sdlegislature.gov/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-nv-legislature",
+      "country": "us",
+      "name": "Nevada Legislature (Legislative Counsel Bureau)",
+      "holds": "Legislature (statutes), US-NV.",
+      "url": "https://www.leg.state.nv.us/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-nv-district-court-clerk",
+      "country": "us",
+      "name": "Clerk of the District Court (each Nevada county)",
+      "holds": "Court clerk, US-NV.",
+      "url": "https://nevada.public.law/statutes/nrs_41.193",
+      "verified": true,
+      "found": false,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-nv-county-recorder",
+      "country": "us",
+      "name": "County Recorder (each Nevada county)",
+      "holds": "County recorder, US-NV.",
+      "url": "https://www.leg.state.nv.us/nrs/nrs-115.html",
+      "verified": true,
+      "found": false,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-wy-county-clerk",
+      "country": "us",
+      "name": "County Clerk (each Wyoming county)",
+      "holds": "Title office, US-WY.",
+      "url": "https://www.dot.state.wy.us/home/titles_plates_registration.html",
+      "verified": true,
+      "found": false,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-wy-county-treasurer",
+      "country": "us",
+      "name": "County Treasurer (each Wyoming county)",
+      "holds": "Registration office, US-WY.",
+      "url": "https://www.dot.state.wy.us/home/titles_plates_registration.html",
+      "verified": true,
+      "found": false,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-nh-town-clerk",
+      "country": "us",
+      "name": "Town or City Clerk (each New Hampshire municipality)",
+      "holds": "Motor vehicle agent and voter registrar, US-NH.",
+      "url": "https://dmv.nh.gov/vehicles-boats-or-titles/vehicle-registrations/new-resident-new-hampshire",
+      "verified": true,
+      "found": false,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-nh-general-court",
+      "country": "us",
+      "name": "New Hampshire General Court",
+      "holds": "Legislature (statutes), US-NH.",
+      "url": "https://gc.nh.gov/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-wa-wsdot-aviation",
+      "country": "us",
+      "name": "WSDOT Aviation Division",
+      "holds": "Aviation agency, US-WA.",
+      "url": "https://wsdot.wa.gov/travel/aviation/register-aircraft",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-wa-legislature",
+      "country": "us",
+      "name": "Washington State Legislature",
+      "holds": "Legislature (statutes), US-WA.",
+      "url": "https://app.leg.wa.gov/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-co-county-clerk",
+      "country": "us",
+      "name": "County Clerk and Recorder (each Colorado county)",
+      "holds": "Motor vehicle agent, US-CO.",
+      "url": "https://dmv.colorado.gov/new-to-colorado",
+      "verified": true,
+      "found": false,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-bankruptcy-court-ak",
+      "country": "us",
+      "name": "U.S. Bankruptcy Court, District of Alaska",
+      "holds": "Federal court, US-AK.",
+      "url": "https://www.akb.uscourts.gov/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "us-county-recorder",
+      "country": "us",
+      "name": "County recorder / clerk (generic, per county)",
+      "holds": "Land records office.",
+      "url": "",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "es-notariado",
+      "country": "es",
+      "name": "Consejo General del Notariado (Spain)",
+      "holds": "Notaries' body.",
+      "url": "https://www.notariado.org/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "it-agid",
+      "country": "it",
+      "name": "Agenzia per l'Italia Digitale (AgID)",
+      "holds": "PEC supervisor.",
+      "url": "https://www.agid.gov.it/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "de-handelsregister",
+      "country": "de",
+      "name": "Handelsregister (Registergerichte at the Amtsgerichte)",
+      "holds": "Company register.",
+      "url": "https://www.handelsregister.de/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "de-unternehmensregister",
+      "country": "de",
+      "name": "Unternehmensregister",
+      "holds": "Company publications register.",
+      "url": "https://www.unternehmensregister.de/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "de-transparenzregister",
+      "country": "de",
+      "name": "Transparenzregister (Bundesanzeiger Verlag GmbH as registering body)",
+      "holds": "Beneficial-ownership register.",
+      "url": "https://www.transparenzregister.de/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "de-gewerbeamt",
+      "country": "de",
+      "name": "Gewerbeamt (local trade office)",
+      "holds": "Trade office.",
+      "url": "",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "de-notar",
+      "country": "de",
+      "name": "German notary (Notar)",
+      "holds": "Notary.",
+      "url": "",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "de-brak",
+      "country": "de",
+      "name": "Bundesrechtsanwaltskammer (beA operator)",
+      "holds": "Lawyers' body.",
+      "url": "https://www.brak.de/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "de-bafin",
+      "country": "de",
+      "name": "Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin)",
+      "holds": "Financial regulator.",
+      "url": "https://www.bafin.de/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    },
+    {
+      "id": "fr-greffe",
+      "country": "fr",
+      "name": "Greffes des tribunaux de commerce",
+      "holds": "Commercial court registry.",
+      "url": "https://www.infogreffe.fr/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20"
+    }
+  ]
+}

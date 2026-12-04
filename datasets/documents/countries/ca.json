@@ -1,0 +1,148 @@
+{
+  "country": "ca",
+  "name": "Canada",
+  "checked": "2026-11-20",
+  "documents": [
+    {
+      "id": "ca.passport",
+      "region": null,
+      "name": "Canadian passport",
+      "category": "identity",
+      "issuer": "ca-ircc",
+      "issuedBy": "Immigration, Refugees and Citizenship Canada",
+      "appliesTo": ["person"],
+      "identifiers": [
+        {
+          "name": "Machine-readable zone check digits",
+          "pattern": null,
+          "patternVerified": false,
+          "check": "icao-9303",
+          "checkVerified": true,
+          "note": "The zone at the foot of the photo page. Each field ends in a check digit, computed as ICAO Doc 9303 part 3 sets out."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": true,
+        "terms": [
+          {
+            "years": 10,
+            "who": "16 or older, 10-year passport"
+          },
+          {
+            "years": 5,
+            "who": "16 or older, 5-year passport"
+          },
+          {
+            "years": 5,
+            "who": "15 or younger"
+          }
+        ],
+        "statement": "People 16 or older can apply for a 5-year or a 10-year passport. People 15 or younger get 5-year passports. In some cases a passport is issued for less.",
+        "verified": true
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/document-types.html",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "IRCC: types of passports and other travel documents",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/document-types.html",
+          "checked": "2026-11-20"
+        },
+        {
+          "label": "ICAO Doc 9303, part 3: check digits in the machine-readable zone",
+          "url": "https://icao.int/publications/Documents/9303_p3_cons_en.pdf",
+          "checked": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "ca.social-insurance-number",
+      "region": null,
+      "name": "Social Insurance Number confirmation",
+      "category": "identity",
+      "issuer": "ca-esdc",
+      "issuedBy": "Service Canada",
+      "appliesTo": ["person"],
+      "identifiers": [
+        {
+          "name": "Social Insurance Number",
+          "pattern": "^\\d{9}$",
+          "patternVerified": true,
+          "check": "luhn",
+          "checkVerified": false,
+          "note": "9 digits. A SIN for a temporary resident always starts with 9. The Luhn check is widely used but we did not read it on an official page."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "A SIN for a temporary resident expires on the same date as their work permit, study permit or visitor record, and must be updated when a new permit arrives.",
+        "verified": true
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.canada.ca/en/employment-social-development/services/sin.html",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Service Canada: SIN for temporary residents",
+          "url": "https://www.canada.ca/en/employment-social-development/services/sin/temporary-residents.html",
+          "checked": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "ca.business-number",
+      "region": null,
+      "name": "Business number confirmation",
+      "category": "company",
+      "issuer": "ca-cra",
+      "issuedBy": "Canada Revenue Agency",
+      "appliesTo": ["company"],
+      "identifiers": [
+        {
+          "name": "Business number (BN)",
+          "pattern": "^\\d{9}$",
+          "patternVerified": true,
+          "check": null,
+          "checkVerified": false,
+          "note": "A unique 9-digit number. Program accounts, such as GST/HST or payroll, add an identifier and a reference number to it."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "We have not read how long it lasts on an official page.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/business-registration/business-number-program-account.html",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "CRA: business number and program accounts",
+          "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/business-registration/business-number-program-account.html",
+          "checked": "2026-11-20"
+        }
+      ]
+    }
+  ]
+}

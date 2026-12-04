@@ -1,0 +1,1001 @@
+{
+  "country": "es",
+  "name": "Spain",
+  "checked": "2026-11-19",
+  "documents": [
+    {
+      "id": "es.dni",
+      "region": null,
+      "name": "National identity card",
+      "localName": "Documento Nacional de Identidad (DNI)",
+      "category": "identity",
+      "issuer": "es-policia-dni",
+      "issuedBy": "Policía Nacional, Ministry of the Interior",
+      "appliesTo": ["person"],
+      "identifiers": [
+        {
+          "name": "DNI number with its letter (also the NIF)",
+          "localName": "Número del DNI",
+          "pattern": "^\\d{8}[A-Z]$",
+          "patternVerified": false,
+          "check": "es-dni-letter",
+          "checkVerified": false,
+          "note": "The Ministry of the Interior publishes how the letter is worked out. We found its page but could not read it today."
+        },
+        {
+          "name": "Machine-readable zone check digits",
+          "pattern": null,
+          "patternVerified": false,
+          "check": "icao-9303",
+          "checkVerified": true,
+          "note": "The zone at the foot of the photo page. Each field ends in a check digit, computed as ICAO Doc 9303 part 3 sets out."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": true,
+        "terms": [
+          {
+            "years": 2,
+            "who": "under 5"
+          },
+          {
+            "years": 5,
+            "who": "5 to 29"
+          },
+          {
+            "years": 10,
+            "who": "30 to 69"
+          }
+        ],
+        "renewFromDaysBefore": 180,
+        "statement": "How long it lasts depends on your age on the day it is issued: 2 years under 5, 5 years from 5 to 29, 10 years from 30 to 69, and longer from 70. You can renew in the last 180 days. Everyone over 14 who lives in Spain must have one.",
+        "verified": true
+      },
+      "related": [
+        {
+          "kind": "required-for",
+          "id": "es.pasaporte"
+        }
+      ],
+      "howToGet": {
+        "url": "https://www.citapreviadnie.es/citaPreviaDni/Inicio.action",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-19",
+      "sources": [
+        {
+          "label": "Policía Nacional, DNI portal: renewal",
+          "url": "https://www.dnielectronico.es/portaldnie/PRF1_Cons02.action?pag=REF_420",
+          "checked": "2026-11-19"
+        },
+        {
+          "label": "BOE: Real Decreto 255/2025 on the DNI",
+          "url": "https://boe.es/buscar/pdf/2025/BOE-A-2025-6601-consolidado.pdf",
+          "checked": "2026-11-19"
+        },
+        {
+          "label": "Ministry of the Interior: working out the NIF/NIE letter (found, not read)",
+          "url": "https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/dni/calculo-del-digito-de-control-del-nif-nie/",
+          "checked": "2026-11-20"
+        },
+        {
+          "label": "ICAO Doc 9303, part 3: check digits in the machine-readable zone",
+          "url": "https://icao.int/publications/Documents/9303_p3_cons_en.pdf",
+          "checked": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "es.pasaporte",
+      "region": null,
+      "name": "Passport",
+      "localName": "Pasaporte",
+      "category": "identity",
+      "issuer": "es-policia-dni",
+      "issuedBy": "Policía Nacional, Ministry of the Interior",
+      "appliesTo": ["person"],
+      "identifiers": [
+        {
+          "name": "Machine-readable zone check digits",
+          "pattern": null,
+          "patternVerified": false,
+          "check": "icao-9303",
+          "checkVerified": true,
+          "note": "The zone at the foot of the photo page. Each field ends in a check digit, computed as ICAO Doc 9303 part 3 sets out."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": true,
+        "terms": [
+          {
+            "years": 2,
+            "who": "under 5"
+          },
+          {
+            "years": 5,
+            "who": "5 to 29"
+          },
+          {
+            "years": 10,
+            "who": "30 or more"
+          }
+        ],
+        "renewFromDaysBefore": 365,
+        "statement": "How long it lasts depends on your age on the day it is issued: 2 years under 5, 5 years from 5 to 29, 10 years from 30. You can ask for a new one in the last 12 months.",
+        "verified": true
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.citapreviadnie.es/citaPreviaDni/Inicio.action",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-19",
+      "sources": [
+        {
+          "label": "Punto de Acceso General: expired passports, validity by age",
+          "url": "https://administracion.gob.es/tu-espacio-europeo/derechos-obligaciones/ciudadanos/viajes/documentos/pasaportes-caducados",
+          "checked": "2026-11-19"
+        },
+        {
+          "label": "Policía Nacional, DNI portal: requirements for a passport",
+          "url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1084",
+          "checked": "2026-11-19"
+        },
+        {
+          "label": "ICAO Doc 9303, part 3: check digits in the machine-readable zone",
+          "url": "https://icao.int/publications/Documents/9303_p3_cons_en.pdf",
+          "checked": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "es.certificado-de-nacimiento",
+      "region": null,
+      "name": "Birth certificate",
+      "localName": "Certificado de nacimiento",
+      "category": "civil-record",
+      "issuer": "es-registro-civil",
+      "issuedBy": "Registro Civil, Ministry of Justice",
+      "appliesTo": ["person"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": false,
+        "terms": [],
+        "statement": "A birth certificate does not expire, but offices want a recent one. For the DNI the limit is six months.",
+        "verified": true
+      },
+      "related": [
+        {
+          "kind": "required-for",
+          "id": "es.dni"
+        }
+      ],
+      "howToGet": {
+        "url": "https://sede.mjusticia.gob.es/documents/d/guest/solicitud-de-certificado-de-nacimiento-con-identificacioon-mediante-clave",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-19",
+      "sources": [
+        {
+          "label": "Ministry of Justice: birth certificate request with Cl@ve",
+          "url": "https://sede.mjusticia.gob.es/documents/d/guest/solicitud-de-certificado-de-nacimiento-con-identificacioon-mediante-clave",
+          "checked": "2026-11-19"
+        },
+        {
+          "label": "Policía Nacional, DNI portal: first registration",
+          "url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_410&id_menu=7_+8",
+          "checked": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "id": "es.certificado-de-empadronamiento",
+      "region": null,
+      "name": "Certificate of registration on the padrón",
+      "localName": "Certificado o volante de empadronamiento",
+      "category": "civil-record",
+      "issuer": null,
+      "issuedBy": "The ayuntamiento (town or city hall) where you live",
+      "appliesTo": ["person"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "For a DNI renewal with a new address, the police ask for one issued in the last three months.",
+        "verified": true
+      },
+      "related": [
+        {
+          "kind": "required-for",
+          "id": "es.dni"
+        }
+      ],
+      "howToGet": {
+        "url": null,
+        "verified": false,
+        "found": false
+      },
+      "checked": "2026-11-19",
+      "sources": [
+        {
+          "label": "Policía Nacional, DNI portal: renewal",
+          "url": "https://www.dnielectronico.es/portaldnie/PRF1_Cons02.action?pag=REF_420",
+          "checked": "2026-11-19"
+        }
+      ],
+      "note": "Each town hall issues it, so there is no single official address."
+    },
+    {
+      "id": "es.numero-seguridad-social",
+      "region": null,
+      "name": "Proof of your Social Security number",
+      "localName": "Acreditación del número de la Seguridad Social",
+      "category": "benefits",
+      "issuer": "es-tgss",
+      "issuedBy": "Tesorería General de la Seguridad Social, through Import@ss",
+      "appliesTo": ["person"],
+      "identifiers": [
+        {
+          "name": "Social Security number (NUSS)",
+          "localName": "Número de la Seguridad Social",
+          "pattern": null,
+          "patternVerified": false,
+          "check": null,
+          "checkVerified": false,
+          "note": "We have not read the format on an official page."
+        }
+      ],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": false,
+        "terms": [],
+        "statement": "The number does not change. Import@ss gives a PDF that proves it.",
+        "verified": true
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Acreditacion_NUSS",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-19",
+      "sources": [
+        {
+          "label": "Seguridad Social, Import@ss: proof of your Social Security number",
+          "url": "https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Acreditacion_NUSS",
+          "checked": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "id": "es.tarjeta-sanitaria-individual",
+      "region": null,
+      "name": "Individual health card",
+      "localName": "Tarjeta sanitaria individual",
+      "category": "health-cover",
+      "issuer": null,
+      "issuerRole": "health",
+      "issuedBy": "The health service of your comunidad autónoma",
+      "appliesTo": ["person"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "It is valid in public health centres and pharmacies across the country. Behind it sits a personal code that stays with you for life.",
+        "verified": true
+      },
+      "related": [],
+      "howToGet": {
+        "url": null,
+        "verified": false,
+        "found": false
+      },
+      "checked": "2026-11-19",
+      "sources": [
+        {
+          "label": "Ministry of Health: the individual health card",
+          "url": "https://www.sanidad.gob.es/areas/saludDigital/tarjetaSanitariaSNS/home.htm",
+          "checked": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "id": "es.tarjeta-sanitaria-europea",
+      "region": null,
+      "name": "European Health Insurance Card",
+      "localName": "Tarjeta Sanitaria Europea",
+      "category": "health-cover",
+      "issuer": "es-inss",
+      "issuedBy": "Seguridad Social (INSS)",
+      "appliesTo": ["person"],
+      "identifiers": [],
+      "fields": ["expiry date"],
+      "fieldsVerified": true,
+      "validity": {
+        "expires": true,
+        "terms": [],
+        "statement": "The expiry date is printed on it. It is usually valid for up to two years.",
+        "verified": true
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/asistencia+sanitaria/202046sinc",
+        "verified": true,
+        "found": false
+      },
+      "checked": "2026-11-19",
+      "sources": [
+        {
+          "label": "Seguridad Social, electronic office: request the European Health Insurance Card",
+          "url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/asistencia+sanitaria/202046sinc",
+          "checked": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "id": "es.permiso-de-conducir",
+      "region": null,
+      "name": "Driving licence",
+      "localName": "Permiso de conducir",
+      "category": "licence-and-certificate",
+      "issuer": "es-dgt",
+      "issuedBy": "Dirección General de Tráfico",
+      "appliesTo": ["person"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": true,
+        "terms": [],
+        "statement": "A new driver starts with 8 points; two years with no offence that costs points raise it to 12. We have not read how long it lasts on an official page.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/obtener-un-nuevo-permiso-de-conducir/requisitos-preparacion-y-presentacion-a-examen/",
+        "verified": false,
+        "found": false
+      },
+      "checked": "2026-11-19",
+      "sources": [
+        {
+          "label": "DGT: how the points system works",
+          "url": "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/tus-puntos-y-tus-permisos/como-funciona-el-permiso-por-puntos/",
+          "checked": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "id": "es.informe-de-aptitud",
+      "region": null,
+      "name": "Medical fitness report for drivers",
+      "localName": "Informe de aptitud psicofísica",
+      "category": "licence-and-certificate",
+      "issuer": null,
+      "issuedBy": "An authorised Centro de Reconocimiento de Conductores",
+      "appliesTo": ["person"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": true,
+        "terms": [],
+        "statement": "It is valid for 90 days, so get it close to the date you apply.",
+        "verified": true
+      },
+      "related": [
+        {
+          "kind": "required-for",
+          "id": "es.permiso-de-conducir"
+        }
+      ],
+      "howToGet": {
+        "url": null,
+        "verified": false,
+        "found": false
+      },
+      "checked": "2026-11-19",
+      "sources": [
+        {
+          "label": "DGT: requirements, preparation and sitting the exam",
+          "url": "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/obtener-un-nuevo-permiso-de-conducir/requisitos-preparacion-y-presentacion-a-examen/",
+          "checked": "2026-11-19"
+        }
+      ],
+      "note": "90 days is counted in days from the issue date."
+    },
+    {
+      "id": "es.certificado-catastral",
+      "region": null,
+      "name": "Cadastral certificate",
+      "localName": "Certificado catastral",
+      "category": "property",
+      "issuer": "es-catastro",
+      "issuedBy": "Dirección General del Catastro",
+      "appliesTo": ["person", "company"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "We have not read how long it lasts on an official page.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.sedecatastro.gob.es/",
+        "verified": false,
+        "found": false
+      },
+      "checked": "2026-11-19",
+      "sources": [
+        {
+          "label": "Open atlas: Sede Electrónica del Catastro",
+          "url": "https://www.sedecatastro.gob.es/",
+          "checked": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "id": "es.modelo-720",
+      "region": null,
+      "name": "Modelo 720, Declaración informativa sobre bienes y derechos situados en el extranjero",
+      "category": "trust-and-estate",
+      "issuer": "es-aeat",
+      "issuedBy": "es-aeat",
+      "appliesTo": ["person", "company"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://sede.agenciatributaria.gob.es/Sede/todas-gestiones/impuestos-tasas/declaraciones-informativas/modelo-720-decla_____sobre-bienes-derechos-extranjero_/plazos-presentacion.html",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"cross-border\", read",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/todas-gestiones/impuestos-tasas/declaraciones-informativas/modelo-720-decla_____sobre-bienes-derechos-extranjero_/plazos-presentacion.html",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "filed electronically on the AEAT sede, 1 January to 31 March",
+      "transacts": {
+        "kind": "records-an-event",
+        "text": "records foreign accounts, securities/insurance and real estate above €50,000 per block"
+      },
+      "entities": ["person", "corporation", "nonprofit"],
+      "learnedFrom": "research:cross-border"
+    },
+    {
+      "id": "es.modelo-721",
+      "region": null,
+      "name": "Modelo 721, Declaración informativa sobre monedas virtuales situadas en el extranjero",
+      "category": "licence-and-certificate",
+      "issuer": "es-aeat",
+      "issuedBy": "es-aeat",
+      "appliesTo": ["person", "company"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://sede.agenciatributaria.gob.es/Sede/todas-gestiones/impuestos-tasas/declaraciones-informativas/modelo-721-decla-sobre-monedas-extranjero/preguntas-frecuentes-sobre-modelo-721/plazo-presentacion-modelo-721.html",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"cross-border\", read",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/todas-gestiones/impuestos-tasas/declaraciones-informativas/modelo-721-decla-sobre-monedas-extranjero/preguntas-frecuentes-sobre-modelo-721/plazo-presentacion-modelo-721.html",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "filed electronically on the AEAT sede, 1 January to 31 March of the next year",
+      "transacts": {
+        "kind": "records-an-event",
+        "text": "records crypto held abroad by custodians"
+      },
+      "entities": ["person", "corporation"],
+      "learnedFrom": "research:cross-border"
+    },
+    {
+      "id": "es.modelo-714",
+      "region": null,
+      "name": "Modelo 714, Impuesto sobre el Patrimonio",
+      "category": "tax",
+      "issuer": "es-aeat",
+      "issuedBy": "es-aeat",
+      "appliesTo": ["person"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://sede.agenciatributaria.gob.es/static_files/Sede/Biblioteca/Manual/Practicos/Patrimonio/Patrimonio-2025/ManualPatrimonio2025_es_es.pdf",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"cross-border\", read",
+          "url": "https://sede.agenciatributaria.gob.es/static_files/Sede/Biblioteca/Manual/Practicos/Patrimonio/Patrimonio-2025/ManualPatrimonio2025_es_es.pdf",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "filed electronically with the AEAT",
+      "transacts": {
+        "kind": "records-an-event",
+        "text": "assesses wealth tax on worldwide assets for residents (filing if tax is due or gross assets over €2,000,000)"
+      },
+      "entities": ["person"],
+      "learnedFrom": "research:cross-border"
+    },
+    {
+      "id": "es.modelo-718",
+      "region": null,
+      "name": "Modelo 718, Impuesto Temporal de Solidaridad de las Grandes Fortunas",
+      "category": "tax",
+      "issuer": "es-aeat",
+      "issuedBy": "es-aeat",
+      "appliesTo": ["person"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://sede.agenciatributaria.gob.es/Sede/procedimientos/GC62.shtml",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"cross-border\", read",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/procedimientos/GC62.shtml",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "filed electronically on the AEAT sede (Orden HFP/587/2023, amended by Orden HAC/652/2026)",
+      "transacts": {
+        "kind": "proves-a-fact",
+        "text": "assesses the solidarity tax on net wealth over €3,000,000"
+      },
+      "entities": ["person"],
+      "learnedFrom": "research:cross-border"
+    },
+    {
+      "id": "es.modelo-149",
+      "region": null,
+      "name": "Modelo 149, option for the special regime for workers moved to Spain (art. 93 LIRPF)",
+      "category": "tax",
+      "issuer": "es-aeat",
+      "issuedBy": "es-aeat",
+      "appliesTo": ["person"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://sede.agenciatributaria.gob.es/Sede/irpf/tengo-que-presentar-declaracion/regimen-fiscal-aplicable-trabajadores-desplazados/regimen-especial.html",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"cross-border\", read",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/irpf/tengo-que-presentar-declaracion/regimen-fiscal-aplicable-trabajadores-desplazados/regimen-especial.html",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "filed with the AEAT",
+      "transacts": {
+        "kind": "creates-or-changes-a-right",
+        "text": "creates (or renounces, or records exclusion from) the right to be taxed under non-resident rules"
+      },
+      "entities": ["person"],
+      "learnedFrom": "research:cross-border"
+    },
+    {
+      "id": "es.modelo-151",
+      "region": null,
+      "name": "Modelo 151, yearly return under the art. 93 LIRPF regime",
+      "category": "tax",
+      "issuer": "es-aeat",
+      "issuedBy": "es-aeat",
+      "appliesTo": ["person"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://sede.agenciatributaria.gob.es/Sede/irpf/tengo-que-presentar-declaracion/regimen-fiscal-aplicable-trabajadores-desplazados/regimen-especial.html",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"cross-border\", read",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/irpf/tengo-que-presentar-declaracion/regimen-fiscal-aplicable-trabajadores-desplazados/regimen-especial.html",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "filed with the AEAT",
+      "transacts": {
+        "kind": "proves-a-fact",
+        "text": "assesses the year's tax under the special regime"
+      },
+      "entities": ["person"],
+      "learnedFrom": "research:cross-border"
+    },
+    {
+      "id": "es.escritura-constitucion",
+      "region": null,
+      "name": "Escritura pública de constitución (SL)",
+      "category": "company",
+      "issuer": "es-notariado",
+      "issuedBy": "es-notariado (granted before a notary), inscribed at es-registro-mercantil",
+      "appliesTo": ["company"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://sede.agenciatributaria.gob.es/Sede/censos-nif-domicilio-fiscal/solicitar-nif/nif-juridica.html",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"structure-studio\", read",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/censos-nif-domicilio-fiscal/solicitar-nif/nif-juridica.html",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "Original in the notary's protocol; inscribed at the Registro Mercantil",
+      "transacts": {
+        "kind": "creates-or-changes-a-right",
+        "text": "Creates the Spanish limited company and its bylaws"
+      },
+      "entities": ["corporation"],
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "es.certificacion-negativa-denominacion",
+      "region": null,
+      "name": "Certificate that no identical company name exists",
+      "category": "company",
+      "issuer": "es-registradores",
+      "issuedBy": "es-registro-mercantil",
+      "appliesTo": ["company"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://sede.agenciatributaria.gob.es/Sede/censos-nif-domicilio-fiscal/solicitar-nif/nif-juridica.html",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"structure-studio\", read",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/censos-nif-domicilio-fiscal/solicitar-nif/nif-juridica.html",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "Issued by the public registry (Registro Mercantil Central)",
+      "transacts": {
+        "kind": "proves-a-fact",
+        "text": "Reserves and evidences the company name; needed for the provisional NIF"
+      },
+      "entities": ["corporation"],
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "es.modelo-036",
+      "region": null,
+      "name": "Modelo 036, declaración censal",
+      "category": "tax",
+      "issuer": "es-aeat",
+      "issuedBy": "es-aeat",
+      "appliesTo": ["person", "company"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://sede.agenciatributaria.gob.es/Sede/censos-nif-domicilio-fiscal/solicitar-nif/nif-juridica.html",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"structure-studio\", read",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/censos-nif-domicilio-fiscal/solicitar-nif/nif-juridica.html",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "Filed with the AEAT, paper or electronic",
+      "transacts": {
+        "kind": "records-an-event",
+        "text": "Requests the provisional or definitive NIF and registers the entity for tax"
+      },
+      "entities": ["corporation", "partnership", "trust"],
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "es.transmision-participaciones",
+      "region": null,
+      "name": "Public document of transfer of participaciones sociales",
+      "category": "licence-and-certificate",
+      "issuer": "es-notariado",
+      "issuedBy": "es-notariado",
+      "appliesTo": ["company"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://papelea.com/es/leyes/ley-de-sociedades-de-capital/titulo-iv_capitulo-iii_seccion-2-la-transmision-de-las-participaciones",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"structure-studio\", read",
+          "url": "https://papelea.com/es/leyes/ley-de-sociedades-de-capital/titulo-iv_capitulo-iii_seccion-2-la-transmision-de-las-participaciones",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "Notarial public document",
+      "transacts": {
+        "kind": "creates-or-changes-a-right",
+        "text": "Transfers or pledges shares in a Spanish SL (LSC art. 106.1)"
+      },
+      "entities": ["corporation"],
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "es.rctir-trust-declaration",
+      "region": null,
+      "name": "Trust declaration to the RCTIR",
+      "category": "trust-and-estate",
+      "issuer": "es-rctir",
+      "issuedBy": "es-rctir",
+      "appliesTo": ["person"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.mjusticia.gob.es/es/entidad/registros/registro-central-titularidades-reales",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"structure-studio\", read",
+          "url": "https://www.mjusticia.gob.es/es/entidad/registros/registro-central-titularidades-reales",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "Filed electronically at the Ministry of Justice sede",
+      "transacts": {
+        "kind": "records-an-event",
+        "text": "Registers a trust or similar arrangement operating in Spain and its beneficial owners"
+      },
+      "entities": ["trust"],
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "es.certificado-titularidad-real",
+      "region": null,
+      "name": "Beneficial ownership certificate (RCTIR)",
+      "category": "trust-and-estate",
+      "issuer": "es-rctir",
+      "issuedBy": "es-rctir",
+      "appliesTo": ["person", "company"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.mjusticia.gob.es/es/entidad/registros/registro-central-titularidades-reales",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"structure-studio\", read",
+          "url": "https://www.mjusticia.gob.es/es/entidad/registros/registro-central-titularidades-reales",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "Issued by the RCTIR",
+      "transacts": {
+        "kind": "proves-a-fact",
+        "text": "States the beneficial owners of a Spanish company or trust"
+      },
+      "entities": ["corporation", "trust"],
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "es.burofax",
+      "region": null,
+      "name": "Burofax with acuse de recibo and certificación de contenido",
+      "category": "licence-and-certificate",
+      "issuer": "es-correos",
+      "issuedBy": "es-correos",
+      "appliesTo": ["person", "company"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://www.correos.es/es/es/empresas/enviar/comunicaciones-postales-para-empresas/burofax",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"structure-studio\", read",
+          "url": "https://www.correos.es/es/es/empresas/enviar/comunicaciones-postales-para-empresas/burofax",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "Correos keeps the content certification (requestable up to five years); receipt to the sender",
+      "transacts": {
+        "kind": "proves-a-fact",
+        "text": "Legal proof of content and delivery, with signature, date and time"
+      },
+      "entities": ["person", "llc", "corporation", "trust"],
+      "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "es.e-apostille",
+      "region": null,
+      "name": "Electronic Apostille (Spain)",
+      "category": "licence-and-certificate",
+      "issuer": "es-mjusticia-apostille",
+      "issuedBy": "es-mjusticia-apostille",
+      "appliesTo": ["person", "company"],
+      "identifiers": [],
+      "fields": [],
+      "fieldsVerified": false,
+      "validity": {
+        "expires": null,
+        "terms": [],
+        "statement": "Not researched yet.",
+        "verified": false
+      },
+      "related": [],
+      "howToGet": {
+        "url": "https://sede.mjusticia.gob.es/en/tramites/apostilla-electronica",
+        "verified": false,
+        "found": true
+      },
+      "checked": "2026-11-20",
+      "sources": [
+        {
+          "label": "Research run \"structure-studio\", read",
+          "url": "https://sede.mjusticia.gob.es/en/tramites/apostilla-electronica",
+          "checked": "2026-11-20"
+        }
+      ],
+      "originalAt": "Downloadable for one year; verifiable in the Spanish apostille register",
+      "transacts": {
+        "kind": "proves-a-fact",
+        "text": "Certifies the origin of a Spanish public document (only some Ministry of Justice certificates so far)"
+      },
+      "entities": ["person", "corporation"],
+      "learnedFrom": "research:structure-studio"
+    }
+  ]
+}

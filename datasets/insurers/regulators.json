@@ -1,0 +1,2355 @@
+{
+  "kind": "regulator",
+  "note": "US state insurance departments with their complaint pages, the NAIC, and national insurance regulators seeded for the core countries.",
+  "records": [
+    {
+      "id": "us-al-insurance-department",
+      "kind": "state-regulator",
+      "name": "Alabama Department of Insurance",
+      "country": "us",
+      "region": "al",
+      "regionName": "Alabama",
+      "website": "https://www.aldoi.gov/",
+      "websiteVerified": true,
+      "complaintUrl": "https://aldoi.gov/Consumers/FileComplaint.aspx",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "334-241-4141",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": [],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://aldoi.gov/Consumers/FileComplaint.aspx",
+          "title": "Alabama Department of Insurance: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-ak-insurance-department",
+      "kind": "state-regulator",
+      "name": "Alaska Division of Insurance",
+      "country": "us",
+      "region": "ak",
+      "regionName": "Alaska",
+      "website": "https://insurance.alaska.gov/",
+      "websiteVerified": true,
+      "complaintUrl": "https://www.commerce.alaska.gov/web/ins/Consumers/Complaints/FileaComplaint",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "907-269-7900",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": [],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://www.commerce.alaska.gov/web/ins/Consumers/Complaints/FileaComplaint",
+          "title": "Alaska Division of Insurance: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-az-insurance-department",
+      "kind": "state-regulator",
+      "name": "Arizona Department of Insurance and Financial Institutions",
+      "country": "us",
+      "region": "az",
+      "regionName": "Arizona",
+      "website": "https://difi.az.gov/",
+      "websiteVerified": true,
+      "complaintUrl": "https://difi.az.gov/faq/where-can-consumers-turn-help-or-file-complaint",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "602-364-2499",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": [
+        "The page says to call the Consumer Services Division. No online insurance complaint form was found."
+      ],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://difi.az.gov/faq/where-can-consumers-turn-help-or-file-complaint",
+          "title": "Arizona Department of Insurance and Financial Institutions: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-ar-insurance-department",
+      "kind": "state-regulator",
+      "name": "Arkansas Insurance Department",
+      "country": "us",
+      "region": "ar",
+      "regionName": "Arkansas",
+      "website": "https://insurance.arkansas.gov/",
+      "websiteVerified": true,
+      "complaintUrl": "https://insurance.arkansas.gov/consumer-services/consumer-services/file-a-complaint/",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "800-852-5494",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": ["Phone from the NAIC directory."],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://insurance.arkansas.gov/consumer-services/consumer-services/file-a-complaint/",
+          "title": "Arkansas Insurance Department: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-ca-insurance-department",
+      "kind": "state-regulator",
+      "name": "California Department of Insurance",
+      "country": "us",
+      "region": "ca",
+      "regionName": "California",
+      "website": "https://www.insurance.ca.gov/",
+      "websiteVerified": true,
+      "complaintUrl": "https://cdiapps.insurance.ca.gov/CP/",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "800-927-4357",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": ["Phone from the NAIC directory."],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://cdiapps.insurance.ca.gov/CP/",
+          "title": "California Department of Insurance: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-co-insurance-department",
+      "kind": "state-regulator",
+      "name": "Colorado Division of Insurance",
+      "country": "us",
+      "region": "co",
+      "regionName": "Colorado",
+      "website": "https://doi.colorado.gov/",
+      "websiteVerified": true,
+      "complaintUrl": "https://doi.colorado.gov/file-a-complaint",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "303-894-7490",
+          "label": null,
+          "hours": null,
+          "verified": true
+        },
+        {
+          "number": "800-930-3745",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": [],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://doi.colorado.gov/file-a-complaint",
+          "title": "Colorado Division of Insurance: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-ct-insurance-department",
+      "kind": "state-regulator",
+      "name": "Connecticut Insurance Department",
+      "country": "us",
+      "region": "ct",
+      "regionName": "Connecticut",
+      "website": "https://portal.ct.gov/cid",
+      "websiteVerified": true,
+      "complaintUrl": "https://portal.ct.gov/cid/file-a-complaint",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "800-203-3447",
+          "label": null,
+          "hours": null,
+          "verified": true
+        },
+        {
+          "number": "860-297-3900",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": [],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://portal.ct.gov/cid/file-a-complaint",
+          "title": "Connecticut Insurance Department: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-de-insurance-department",
+      "kind": "state-regulator",
+      "name": "Delaware Department of Insurance",
+      "country": "us",
+      "region": "de",
+      "regionName": "Delaware",
+      "website": "https://insurance.delaware.gov/",
+      "websiteVerified": true,
+      "complaintUrl": "https://insurance.delaware.gov/consumers/filecomplaint",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "800-282-8611",
+          "label": null,
+          "hours": null,
+          "verified": true
+        },
+        {
+          "number": "302-674-7310",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": [],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://insurance.delaware.gov/consumers/filecomplaint",
+          "title": "Delaware Department of Insurance: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-dc-insurance-department",
+      "kind": "state-regulator",
+      "name": "Department of Insurance, Securities and Banking",
+      "country": "us",
+      "region": "dc",
+      "regionName": "District of Columbia",
+      "website": "https://disb.dc.gov/",
+      "websiteVerified": true,
+      "complaintUrl": "https://disb.dc.gov/complaints",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "202-727-8000",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": [],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://disb.dc.gov/complaints",
+          "title": "Department of Insurance, Securities and Banking: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-fl-insurance-department",
+      "kind": "state-regulator",
+      "name": "Florida Office of Insurance Regulation",
+      "country": "us",
+      "region": "fl",
+      "regionName": "Florida",
+      "website": "https://floir.gov/",
+      "websiteVerified": true,
+      "complaintUrl": "https://myfloridacfo.com/Division/Consumers/needourhelp",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "877-693-5236",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Complaints go to the Department of Financial Services, Division of Consumer Services, as the Office of Insurance Regulation's own page says."
+      ],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://myfloridacfo.com/Division/Consumers/needourhelp",
+          "title": "Florida Office of Insurance Regulation: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-ga-insurance-department",
+      "kind": "state-regulator",
+      "name": "Georgia Office of the Commissioner of Insurance",
+      "country": "us",
+      "region": "ga",
+      "regionName": "Georgia",
+      "website": "https://oci.georgia.gov/",
+      "websiteVerified": true,
+      "complaintUrl": "https://ociapp.oci.ga.gov/ConsumerService/Complaint.aspx",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "404-656-2070",
+          "label": null,
+          "hours": null,
+          "verified": true
+        },
+        {
+          "number": "800-656-2298",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": [],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://ociapp.oci.ga.gov/ConsumerService/Complaint.aspx",
+          "title": "Georgia Office of the Commissioner of Insurance: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-hi-insurance-department",
+      "kind": "state-regulator",
+      "name": "Hawaii Insurance Division",
+      "country": "us",
+      "region": "hi",
+      "regionName": "Hawaii",
+      "website": "https://cca.hawaii.gov/ins/",
+      "websiteVerified": true,
+      "complaintUrl": "https://cca.hawaii.gov/ins/filing-a-complaint/",
+      "complaintUrlVerified": false,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "844-808-3222",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": [
+        "The complaint page is linked from the division's home page, which was read; the complaint page itself was not."
+      ],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://cca.hawaii.gov/ins/filing-a-complaint/",
+          "title": "Hawaii Insurance Division: complaints",
+          "status": "found",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-id-insurance-department",
+      "kind": "state-regulator",
+      "name": "Idaho Department of Insurance",
+      "country": "us",
+      "region": "id",
+      "regionName": "Idaho",
+      "website": "https://doi.idaho.gov/",
+      "websiteVerified": true,
+      "complaintUrl": "https://doi.idaho.gov/consumer/Complaint",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "208-334-4250",
+          "label": null,
+          "hours": null,
+          "verified": true
+        },
+        {
+          "number": "800-721-3272",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": [],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://doi.idaho.gov/consumer/Complaint",
+          "title": "Idaho Department of Insurance: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-il-insurance-department",
+      "kind": "state-regulator",
+      "name": "Illinois Department of Insurance",
+      "country": "us",
+      "region": "il",
+      "regionName": "Illinois",
+      "website": "https://idoi.illinois.gov/",
+      "websiteVerified": true,
+      "complaintUrl": "https://idoi.illinois.gov/consumers/understanding-complaint-process.html",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "866-445-5364",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": ["Complaints must be in writing, online at the IDOI Help Center. The phone is for questions."],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://idoi.illinois.gov/consumers/understanding-complaint-process.html",
+          "title": "Illinois Department of Insurance: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-in-insurance-department",
+      "kind": "state-regulator",
+      "name": "Indiana Department of Insurance",
+      "country": "us",
+      "region": "in",
+      "regionName": "Indiana",
+      "website": "https://www.in.gov/idoi/",
+      "websiteVerified": true,
+      "complaintUrl": "https://www.in.gov/idoi/consumer-services/file-an-insurance-company-complaint/",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "800-622-4461",
+          "label": null,
+          "hours": null,
+          "verified": true
+        },
+        {
+          "number": "317-232-2395",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": [],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://www.in.gov/idoi/consumer-services/file-an-insurance-company-complaint/",
+          "title": "Indiana Department of Insurance: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-ia-insurance-department",
+      "kind": "state-regulator",
+      "name": "Iowa Insurance Division",
+      "country": "us",
+      "region": "ia",
+      "regionName": "Iowa",
+      "website": "https://iid.iowa.gov/",
+      "websiteVerified": true,
+      "complaintUrl": "https://iid.iowa.gov/insurance-consumer-complaint",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "515-654-6600",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": [],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://iid.iowa.gov/insurance-consumer-complaint",
+          "title": "Iowa Insurance Division: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-ks-insurance-department",
+      "kind": "state-regulator",
+      "name": "Kansas Insurance Department",
+      "country": "us",
+      "region": "ks",
+      "regionName": "Kansas",
+      "website": "https://insurance.kansas.gov/",
+      "websiteVerified": true,
+      "complaintUrl": "https://www.insurance.kansas.gov/consumers/file-a-complaint",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "800-432-2484",
+          "label": null,
+          "hours": null,
+          "verified": true
+        },
+        {
+          "number": "785-296-3071",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": [],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://www.insurance.kansas.gov/consumers/file-a-complaint",
+          "title": "Kansas Insurance Department: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-ky-insurance-department",
+      "kind": "state-regulator",
+      "name": "Kentucky Department of Insurance",
+      "country": "us",
+      "region": "ky",
+      "regionName": "Kentucky",
+      "website": "https://insurance.ky.gov/",
+      "websiteVerified": true,
+      "complaintUrl": "https://insurance.ky.gov/ppc/Forms/Online_Complaint.aspx",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "800-595-6053",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": ["Phone from the NAIC directory."],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://insurance.ky.gov/ppc/Forms/Online_Complaint.aspx",
+          "title": "Kentucky Department of Insurance: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-la-insurance-department",
+      "kind": "state-regulator",
+      "name": "Louisiana Department of Insurance",
+      "country": "us",
+      "region": "la",
+      "regionName": "Louisiana",
+      "website": "https://www.ldi.la.gov/",
+      "websiteVerified": true,
+      "complaintUrl": "https://www.ldi.la.gov/OnlineServices/ConsumerComplaintForm/Complaints",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "225-342-5900",
+          "label": null,
+          "hours": null,
+          "verified": true
+        },
+        {
+          "number": "800-259-5300",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": [],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://www.ldi.la.gov/OnlineServices/ConsumerComplaintForm/Complaints",
+          "title": "Louisiana Department of Insurance: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-me-insurance-department",
+      "kind": "state-regulator",
+      "name": "Maine Bureau of Insurance",
+      "country": "us",
+      "region": "me",
+      "regionName": "Maine",
+      "website": "https://www.maine.gov/pfr/insurance/home",
+      "websiteVerified": true,
+      "complaintUrl": "https://www.maine.gov/pfr/insurance/consumers/file-a-complaint-dispute",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "800-300-5000",
+          "label": null,
+          "hours": null,
+          "verified": true
+        },
+        {
+          "number": "207-624-8475",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": [],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://www.maine.gov/pfr/insurance/consumers/file-a-complaint-dispute",
+          "title": "Maine Bureau of Insurance: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-md-insurance-department",
+      "kind": "state-regulator",
+      "name": "Maryland Insurance Administration",
+      "country": "us",
+      "region": "md",
+      "regionName": "Maryland",
+      "website": "https://insurance.maryland.gov/",
+      "websiteVerified": true,
+      "complaintUrl": "https://insurance.maryland.gov/Consumer/Pages/FileAComplaint.aspx",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "800-492-6116",
+          "label": null,
+          "hours": null,
+          "verified": true
+        },
+        {
+          "number": "410-468-2000",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": [],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://insurance.maryland.gov/Consumer/Pages/FileAComplaint.aspx",
+          "title": "Maryland Insurance Administration: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-ma-insurance-department",
+      "kind": "state-regulator",
+      "name": "Massachusetts Division of Insurance",
+      "country": "us",
+      "region": "ma",
+      "regionName": "Massachusetts",
+      "website": "https://www.mass.gov/orgs/division-of-insurance",
+      "websiteVerified": true,
+      "complaintUrl": "https://www.mass.gov/how-to/filing-an-insurance-complaint",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "617-521-7794",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": [],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://www.mass.gov/how-to/filing-an-insurance-complaint",
+          "title": "Massachusetts Division of Insurance: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-mi-insurance-department",
+      "kind": "state-regulator",
+      "name": "Michigan Department of Insurance and Financial Services",
+      "country": "us",
+      "region": "mi",
+      "regionName": "Michigan",
+      "website": "https://www.michigan.gov/difs",
+      "websiteVerified": true,
+      "complaintUrl": "https://www.michigan.gov/difs/consumers/complaint",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "877-999-6442",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": [],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://www.michigan.gov/difs/consumers/complaint",
+          "title": "Michigan Department of Insurance and Financial Services: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-mn-insurance-department",
+      "kind": "state-regulator",
+      "name": "Minnesota Department of Commerce",
+      "country": "us",
+      "region": "mn",
+      "regionName": "Minnesota",
+      "website": "https://mn.gov/commerce/",
+      "websiteVerified": true,
+      "complaintUrl": "https://mn.gov/commerce/consumer/file-a-complaint/index3.jsp",
+      "complaintUrlVerified": false,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "651-539-1600",
+          "label": null,
+          "hours": null,
+          "verified": true
+        },
+        {
+          "number": "800-657-3602",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": [
+        "The Commerce complaint page covers 'more than 40 regulated industries' and does not name insurance, so it is marked unverified."
+      ],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://mn.gov/commerce/consumer/file-a-complaint/index3.jsp",
+          "title": "Minnesota Department of Commerce: complaints",
+          "status": "found",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-ms-insurance-department",
+      "kind": "state-regulator",
+      "name": "Mississippi Insurance Department",
+      "country": "us",
+      "region": "ms",
+      "regionName": "Mississippi",
+      "website": "https://www.mid.ms.gov/",
+      "websiteVerified": true,
+      "complaintUrl": "https://www.mid.ms.gov/mississippi-insurance-department/consumers/filing-an-online-complaint/",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "601-359-2453",
+          "label": null,
+          "hours": null,
+          "verified": true
+        },
+        {
+          "number": "800-562-2957",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": [],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://www.mid.ms.gov/mississippi-insurance-department/consumers/filing-an-online-complaint/",
+          "title": "Mississippi Insurance Department: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-mo-insurance-department",
+      "kind": "state-regulator",
+      "name": "Missouri Department of Commerce and Insurance",
+      "country": "us",
+      "region": "mo",
+      "regionName": "Missouri",
+      "website": "https://dci.mo.gov/",
+      "websiteVerified": true,
+      "complaintUrl": "https://insurance.mo.gov/consumers/complaints",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "800-726-7390",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": [],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://insurance.mo.gov/consumers/complaints",
+          "title": "Missouri Department of Commerce and Insurance: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-mt-insurance-department",
+      "kind": "state-regulator",
+      "name": "Montana Commissioner of Securities and Insurance",
+      "country": "us",
+      "region": "mt",
+      "regionName": "Montana",
+      "website": "https://csimt.gov/",
+      "websiteVerified": true,
+      "complaintUrl": "https://csimt.gov/insurance-complaints-fraud/",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "800-332-6148",
+          "label": null,
+          "hours": null,
+          "verified": true
+        },
+        {
+          "number": "406-444-2040",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": [],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://csimt.gov/insurance-complaints-fraud/",
+          "title": "Montana Commissioner of Securities and Insurance: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-ne-insurance-department",
+      "kind": "state-regulator",
+      "name": "Nebraska Department of Insurance",
+      "country": "us",
+      "region": "ne",
+      "regionName": "Nebraska",
+      "website": "https://doi.nebraska.gov/",
+      "websiteVerified": true,
+      "complaintUrl": "https://doi.nebraska.gov/filing-insurance-complaint",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "877-564-7323",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": ["The toll-free line is for calls from inside Nebraska."],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://doi.nebraska.gov/filing-insurance-complaint",
+          "title": "Nebraska Department of Insurance: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-nv-insurance-department",
+      "kind": "state-regulator",
+      "name": "Nevada Division of Insurance",
+      "country": "us",
+      "region": "nv",
+      "regionName": "Nevada",
+      "website": "https://doi.nv.gov/",
+      "websiteVerified": true,
+      "complaintUrl": "https://doi.nv.gov/Consumers/File-A-Complaint/",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "888-872-3234",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": ["Phone from the NAIC directory."],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://doi.nv.gov/Consumers/File-A-Complaint/",
+          "title": "Nevada Division of Insurance: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-nh-insurance-department",
+      "kind": "state-regulator",
+      "name": "New Hampshire Insurance Department",
+      "country": "us",
+      "region": "nh",
+      "regionName": "New Hampshire",
+      "website": "https://insurance.nh.gov/",
+      "websiteVerified": true,
+      "complaintUrl": "https://insurance.nh.gov/consumers/filing-complaint",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "800-852-3416",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": [],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://insurance.nh.gov/consumers/filing-complaint",
+          "title": "New Hampshire Insurance Department: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-nj-insurance-department",
+      "kind": "state-regulator",
+      "name": "New Jersey Department of Banking and Insurance",
+      "country": "us",
+      "region": "nj",
+      "regionName": "New Jersey",
+      "website": "https://www.nj.gov/dobi/",
+      "websiteVerified": true,
+      "complaintUrl": "https://www.nj.gov/dobi/consumer.htm",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "609-292-7272",
+          "label": null,
+          "hours": null,
+          "verified": true
+        },
+        {
+          "number": "800-446-7467",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": ["The page sends online complaints to the NAIC's complaint form for New Jersey."],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://www.nj.gov/dobi/consumer.htm",
+          "title": "New Jersey Department of Banking and Insurance: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-nm-insurance-department",
+      "kind": "state-regulator",
+      "name": "Office of Superintendent of Insurance",
+      "country": "us",
+      "region": "nm",
+      "regionName": "New Mexico",
+      "website": "https://www.osi.state.nm.us/",
+      "websiteVerified": true,
+      "complaintUrl": "https://www.osi.state.nm.us/en/consumers/complaints/",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "855-427-5674",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": ["Phone from the NAIC directory."],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://www.osi.state.nm.us/en/consumers/complaints/",
+          "title": "Office of Superintendent of Insurance: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-ny-insurance-department",
+      "kind": "state-regulator",
+      "name": "New York State Department of Financial Services",
+      "country": "us",
+      "region": "ny",
+      "regionName": "New York",
+      "website": "https://www.dfs.ny.gov/",
+      "websiteVerified": true,
+      "complaintUrl": "https://www.dfs.ny.gov/complaint",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "800-342-3736",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": ["Phone from the NAIC directory."],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://www.dfs.ny.gov/complaint",
+          "title": "New York State Department of Financial Services: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-nc-insurance-department",
+      "kind": "state-regulator",
+      "name": "North Carolina Department of Insurance",
+      "country": "us",
+      "region": "nc",
+      "regionName": "North Carolina",
+      "website": "https://www.ncdoi.gov/",
+      "websiteVerified": true,
+      "complaintUrl": "https://www.ncdoi.gov/assistance-or-file-complaint",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "855-408-1212",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": [],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://www.ncdoi.gov/assistance-or-file-complaint",
+          "title": "North Carolina Department of Insurance: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-nd-insurance-department",
+      "kind": "state-regulator",
+      "name": "North Dakota Insurance and Securities Department",
+      "country": "us",
+      "region": "nd",
+      "regionName": "North Dakota",
+      "website": "https://insurance.nd.gov/",
+      "websiteVerified": true,
+      "complaintUrl": "https://www.insurance.nd.gov/consumers/complaints",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "701-328-2440",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": [],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://www.insurance.nd.gov/consumers/complaints",
+          "title": "North Dakota Insurance and Securities Department: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-oh-insurance-department",
+      "kind": "state-regulator",
+      "name": "Ohio Department of Insurance",
+      "country": "us",
+      "region": "oh",
+      "regionName": "Ohio",
+      "website": "https://insurance.ohio.gov/",
+      "websiteVerified": true,
+      "complaintUrl": "https://gateway.insurance.ohio.gov/UI/ODI.CS.Public.UI/Complaint.mvc",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "800-686-1526",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": [],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://gateway.insurance.ohio.gov/UI/ODI.CS.Public.UI/Complaint.mvc",
+          "title": "Ohio Department of Insurance: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-ok-insurance-department",
+      "kind": "state-regulator",
+      "name": "Oklahoma Insurance Department",
+      "country": "us",
+      "region": "ok",
+      "regionName": "Oklahoma",
+      "website": "https://www.oid.ok.gov/",
+      "websiteVerified": true,
+      "complaintUrl": "https://www.oid.ok.gov/consumers/file-an-online-complaint",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "800-522-0071",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": [],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://www.oid.ok.gov/consumers/file-an-online-complaint",
+          "title": "Oklahoma Insurance Department: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-or-insurance-department",
+      "kind": "state-regulator",
+      "name": "Oregon Division of Financial Regulation",
+      "country": "us",
+      "region": "or",
+      "regionName": "Oregon",
+      "website": "https://dfr.oregon.gov/",
+      "websiteVerified": true,
+      "complaintUrl": "https://dfr.oregon.gov/help/complaints-licenses/Pages/file-complaint.aspx",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "888-877-4894",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": [],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://dfr.oregon.gov/help/complaints-licenses/Pages/file-complaint.aspx",
+          "title": "Oregon Division of Financial Regulation: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-pa-insurance-department",
+      "kind": "state-regulator",
+      "name": "Pennsylvania Insurance Department",
+      "country": "us",
+      "region": "pa",
+      "regionName": "Pennsylvania",
+      "website": "https://www.insurance.pa.gov/",
+      "websiteVerified": true,
+      "complaintUrl": "https://www.pa.gov/agencies/insurance/consumer-help-center/complaints-questions-help.html",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "877-881-6388",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": [],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://www.pa.gov/agencies/insurance/consumer-help-center/complaints-questions-help.html",
+          "title": "Pennsylvania Insurance Department: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-ri-insurance-department",
+      "kind": "state-regulator",
+      "name": "Rhode Island Division of Insurance",
+      "country": "us",
+      "region": "ri",
+      "regionName": "Rhode Island",
+      "website": "https://dbr.ri.gov/insurance",
+      "websiteVerified": true,
+      "complaintUrl": "https://dbr.ri.gov/insurance/consumers",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "401-462-9520",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": [
+        "The page says complaints can be filed online but shows no link. Health insurance complaints go to the Office of the Health Insurance Commissioner."
+      ],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://dbr.ri.gov/insurance/consumers",
+          "title": "Rhode Island Division of Insurance: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-sc-insurance-department",
+      "kind": "state-regulator",
+      "name": "South Carolina Department of Insurance",
+      "country": "us",
+      "region": "sc",
+      "regionName": "South Carolina",
+      "website": "https://doi.sc.gov/",
+      "websiteVerified": true,
+      "complaintUrl": "https://doi.sc.gov/Consumer",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "803-737-6180",
+          "label": null,
+          "hours": null,
+          "verified": true
+        },
+        {
+          "number": "800-768-3467",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": ["The page sends online complaints to the NAIC's complaint form for South Carolina."],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://doi.sc.gov/Consumer",
+          "title": "South Carolina Department of Insurance: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-sd-insurance-department",
+      "kind": "state-regulator",
+      "name": "South Dakota Division of Insurance",
+      "country": "us",
+      "region": "sd",
+      "regionName": "South Dakota",
+      "website": "https://dlr.sd.gov/insurance",
+      "websiteVerified": true,
+      "complaintUrl": "https://dlr.sd.gov/insurance/doi_complaint.aspx",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "605-773-3563",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": [],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://dlr.sd.gov/insurance/doi_complaint.aspx",
+          "title": "South Dakota Division of Insurance: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-tn-insurance-department",
+      "kind": "state-regulator",
+      "name": "Tennessee Department of Commerce and Insurance",
+      "country": "us",
+      "region": "tn",
+      "regionName": "Tennessee",
+      "website": "https://www.tn.gov/commerce/",
+      "websiteVerified": true,
+      "complaintUrl": "https://www.tn.gov/commerce/insurance/consumer-resources/file-a-complaint.html",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "615-741-2218",
+          "label": null,
+          "hours": null,
+          "verified": true
+        },
+        {
+          "number": "800-342-4029",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": ["Only for policies written in Tennessee."],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://www.tn.gov/commerce/insurance/consumer-resources/file-a-complaint.html",
+          "title": "Tennessee Department of Commerce and Insurance: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-tx-insurance-department",
+      "kind": "state-regulator",
+      "name": "Texas Department of Insurance",
+      "country": "us",
+      "region": "tx",
+      "regionName": "Texas",
+      "website": "https://www.tdi.texas.gov/",
+      "websiteVerified": true,
+      "complaintUrl": "https://www.tdi.texas.gov/consumer/complaint-home.html",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "800-252-3439",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": [],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://www.tdi.texas.gov/consumer/complaint-home.html",
+          "title": "Texas Department of Insurance: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-ut-insurance-department",
+      "kind": "state-regulator",
+      "name": "Utah Insurance Department",
+      "country": "us",
+      "region": "ut",
+      "regionName": "Utah",
+      "website": "https://insurance.utah.gov/",
+      "websiteVerified": true,
+      "complaintUrl": "https://www.insurance.utah.gov/complaints/",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "801-957-9200",
+          "label": null,
+          "hours": null,
+          "verified": true
+        },
+        {
+          "number": "800-439-3805",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": [],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://www.insurance.utah.gov/complaints/",
+          "title": "Utah Insurance Department: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-vt-insurance-department",
+      "kind": "state-regulator",
+      "name": "Vermont Department of Financial Regulation",
+      "country": "us",
+      "region": "vt",
+      "regionName": "Vermont",
+      "website": "https://dfr.vermont.gov/",
+      "websiteVerified": true,
+      "complaintUrl": "https://dfr.vermont.gov/consumers/file-complaint/insurance",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "802-828-3301",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": ["Main line from the NAIC directory; the complaint page shows no phone."],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://dfr.vermont.gov/consumers/file-complaint/insurance",
+          "title": "Vermont Department of Financial Regulation: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/publication-ins-ou-insurance-directory.pdf",
+          "title": "NAIC: directory of state insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-va-insurance-department",
+      "kind": "state-regulator",
+      "name": "Virginia Bureau of Insurance (State Corporation Commission)",
+      "country": "us",
+      "region": "va",
+      "regionName": "Virginia",
+      "website": "https://www.scc.virginia.gov/",
+      "websiteVerified": false,
+      "complaintUrl": "https://www.scc.virginia.gov/pages/File-an-Insurance-Complaint-(1)",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [],
+      "notes": ["The complaint page shows no phone."],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://www.scc.virginia.gov/pages/File-an-Insurance-Complaint-(1)",
+          "title": "Virginia Bureau of Insurance (State Corporation Commission): complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-wa-insurance-department",
+      "kind": "state-regulator",
+      "name": "Washington State Office of the Insurance Commissioner",
+      "country": "us",
+      "region": "wa",
+      "regionName": "Washington",
+      "website": "https://www.insurance.wa.gov/",
+      "websiteVerified": false,
+      "complaintUrl": "https://www.insurance.wa.gov/file-complaint-or-check-your-complaint-status",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "800-562-6900",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": ["Mon to Fri 8:30am to 4:30pm."],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://www.insurance.wa.gov/file-complaint-or-check-your-complaint-status",
+          "title": "Washington State Office of the Insurance Commissioner: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-wv-insurance-department",
+      "kind": "state-regulator",
+      "name": "West Virginia Offices of the Insurance Commissioner",
+      "country": "us",
+      "region": "wv",
+      "regionName": "West Virginia",
+      "website": "https://www.wvinsurance.gov/",
+      "websiteVerified": false,
+      "complaintUrl": "https://www.wvinsurance.gov/Consumer_Services",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "304-720-8580",
+          "label": null,
+          "hours": null,
+          "verified": true
+        },
+        {
+          "number": "888-879-9842",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": ["304-720-8580 is the property and casualty line."],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://www.wvinsurance.gov/Consumer_Services",
+          "title": "West Virginia Offices of the Insurance Commissioner: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-wi-insurance-department",
+      "kind": "state-regulator",
+      "name": "Wisconsin Office of the Commissioner of Insurance",
+      "country": "us",
+      "region": "wi",
+      "regionName": "Wisconsin",
+      "website": "https://oci.wi.gov/",
+      "websiteVerified": false,
+      "complaintUrl": "https://oci.wi.gov/Pages/Consumers/Filing-a-Complaint.aspx",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "800-236-8517",
+          "label": null,
+          "hours": null,
+          "verified": true
+        },
+        {
+          "number": "608-266-0103",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": ["800-236-8517 is for calls from inside Wisconsin."],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://oci.wi.gov/Pages/Consumers/Filing-a-Complaint.aspx",
+          "title": "Wisconsin Office of the Commissioner of Insurance: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "us-wy-insurance-department",
+      "kind": "state-regulator",
+      "name": "Wyoming Department of Insurance",
+      "country": "us",
+      "region": "wy",
+      "regionName": "Wyoming",
+      "website": "https://doi.wyo.gov/",
+      "websiteVerified": false,
+      "complaintUrl": "https://doi.wyo.gov/consumers",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [
+        {
+          "number": "307-777-7402",
+          "label": null,
+          "hours": null,
+          "verified": true
+        },
+        {
+          "number": "800-438-5768",
+          "label": null,
+          "hours": null,
+          "verified": true
+        }
+      ],
+      "notes": [],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://doi.wyo.gov/consumers",
+          "title": "Wyoming Department of Insurance: complaints",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "naic",
+      "kind": "association",
+      "name": "National Association of Insurance Commissioners (NAIC)",
+      "country": "us",
+      "region": null,
+      "regionName": null,
+      "website": "https://content.naic.org/",
+      "websiteVerified": true,
+      "complaintUrl": "https://content.naic.org/consumer/how-to-file-complaint",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": "https://content.naic.org/state-insurance-departments",
+      "phones": [],
+      "notes": [
+        "The NAIC does not take complaints. It says: 'Start by contacting the department of insurance in your state to submit a formal complaint.'",
+        "Its Consumer Insurance Search (CIS) looks up companies, licences and complaint counts: https://content.naic.org/cis_consumer_information.htm"
+      ],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://content.naic.org/consumer/how-to-file-complaint",
+          "title": "NAIC: how to file a complaint",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/state-insurance-departments",
+          "title": "NAIC: insurance departments",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/research-actuarial-property-casualty-market-share.pdf",
+          "title": "NAIC: 2025 top 25 property and casualty groups by countrywide premium",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "fr-acpr",
+      "kind": "national-regulator",
+      "name": "Autorité de contrôle prudentiel et de résolution (ACPR)",
+      "country": "fr",
+      "region": null,
+      "regionName": null,
+      "website": "https://acpr.banque-france.fr/",
+      "websiteVerified": true,
+      "complaintUrl": "https://acpr.banque-france.fr/en/particuliers/vos-moyens-daction/how-submit-complaint",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": "https://www.abe-infoservice.fr/en/node/28086",
+      "phones": [
+        {
+          "number": "34 14",
+          "label": "Banque de France",
+          "hours": "8am to 6pm",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Complain to the insurer first, then to its mediator. The ACPR acts on breaches of the law, not on single disputes.",
+        "General help: Assurance Banque Epargne Info Service, https://www.abe-infoservice.fr/en/node/28086"
+      ],
+      "timeLimits": [
+        {
+          "text": "The insurer must acknowledge a complaint within 10 working days and reply within two months.",
+          "source": "https://acpr.banque-france.fr/en/particuliers/vos-moyens-daction/how-submit-complaint"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://acpr.banque-france.fr/en/particuliers/vos-moyens-daction/how-submit-complaint",
+          "title": "ACPR: how to submit a complaint",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "de-bafin",
+      "kind": "national-regulator",
+      "name": "Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin)",
+      "country": "de",
+      "region": null,
+      "regionName": null,
+      "website": "https://www.bafin.de/",
+      "websiteVerified": true,
+      "complaintUrl": "https://bafin.de/EN/Verbraucher/BeschwerdenStreitschlichtung/BeiBaFinbeschweren/BeiBaFinbeschweren_node_en.html",
+      "complaintUrlVerified": false,
+      "consumerHelpUrl": null,
+      "phones": [],
+      "notes": [
+        "Complaints to BaFin are free. The insurance ombudsman (Versicherungsombudsmann) can be asked whether or not you complained to BaFin; its address was not checked."
+      ],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://www.bafin.de/EN/Verbraucher/BeschwerdenStreitschlichtung/BeiBaFinbeschweren/BeiBaFinbeschweren_versicherungsvermittler_artikel_en.html",
+          "title": "BaFin: complaints about insurance intermediaries",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://bafin.de/EN/Verbraucher/BeschwerdenStreitschlichtung/BeiBaFinbeschweren/BeiBaFinbeschweren_node_en.html",
+          "title": "BaFin: submitting a complaint",
+          "status": "found",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "es-dgsfp",
+      "kind": "national-regulator",
+      "name": "Dirección General de Seguros y Fondos de Pensiones (DGSFP)",
+      "country": "es",
+      "region": null,
+      "regionName": null,
+      "website": "https://www.dgsfp.mineco.es/",
+      "websiteVerified": false,
+      "complaintUrl": null,
+      "complaintUrlVerified": false,
+      "consumerHelpUrl": null,
+      "phones": [],
+      "notes": [
+        "The Banco de España says insurance complaints go to the DGSFP's own complaints service, not to the bank. The DGSFP's complaint page was not read."
+      ],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://www.bde.es/wbe/es/punto-informacion/contenidos/gestiones/reclamaciones/direccion-general-seguros-y-fondos-pensiones.html",
+          "title": "Banco de España: the DGSFP",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "it-ivass",
+      "kind": "national-regulator",
+      "name": "Istituto per la Vigilanza sulle Assicurazioni (IVASS)",
+      "country": "it",
+      "region": null,
+      "regionName": null,
+      "website": "https://www.ivass.it/",
+      "websiteVerified": false,
+      "complaintUrl": null,
+      "complaintUrlVerified": false,
+      "consumerHelpUrl": null,
+      "phones": [],
+      "notes": [
+        "Not checked in this run: no IVASS page could be read. Italy also has an insurance arbitrator (Arbitro Assicurativo)."
+      ],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/tutela-del-consumatore/assicurazioni/arbitro-assicurativo",
+          "title": "Ministero delle Imprese: Arbitro Assicurativo",
+          "status": "found",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "br-susep",
+      "kind": "national-regulator",
+      "name": "Superintendência de Seguros Privados (SUSEP)",
+      "country": "br",
+      "region": null,
+      "regionName": null,
+      "website": "https://www.gov.br/susep/",
+      "websiteVerified": true,
+      "complaintUrl": "https://www.consumidor.gov.br/",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": null,
+      "phones": [],
+      "notes": [
+        "Go first to the insurer's customer service (SAC), then its ombudsman (Ouvidoria), then consumidor.gov.br (Circular Susep 643/2021), then the courts."
+      ],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://www.gov.br/susep/pt-br/canais_atendimento/ouvidoria2/perguntas-frequentes-no-fala.br",
+          "title": "SUSEP: Fala.BR questions",
+          "status": "read",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "ae-cbuae",
+      "kind": "national-regulator",
+      "name": "Central Bank of the UAE (CBUAE)",
+      "country": "ae",
+      "region": null,
+      "regionName": null,
+      "website": "https://www.centralbank.ae/",
+      "websiteVerified": false,
+      "complaintUrl": "https://u.ae/en/information-and-services/finance-and-investment/raising-complaints-against-financial-institutions-and-insurance-companies",
+      "complaintUrlVerified": true,
+      "consumerHelpUrl": "https://www.sanadak.gov.ae/en/about",
+      "phones": [],
+      "notes": [
+        "The CBUAE regulates insurance. Complain to the insurer first; then Sanadak, the CBUAE's free complaints unit, https://www.sanadak.gov.ae/en/about"
+      ],
+      "timeLimits": [
+        {
+          "text": "Wait 30 calendar days after complaining to the insurer before you go to Sanadak.",
+          "source": "https://u.ae/en/information-and-services/finance-and-investment/raising-complaints-against-financial-institutions-and-insurance-companies"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://u.ae/en/information-and-services/finance-and-investment/raising-complaints-against-financial-institutions-and-insurance-companies",
+          "title": "UAE government: complaints against financial institutions and insurers",
+          "status": "read",
+          "checked": "2026-11-21"
+        },
+        {
+          "url": "https://www.sanadak.gov.ae/en/about",
+          "title": "Sanadak: about",
+          "status": "found",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    },
+    {
+      "id": "cn-nfra",
+      "kind": "national-regulator",
+      "name": "National Financial Regulatory Administration (NFRA)",
+      "country": "cn",
+      "region": null,
+      "regionName": null,
+      "website": null,
+      "websiteVerified": false,
+      "complaintUrl": null,
+      "complaintUrlVerified": false,
+      "consumerHelpUrl": null,
+      "phones": [],
+      "notes": [
+        "Not checked in this run: no NFRA page could be read. Its website, complaint channel and hotline are left empty until they are."
+      ],
+      "timeLimits": [],
+      "sources": [
+        {
+          "url": "https://www.csrc.gov.cn/csrc/c100028/c7490126/content.shtml",
+          "title": "NFRA, PBOC and CSRC joint notice on financial consumer protection",
+          "status": "found",
+          "checked": "2026-11-21"
+        }
+      ],
+      "checked": "2026-11-21",
+      "nextCheck": "2027-02-19"
+    }
+  ]
+}

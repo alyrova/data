@@ -1,0 +1,1242 @@
+{
+  "version": "2026.11.20-5",
+  "country": "it",
+  "name": "Italy",
+  "localName": "Italia",
+  "region": "europe",
+  "eu": true,
+  "languages": ["it"],
+  "checked": "2026-11-20",
+  "levels": [
+    {
+      "level": "national",
+      "localName": "Stato",
+      "holds": [
+        "tax code (codice fiscale), VAT numbers and national taxes (Agenzia delle Entrate)",
+        "the national population register, ANPR (Ministero dell'Interno), fed by each Comune",
+        "passports, issued by the Questura (Polizia di Stato); consulates issue them abroad",
+        "residence permits for foreign citizens (Questura)",
+        "driving licences and vehicle documents (Motorizzazione civile, Ministero delle Infrastrutture e dei Trasporti)",
+        "the vehicle ownership register, PRA (ACI)",
+        "pensions, benefits and social security contributions (INPS)",
+        "insurance for accidents at work (INAIL)",
+        "the health card (tessera sanitaria), issued through the Sistema Tessera Sanitaria",
+        "land and building records (catasto) and the property registers (Agenzia delle Entrate)",
+        "criminal record certificates (casellario giudiziale) and the courts (Ministero della Giustizia)",
+        "citizenship decisions (Ministero dell'Interno)",
+        "digital identity: SPID and the electronic identity card (CIE)",
+        "rules and prices for electricity, gas, water and waste, set by the national regulator ARERA",
+        "electricity and gas: sold by supply companies that each household chooses on an open market; local network companies deliver them"
+      ]
+    },
+    {
+      "level": "region",
+      "localName": "Regione",
+      "holds": [
+        "the regional health service: family doctor registration, bookings (CUP), local health units (ASL) and hospitals",
+        "the regional electronic health record (Fascicolo Sanitario Elettronico)",
+        "the regional car tax (bollo auto)",
+        "the regional share of income tax (addizionale regionale IRPEF)",
+        "job centres (centri per l'impiego) and job training",
+        "regional trains and buses",
+        "study grants for university students",
+        "in Trentino-Alto Adige/Südtirol the two autonomous provinces, Trento and Bolzano, do most of this work"
+      ]
+    },
+    {
+      "level": "county",
+      "localName": "Provincia or Città metropolitana",
+      "holds": [
+        "provincial roads and upper secondary school buildings",
+        "some environmental permits",
+        "State offices are set up by province: Prefettura, Questura (passports and residence permits), Motorizzazione civile, tax and land registry offices, courts",
+        "the Camera di Commercio, which keeps the company register (Registro delle Imprese)",
+        "the 14 metropolitan cities (città metropolitane) take the place of the province around the largest cities"
+      ]
+    },
+    {
+      "level": "city",
+      "localName": "Comune",
+      "holds": [
+        "the register of residents (anagrafe): residence, family status and address changes",
+        "civil status records (stato civile): births, marriages, civil unions and deaths",
+        "the electronic identity card (CIE): the Comune takes the request; the Ministero dell'Interno issues the card",
+        "electoral rolls and the voter card (tessera elettorale)",
+        "local taxes: property tax (IMU) and waste tax (TARI)",
+        "waste collection, run by the Comune or a company it appoints, and paid through TARI",
+        "water and sewerage: one operator for each local area (ambito territoriale ottimale), often a publicly owned company",
+        "building permits (SUE) and business permits (SUAP)",
+        "local police, nurseries, school meals and local social services",
+        "cemeteries"
+      ]
+    }
+  ],
+  "registries": [
+    {
+      "id": "it-anpr",
+      "name": "National Resident Population Register (ANPR)",
+      "localName": "Anagrafe Nazionale della Popolazione Residente (ANPR)",
+      "kind": "civil",
+      "holds": "The single national register of residents, run by the Ministero dell'Interno and fed by every Comune. Residents can see their data, download registry certificates and report a change of residence online.",
+      "url": "https://www.anagrafenazionale.interno.it/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-19",
+      "types": ["civil-registry"]
+    },
+    {
+      "id": "it-cie",
+      "name": "Ministry of the Interior, Electronic Identity Card (CIE)",
+      "localName": "Ministero dell'Interno, Carta d'Identità Elettronica (CIE)",
+      "kind": "identity",
+      "holds": "The electronic identity card. The Comune takes the request; the Ministero dell'Interno issues the card, made by the Istituto Poligrafico e Zecca dello Stato. The card also works as a digital identity (Entra con CIE).",
+      "url": "https://www.cartaidentita.interno.gov.it/en/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-19",
+      "types": ["identity-documents"]
+    },
+    {
+      "id": "it-agenzia-entrate",
+      "name": "Revenue Agency",
+      "localName": "Agenzia delle Entrate",
+      "kind": "tax",
+      "holds": "Tax codes (codice fiscale), VAT numbers (partita IVA), tax returns, the personal tax file (cassetto fiscale) and the registration of contracts such as leases.",
+      "url": "https://www.agenziaentrate.gov.it/portale/home",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-19",
+      "types": ["tax-authority"]
+    },
+    {
+      "id": "it-sistema-ts",
+      "name": "Health Card System",
+      "localName": "Sistema Tessera Sanitaria",
+      "kind": "health",
+      "holds": "The health card (tessera sanitaria), which also shows the tax code and serves as the European Health Insurance Card. Also electronic prescriptions and health expenses for tax returns. Run by the Ministero dell'Economia e delle Finanze.",
+      "url": "https://sistemats1.sanita.finanze.it/portale/it/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-19",
+      "types": []
+    },
+    {
+      "id": "it-spid",
+      "name": "Public Digital Identity System (SPID)",
+      "localName": "Sistema Pubblico di Identità Digitale (SPID)",
+      "kind": "identity",
+      "holds": "Digital identity for logging in to public and private online services. The Agenzia per l'Italia Digitale (AgID) sets the rules and accredits the identity providers that issue SPID.",
+      "url": "https://spid.gov.it/en",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-19",
+      "types": []
+    },
+    {
+      "id": "it-io",
+      "name": "IO, the public services app",
+      "localName": "IO, l'app dei servizi pubblici",
+      "kind": "portal",
+      "holds": "The State's app for messages, deadlines and payments from public bodies, and for digital versions of some documents. Run by PagoPA S.p.A., a State-owned company set up by law.",
+      "url": "https://ioapp.it/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-19",
+      "types": []
+    },
+    {
+      "id": "it-pagopa",
+      "name": "pagoPA",
+      "localName": "pagoPA",
+      "kind": "money",
+      "holds": "The national platform for payments to public bodies: taxes, fines, fees and school costs. Run by PagoPA S.p.A., a State-owned company set up by law.",
+      "url": "https://www.pagopa.gov.it/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-19",
+      "types": []
+    },
+    {
+      "id": "it-passaporto",
+      "name": "State Police, passports",
+      "localName": "Polizia di Stato, passaporto",
+      "kind": "identity",
+      "holds": "Passports. The Questura (Polizia di Stato) issues them in Italy; appointments are booked online through the Agenda Passaporti. Consulates issue them abroad.",
+      "url": "https://www.poliziadistato.it/articolo/il-rilascio",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-19",
+      "types": ["identity-documents"]
+    },
+    {
+      "id": "it-patente",
+      "name": "Ministry of Infrastructure and Transport, Il Portale dell'Automobilista",
+      "localName": "Ministero delle Infrastrutture e dei Trasporti, Il Portale dell'Automobilista",
+      "kind": "drive",
+      "holds": "Driving licences, licence points and vehicle documents, handled by the Motorizzazione civile offices. The portal shows a driver's licence data, points balance and vehicle checks.",
+      "url": "https://www.ilportaledellautomobilista.it/web/portale-automobilista/la-patente-di-guida",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-19",
+      "types": ["driving-licensing"]
+    },
+    {
+      "id": "it-pra",
+      "name": "Automobile Club d'Italia, Public Vehicle Register (PRA)",
+      "localName": "Automobile Club d'Italia (ACI), Pubblico Registro Automobilistico (PRA)",
+      "kind": "drive",
+      "holds": "The register of vehicle ownership: who owns each vehicle, transfers of ownership, liens and mortgages. ACI, a public body, keeps it by law.",
+      "url": "https://aci.gov.it/servizi/pratiche-auto/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-19",
+      "types": ["vehicle-registry"]
+    },
+    {
+      "id": "it-inps",
+      "name": "National Social Security Institute (INPS)",
+      "localName": "Istituto Nazionale della Previdenza Sociale (INPS)",
+      "kind": "work",
+      "holds": "Pension contributions and pensions, unemployment and family benefits, sick pay and parental leave, and the ISEE means test.",
+      "url": "https://www.inps.it/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-19",
+      "types": ["social-security"]
+    },
+    {
+      "id": "it-inail",
+      "name": "National Institute for Insurance against Accidents at Work (INAIL)",
+      "localName": "Istituto Nazionale per l'Assicurazione contro gli Infortuni sul Lavoro (INAIL)",
+      "kind": "work",
+      "holds": "Compulsory insurance for accidents at work and work-related illness; employer registration and claims.",
+      "url": "https://www.inail.it/portale/it.html",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-19",
+      "types": ["social-security"]
+    },
+    {
+      "id": "it-registro-imprese",
+      "name": "Company Register (Chambers of Commerce)",
+      "localName": "Registro delle Imprese (Camere di Commercio)",
+      "kind": "company",
+      "holds": "The public register of all companies and sole traders, kept by the Chambers of Commerce by law. InfoCamere, the Chambers' own IT company, runs the national portal and issues company extracts (visura).",
+      "url": "https://www.registroimprese.it/it-IT/web/guest/il-registro-imprese",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-19",
+      "types": ["business-registry"]
+    },
+    {
+      "id": "it-inipec",
+      "name": "National Index of Certified E-mail Addresses (INI-PEC)",
+      "localName": "Indice Nazionale degli Indirizzi di Posta Elettronica Certificata (INI-PEC)",
+      "kind": "company",
+      "holds": "The public index of certified e-mail (PEC) addresses of companies and registered professionals. Set up by the ministry for enterprise and run with InfoCamere.",
+      "url": "https://www.inipec.gov.it/web/guest/come-funziona-ini-pec",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-19",
+      "types": []
+    },
+    {
+      "id": "it-istat",
+      "name": "National Institute of Statistics (Istat)",
+      "localName": "Istituto Nazionale di Statistica (Istat)",
+      "kind": "standard",
+      "holds": "Official statistics, the population census, and the official codes for regions, provinces and municipalities.",
+      "url": "https://www.istat.it/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-19",
+      "types": []
+    },
+    {
+      "id": "it-centrale-rischi",
+      "name": "Bank of Italy, Central Credit Register",
+      "localName": "Banca d'Italia, Centrale dei Rischi",
+      "kind": "money",
+      "holds": "The record of what people and companies owe to banks and financial companies. Anyone can ask to see their own data free of charge.",
+      "url": "https://www.bancaditalia.it/servizi-cittadino/servizi/accesso-cr/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-19",
+      "types": []
+    },
+    {
+      "id": "it-poste",
+      "name": "Poste Italiane",
+      "localName": "Poste Italiane",
+      "kind": "post",
+      "holds": "The postal service. Poste Italiane is a listed company controlled by the State and is the appointed provider of the universal postal service. Post offices also take payments and offer some public services.",
+      "url": "https://www.poste.it/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-19",
+      "types": ["postal-service"]
+    },
+    {
+      "id": "it-salute",
+      "name": "Ministry of Health",
+      "localName": "Ministero della Salute",
+      "kind": "health",
+      "holds": "National health rules and the basic levels of care that every region must give. The regions run the health service itself.",
+      "url": "https://www.salute.gov.it/",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-19",
+      "types": ["health-cover", "food-safety", "animal-health"],
+      "typesNote": "The Ministry of Health runs the national health service and is the national authority for food safety and veterinary public health."
+    },
+    {
+      "id": "it-fse",
+      "name": "Electronic Health Record (national portal)",
+      "localName": "Fascicolo Sanitario Elettronico (FSE)",
+      "kind": "health",
+      "holds": "A person's health history online: reports, prescriptions, vaccinations and hospital letters. Each region or autonomous province runs its own record; the national portal points to them.",
+      "url": "https://www.fascicolosanitario.gov.it/portale/home",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-19",
+      "types": []
+    },
+    {
+      "id": "it-catasto",
+      "name": "Revenue Agency, land and building register (catasto)",
+      "localName": "Agenzia delle Entrate, catasto e pubblicità immobiliare",
+      "kind": "property",
+      "holds": "The land and building register (catasto) and the property registers that record ownership and mortgages. In the autonomous provinces of Trento and Bolzano the provinces keep the catasto and the land book.",
+      "url": "https://www.agenziaentrate.gov.it/portale/schede/fabbricatiterreni/visura-catastale/risultanze-catastali-cittadini",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-19",
+      "types": ["land-registry"]
+    },
+    {
+      "id": "it-giustizia",
+      "name": "Ministry of Justice",
+      "localName": "Ministero della Giustizia",
+      "kind": "civil",
+      "holds": "Criminal record certificates (casellario giudiziale), the courts and their records, and oversight of notaries.",
+      "url": "https://www.giustizia.it/giustizia/it/mg_3_3_2.page",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-19",
+      "types": ["courts"]
+    },
+    {
+      "id": "it-elezioni",
+      "name": "Ministry of the Interior, elections",
+      "localName": "Ministero dell'Interno, Dipartimento per gli Affari Interni e Territoriali (servizi elettorali)",
+      "kind": "vote",
+      "holds": "Runs national elections and referendums and publishes the results. Each Comune keeps its own electoral roll and issues the voter card.",
+      "url": "https://dait.interno.gov.it/elezioni",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-19",
+      "types": ["election-body"]
+    },
+    {
+      "id": "it-enac",
+      "name": "Ente Nazionale per l'Aviazione Civile (ENAC), pilots",
+      "localName": "Ente Nazionale per l'Aviazione Civile (ENAC), pilots",
+      "kind": "aviation",
+      "holds": "The national civil aviation authority. It licenses pilots and other flight crew under the European rules.",
+      "url": "https://www.enac.gov.it/sicurezza-aerea/certificazione-del-personale/personale-di-volo/piloti/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["ENAC"],
+      "types": ["aviation-safety", "travel-consumer-protection"],
+      "typesNote": "ENAC enforces air passenger rights in Italy."
+    },
+    {
+      "id": "it-enac-registro",
+      "name": "ENAC, Registro Aeronautico Nazionale (aircraft register)",
+      "localName": "ENAC, Registro Aeronautico Nazionale (aircraft register)",
+      "kind": "aviation",
+      "holds": "The national register of aircraft: registration (immatricolazione) and changes of ownership.",
+      "url": "https://www.enac.gov.it/sicurezza-aerea/aeronavigabilita-iniziale/registro-aeromobili/immatricolazione-di-aeromobili/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": []
+    },
+    {
+      "id": "it-enac-droni",
+      "name": "ENAC, drone operator registration",
+      "localName": "ENAC, drone operator registration",
+      "kind": "aviation",
+      "holds": "Registration of drone (UAS) operators under the European rules. ENAC's pages point to the d-flight platform for the registration itself.",
+      "url": "https://www.enac.gov.it/sicurezza-aerea/droni/categoria-specifica-specific-category/registrazione-degli-operatori/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": []
+    },
+    {
+      "id": "it-aeci",
+      "name": "Aero Club d'Italia (AeCI)",
+      "localName": "Aero Club d'Italia (AeCI)",
+      "kind": "aviation",
+      "holds": "The Italian national aero club, a public body (ente pubblico). It is named in the rules for light and sport flying (volo da diporto o sportivo, VDS), which include hang gliders and paragliders. We have not yet read those rules on an official page.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["AeCI", "Aero Club d'Italia"],
+      "types": []
+    },
+    {
+      "id": "it-mit-nautica",
+      "name": "Ministero delle infrastrutture e dei trasporti, patente nautica",
+      "localName": "Ministero delle infrastrutture e dei trasporti, patente nautica",
+      "kind": "maritime",
+      "holds": "The ministry's page on getting a boating licence (patente nautica). Which local office issues it, the Motorizzazione civile or the harbour office (Capitaneria di porto), is not yet read.",
+      "url": "https://mit.gov.it/node/2658",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["patente nautica"],
+      "types": ["maritime-authority"]
+    },
+    {
+      "id": "it-banca-italia",
+      "name": "Banca d'Italia",
+      "localName": "Banca d'Italia",
+      "kind": "money",
+      "holds": "The central bank, within the euro system. It supervises banks and other lenders for stability, and keeps the credit register (Centrale dei Rischi).",
+      "url": "https://www.bancaditalia.it/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["Bankitalia"],
+      "matters": ["banking", "consumer-finance"],
+      "types": ["central-bank", "banking-supervisor", "consumer-finance-regulator"]
+    },
+    {
+      "id": "it-consob",
+      "name": "Commissione Nazionale per le Società e la Borsa (CONSOB)",
+      "localName": "Commissione Nazionale per le Società e la Borsa (CONSOB)",
+      "kind": "securities",
+      "holds": "Supervises securities markets and the fair conduct and transparency of financial intermediaries.",
+      "url": "https://www.consob.it/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["CONSOB"],
+      "types": ["securities-regulator"]
+    },
+    {
+      "id": "it-ivass",
+      "name": "Istituto per la Vigilanza sulle Assicurazioni (IVASS)",
+      "localName": "Istituto per la Vigilanza sulle Assicurazioni (IVASS)",
+      "kind": "insurance",
+      "holds": "Supervises insurance companies and intermediaries, for stability and transparency.",
+      "url": "https://www.ivass.it/",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["IVASS"],
+      "types": ["insurance-supervisor"]
+    },
+    {
+      "id": "it-covip",
+      "name": "Commissione di Vigilanza sui Fondi Pensione (COVIP)",
+      "localName": "Commissione di Vigilanza sui Fondi Pensione (COVIP)",
+      "kind": "work",
+      "holds": "Supervises pension funds.",
+      "url": "https://www.covip.it/",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["COVIP"],
+      "matters": ["benefits-pensions"],
+      "types": ["pensions-regulator"]
+    },
+    {
+      "id": "it-agcm",
+      "name": "Autorità Garante della Concorrenza e del Mercato (AGCM)",
+      "localName": "Autorità Garante della Concorrenza e del Mercato (AGCM)",
+      "kind": "competition",
+      "holds": "The competition authority. It also enforces consumer protection rules on unfair commercial practices.",
+      "url": "https://www.agcm.it/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["Antitrust", "AGCM"],
+      "matters": ["competition", "consumer-protection"],
+      "types": ["competition-authority", "consumer-protection"]
+    },
+    {
+      "id": "it-garante-privacy",
+      "name": "Garante per la protezione dei dati personali",
+      "localName": "Garante per la protezione dei dati personali",
+      "kind": "data-protection",
+      "holds": "The data protection authority.",
+      "url": "https://www.garanteprivacy.it/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "aliases": ["Garante privacy"],
+      "types": ["data-protection"]
+    },
+    {
+      "id": "it-agcom",
+      "name": "Autorità per le Garanzie nelle Comunicazioni (AGCOM)",
+      "localName": "Autorità per le Garanzie nelle Comunicazioni (AGCOM)",
+      "kind": "telecoms",
+      "holds": "Regulates telecoms, broadcasting and post.",
+      "url": "https://www.agcom.it/",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["AGCOM"],
+      "types": ["telecoms-regulator"]
+    },
+    {
+      "id": "it-arera",
+      "name": "Autorità di Regolazione per Energia Reti e Ambiente (ARERA)",
+      "localName": "Autorità di Regolazione per Energia Reti e Ambiente (ARERA)",
+      "kind": "energy",
+      "holds": "Regulates electricity, gas, water and waste services, including rules and some prices.",
+      "url": "https://www.arera.it/",
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "aliases": ["ARERA"],
+      "types": ["energy-regulator"]
+    },
+    {
+      "id": "it-normattiva",
+      "name": "Normattiva",
+      "localName": "Normattiva",
+      "kind": "law",
+      "holds": "The official public database of Italian laws in force.",
+      "url": "https://www.normattiva.it/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["official-journal"]
+    },
+    {
+      "id": "it-abf",
+      "name": "Arbitro Bancario Finanziario (ABF)",
+      "localName": "Arbitro Bancario Finanziario (ABF)",
+      "kind": "money",
+      "holds": "Financial ombudsman or complaints body: Settles complaints between customers and banks, insurers or other financial firms.",
+      "url": "https://www.bancaditalia.it/compiti/tutela-educazione/abf/index.html",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["financial-ombudsman"],
+      "source": "Found: search result.",
+      "matters": ["consumer-finance"]
+    },
+    {
+      "id": "it-adm",
+      "name": "Agenzia delle Dogane e dei Monopoli (ADM)",
+      "localName": "Agenzia delle Dogane e dei Monopoli (ADM)",
+      "kind": "tax",
+      "holds": "Customs authority: Controls goods crossing the border and collects duties.",
+      "url": "https://adm.gov.it/portale/en/libro-blu-2020",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["customs-authority"],
+      "source": "Found: search result; home page not seen.",
+      "matters": ["business-tax"]
+    },
+    {
+      "id": "it-inl",
+      "name": "Ispettorato Nazionale del Lavoro (INL)",
+      "localName": "Ispettorato Nazionale del Lavoro (INL)",
+      "kind": "work",
+      "holds": "Labour authority or inspectorate: Enforces pay, hours and workplace safety rules.",
+      "url": "https://www.ispettorato.gov.it/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["labour-inspectorate"],
+      "source": "Found: a page on ispettorato.gov.it in a search result.",
+      "matters": ["employ-people"]
+    },
+    {
+      "id": "it-acn",
+      "name": "Agenzia per la Cybersicurezza Nazionale (ACN)",
+      "localName": "Agenzia per la Cybersicurezza Nazionale (ACN)",
+      "kind": "public-safety",
+      "holds": "National cyber security agency: Warns the public about online threats and takes reports of cyber incidents.",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "checked": "2026-11-20",
+      "types": ["cyber-security-agency"],
+      "source": "Named only: no page on its own site in search results."
+    },
+    {
+      "id": "it-aifa",
+      "name": "Agenzia Italiana del Farmaco (AIFA)",
+      "localName": "Agenzia Italiana del Farmaco (AIFA)",
+      "kind": "health",
+      "holds": "Medicines regulator: Approves medicines and medical devices and watches their safety.",
+      "url": "https://www.aifa.gov.it/en/l-agenzia",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "types": ["medicines-regulator"],
+      "source": "Found: search result."
+    },
+    {
+      "id": "it-infocamere",
+      "name": "InfoCamere S.C.p.A.",
+      "localName": "InfoCamere S.C.p.A.",
+      "kind": "company",
+      "holds": "Register operator (chambers of commerce).",
+      "url": "https://www.infocamere.it/",
+      "verified": false,
+      "found": true,
+      "checked": "2026-11-20",
+      "source": "Found: named by the research run \"structure-studio\" on 2026-11-20, from https://intranet.infocamere.it/en/web/ic-home/accesso-alle-banche-dati. The page itself was not opened for this entry."
+    }
+  ],
+  "requirements": [
+    {
+      "activity": "fly",
+      "agency": "ENAC (Ente Nazionale per l'Aviazione Civile)",
+      "url": "https://www.enac.gov.it/sicurezza-aerea/certificazione-del-personale/personale-di-volo/piloti/",
+      "verified": false,
+      "found": true,
+      "summary": null,
+      "status": "outline",
+      "checked": "2026-11-20",
+      "authority": "it-enac"
+    },
+    {
+      "activity": "register-aircraft",
+      "agency": "ENAC, Registro Aeronautico Nazionale",
+      "url": "https://www.enac.gov.it/sicurezza-aerea/aeronavigabilita-iniziale/registro-aeromobili/immatricolazione-di-aeromobili/",
+      "verified": false,
+      "found": true,
+      "summary": null,
+      "status": "outline",
+      "checked": "2026-11-20",
+      "authority": "it-enac-registro"
+    },
+    {
+      "activity": "fly-drone",
+      "agency": "ENAC, with registration on the d-flight platform",
+      "url": "https://www.enac.gov.it/sicurezza-aerea/droni/categoria-specifica-specific-category/registrazione-degli-operatori/",
+      "verified": false,
+      "found": true,
+      "summary": null,
+      "status": "outline",
+      "checked": "2026-11-20",
+      "authority": "it-enac-droni"
+    },
+    {
+      "activity": "paraglide",
+      "agency": "Aero Club d'Italia (VDS certificate), as we understand the rules",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "summary": null,
+      "status": "outline",
+      "checked": "2026-11-20",
+      "authority": "it-aeci",
+      "note": "Hang gliders and paragliders fall under the rules for volo da diporto o sportivo (VDS), DPR 133/2010. Not yet read on an official page."
+    },
+    {
+      "activity": "boat",
+      "agency": "Ministero delle infrastrutture e dei trasporti (patente nautica)",
+      "url": "https://mit.gov.it/node/2658",
+      "verified": false,
+      "found": true,
+      "summary": null,
+      "status": "outline",
+      "checked": "2026-11-20",
+      "authority": "it-mit-nautica"
+    },
+    {
+      "activity": "sail",
+      "agency": "Ministero delle infrastrutture e dei trasporti (patente nautica, where one is needed)",
+      "url": "https://mit.gov.it/node/2658",
+      "verified": false,
+      "found": true,
+      "summary": null,
+      "status": "outline",
+      "checked": "2026-11-20",
+      "authority": "it-mit-nautica"
+    },
+    {
+      "activity": "dive",
+      "agency": "Not named yet: we have not found a national licensing office",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "summary": null,
+      "status": "outline",
+      "checked": "2026-11-20",
+      "note": "Marine protected areas may set their own rules for divers; not researched yet."
+    },
+    {
+      "activity": "climb",
+      "agency": "Not named yet: we have not found a national licensing office",
+      "url": null,
+      "verified": false,
+      "found": false,
+      "summary": null,
+      "status": "outline",
+      "checked": "2026-11-20"
+    }
+  ],
+  "legal": {
+    "status": "researched",
+    "checked": "2026-11-20",
+    "system": "civil law",
+    "systemNote": "The European e-Justice Portal says Italy's system is based on the civil law.",
+    "government": "A parliamentary republic with a President of the Republic, a two-chamber Parliament and a government led by the President of the Council of Ministers. Not yet checked on an official page.",
+    "constitution": "Costituzione della Repubblica Italiana.",
+    "courts": [
+      "Ordinary courts: justices of the peace (giudici di pace) and tribunals (tribunali) at first instance; courts of appeal (corti d'appello); the Supreme Court of Cassation (Corte di cassazione), which reviews errors of law.",
+      "Administrative courts: regional administrative courts (TAR) and the Council of State (Consiglio di Stato).",
+      "The Court of Auditors (Corte dei conti) handles public accounts.",
+      "The Consiglio Superiore della Magistratura oversees judges' careers and discipline.",
+      "The Constitutional Court (Corte costituzionale): not yet read on an official page."
+    ],
+    "lawsPublishedIn": {
+      "name": "Gazzetta Ufficiale; laws in force on Normattiva",
+      "url": "https://www.normattiva.it/",
+      "verified": false,
+      "found": true
+    },
+    "sources": [
+      {
+        "title": "National justice systems: Italy (European e-Justice Portal)",
+        "url": "https://e-justice.europa.eu/topics/taking-legal-action/legal-systems-eu-and-national/national-justice-systems/it_en",
+        "verified": false,
+        "found": true
+      }
+    ]
+  },
+  "culture": {
+    "status": "outline",
+    "checked": "2026-11-20",
+    "items": [
+      {
+        "topic": "everyday-rules",
+        "text": "Carry photo ID: police can ask for it at any time. Some towns fine people for sitting on monument steps, and many, including Florence and Rome, forbid entering or bathing in public fountains. Buying from unlicensed street sellers is illegal and can be fined.",
+        "source": {
+          "title": "Italy travel advice: safety and security (GOV.UK)",
+          "url": "https://gov.uk/foreign-travel-advice/italy/safety-and-security",
+          "verified": false,
+          "found": true
+        }
+      }
+    ]
+  },
+  "regions": [
+    {
+      "code": "IT-65",
+      "name": "Abruzzo",
+      "kind": "regione",
+      "capital": "L'Aquila",
+      "portal": "https://www.regione.abruzzo.it/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Regione Abruzzo, portale Sanità",
+          "url": "https://sanita.regione.abruzzo.it/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Regione Abruzzo",
+          "url": "https://www.regione.abruzzo.it/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "IT-77",
+      "name": "Basilicata",
+      "kind": "regione",
+      "capital": "Potenza",
+      "portal": "https://www.regione.basilicata.it/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Servizio Sanitario Regionale della Basilicata",
+          "url": null,
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Regione Basilicata",
+          "url": "https://www.regione.basilicata.it/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "IT-78",
+      "name": "Calabria",
+      "kind": "regione",
+      "capital": "Catanzaro",
+      "portal": "https://www.regione.calabria.it/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Servizio Sanitario Regionale della Calabria",
+          "url": null,
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Regione Calabria",
+          "url": "https://www.regione.calabria.it/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "IT-72",
+      "name": "Campania",
+      "kind": "regione",
+      "capital": "Napoli",
+      "portal": "https://www.regione.campania.it/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Sinfonia, Sistema Informativo Sanità Campania",
+          "url": "https://sinfonia.regione.campania.it/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Regione Campania",
+          "url": "https://www.regione.campania.it/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "IT-45",
+      "name": "Emilia-Romagna",
+      "kind": "regione",
+      "capital": "Bologna",
+      "portal": "https://www.regione.emilia-romagna.it/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Servizio Sanitario Regionale Emilia-Romagna, portale Salute",
+          "url": "https://salute.regione.emilia-romagna.it/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Regione Emilia-Romagna",
+          "url": "https://www.regione.emilia-romagna.it/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "IT-36",
+      "name": "Friuli Venezia Giulia",
+      "kind": "regione",
+      "capital": "Trieste",
+      "portal": "https://www.regione.fvg.it/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Sesamo, Servizi Salute in Mobilità (Regione Autonoma Friuli Venezia Giulia)",
+          "url": "https://sesamo.sanita.fvg.it/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Regione Autonoma Friuli Venezia Giulia",
+          "url": "https://www.regione.fvg.it/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "IT-62",
+      "name": "Lazio",
+      "kind": "regione",
+      "capital": "Roma",
+      "portal": "https://www.regione.lazio.it/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Salute Lazio, portale del Sistema Sanitario Regionale",
+          "url": "https://www.salutelazio.it/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Regione Lazio",
+          "url": "https://www.regione.lazio.it/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "IT-42",
+      "name": "Liguria",
+      "kind": "regione",
+      "capital": "Genova",
+      "portal": "https://www.regione.liguria.it/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Servizio Sanitario Regionale della Liguria",
+          "url": null,
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Regione Liguria",
+          "url": "https://www.regione.liguria.it/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "IT-25",
+      "name": "Lombardia",
+      "kind": "regione",
+      "capital": "Milano",
+      "portal": "https://www.regione.lombardia.it/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Fascicolo Sanitario Elettronico di Regione Lombardia",
+          "url": "https://www.fascicolosanitario.regione.lombardia.it/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Regione Lombardia",
+          "url": "https://www.regione.lombardia.it/",
+          "verified": false,
+          "found": true
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "IT-57",
+      "name": "Marche",
+      "kind": "regione",
+      "capital": "Ancona",
+      "portal": "https://www.regione.marche.it/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Regione Marche, Salute",
+          "url": "https://www.regione.marche.it/Regione-Utile/Salute",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Regione Marche",
+          "url": "https://www.regione.marche.it/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "IT-67",
+      "name": "Molise",
+      "kind": "regione",
+      "capital": "Campobasso",
+      "portal": "https://www.regione.molise.it/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Azienda Sanitaria Regionale del Molise (ASReM)",
+          "url": "https://www.asrem.molise.it/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Regione Molise",
+          "url": "https://www.regione.molise.it/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "IT-21",
+      "name": "Piemonte",
+      "kind": "regione",
+      "capital": "Torino",
+      "portal": "https://www.regione.piemonte.it/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Salute Piemonte, servizi sanitari online",
+          "url": "https://www.salutepiemonte.it/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Regione Piemonte",
+          "url": "https://www.regione.piemonte.it/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "IT-75",
+      "name": "Puglia",
+      "kind": "regione",
+      "capital": "Bari",
+      "portal": "https://www.regione.puglia.it/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Puglia Salute, portale della salute della Regione Puglia",
+          "url": "https://www.sanita.puglia.it/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Regione Puglia",
+          "url": "https://www.regione.puglia.it/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "IT-88",
+      "name": "Sardegna",
+      "kind": "regione",
+      "capital": "Cagliari",
+      "portal": "https://www.regione.sardegna.it/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "SardegnaSalute",
+          "url": "https://www.sardegnasalute.it/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Regione Autonoma della Sardegna",
+          "url": "https://www.regione.sardegna.it/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "IT-82",
+      "name": "Sicilia",
+      "kind": "regione",
+      "capital": "Palermo",
+      "portal": "https://www.regione.sicilia.it/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Regione Siciliana, Assessorato della Salute",
+          "url": null,
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Regione Siciliana",
+          "url": "https://www.regione.sicilia.it/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "IT-52",
+      "name": "Toscana",
+      "kind": "regione",
+      "capital": "Firenze",
+      "portal": "https://www.regione.toscana.it/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Regione Toscana, Salute",
+          "url": "https://www.regione.toscana.it/salute",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Regione Toscana",
+          "url": "https://www.regione.toscana.it/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "IT-32",
+      "name": "Trentino-Alto Adige/Südtirol",
+      "kind": "regione",
+      "capital": "Trento",
+      "portal": "https://www.regione.taa.it/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Azienda Provinciale per i Servizi Sanitari (APSS), Provincia autonoma di Trento",
+          "url": "https://www.apss.tn.it/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "health",
+          "name": "Azienda Sanitaria dell'Alto Adige / Südtiroler Sanitätsbetrieb, Provincia autonoma di Bolzano",
+          "url": "https://www.sabes.it/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Regione Autonoma Trentino-Alto Adige/Südtirol",
+          "url": "https://www.regione.taa.it/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Provincia autonoma di Trento",
+          "url": "https://www.provincia.tn.it/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Provincia autonoma di Bolzano - Alto Adige / Autonome Provinz Bozen - Südtirol",
+          "url": "https://www.provincia.bz.it/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "IT-55",
+      "name": "Umbria",
+      "kind": "regione",
+      "capital": "Perugia",
+      "portal": "https://www.regione.umbria.it/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Regione Umbria, Salute",
+          "url": "https://www.regione.umbria.it/salute",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Regione Umbria",
+          "url": "https://www.regione.umbria.it/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "IT-23",
+      "name": "Valle d'Aosta/Vallée d'Aoste",
+      "kind": "regione",
+      "capital": "Aosta",
+      "portal": "https://www.regione.vda.it/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Azienda USL della Valle d'Aosta",
+          "url": "https://www.ausl.vda.it/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Regione Autonoma Valle d'Aosta / Région Autonome Vallée d'Aoste",
+          "url": "https://www.regione.vda.it/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    },
+    {
+      "code": "IT-34",
+      "name": "Veneto",
+      "kind": "regione",
+      "capital": "Venezia",
+      "portal": "https://www.regione.veneto.it/",
+      "agencies": [
+        {
+          "role": "health",
+          "name": "Regione del Veneto, Portale Sanità",
+          "url": "https://salute.regione.veneto.it/",
+          "verified": false,
+          "found": false
+        },
+        {
+          "role": "portal",
+          "name": "Regione del Veneto",
+          "url": "https://www.regione.veneto.it/",
+          "verified": false,
+          "found": false
+        }
+      ],
+      "status": "summary"
+    }
+  ]
+}

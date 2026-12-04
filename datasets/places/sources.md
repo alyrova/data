@@ -1,0 +1,136 @@
+# Sources for places
+
+- Official pages first: state agencies, the Census Bureau, BEA, FEMA, the FAA and CMS. An aggregator only as a fallback, and its note says so.
+- **Open question:** about one value in five names the Tax Foundation as its source. See [LICENSES/tax-foundation.md](../../LICENSES/tax-foundation.md).
+
+Terms for each upstream source are in [LICENSES/](../../LICENSES/README.md). The dataset README names the ones that apply.
+
+## Hosts we link to
+
+<!-- hosts:start -->
+
+| Host | Links |
+| ---- | ----: |
+| taxfoundation.org | 461 |
+| census.gov | 177 |
+| statisticsoftheworld.com | 153 |
+| www2.census.gov | 152 |
+| cdc.gov | 127 |
+| api.census.gov | 126 |
+| hazards.fema.gov | 102 |
+| stripe.com | 98 |
+| llcuniversity.com | 89 |
+| cms.gov | 76 |
+| faa.gov | 76 |
+| bjs.ojp.gov | 51 |
+| data.hrsa.gov | 51 |
+| dfa.arkansas.gov | 51 |
+| docs.fcc.gov | 51 |
+| dol.gov | 51 |
+| foley.com | 51 |
+| oui.doleta.gov | 51 |
+| rocketmortgage.com | 51 |
+| homesnacks.com | 50 |
+| tigerweb.geo.census.gov | 50 |
+| aqs.epa.gov | 25 |
+| en.wikipedia.org | 25 |
+| fred.stlouisfed.org | 19 |
+| aopa.org | 12 |
+| law.justia.com | 9 |
+| bea.gov | 8 |
+| dor.wa.gov | 8 |
+| apps.bea.gov | 6 |
+| comptroller.texas.gov | 5 |
+| coveredca.com | 5 |
+| marylandhealthconnection.gov | 4 |
+| corp.delaware.gov | 3 |
+| dls.maryland.gov | 3 |
+| dor.sd.gov | 3 |
+| floridarevenue.com | 3 |
+| getcovered.illinois.gov | 3 |
+| nj.gov | 3 |
+| sdsos.gov | 3 |
+| tn.gov | 3 |
+| california.public.law | 2 |
+| colorado.public.law | 2 |
+| connectforhealthco.com | 2 |
+| dchealthlink.com | 2 |
+| dmv.alaska.gov | 2 |
+| dmv.nh.gov | 2 |
+| dmv.ny.gov | 2 |
+| doj.nh.gov | 2 |
+| dos.fl.gov | 2 |
+| ftb.ca.gov | 2 |
+| gc.nh.gov | 2 |
+| georgiaaccess.gov | 2 |
+| leg.state.nv.us | 2 |
+| mahealthconnector.org | 2 |
+| marketplace.virginia.gov | 2 |
+| mn.gov | 2 |
+| nevada.public.law | 2 |
+| nvsos.prod.govaccess.org | 2 |
+| nystateofhealth.ny.gov | 2 |
+| pennie.com | 2 |
+| sos.state.tx.us | 2 |
+| sos.wyo.gov | 2 |
+| stlouis-mo.gov | 2 |
+| tax.ny.gov | 2 |
+| texas.public.law | 2 |
+| wahealthplanfinder.org | 2 |
+| accesshealthct.com | 1 |
+| akb.uscourts.gov | 1 |
+| app.leg.wa.gov | 1 |
+| bewellnm.com | 1 |
+| cde.ucr.cjis.gov | 1 |
+| cdtfa.ca.gov | 1 |
+| censusreporter.org | 1 |
+| coloradosos.gov | 1 |
+| corpfiles.delaware.gov | 1 |
+| coverme.gov | 1 |
+| cpw.state.co.us | 1 |
+| dced.pa.gov | 1 |
+| delcode.delaware.gov | 1 |
+| denvergov.org | 1 |
+| detroitmi.gov | 1 |
+| dfs.ny.gov | 1 |
+| dmv.ca.gov | 1 |
+| dmv.colorado.gov | 1 |
+| dmv.de.gov | 1 |
+| dmv.nv.gov | 1 |
+| dnrec.delaware.gov | 1 |
+| dot.sd.gov | 1 |
+| dot.state.wy.us | 1 |
+| dps.sd.gov | 1 |
+| ecode360.com | 1 |
+| files.floridados.gov | 1 |
+| flhsmv.gov | 1 |
+| floridacourtrules.com | 1 |
+| flsenate.gov | 1 |
+| github.com | 1 |
+| healthcare.oregon.gov | 1 |
+| healthconnect.vermont.gov | 1 |
+| healthsourceri.com | 1 |
+| help.sosmt.gov | 1 |
+| in.gov | 1 |
+| kynect.ky.gov | 1 |
+| law.counselstack.com | 1 |
+| m.flsenate.gov | 1 |
+| myarinsurance.com | 1 |
+| nasbla.org | 1 |
+| nevadahealthlink.com | 1 |
+| oid.ok.gov | 1 |
+| oregon.gov | 1 |
+| pa.gov | 1 |
+| phila.gov | 1 |
+| revenue.delaware.gov | 1 |
+| revenue.support.tn.gov | 1 |
+| sdlegislature.gov | 1 |
+| statutes.capitol.texas.gov | 1 |
+| tax.nv.gov | 1 |
+| taxnews.ey.com | 1 |
+| txdmv.gov | 1 |
+| wgfd.wyo.gov | 1 |
+| wilmingtonde.gov | 1 |
+| yourhealthidaho.org | 1 |
+
+<!-- hosts:end -->

@@ -1,0 +1,205 @@
+{
+  "about": "One point per US metro area: the Census Bureau's internal point (INTPTLAT, INTPTLON) of the CBSA, as published by the Census Bureau. Each point names the page it was read on and the day. A metro without a point here is listed beside the map, never placed by guess.",
+  "points": {
+    "msa-12060": {
+      "lat": 33.7324018,
+      "lon": -84.3928478,
+      "source": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/CBSA/MapServer/3",
+        "checked": "2026-11-26"
+      }
+    },
+    "msa-12420": {
+      "lat": 30.2498002,
+      "lon": -97.6496306,
+      "source": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/CBSA/MapServer/3",
+        "checked": "2026-11-26"
+      }
+    },
+    "msa-12580": {
+      "lat": 39.304361,
+      "lon": -76.5495009,
+      "source": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/CBSA/MapServer/3",
+        "checked": "2026-11-26"
+      }
+    },
+    "msa-14460": {
+      "lat": 42.5196629,
+      "lon": -71.0248422,
+      "source": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/CBSA/MapServer/3",
+        "checked": "2026-11-26"
+      }
+    },
+    "msa-16740": {
+      "lat": 35.1663423,
+      "lon": -80.7972848,
+      "source": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/CBSA/MapServer/3",
+        "checked": "2026-11-26"
+      }
+    },
+    "msa-16980": {
+      "lat": 41.75878,
+      "lon": -87.8418871,
+      "source": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/CBSA/MapServer/3",
+        "checked": "2026-11-26"
+      }
+    },
+    "msa-19100": {
+      "lat": 32.8491708,
+      "lon": -96.9704894,
+      "source": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/CBSA/MapServer/3",
+        "checked": "2026-11-26"
+      }
+    },
+    "msa-19740": {
+      "lat": 39.4347719,
+      "lon": -104.9010718,
+      "source": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/CBSA/MapServer/3",
+        "checked": "2026-11-26"
+      }
+    },
+    "msa-19820": {
+      "lat": 42.7218478,
+      "lon": -83.2008463,
+      "source": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/CBSA/MapServer/3",
+        "checked": "2026-11-26"
+      }
+    },
+    "msa-26420": {
+      "lat": 29.8010046,
+      "lon": -95.34262,
+      "source": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/CBSA/MapServer/3",
+        "checked": "2026-11-26"
+      }
+    },
+    "msa-31080": {
+      "lat": 34.1087033,
+      "lon": -118.1827533,
+      "source": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/CBSA/MapServer/3",
+        "checked": "2026-11-26"
+      }
+    },
+    "msa-33100": {
+      "lat": 26.1023014,
+      "lon": -80.4722921,
+      "source": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/CBSA/MapServer/3",
+        "checked": "2026-11-26"
+      }
+    },
+    "msa-33460": {
+      "lat": 45.0934723,
+      "lon": -93.2772288,
+      "source": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/CBSA/MapServer/3",
+        "checked": "2026-11-26"
+      }
+    },
+    "msa-35620": {
+      "lat": 40.7354255,
+      "lon": -73.80773,
+      "source": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/CBSA/MapServer/3",
+        "checked": "2026-11-26"
+      }
+    },
+    "msa-36740": {
+      "lat": 28.4340255,
+      "lon": -81.3555608,
+      "source": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/CBSA/MapServer/3",
+        "checked": "2026-11-26"
+      }
+    },
+    "msa-37980": {
+      "lat": 39.8949576,
+      "lon": -75.3119824,
+      "source": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/CBSA/MapServer/3",
+        "checked": "2026-11-26"
+      }
+    },
+    "msa-38060": {
+      "lat": 33.1857653,
+      "lon": -112.0678624,
+      "source": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/CBSA/MapServer/3",
+        "checked": "2026-11-26"
+      }
+    },
+    "msa-40140": {
+      "lat": 34.5380193,
+      "lon": -116.1348744,
+      "source": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/CBSA/MapServer/3",
+        "checked": "2026-11-26"
+      }
+    },
+    "msa-41180": {
+      "lat": 38.7403498,
+      "lon": -90.3465443,
+      "source": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/CBSA/MapServer/3",
+        "checked": "2026-11-26"
+      }
+    },
+    "msa-41700": {
+      "lat": 29.4330599,
+      "lon": -98.6069734,
+      "source": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/CBSA/MapServer/3",
+        "checked": "2026-11-26"
+      }
+    },
+    "msa-41740": {
+      "lat": 33.019342,
+      "lon": -116.7698365,
+      "source": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/CBSA/MapServer/3",
+        "checked": "2026-11-26"
+      }
+    },
+    "msa-41860": {
+      "lat": 37.773731,
+      "lon": -122.274778,
+      "source": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/CBSA/MapServer/3",
+        "checked": "2026-11-26"
+      }
+    },
+    "msa-42660": {
+      "lat": 47.4750465,
+      "lon": -121.8137431,
+      "source": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/CBSA/MapServer/3",
+        "checked": "2026-11-26"
+      }
+    },
+    "msa-45300": {
+      "lat": 28.1204865,
+      "lon": -82.525188,
+      "source": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/CBSA/MapServer/3",
+        "checked": "2026-11-26"
+      }
+    },
+    "msa-47900": {
+      "lat": 38.831582,
+      "lon": -77.496308,
+      "source": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/CBSA/MapServer/3",
+        "checked": "2026-11-26"
+      }
+    }
+  }
+}
