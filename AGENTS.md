@@ -26,6 +26,17 @@ pinned, tagged release of this repository. README.md says how to use the data; C
 - **Never:** `git stash`, force-push, read `.env*`, create a GitHub release, change the repository's visibility.
 - **Writing:** plain words, short sentences.
 
+## Working with Claude
+
+The rules that must never bend are enforced by `.claude/settings.json` and `.claude/hooks/`, not only written here. See `.claude/README.md`.
+
+- **Models:** Sonnet by default. Opus only to review risky pull requests and for design calls. Haiku for lookups. Each agent file sets its model and effort.
+- **Budget:** at most 3 agents at once. Spawn no new agent near 70% of the daily plan limit. Stop near 80%.
+- **Workers:** `pr-builder` builds one pull request in its own worktree and never makes a release. `test-author` writes the failing tests first. `reviewer` reads the diff fresh and checks the privacy gate and the licences. `test-runner` runs named checks. Each ends with a `HANDOFF` block.
+- **Review depth follows risk.** R0 docs, comments, config with no runtime effect: `test-runner` only. R1 ordinary data or code with tests: `reviewer` on Sonnet. R2 a new upstream source or dataset, a licence change, the release builder, a new dependency, anything near the privacy gate: `reviewer` on Opus, and a person reads the diff. R3 a release, a visibility change or a signing change: R2, and the founder decides.
+- **Stop hook:** a turn cannot end while `pnpm validate` fails.
+- **One concern per pull request.** Under about 400 changed lines, with a decision log. Never `git stash`.
+
 ## Where things live
 
 | What                               | Where                                             |
