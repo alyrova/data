@@ -262,10 +262,10 @@
       },
       "regions": ["EU"],
       "dataProvided": ["accounts", "balances", "transactions", "payments"],
-      "alyrovaUse": ["founder's own EU accounts now", "lean EU provider"],
+      "alyrovaUse": ["our own EU test accounts now", "lean EU provider"],
       "vision": "next",
       "buildPhase": 4,
-      "recommendation": "Use restricted mode for the founder's own EU accounts now; EU failover later.",
+      "recommendation": "Use restricted mode for our own EU test accounts now; EU failover later.",
       "connectorStatus": "not planned",
       "risks": ["own licence status not stated on FAQ"],
       "sources": [
