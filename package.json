@@ -1,6 +1,6 @@
 {
   "name": "alyrova-data",
-  "version": "2026.12.0",
+  "version": "2026.12.1",
   "description": "Alyrova open data: the datasets behind alyrova.com/open/data, with schemas, sources and licences.",
   "private": true,
   "license": "CC-BY-4.0",

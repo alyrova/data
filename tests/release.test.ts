@@ -131,10 +131,13 @@ describe("the tar writer", () => {
 });
 
 describe("the real repository", () => {
-  it("builds version 2026.12.0 from datasets, the licence and the upstream terms", () => {
+  it("builds the package.json version from datasets, the licence and the upstream terms", () => {
     const out = tmp();
     const manifest = buildRelease(repo, out);
-    expect(manifest.version).toBe("2026.12.0");
+    const { version } = JSON.parse(readFileSync(path.join(repo, "package.json"), "utf8")) as {
+      version: string;
+    };
+    expect(manifest.version).toBe(version);
     const paths = manifest.files.map((f) => f.path);
     expect(paths).toContain("LICENSE");
     expect(paths).toContain("LICENSES/natural-earth.md");

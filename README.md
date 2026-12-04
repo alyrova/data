@@ -9,7 +9,7 @@ This is not advice.
 
 ## The datasets
 
-Sizes are for version 2026.12.0. Each folder has `README.md` (what it is, fields, how often it changes, sources, licence),
+Sizes are for version 2026.12.1. Each folder has `README.md` (what it is, fields, how often it changes, sources, licence),
 `schema.json` (JSON Schema) and `sources.md`.
 
 | Dataset | What it holds | Size | Licence notes |
@@ -29,10 +29,10 @@ Sizes are for version 2026.12.0. Each folder has `README.md` (what it is, fields
 Take a release. Each release has a tarball and a manifest:
 
 ```sh
-curl -LO https://github.com/alyrova/data/releases/download/v2026.12.0/alyrova-data-2026.12.0.tar.gz
-curl -LO https://github.com/alyrova/data/releases/download/v2026.12.0/manifest.json
-shasum -a 256 alyrova-data-2026.12.0.tar.gz   # must equal tarball.sha256 in manifest.json
-mkdir data && tar -xzf alyrova-data-2026.12.0.tar.gz -C data
+curl -LO https://github.com/alyrova/data/releases/download/v2026.12.1/alyrova-data-2026.12.1.tar.gz
+curl -LO https://github.com/alyrova/data/releases/download/v2026.12.1/manifest.json
+shasum -a 256 alyrova-data-2026.12.1.tar.gz   # must equal tarball.sha256 in manifest.json
+mkdir data && tar -xzf alyrova-data-2026.12.1.tar.gz -C data
 ```
 
 `manifest.json` lists every file with its SHA-256 and size, and the tarball's own SHA-256. The archive holds `datasets/`, `LICENSE`

@@ -6870,7 +6870,7 @@
       "alyrovaUse": ["the home matter: temperature for an elder's safety, doorbell events for care visits"],
       "vision": "later",
       "buildPhase": 3,
-      "recommendation": "Later. Pay the $5 to prototype on the founder's own home first.",
+      "recommendation": "Later. Pay the $5 to prototype on one home first.",
       "connectorStatus": "not planned",
       "risks": ["commercial terms unknown"],
       "sources": [
@@ -8346,7 +8346,7 @@
       "alyrovaUse": ["a self-hosted or personal connector for one owner's own accounts (the founder case)"],
       "vision": "watch",
       "buildPhase": 4,
-      "recommendation": "Do not build for customers. Useful for the founder's own account as a test, read-only, under our approvals model.",
+      "recommendation": "Do not build for customers. Useful as a read-only test on one account, under our approvals model.",
       "connectorStatus": "not planned",
       "risks": [
         "trading scope: we must never place orders",
