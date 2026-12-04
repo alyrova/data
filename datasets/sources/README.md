@@ -43,6 +43,6 @@ The list of sources and a table of every web host linked are in [sources.md](sou
 Our own work in this dataset (the records, the structure and the notes) is under [CC BY 4.0](../../LICENSE) (decision D-73).
 Suggested credit: "Alyrova open data (alyrova/data), sources". Upstream terms are kept and named per source:
 
-- [LICENSES/cia-world-factbook.md](../../LICENSES/cia-world-factbook.md): public domain, as a US Government work.
+- [LICENSES/cia-world-factbook.md](../../LICENSES/cia-world-factbook.md): public domain, as a US Government work and under the CIA site policy. Credit: CIA World Factbook.
 - [LICENSES/natural-earth.md](../../LICENSES/natural-earth.md): public domain.
 - [LICENSES/wikidata.md](../../LICENSES/wikidata.md): CC0 1.0.

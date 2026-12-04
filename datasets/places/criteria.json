@@ -6,22 +6,12 @@
       "group": "taxes",
       "lens": "person",
       "country": "us",
-      "levels": ["region"],
+      "levels": [
+        "region"
+      ],
       "unit": "percent",
       "better": "lower",
       "read": "number",
-      "rateLevel": "region",
-      "freshness": "tax-rate"
-    },
-    {
-      "id": "capital_gains",
-      "group": "taxes",
-      "lens": "person",
-      "country": "us",
-      "levels": ["region"],
-      "unit": "text",
-      "better": "lower",
-      "read": "presence",
       "rateLevel": "region",
       "freshness": "tax-rate"
     },
@@ -30,7 +20,9 @@
       "group": "taxes",
       "lens": "person",
       "country": "us",
-      "levels": ["region"],
+      "levels": [
+        "region"
+      ],
       "unit": "text",
       "better": "lower",
       "read": "presence",
@@ -42,7 +34,9 @@
       "group": "taxes",
       "lens": "person",
       "country": "us",
-      "levels": ["region"],
+      "levels": [
+        "region"
+      ],
       "unit": "text",
       "better": "lower",
       "read": "presence",
@@ -54,7 +48,9 @@
       "group": "taxes",
       "lens": "both",
       "country": "us",
-      "levels": ["region"],
+      "levels": [
+        "region"
+      ],
       "unit": "percent",
       "better": "lower",
       "read": "number",
@@ -62,35 +58,13 @@
       "freshness": "tax-rate"
     },
     {
-      "id": "sales_tax_avg_local_rate",
-      "group": "taxes",
-      "lens": "both",
-      "country": "us",
-      "levels": ["region"],
-      "unit": "percent",
-      "better": "lower",
-      "read": "number",
-      "rateLevel": "municipality",
-      "freshness": "tax-rate"
-    },
-    {
-      "id": "property_tax_effective_rate",
-      "group": "taxes",
-      "lens": "both",
-      "country": "us",
-      "levels": ["region"],
-      "unit": "percent",
-      "better": "lower",
-      "read": "number",
-      "rateLevel": "municipality",
-      "freshness": "tax-rate"
-    },
-    {
       "id": "local_income_tax",
       "group": "taxes",
       "lens": "person",
       "country": "us",
-      "levels": ["metro"],
+      "levels": [
+        "metro"
+      ],
       "unit": "text",
       "better": "lower",
       "read": "presence",
@@ -102,7 +76,9 @@
       "group": "legal",
       "lens": "person",
       "country": "us",
-      "levels": ["region"],
+      "levels": [
+        "region"
+      ],
       "unit": "text",
       "better": null,
       "read": null,
@@ -114,7 +90,9 @@
       "group": "legal",
       "lens": "person",
       "country": "us",
-      "levels": ["region"],
+      "levels": [
+        "region"
+      ],
       "unit": "text",
       "better": null,
       "read": null,
@@ -126,7 +104,9 @@
       "group": "legal",
       "lens": "both",
       "country": "us",
-      "levels": ["region"],
+      "levels": [
+        "region"
+      ],
       "unit": "text",
       "better": null,
       "read": null,
@@ -138,7 +118,9 @@
       "group": "company-fees",
       "lens": "both",
       "country": "us",
-      "levels": ["region"],
+      "levels": [
+        "region"
+      ],
       "unit": "usd",
       "better": "lower",
       "read": "number",
@@ -150,7 +132,9 @@
       "group": "company-fees",
       "lens": "both",
       "country": "us",
-      "levels": ["region"],
+      "levels": [
+        "region"
+      ],
       "unit": "usd",
       "better": "lower",
       "read": "number",
@@ -162,7 +146,9 @@
       "group": "company-fees",
       "lens": "company",
       "country": "us",
-      "levels": ["region"],
+      "levels": [
+        "region"
+      ],
       "unit": "usd",
       "better": "lower",
       "read": "number",
@@ -174,7 +160,9 @@
       "group": "company-fees",
       "lens": "company",
       "country": "us",
-      "levels": ["region"],
+      "levels": [
+        "region"
+      ],
       "unit": "usd",
       "better": "lower",
       "read": "number",
@@ -186,7 +174,9 @@
       "group": "company-tax",
       "lens": "company",
       "country": "us",
-      "levels": ["region"],
+      "levels": [
+        "region"
+      ],
       "unit": "percent",
       "better": "lower",
       "read": "number",
@@ -198,7 +188,9 @@
       "group": "company-tax",
       "lens": "company",
       "country": "us",
-      "levels": ["region"],
+      "levels": [
+        "region"
+      ],
       "unit": "text",
       "better": "lower",
       "read": "presence",
@@ -210,7 +202,9 @@
       "group": "company-tax",
       "lens": "company",
       "country": "us",
-      "levels": ["region"],
+      "levels": [
+        "region"
+      ],
       "unit": "text",
       "better": "lower",
       "read": "presence",
@@ -222,7 +216,9 @@
       "group": "company-tax",
       "lens": "company",
       "country": "us",
-      "levels": ["region"],
+      "levels": [
+        "region"
+      ],
       "unit": "text",
       "better": null,
       "read": null,
@@ -234,7 +230,9 @@
       "group": "employing",
       "lens": "company",
       "country": "us",
-      "levels": ["region"],
+      "levels": [
+        "region"
+      ],
       "unit": "usd-hour",
       "better": "lower",
       "read": "number",
@@ -246,7 +244,9 @@
       "group": "employing",
       "lens": "company",
       "country": "us",
-      "levels": ["region"],
+      "levels": [
+        "region"
+      ],
       "unit": "usd",
       "better": "lower",
       "read": "number",
@@ -258,7 +258,9 @@
       "group": "employing",
       "lens": "company",
       "country": "us",
-      "levels": ["region"],
+      "levels": [
+        "region"
+      ],
       "unit": "text",
       "better": null,
       "read": null,
@@ -270,7 +272,9 @@
       "group": "nomad",
       "lens": "person",
       "country": "us",
-      "levels": ["region"],
+      "levels": [
+        "region"
+      ],
       "unit": "text",
       "better": null,
       "read": null,
@@ -282,7 +286,9 @@
       "group": "nomad",
       "lens": "person",
       "country": "us",
-      "levels": ["region"],
+      "levels": [
+        "region"
+      ],
       "unit": "text",
       "better": null,
       "read": null,
@@ -294,7 +300,9 @@
       "group": "travel",
       "lens": "person",
       "country": "us",
-      "levels": ["region"],
+      "levels": [
+        "region"
+      ],
       "unit": "text",
       "better": null,
       "read": null,
@@ -306,7 +314,9 @@
       "group": "travel",
       "lens": "person",
       "country": "us",
-      "levels": ["region"],
+      "levels": [
+        "region"
+      ],
       "unit": "text",
       "better": null,
       "read": null,
@@ -318,7 +328,10 @@
       "group": "travel",
       "lens": "both",
       "country": "us",
-      "levels": ["region", "metro"],
+      "levels": [
+        "region",
+        "metro"
+      ],
       "unit": "list",
       "better": "higher",
       "read": "count",
@@ -330,7 +343,10 @@
       "group": "cost",
       "lens": "person",
       "country": "us",
-      "levels": ["region", "metro"],
+      "levels": [
+        "region",
+        "metro"
+      ],
       "unit": "index",
       "better": "lower",
       "read": "number",
@@ -342,7 +358,10 @@
       "group": "cost",
       "lens": "person",
       "country": "us",
-      "levels": ["region", "metro"],
+      "levels": [
+        "region",
+        "metro"
+      ],
       "unit": "usd",
       "better": "lower",
       "read": "number",
@@ -354,7 +373,10 @@
       "group": "cost",
       "lens": "person",
       "country": "us",
-      "levels": ["region", "metro"],
+      "levels": [
+        "region",
+        "metro"
+      ],
       "unit": "usd-month",
       "better": "lower",
       "read": "number",
@@ -366,7 +388,10 @@
       "group": "cost",
       "lens": "person",
       "country": "us",
-      "levels": ["region", "metro"],
+      "levels": [
+        "region",
+        "metro"
+      ],
       "unit": "usd",
       "better": "higher",
       "read": "number",
@@ -378,7 +403,10 @@
       "group": "risk",
       "lens": "person",
       "country": "us",
-      "levels": ["region", "metro"],
+      "levels": [
+        "region",
+        "metro"
+      ],
       "unit": "score",
       "better": "lower",
       "read": "number",
@@ -390,7 +418,10 @@
       "group": "risk",
       "lens": "person",
       "country": "us",
-      "levels": ["region", "metro"],
+      "levels": [
+        "region",
+        "metro"
+      ],
       "unit": "list",
       "better": null,
       "read": null,
@@ -402,7 +433,10 @@
       "group": "quality",
       "lens": "person",
       "country": "us",
-      "levels": ["region", "metro"],
+      "levels": [
+        "region",
+        "metro"
+      ],
       "unit": "years",
       "better": "higher",
       "read": "number",
@@ -414,7 +448,9 @@
       "group": "quality",
       "lens": "person",
       "country": "us",
-      "levels": ["region"],
+      "levels": [
+        "region"
+      ],
       "unit": "per-100k",
       "better": "lower",
       "read": "number",
@@ -426,7 +462,9 @@
       "group": "quality",
       "lens": "person",
       "country": "us",
-      "levels": ["metro"],
+      "levels": [
+        "metro"
+      ],
       "unit": "percent",
       "better": "higher",
       "read": "number",
@@ -438,7 +476,9 @@
       "group": "quality",
       "lens": "both",
       "country": "us",
-      "levels": ["region"],
+      "levels": [
+        "region"
+      ],
       "unit": "percent",
       "better": "higher",
       "read": "number",
@@ -450,7 +490,10 @@
       "group": "quality",
       "lens": "person",
       "country": "us",
-      "levels": ["region", "metro"],
+      "levels": [
+        "region",
+        "metro"
+      ],
       "unit": "minutes",
       "better": "lower",
       "read": "number",
@@ -462,7 +505,10 @@
       "group": "standard",
       "lens": "person",
       "country": "us",
-      "levels": ["region", "metro"],
+      "levels": [
+        "region",
+        "metro"
+      ],
       "unit": "number",
       "better": null,
       "read": null,
@@ -474,7 +520,9 @@
       "group": "health",
       "lens": "person",
       "country": "us",
-      "levels": ["region"],
+      "levels": [
+        "region"
+      ],
       "unit": "per-100k",
       "better": "higher",
       "read": "number",
@@ -486,7 +534,10 @@
       "group": "health",
       "lens": "person",
       "country": "us",
-      "levels": ["region", "metro"],
+      "levels": [
+        "region",
+        "metro"
+      ],
       "unit": "percent",
       "better": "lower",
       "read": "number",
@@ -498,7 +549,10 @@
       "group": "health",
       "lens": "person",
       "country": "us",
-      "levels": ["region", "metro"],
+      "levels": [
+        "region",
+        "metro"
+      ],
       "unit": "text",
       "better": null,
       "read": null,
@@ -510,7 +564,10 @@
       "group": "standard",
       "lens": "both",
       "country": "us",
-      "levels": ["region", "metro"],
+      "levels": [
+        "region",
+        "metro"
+      ],
       "unit": "people",
       "better": null,
       "read": null,
