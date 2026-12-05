@@ -62,12 +62,24 @@ care, or not at all. We left out any entry we could not read on any official pag
 
 ## Seed, 5 December 2026
 
-24 lines in `us.json`, all read on an official page. 35 countries in `global.json` (the United States points to `us.json`). The
+24 lines in `us.json`, all read on an official page. 35 countries in `global.json` at seed (the United States points to `us.json`). The
 most populous countries and the countries the Academy covers (Italy, Spain, France, Canada, Mexico, the Netherlands, Portugal,
 Switzerland, Singapore, Hong Kong, Australia, the United Arab Emirates, the United Kingdom, Germany, Ireland, New Zealand, India,
 Japan and Brazil) were searched. Many could not be read on an official page in this pass, and they are left out. Some official
 pages blocked our reader or failed to load. Where only an old page, a foreign government's advice or a news item was found, the
 entry is `verified: false`.
+
+## Top-60 pass, 5 December 2026
+
+Five more countries: South Korea (109), Malaysia (999 and Talian Kasih 15999), Ukraine (Lifeline Ukraine 7333, and 112 as a
+lead), Uganda (Sauti 116, a lead) and Sri Lanka (1926, a lead). 40 records in `global.json`. Verified in this pass: Korea 109,
+Malaysia 999 and 15999, Lifeline Ukraine. Leads, `verified: false`: Ukraine 112 (undated roll-out page), Sauti 116 (UNICEF page,
+not the ministry's), 1926 (a 2020 telecom partner page).
+
+Still left out, with what we found: Peru (gob.pe pages failed to load again), Kenya (the Red Cross page lists 1199 but does not say
+what it is for), Ghana and Morocco (news, embassy and travel pages only), Russia (the operator's report link was too long for our
+reader; school pages only), Egypt, Tanzania and the rest of the list (aggregators, news or UN pages only). Firecrawl was out of
+credits again, so this pass used web search and fetch only.
 
 ## Cadence
 
