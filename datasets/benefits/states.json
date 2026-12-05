@@ -17,9 +17,9 @@
   "coverage": {
     "snap": 51,
     "medicaid": 51,
-    "tanf": 49,
+    "tanf": 51,
     "liheap": 45,
-    "wic": 33,
+    "wic": 51,
     "ui": 51,
     "sua": 51,
     "ship": 51,
@@ -601,6 +601,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
         },
         {
+          "program": "wic",
+          "name": "Arkansas WIC",
+          "agency": "Arkansas Department of Health",
+          "url": "https://healthy.arkansas.gov/programs-services/community-family-child-health/wic-women-infants-children/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://healthy.arkansas.gov/programs-services/community-family-child-health/wic-women-infants-children/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It says WIC is at all Local Health Units in Arkansas and you call to make an appointment. No online application."
+        },
+        {
           "program": "ui",
           "name": "Arkansas unemployment insurance",
           "agency": "Arkansas Division of Workforce Services",
@@ -904,6 +921,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
+        },
+        {
+          "program": "wic",
+          "name": "Colorado WIC",
+          "agency": "Colorado Department of Public Health and Environment",
+          "url": "https://www.coloradowic.gov/eligibility/apply",
+          "infoUrl": "https://coloradowic.gov/eligibility",
+          "via": "state-page",
+          "source": {
+            "url": "https://www.coloradowic.gov/eligibility/apply",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It says to fill in the online referral form or contact a local WIC clinic; staff then contact you."
         },
         {
           "program": "ui",
@@ -1211,6 +1245,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
         },
         {
+          "program": "wic",
+          "name": "Delaware WIC",
+          "agency": "Delaware Health and Social Services",
+          "url": "https://dhss.delaware.gov/dph/chca/dphwicparapp01/",
+          "infoUrl": "https://dhss.delaware.gov/dph/chca/dphwichominf01/",
+          "via": "state-page",
+          "source": {
+            "url": "https://dhss.delaware.gov/dph/chca/dphwicparapp01/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It lists who can apply for WIC. It gives no application steps. The WIC home page is infoUrl (seen in a search result, not opened)."
+        },
+        {
           "program": "ui",
           "name": "Delaware unemployment insurance",
           "agency": "Delaware Department of Labor",
@@ -1353,6 +1404,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page. The ACF list shows the address without https://; we added it."
+        },
+        {
+          "program": "wic",
+          "name": "DC WIC",
+          "agency": "DC Health",
+          "url": "https://dchealth.dc.gov/service/apply-wic",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://dchealth.dc.gov/service/apply-wic",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the DC Health page. It says to call your local WIC site; staff check eligibility and set an appointment."
         },
         {
           "program": "ui",
@@ -1804,6 +1872,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
         },
         {
+          "program": "wic",
+          "name": "Hawaii WIC",
+          "agency": "Hawaii State Department of Health, WIC Services Branch",
+          "url": "https://health.hawaii.gov/wic/program_details/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://health.hawaii.gov/wic/program_details/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It says to call and set an appointment with the nearest WIC clinic. No online application."
+        },
+        {
           "program": "ui",
           "name": "Hawaii unemployment insurance",
           "agency": "Hawaii Department of Labor and Industrial Relations",
@@ -1929,6 +2014,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "Seen in a search result on the state site. Not opened. "
+        },
+        {
+          "program": "wic",
+          "name": "Idaho WIC",
+          "agency": "Idaho Department of Health and Welfare",
+          "url": "https://healthandwelfare.idaho.gov/services-programs/food-assistance/apply-wic",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://healthandwelfare.idaho.gov/services-programs/food-assistance/apply-wic",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It says to find a local WIC clinic and contact it for a first appointment. WIC is delivered by the seven public health districts and two tribal health agencies."
         },
         {
           "program": "ui",
@@ -3041,6 +3143,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
         },
         {
+          "program": "wic",
+          "name": "Maine WIC",
+          "agency": "Maine Department of Health and Human Services (Maine CDC)",
+          "url": "https://www.maine.gov/dhhs/mecdc/healthy-living/wic/apply-and-get-started",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.maine.gov/dhhs/mecdc/healthy-living/wic/apply-and-get-started",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It says to call your nearest WIC office or contact the WIC team to set an appointment. The page text did not name the agency; the agency is from the maine.gov/dhhs/mecdc address."
+        },
+        {
           "program": "ui",
           "name": "Maine unemployment insurance",
           "agency": "Maine Department of Labor",
@@ -3812,6 +3931,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page. The ACF list shows the address without https://; we added it."
         },
         {
+          "program": "wic",
+          "name": "Mississippi WIC",
+          "agency": "Mississippi State Department of Health",
+          "url": "https://msdh.ms.gov/Page/41,25323,128.html",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://msdh.ms.gov/Page/41,25323,128.html",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page, titled Apply for WIC in Mississippi. The page names the agency as MSDH. The summary we read did not give the steps. The page gave a newer canonical address: msdh.ms.gov/programs-services/womens-health/wic-nutrition-program/about-wic-and-how-to-apply."
+        },
+        {
           "program": "ui",
           "name": "Mississippi unemployment insurance",
           "agency": "Mississippi Department of Employment Security",
@@ -4117,6 +4253,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
         },
         {
+          "program": "wic",
+          "name": "Montana WIC",
+          "agency": "Montana Department of Public Health and Human Services",
+          "url": "https://dphhs.mt.gov/ecfsd/wic/Eligibility",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://dphhs.mt.gov/ecfsd/wic/Eligibility",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It says you still need to visit your local WIC clinic to apply; the eligibility questionnaire is not an application."
+        },
+        {
           "program": "ui",
           "name": "Montana unemployment insurance",
           "agency": "Montana Department of Labor and Industry",
@@ -4259,6 +4412,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
+        },
+        {
+          "program": "wic",
+          "name": "Nebraska WIC",
+          "agency": "Nebraska Department of Health and Human Services",
+          "url": "https://dhhs.ne.gov/Pages/Eligibility-and-How-to-Apply.aspx",
+          "infoUrl": "https://dhhs.ne.gov/pages/wic-about.aspx",
+          "via": "state-page",
+          "source": {
+            "url": "https://dhhs.ne.gov/Pages/Eligibility-and-How-to-Apply.aspx",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It says there is no online application: find a WIC clinic, call it for an in-person appointment, and bring proof of identity, income and address."
         },
         {
           "program": "ui",
@@ -4549,6 +4719,23 @@
           "note": "Read as a search excerpt. NH EASY says you can apply for cash assistance. The excerpt does not name TANF or the program name, so it is not confirmed."
         },
         {
+          "program": "wic",
+          "name": "New Hampshire WIC",
+          "agency": "New Hampshire Department of Health and Human Services",
+          "url": "https://www.dhhs.nh.gov/programs-services/population-health/women-infants-children-nutrition-program/wic-eligibility",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.dhhs.nh.gov/programs-services/population-health/women-infants-children-nutrition-program/wic-eligibility",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It says to call the state WIC line or the local WIC agency nearest you. The page text did not name the agency; the agency is from the dhhs.nh.gov address."
+        },
+        {
           "program": "ui",
           "name": "New Hampshire unemployment insurance",
           "agency": "New Hampshire Employment Security",
@@ -4837,6 +5024,23 @@
           "note": "The federal list gives a 2020 flyer as the eligibility link, so it may be out of date."
         },
         {
+          "program": "tanf",
+          "name": "New Mexico TANF (NM Works)",
+          "agency": "New Mexico Health Care Authority",
+          "url": "https://www.hsd.state.nm.us/lookingforassistance/temporary_assistance_for_needy_families",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.hsd.state.nm.us/lookingforassistance/temporary_assistance_for_needy_families",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It says TANF is known in New Mexico as NMWorks, and you apply online through the YesNM portal, by phone, or at a local Income Support Division office. The page is on the old Human Services Department host but is titled for the Health Care Authority."
+        },
+        {
           "program": "liheap",
           "name": "New Mexico LIHEAP (home energy help)",
           "agency": "HSD/Income Support Division",
@@ -4852,6 +5056,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
+        },
+        {
+          "program": "wic",
+          "name": "New Mexico WIC",
+          "agency": "New Mexico Department of Health",
+          "url": "https://nmhealth.org/about/phd/fhb/wic/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://nmhealth.org/about/phd/fhb/wic/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page for the New Mexico WIC Program. It gives no application steps and points to the program's own NMWIC website, whose address we did not get. The agency is from the page's NMDOH logo."
         },
         {
           "program": "ui",
@@ -5318,6 +5539,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page. The ACF list shows the address without https://; we added it."
+        },
+        {
+          "program": "wic",
+          "name": "North Dakota WIC",
+          "agency": "North Dakota Department of Health and Human Services",
+          "url": "https://hhs.nd.gov/food-programs/WIC/apply",
+          "infoUrl": "https://www.hhs.nd.gov/food-programs/WIC",
+          "via": "state-page",
+          "source": {
+            "url": "https://hhs.nd.gov/food-programs/WIC/apply",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It says applying at a WIC clinic is the only way to apply; call a clinic to schedule an in-person appointment."
         },
         {
           "program": "ui",
@@ -6108,6 +6346,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page. The ACF list gives an http link."
         },
         {
+          "program": "wic",
+          "name": "Rhode Island WIC",
+          "agency": "Rhode Island Department of Health",
+          "url": "https://health.ri.gov/women-infants-and-children/check-eligibility-and-apply-wic",
+          "infoUrl": "https://health.ri.gov/women-infants-and-children",
+          "via": "state-page",
+          "source": {
+            "url": "https://health.ri.gov/women-infants-and-children/check-eligibility-and-apply-wic",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It says to use the online screener; if you may be eligible you get a link to the online enrollment form, and staff contact you to set an appointment. The page text did not name the agency; the agency is from the health.ri.gov address."
+        },
+        {
           "program": "ui",
           "name": "Rhode Island unemployment insurance",
           "agency": "Rhode Island Department of Labor and Training",
@@ -6413,6 +6668,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page. The ACF list gives an http link."
         },
         {
+          "program": "wic",
+          "name": "South Dakota WIC",
+          "agency": "South Dakota Department of Health",
+          "url": "https://www.sd.gov/wic",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://doh.sd.gov/press-releases/wic-program-announces-new-income-guidelines-2025/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "South Dakota Department of Health press release, 2025, opened on 2026-12-05. It names the state WIC page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The Department of Health's 2025 press release says you can apply online through the state WIC page or call your local WIC office. We could not open the state WIC page itself."
+        },
+        {
           "program": "ui",
           "name": "South Dakota unemployment insurance",
           "agency": "South Dakota Department of Labor and Regulation, Division of Reemployment Assistance",
@@ -6682,6 +6954,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The apply and eligibility links are the same page."
+        },
+        {
+          "program": "tanf",
+          "name": "Texas TANF cash help",
+          "agency": "Texas Health and Human Services",
+          "url": "https://hhs.texas.gov/services/financial/cash",
+          "infoUrl": "https://hhs.texas.gov/services/financial",
+          "via": "state-page",
+          "source": {
+            "url": "https://hhs.texas.gov/services/financial/cash",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It says TANF gives cash to help families pay for basic living needs. The page text names HHS only; the full agency name is from the hhs.texas.gov address. The summary we read did not give the way to apply."
         },
         {
           "program": "liheap",
@@ -7021,6 +7310,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
+        },
+        {
+          "program": "wic",
+          "name": "Vermont WIC",
+          "agency": "Vermont Department of Health",
+          "url": "https://healthvermont.gov/ApplyToWIC",
+          "infoUrl": "https://www.healthvermont.gov/wic",
+          "via": "state-page",
+          "source": {
+            "url": "https://healthvermont.gov/ApplyToWIC",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It says to apply with the online form, by text, or through your local WIC office."
         },
         {
           "program": "ui",
@@ -7472,6 +7778,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
         },
         {
+          "program": "wic",
+          "name": "West Virginia WIC",
+          "agency": "West Virginia Department of Health and Human Resources",
+          "url": "https://dhhr.wv.gov/wic/apply/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://dhhr.wv.gov/wic/apply/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. Its Apply Now button leads to the online household application. The page names WVDHHR; West Virginia has since split DHHR, so the agency name may be old."
+        },
+        {
           "program": "ui",
           "name": "West Virginia unemployment insurance",
           "agency": "WorkForce West Virginia",
@@ -7775,6 +8098,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page. The ACF list gives an http link."
+        },
+        {
+          "program": "wic",
+          "name": "Wyoming WIC",
+          "agency": "Wyoming Department of Health",
+          "url": "https://health.wyo.gov/publichealth/wic/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://health.wyo.gov/publichealth/wic/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It points to an Apply for WIC page and a See If I Qualify link, and suggests contacting your local WIC clinic. We did not open the apply page."
         },
         {
           "program": "ui",

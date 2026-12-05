@@ -49,14 +49,14 @@ An entry has `program` (one of `snap`, `medicaid`, `tanf`, `liheap`, `wic`, `ui`
 
 `verified: true` means we opened the state's own page, or read it as a search excerpt, and it matched; the entry note says which. `verified: false` means we took the link from a federal, national or third-party directory, or only saw it in a search result, and did not confirm it on the state's page. Some links may be out of date, and a few are plain `http`. `via` says where each link came from.
 
-Counts per service (entries, then how many are verified): SNAP 51 (47 verified), Medicaid 51 (6 verified), TANF 49 (33 verified), LIHEAP 45 (0 verified), WIC 33 (8 verified), Unemployment Insurance 51 (5 verified), State Unit on Aging 51 (0 verified), SHIP 51 (0 verified), Adult Protective Services 51 (6 verified), 211 2 (0 verified).
+Counts per service (entries, then how many are verified): SNAP 51 (47 verified), Medicaid 51 (6 verified), TANF 51 (35 verified), LIHEAP 45 (0 verified), WIC 51 (25 verified), Unemployment Insurance 51 (5 verified), State Unit on Aging 51 (0 verified), SHIP 51 (0 verified), Adult Protective Services 51 (6 verified), 211 2 (0 verified).
 
 ## What is missing
 
 - **Federal.** The pages for NSLP, SBP, WIC, TANF, Section 8 and others gave little on documents, decision times and appeals. Those
   values are marked in `unread` and need a read of the program page. TANF and LIHEAP pages on acf.gov would not load.
 - **States.** Full coverage (51 entries): Medicaid, State Unit on Aging, SHIP, Adult Protective Services. Partial: SNAP, TANF, LIHEAP, Unemployment Insurance. Not yet here: WIC, 211. `coverage` in `states.json` shows the counts. Most SNAP, TANF, WIC and 211 entries need a search per state, because the federal directories do not list state links.
-- **Verification.** 105 of 435 state entries are verified. Many verified entries were read as a search excerpt of the state's own page, not opened in full. The rest need the state page opened.
+- **Verification.** 124 of 455 state entries are verified. Many verified entries were read as a search excerpt of the state's own page, not opened in full. The rest need the state page opened.
 
 ## Update cadence
 
