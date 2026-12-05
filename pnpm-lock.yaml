@@ -189,6 +189,9 @@ catalogs:
     '@types/node':
       specifier: ^26.6.11
       version: 26.6.11
+    citty:
+      specifier: 0.2.2
+      version: 0.2.2
     typescript:
       specifier: 7.1.0-beta
       version: 7.1.0-beta
@@ -212,6 +215,9 @@ importers:
       ajv-formats:
         specifier: 2.1.1
         version: 2.1.1(ajv@8.20.0)
+      citty:
+        specifier: 'catalog:'
+        version: 0.2.2
       d3-geo:
         specifier: 3.1.2
         version: 3.1.2
@@ -589,6 +595,9 @@ packages:
   chai@6.3.0:
     resolution: {integrity: sha512-XWAtwJ6OHO+tj0EKCs0Y2UamnyOxseZWltU4x2U2wh8g4AigdjwvtUjvLP2tqkA/avxHEtzxNaqGq/YGNwckKg==}
     engines: {node: '>=18'}
+
+  citty@0.2.2:
+    resolution: {integrity: sha512-+6vJA3L98yv+IdfKGZHBNiGW5KHn22e/JwID0Strsz8h4S/csAu/OuICwxrg44k5MRiZHWIo8XXuJgQTriRP4w==}
 
   commander@2.20.3:
     resolution: {integrity: sha512-GpVkmM8vF2vQUkj2LvZmD35JxeJOLCwJ9cUkugyk2nuhbv3+mJvpLYYt+0+USMxE+oj+ey/lJEnhZw75x/OMcQ==}
@@ -1090,6 +1099,8 @@ snapshots:
   assertion-error@2.0.1: {}
 
   chai@6.3.0: {}
+
+  citty@0.2.2: {}
 
   commander@2.20.3: {}
 

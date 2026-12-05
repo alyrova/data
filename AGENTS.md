@@ -13,6 +13,7 @@ pinned, tagged release of this repository. README.md says how to use the data; C
 
 ## Commands
 
+- `pnpm alyrova` (`scripts/cli.ts`, citty): `check`, `test <file>`, `data validate|sources|import <name>|release`, `build`. The same verbs as alyrova/alyrova and alyrova/cloud. It builds a release locally and never publishes one.
 - `pnpm validate` (schemas, ids, JSON keys, licences, hosts tables, email and secret scan), `pnpm lint` (Biome), `pnpm check`
   (types), `pnpm test`. One test file: `pnpm exec vitest run tests/<file>`.
 - `pnpm sources:list` regenerates the hosts table in each `sources.md` after a change to links.

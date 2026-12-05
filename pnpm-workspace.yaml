@@ -3,6 +3,7 @@
 #          our other repositories. A version taken sooner is listed by exact name below.
 packages: []
 catalog:
+  "citty": 0.2.2
   "typescript": 7.1.0-beta
   "@types/node": ^26.6.11
   "vitest": 5.2.0-beta.1
