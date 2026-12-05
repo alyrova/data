@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.05-3",
+  "version": "2026.12.05-4",
   "checked": "2026-12-05",
-  "about": "The official place to apply, or the state program page, for 10 services in the 50 states and DC. Partial: see coverage. Entries with verified true were opened on the state's own page, or read as a search excerpt of that page (the entry note says which). All others came from a federal, national or third-party directory and were not confirmed on the state's page.",
+  "about": "The official place to apply, or the state program page, for 10 services in the 50 states and DC. Partial: see coverage. Entries with verified true were opened on the state's own page, or read as a search excerpt of that page (the entry note says which). A 211 entry is also verified when we opened the 211 provider's own page (via provider-page). All others came from a federal, national or third-party directory and were not confirmed on the state's page.",
   "programs": [
     "snap",
     "medicaid",
@@ -24,7 +24,7 @@
     "sua": 51,
     "ship": 51,
     "aps": 51,
-    "211": 2
+    "211": 35
   },
   "national": [
     {
@@ -39,7 +39,7 @@
       },
       "verified": false,
       "checked": "2026-12-05",
-      "note": "A national pointer only. State and local 211 sites are not in this file yet."
+      "note": "A national pointer. Statewide 211 sites are in the state entries where we found one."
     }
   ],
   "states": [
@@ -523,6 +523,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "211 Arizona",
+          "agency": "Solari Crisis & Human Services",
+          "url": "https://211arizona.org/",
+          "infoUrl": "https://211arizona.org/about",
+          "via": "provider-page",
+          "source": {
+            "url": "https://211arizona.org/about",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The 211 provider's own About page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the provider's page. It says 211 Arizona is a program of Solari Crisis & Human Services and a statewide information and referral service."
         }
       ]
     },
@@ -1006,6 +1023,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "211 Colorado",
+          "agency": "Seven non-profit organisations, including Mile High United Way",
+          "url": "https://211colorado.org/",
+          "infoUrl": null,
+          "via": "provider-page",
+          "source": {
+            "url": "https://211colorado.org/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The 211 provider's own home page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the provider's page. It says 211 Colorado is provided by seven non-profit organisations and serves all 64 counties."
         }
       ]
     },
@@ -1167,6 +1201,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm. This is a program for older adults (Protective Services for the Elderly)."
+        },
+        {
+          "program": "211",
+          "name": "211 Connecticut",
+          "agency": "United Way of Connecticut",
+          "url": "https://www.211ct.org/",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://unitedwayinc.org/resources/for-individuals/211-2/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "A local United Way page about 211, opened on 2026-12-05. Not the 211 provider's own page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "A local United Way page gives www.211ct.org and says 211 is supported by Connecticut United Ways and the State of Connecticut. We did not open 211ct.org. The provider name United Way of Connecticut is from search result titles."
         }
       ]
     },
@@ -1489,6 +1540,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "DC 211 Warmline",
+          "agency": null,
+          "url": "https://211warmline.dc.gov/page/211-faqs",
+          "infoUrl": "https://211warmline.dc.gov/page/get-help",
+          "via": "state-page",
+          "source": {
+            "url": "https://211warmline.dc.gov/page/211-faqs",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the DC government page. It calls the 211 Warmline a non-crisis, non-emergency information and referral line for social service needs. It does not name the agency that runs it."
         }
       ]
     },
@@ -1955,6 +2023,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "AUW 211 (Hawaii)",
+          "agency": "Aloha United Way",
+          "url": "https://auw211.org/",
+          "infoUrl": "https://auw211.org/about",
+          "via": "provider-page",
+          "source": {
+            "url": "https://auw211.org/about",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The 211 provider's own About page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the provider's page. It says AUW 211 is operated by Aloha United Way and is Hawaii's only comprehensive statewide information and referral helpline."
         }
       ]
     },
@@ -2277,6 +2362,23 @@
           "verified": true,
           "checked": "2026-12-05",
           "note": "Opened. The page covers reporting abuse, neglect, exploitation and self-neglect through a 24-hour line. It names other lines for nursing and supportive living facilities."
+        },
+        {
+          "program": "211",
+          "name": "211 Illinois",
+          "agency": "211 Illinois (funded by the Illinois Department of Human Services)",
+          "url": "https://211illinois.org/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://omb.illinois.gov/public/gata/csfa/Program.aspx?CSFA=2627",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "Illinois state grant catalogue page for the United 211 program, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state's grant catalogue page. It says 211 Illinois is the lead entity for 211 in the state, funded through the Department of Human Services, and gives 211illinois.org. We did not open 211illinois.org itself."
         }
       ]
     },
@@ -2438,6 +2540,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "Indiana 211",
+          "agency": "Indiana Family and Social Services Administration",
+          "url": "https://www.in.gov/fssa/indiana-211/about-us/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.in.gov/fssa/indiana-211/about-us/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It says Indiana 211 is a division of the Family and Social Services Administration and serves all 92 counties."
         }
       ]
     },
@@ -2582,6 +2701,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "211 Iowa",
+          "agency": "211 Iowa coalition (United Way of Central Iowa and others)",
+          "url": "https://211iowa.org/",
+          "infoUrl": null,
+          "via": "provider-page",
+          "source": {
+            "url": "https://www.unitedwaydm.org/news/211-iowas-lifeline-to-help",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "United Way of Central Iowa news page, opened on 2026-12-05. It is a coalition member's page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "United Way of Central Iowa says a statewide coalition runs 211 Iowa in all 99 counties, and gives the address 211iowa.org (we added https). We did not open 211iowa.org."
         }
       ]
     },
@@ -2743,6 +2879,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "United Way 211 (Kansas)",
+          "agency": "United Way of the Plains",
+          "url": "https://unitedwayplains.org/211-information-and-referral/",
+          "infoUrl": null,
+          "via": "provider-page",
+          "source": {
+            "url": "https://unitedwayplains.org/211-information-and-referral/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The 211 provider's own page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the provider's page. It says 211 is free and statewide across Kansas; seven northeast Kansas counties use a separate directory."
         }
       ]
     },
@@ -3065,6 +3218,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "211 Louisiana Statewide Network",
+          "agency": null,
+          "url": "http://www.louisiana211.org",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://lla.la.gov/resources/ombudsman-resources",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "Louisiana Legislative Auditor, Child Ombudsman resources page, opened on 2026-12-05."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "A state page (Louisiana Legislative Auditor) lists the 211 Louisiana Statewide Network with this http address. We did not open the 211 site. The operator is not named."
         }
       ]
     },
@@ -3226,6 +3396,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "211 Maine",
+          "agency": "United Ways of Maine, Maine DHHS and The Opportunity Alliance",
+          "url": "https://211maine.org/",
+          "infoUrl": "https://211maine.org/about/",
+          "via": "provider-page",
+          "source": {
+            "url": "https://211maine.org/about/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The 211 provider's own About page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the provider's page. It says 211 Maine is a collaboration of the United Ways of Maine, the Maine Department of Health and Human Services and The Opportunity Alliance, and has been statewide since 2006."
         }
       ]
     },
@@ -3387,6 +3574,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "211 Maryland",
+          "agency": "Maryland Information Network",
+          "url": "https://211md.org/",
+          "infoUrl": "https://211md.org/about",
+          "via": "provider-page",
+          "source": {
+            "url": "https://211md.org/about",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The 211 provider's own About page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the provider's page. It says the Maryland Information Network, a nonprofit, has powered 211 Maryland since 2010, through regional call centers across the state."
         }
       ]
     },
@@ -3548,6 +3752,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "Mass 211",
+          "agency": "Mass 211 (founded by United Way organisations)",
+          "url": "https://www.mass211.org/",
+          "infoUrl": "https://mass211.org/about-us",
+          "via": "provider-page",
+          "source": {
+            "url": "https://mass211.org/about-us",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The 211 provider's own About page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the provider's page. It calls Mass 211 a statewide resource navigation hub, founded in 2006 by United Way organisations."
         }
       ]
     },
@@ -3709,6 +3930,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "Michigan 2-1-1",
+          "agency": "Michigan 2-1-1 (seven regional contact centers)",
+          "url": "https://mi211.org/",
+          "infoUrl": "https://mi211.org/about-2-1-1",
+          "via": "provider-page",
+          "source": {
+            "url": "https://mi211.org/about-2-1-1",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The 211 provider's own About page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the provider's page. It describes one statewide service with seven regional contact centers across Michigan."
         }
       ]
     },
@@ -3853,6 +4091,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "United Way 211 (Minnesota)",
+          "agency": "Greater Twin Cities United Way",
+          "url": "https://211unitedway.org/",
+          "infoUrl": "https://211unitedway.org/about-211",
+          "via": "provider-page",
+          "source": {
+            "url": "https://211unitedway.org/about-211",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The 211 provider's own About page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the provider's page. It says Greater Twin Cities United Way runs the largest call center, and three contact centers across the state share one database."
         }
       ]
     },
@@ -4175,6 +4430,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "2-1-1 Missouri (United Way)",
+          "agency": "United Way",
+          "url": "https://www.211helps.org/",
+          "infoUrl": "https://mo211.myresourcedirectory.com/",
+          "via": "state-page",
+          "source": {
+            "url": "https://dss.mo.gov/helpful-resources",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "Missouri Department of Social Services helpful resources page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It lists 2-1-1 Missouri, United Way, with this address, and a resource directory as infoUrl. It does not say the service is statewide. We did not open 211helps.org."
         }
       ]
     },
@@ -4497,6 +4769,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "Nebraska 211",
+          "agency": null,
+          "url": "https://ne211.org/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://nlcblogs.nebraska.gov/nlcblog/2010/12/09/ne211-org",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "Nebraska Library Commission blog post, likely from 2010, opened on 2026-12-05."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "A Nebraska Library Commission post says Nebraska has a 211 service at ne211.org. The post is old and does not name the operator. We did not open ne211.org."
         }
       ]
     },
@@ -4658,6 +4947,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "Nevada 211",
+          "agency": "Financial Guidance Center, under contract to the state",
+          "url": "https://www.nevada211.org/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://adsd.nv.gov/layouts/Page_Style_1.aspx?id=353474",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "Nevada Aging and Disability Services Division page on Nevada 211, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It says Nevada 211 was created under NRS 232.359, is free and statewide, is online at nevada211.org, and that the state contracted Financial Guidance Center to run it in 2015. The operator may have changed since."
         }
       ]
     },
@@ -5463,6 +5769,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "NC 211",
+          "agency": "United Way of North Carolina and local United Ways",
+          "url": "https://nc211.org/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.ncbroadband.gov/211",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "North Carolina Division of Broadband and Digital Equity page on NC 211, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It says NC 211 is powered by United Way of North Carolina and 47 local United Ways, and links to nc211.org. We did not open nc211.org."
         }
       ]
     },
@@ -5785,6 +6108,23 @@
           "verified": true,
           "checked": "2026-12-05",
           "note": "Opened. The page covers vulnerable adults 60 and older. You can report online with an OH|ID login or by phone. The page does not say outright that it is the official site, but it uses ODJFS names."
+        },
+        {
+          "program": "211",
+          "name": "Ohio 211",
+          "agency": "Ohio 211, with the Ohio Department of Children and Youth",
+          "url": "https://ohio211.org/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://content.govdelivery.com/accounts/OHIOGOVERNOR/bulletins/4101810",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "Ohio Governor's release of 2026-04-14, sent through the state's GovDelivery account, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the Governor's release. It says the Department of Children and Youth is combining Ohio 211's 13 regional providers into one statewide system for all 88 counties, to be in place by the end of June 2026, at ohio211.org."
         }
       ]
     },
@@ -6107,6 +6447,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "211info (Oregon)",
+          "agency": "211info",
+          "url": "https://www.211info.org/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.oregon.gov/OHA/HSD/OHP/Pages/Community-Resources.aspx",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "Oregon Health Authority community resources page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It lists 211info at www.211info.org for housing and other needs. It does not say the service is statewide. We did not open 211info.org."
         }
       ]
     },
@@ -6268,6 +6625,23 @@
           "verified": true,
           "checked": "2026-12-05",
           "note": "Opened. This APS covers adults 18 to 59 with a disability. Adults 60 and older are served by the Department of Aging, which the older CMS-style link pointed to."
+        },
+        {
+          "program": "211",
+          "name": "PA 211",
+          "agency": "United Way of Pennsylvania",
+          "url": "https://www.pa211.org/",
+          "infoUrl": "https://www.pa211.org/faqs/",
+          "via": "provider-page",
+          "source": {
+            "url": "https://www.pa211.org/faqs/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The 211 provider's own FAQ page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the provider's page. It says 211 gives all residents of Pennsylvania access, through seven regional sites. The footer names United Way of Pennsylvania."
         }
       ]
     },
@@ -6429,6 +6803,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "211 Rhode Island",
+          "agency": "United Way of Rhode Island",
+          "url": "https://unitedwayri.org/get-help/2-1-1/",
+          "infoUrl": null,
+          "via": "provider-page",
+          "source": {
+            "url": "https://unitedwayri.org/get-help/2-1-1/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The 211 provider's own page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the provider's page, titled 211 Rhode Island, United Way of Rhode Island. It says a real person in Rhode Island answers day or night. It does not state its coverage area."
         }
       ]
     },
@@ -6590,6 +6981,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "SC 211",
+          "agency": "United Way",
+          "url": "https://sc211.org/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://dss.sc.gov/about/other-resources-helping-agencies-for-sc-families/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "South Carolina Department of Social Services resources page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It lists SC 211 under Statewide Assistance Search Portals, at sc211.org; dialing 211 connects you with a United Way agent."
         }
       ]
     },
@@ -6751,6 +7159,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "211 Helpline (South Dakota)",
+          "agency": "Helpline Center",
+          "url": "https://www.helplinecenter.org/services/211-helpline/",
+          "infoUrl": null,
+          "via": "provider-page",
+          "source": {
+            "url": "https://www.helplinecenter.org/services/211-helpline/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The 211 provider's own page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the provider's page. It says 211 has been reachable in South Dakota since 2001 and lists over 6,000 local resources across the state. It does not use the word statewide."
         }
       ]
     },
@@ -7073,6 +7498,23 @@
           "verified": true,
           "checked": "2026-12-05",
           "note": "Opened. The page gives a reporting line and says to call 911 in an emergency. It has no online form."
+        },
+        {
+          "program": "211",
+          "name": "2-1-1 Texas",
+          "agency": null,
+          "url": "https://www.211texas.org/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://crcg.hhs.texas.gov/find-resources-near-me/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "Texas Health and Human Services (CRCG) page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It calls 2-1-1 Texas a free, anonymous social service hotline open all day, every day, at www.211texas.org. It does not name the operator. We did not open 211texas.org."
         }
       ]
     },
@@ -7234,6 +7676,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "211 Utah",
+          "agency": "United Ways of Utah",
+          "url": "https://211utah.org/",
+          "infoUrl": "https://211utah.org/about/",
+          "via": "provider-page",
+          "source": {
+            "url": "https://211utah.org/about/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The 211 provider's own About page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the provider's page. It says 211 Utah is run by United Way of Salt Lake, United Way of Central and Southern Utah and United Way of Northern Utah, and became one statewide system in 2012."
         }
       ]
     },
@@ -7395,6 +7854,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "Vermont 211",
+          "agency": "United Ways of Vermont",
+          "url": "https://vermont211.org/",
+          "infoUrl": "https://vermont211.org/about-vermont-211",
+          "via": "provider-page",
+          "source": {
+            "url": "https://vermont211.org/about-vermont-211",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The 211 provider's own About page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the provider's page. It says United Ways of Vermont oversees Vermont 211, a single centralised statewide information and referral service."
         }
       ]
     },
@@ -7556,6 +8032,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "211 Virginia",
+          "agency": "Virginia Department of Social Services",
+          "url": "https://211virginia.org/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.dss.virginia.gov/newsroom/all-news/press-release/2026/211-virginia-marks-20-years-of-connecting-virginians-to-support-and-community.php",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "Virginia Department of Social Services press release, February 2026, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state release. It says the Department of Social Services runs 211 Virginia, a statewide service, with community partners, at 211Virginia.org."
         }
       ]
     },
@@ -7700,6 +8193,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "Washington 211",
+          "agency": "Washington 211",
+          "url": "https://wa211.org/",
+          "infoUrl": "https://wa211.org/about-2-1-1/",
+          "via": "provider-page",
+          "source": {
+            "url": "https://wa211.org/about-2-1-1/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The 211 provider's own About page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the provider's page. It says Washington 211 is a nonprofit, a program of United Way Worldwide, and you can dial 211 from anywhere in Washington State."
         }
       ]
     },
@@ -7861,6 +8371,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "West Virginia 211",
+          "agency": "United Ways of West Virginia",
+          "url": "http://www.wv211.org/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://bfa.wv.gov/page/west-virginia-211",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "West Virginia state page on West Virginia 211, opened on 2026-12-05."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "A state page says WV 211 is a collaborative project of the United Ways of West Virginia and gives this http address. We did not open the 211 site, so the https address is not confirmed."
         }
       ]
     },
@@ -8022,6 +8549,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "211 Wisconsin",
+          "agency": null,
+          "url": "https://211wisconsin.communityos.org",
+          "infoUrl": null,
+          "via": "provider-page",
+          "source": {
+            "url": "https://211wisconsin.communityos.org",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The 211 Wisconsin site, opened on 2026-12-05."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Opened the 211 Wisconsin site. The text we read names no operator and does not say the service is statewide, so it is not verified."
         }
       ]
     },
@@ -8183,6 +8727,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "Wyoming 211",
+          "agency": null,
+          "url": "https://wyoming211.org/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://health.wyo.gov/publichealth/prevention/wivpp/suicide-prevention/other-helplines/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "Wyoming Department of Health other helplines page, opened on 2026-12-05."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The Department of Health page lists Wyoming 211 at wyoming211.org, without a scheme (we added https). It does not name the operator. We did not open the 211 site."
         }
       ]
     }
