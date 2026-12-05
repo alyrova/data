@@ -47,16 +47,16 @@ Each file is `{ version, checked, about, programs }`. A program has:
 An entry has `program` (one of `snap`, `medicaid`, `tanf`, `liheap`, `wic`, `ui`, `sua`, `ship`, `aps`, `211`), the `name`, `agency`
 (null when the source did not name one), `url`, `infoUrl`, `via` (where we got the link), its `source`, and `verified`.
 
-`verified: false` means we took the link from a federal or national directory and did not confirm it on the state's own page. Every
-entry in this version is false. Some links may be out of date, and a few are plain `http`.
+`verified: true` means we opened the state's own page and it matched. `verified: false` means we took the link from a federal, national or third-party directory and did not confirm it on the state's page. Some links may be out of date, and a few are plain `http`. `via` says where each link came from.
+
+Counts per service (entries, then how many are verified): SNAP 9 (7 verified), Medicaid 51 (1 verified), TANF 4 (4 verified), LIHEAP 45 (0 verified), WIC 0 (0 verified), Unemployment Insurance 34 (0 verified), State Unit on Aging 51 (0 verified), SHIP 51 (0 verified), Adult Protective Services 51 (0 verified), 211 0 (0 verified).
 
 ## What is missing
 
 - **Federal.** The pages for NSLP, SBP, WIC, TANF, Section 8 and others gave little on documents, decision times and appeals. Those
   values are marked in `unread` and need a read of the program page. TANF and LIHEAP pages on acf.gov would not load.
-- **States.** Only three of the ten services are here: Medicaid, SHIP and Adult Protective Services (51 each). Not yet here: SNAP,
-  TANF, LIHEAP, WIC, Unemployment Insurance, the State Unit on Aging and 211. `coverage` in `states.json` shows the counts.
-- **Verification.** No state entry has been confirmed on the state's own page.
+- **States.** Full coverage (51 entries): Medicaid, State Unit on Aging, SHIP, Adult Protective Services. Partial: SNAP, TANF, LIHEAP, Unemployment Insurance. Not yet here: WIC, 211. `coverage` in `states.json` shows the counts. Most SNAP, TANF, WIC and 211 entries need a search per state, because the federal directories do not list state links.
+- **Verification.** 12 of 296 state entries are verified. The rest need the state page opened.
 
 ## Update cadence
 
