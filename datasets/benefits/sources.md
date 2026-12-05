@@ -24,7 +24,7 @@ Terms for each upstream source are in [LICENSES/](../../LICENSES/README.md). The
 | hhs.gov | 51 |
 | napsa-now.org | 45 |
 | aarp.org | 34 |
-| fna.usda.gov | 33 |
+| fna.usda.gov | 32 |
 | medicare.gov | 21 |
 | ssa.gov | 17 |
 | michigan.gov | 14 |
@@ -66,6 +66,7 @@ Terms for each upstream source are in [LICENSES/](../../LICENSES/README.md). The
 | fcc.gov | 6 |
 | health.alaska.gov | 6 |
 | health.wyo.gov | 6 |
+| hhs.texas.gov | 6 |
 | mdhs.ms.gov | 6 |
 | apply.mt.gov | 5 |
 | cdss.ca.gov | 5 |
@@ -75,20 +76,18 @@ Terms for each upstream source are in [LICENSES/](../../LICENSES/README.md). The
 | dhs.wisconsin.gov | 5 |
 | dphhs.mt.gov | 5 |
 | dss.mo.gov | 5 |
-| hhs.texas.gov | 5 |
 | jfs.ohio.gov | 5 |
 | otda.ny.gov | 5 |
 | wvpath.wv.gov | 5 |
 | www-origin.ssa.gov | 5 |
 | abe.illinois.gov | 4 |
 | benefitsportal.dss.sc.gov | 4 |
-| ca.gov | 4 |
 | cdhs.colorado.gov | 4 |
 | dfcs.georgia.gov | 4 |
 | dhs.dc.gov | 4 |
+| dhs.maryland.gov | 4 |
 | dhss.alaska.gov | 4 |
 | dtaconnect.eohhs.mass.gov | 4 |
-| dwss.nv.gov | 4 |
 | fema.gov | 4 |
 | health.maryland.gov | 4 |
 | health.mo.gov | 4 |
@@ -108,10 +107,10 @@ Terms for each upstream source are in [LICENSES/](../../LICENSES/README.md). The
 | aging.georgia.gov | 3 |
 | assist.dhss.delaware.gov | 3 |
 | auw211.org | 3 |
-| benefits.maryland.gov | 3 |
 | coloradowic.gov | 3 |
 | compass.dhs.pa.gov | 3 |
 | department.va.gov | 3 |
+| dwss.nv.gov | 3 |
 | floridajobs.org | 3 |
 | fssabenefits.in.gov | 3 |
 | gateway.ga.gov | 3 |
@@ -144,8 +143,11 @@ Terms for each upstream source are in [LICENSES/](../../LICENSES/README.md). The
 | aps.jfs.ohio.gov | 2 |
 | azahcccs.gov | 2 |
 | benefind.ky.gov | 2 |
+| benefits.maryland.gov | 2 |
 | benefits.ohio.gov | 2 |
 | benefitscal.com | 2 |
+| ca.gov | 2 |
+| calfresh.dss.ca.gov | 2 |
 | commonhelp.virginia.gov | 2 |
 | connect.ct.gov | 2 |
 | daas.utah.gov | 2 |
@@ -157,7 +159,6 @@ Terms for each upstream source are in [LICENSES/](../../LICENSES/README.md). The
 | dew.sc.gov | 2 |
 | dfps.texas.gov | 2 |
 | dhr.maryland.gov | 2 |
-| dhs.maryland.gov | 2 |
 | dhs.state.il.us | 2 |
 | disasterassistance.gov | 2 |
 | dlr.sd.gov | 2 |
@@ -167,6 +168,7 @@ Terms for each upstream source are in [LICENSES/](../../LICENSES/README.md). The
 | dpbh.nv.gov | 2 |
 | dph.georgia.gov | 2 |
 | dph.sc.gov | 2 |
+| dss.nv.gov | 2 |
 | dss.sc.gov | 2 |
 | dws.arkansas.gov | 2 |
 | energy.gov | 2 |
@@ -216,7 +218,6 @@ Terms for each upstream source are in [LICENSES/](../../LICENSES/README.md). The
 | workforce.iowa.gov | 2 |
 | www1.eere.energy.gov | 2 |
 | yes.nm.gov | 2 |
-| yourtexasbenefits.com | 2 |
 | 211ct.org | 1 |
 | 211helps.org | 1 |
 | 211illinois.org | 1 |
@@ -276,7 +277,6 @@ Terms for each upstream source are in [LICENSES/](../../LICENSES/README.md). The
 | healthfirstcolorado.com | 1 |
 | huiclaims.hawaii.gov | 1 |
 | idahoaging.com | 1 |
-| idcnv.dwss.nv.gov | 1 |
 | ihcda.in.gov | 1 |
 | iowaaging.gov | 1 |
 | iserve.nebraska.gov | 1 |
@@ -299,7 +299,6 @@ Terms for each upstream source are in [LICENSES/](../../LICENSES/README.md). The
 | montanaworks.gov | 1 |
 | ms.gov | 1 |
 | my.unemployment.wisconsin.gov | 1 |
-| mydhr.benefits.maryland.gov | 1 |
 | myunemployment.nj.gov | 1 |
 | nc211.org | 1 |
 | ncbroadband.gov | 1 |
@@ -350,5 +349,6 @@ Terms for each upstream source are in [LICENSES/](../../LICENSES/README.md). The
 | www2.labor.idaho.gov | 1 |
 | wyoming211.org | 1 |
 | wyui.wyo.gov | 1 |
+| yourtexasbenefits.com | 1 |
 
 <!-- hosts:end -->

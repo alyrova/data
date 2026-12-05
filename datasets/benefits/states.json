@@ -712,20 +712,20 @@
       "entries": [
         {
           "program": "snap",
-          "name": "California CalFresh (SNAP) on BenefitsCal",
+          "name": "California CalFresh (SNAP)",
           "agency": "California Department of Social Services",
-          "url": "https://benefitscal.com/",
-          "infoUrl": "https://www.ca.gov/departments/178/services/60/index.md",
+          "url": "https://calfresh.dss.ca.gov/food/index.html",
+          "infoUrl": "https://benefitscal.com/",
           "via": "state-page",
           "source": {
-            "url": "https://www.ca.gov/departments/178/services/60/index.md",
+            "url": "https://calfresh.dss.ca.gov/food/index.html",
             "method": "read",
             "read": "2026-12-05",
-            "note": "California state services page for food stamps, opened 2026-12-05. It lists the Department of Social Services and points to BenefitsCal."
+            "note": "The state page itself, opened on 2026-12-05."
           },
-          "verified": false,
+          "verified": true,
           "checked": "2026-12-05",
-          "note": "The ca.gov page points to BenefitsCal. We did not open benefitscal.com. The page says each county may have its own steps."
+          "note": "Opened the state page. It says CalFresh is a program of the California Department of Social Services, and you apply online at BenefitsCal, by phone, or in person at a county office. We did not open benefitscal.com."
         },
         {
           "program": "medicaid",
@@ -3426,18 +3426,18 @@
           "program": "snap",
           "name": "Maryland SNAP (Food Supplement Program)",
           "agency": "Maryland Department of Human Services",
-          "url": "https://benefits.maryland.gov/home/",
-          "infoUrl": "https://mydhr.benefits.maryland.gov/dashboardClient/index.html",
+          "url": "https://dhs.maryland.gov/supplemental-nutrition-assistance-program/applying-for-the-food-supplement-program/",
+          "infoUrl": "https://benefits.maryland.gov/home/",
           "via": "state-page",
           "source": {
-            "url": "https://benefits.maryland.gov/home/",
+            "url": "https://dhs.maryland.gov/supplemental-nutrition-assistance-program/applying-for-the-food-supplement-program/",
             "method": "read",
             "read": "2026-12-05",
-            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+            "note": "The state page itself, opened on 2026-12-05."
           },
-          "verified": false,
+          "verified": true,
           "checked": "2026-12-05",
-          "note": "Read as a search excerpt. The portal page says you can apply for help with food. The excerpt does not use the word SNAP, so this is not confirmed."
+          "note": "Opened the state page. It says you apply for SNAP online through MarylandBenefits.gov, or ask your local department of social services for an application in person, by phone or by mail."
         },
         {
           "program": "medicaid",
@@ -4798,19 +4798,19 @@
         {
           "program": "snap",
           "name": "Nevada SNAP (Access Nevada)",
-          "agency": "Nevada Division of Welfare and Supportive Services",
-          "url": "https://dwss.nv.gov/",
+          "agency": null,
+          "url": "https://www.dss.nv.gov/snap",
           "infoUrl": null,
           "via": "state-page",
           "source": {
-            "url": "https://idcnv.dwss.nv.gov/",
-            "method": "found",
+            "url": "https://www.dss.nv.gov/snap",
+            "method": "read",
             "read": "2026-12-05",
-            "note": "Seen in a search result on the state's own site. Not opened."
+            "note": "The state page itself, opened on 2026-12-05."
           },
-          "verified": false,
+          "verified": true,
           "checked": "2026-12-05",
-          "note": "Seen in search results on the state site. The excerpts did not name SNAP, so this is the agency home page only. Find the SNAP page before relying on it."
+          "note": "Opened the state page. It says the quickest way to apply for SNAP is online through Access Nevada, or by paper application at a local Social Services Office. The page text did not name the agency; the state's welfare site has moved from dwss.nv.gov to dss.nv.gov."
         },
         {
           "program": "medicaid",
@@ -7349,19 +7349,19 @@
         {
           "program": "snap",
           "name": "Texas SNAP food benefits",
-          "agency": null,
-          "url": "https://www.yourtexasbenefits.com/Learn/Home#tab-apply",
-          "infoUrl": "https://www.hhs.texas.gov/services/food/snap-food-benefits",
-          "via": "federal-directory",
+          "agency": "Texas Health and Human Services Commission",
+          "url": "https://hhs.texas.gov/services/food",
+          "infoUrl": null,
+          "via": "state-page",
           "source": {
-            "url": "https://www.fna.usda.gov/snap-directory-entry/texas",
+            "url": "https://hhs.texas.gov/services/food",
             "method": "read",
             "read": "2026-12-05",
-            "note": "USDA SNAP state directory entry for Texas, with the state SNAP site and the online application link."
+            "note": "The state page itself, opened on 2026-12-05."
           },
-          "verified": false,
+          "verified": true,
           "checked": "2026-12-05",
-          "note": "Links come from the USDA entry. We tried yourtexasbenefits.com. It showed only an error message, so nothing is confirmed."
+          "note": "Opened the state page. It describes SNAP and its Apply for Benefits link goes to yourtexasbenefits.com. It lists no SNAP phone line or office."
         },
         {
           "program": "medicaid",
