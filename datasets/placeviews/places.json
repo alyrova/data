@@ -1,0 +1,242 @@
+{
+  "format": "alyrova-placeviews/1",
+  "version": "2026.12.05-1",
+  "places": [
+    {
+      "id": "us",
+      "level": "country",
+      "name": "United States",
+      "parent": null,
+      "country": "us",
+      "crosswalk": [],
+      "crosswalk_pending": [
+        "wikidata",
+        "osm",
+        "geonames",
+        "whosonfirst"
+      ]
+    },
+    {
+      "id": "us-ca",
+      "level": "region",
+      "name": "California",
+      "parent": "us",
+      "country": "us",
+      "crosswalk": [
+        {
+          "system": "alyrova-places",
+          "id": "US-CA",
+          "status": "read",
+          "last_read": "2026-12-05"
+        }
+      ],
+      "crosswalk_pending": [
+        "wikidata",
+        "osm",
+        "geonames",
+        "whosonfirst"
+      ]
+    },
+    {
+      "id": "us-ca-sf",
+      "level": "city",
+      "name": "San Francisco",
+      "parent": "us-ca",
+      "country": "us",
+      "crosswalk": [],
+      "crosswalk_pending": [
+        "wikidata",
+        "osm",
+        "geonames",
+        "whosonfirst"
+      ]
+    },
+    {
+      "id": "us-ca-sf-mission",
+      "level": "neighbourhood",
+      "name": "Mission District",
+      "parent": "us-ca-sf",
+      "country": "us",
+      "crosswalk": [],
+      "crosswalk_pending": [
+        "wikidata",
+        "osm",
+        "geonames",
+        "whosonfirst"
+      ]
+    },
+    {
+      "id": "us-ny",
+      "level": "region",
+      "name": "New York",
+      "parent": "us",
+      "country": "us",
+      "crosswalk": [
+        {
+          "system": "alyrova-places",
+          "id": "US-NY",
+          "status": "read",
+          "last_read": "2026-12-05"
+        }
+      ],
+      "crosswalk_pending": [
+        "wikidata",
+        "osm",
+        "geonames",
+        "whosonfirst"
+      ]
+    },
+    {
+      "id": "us-ny-nyc",
+      "level": "city",
+      "name": "New York City",
+      "parent": "us-ny",
+      "country": "us",
+      "crosswalk": [],
+      "crosswalk_pending": [
+        "wikidata",
+        "osm",
+        "geonames",
+        "whosonfirst"
+      ]
+    },
+    {
+      "id": "us-ny-nyc-greenwich-village",
+      "level": "neighbourhood",
+      "name": "Greenwich Village",
+      "parent": "us-ny-nyc",
+      "country": "us",
+      "crosswalk": [],
+      "crosswalk_pending": [
+        "wikidata",
+        "osm",
+        "geonames",
+        "whosonfirst"
+      ]
+    },
+    {
+      "id": "us-fl",
+      "level": "region",
+      "name": "Florida",
+      "parent": "us",
+      "country": "us",
+      "crosswalk": [
+        {
+          "system": "alyrova-places",
+          "id": "US-FL",
+          "status": "read",
+          "last_read": "2026-12-05"
+        }
+      ],
+      "crosswalk_pending": [
+        "wikidata",
+        "osm",
+        "geonames",
+        "whosonfirst"
+      ]
+    },
+    {
+      "id": "us-fl-indian-river",
+      "level": "county",
+      "name": "Indian River County",
+      "parent": "us-fl",
+      "country": "us",
+      "crosswalk": [],
+      "crosswalk_pending": [
+        "wikidata",
+        "osm",
+        "geonames",
+        "whosonfirst"
+      ]
+    },
+    {
+      "id": "us-fl-vero-beach",
+      "level": "city",
+      "name": "City of Vero Beach",
+      "parent": "us-fl-indian-river",
+      "country": "us",
+      "crosswalk": [],
+      "crosswalk_pending": [
+        "wikidata",
+        "osm",
+        "geonames",
+        "whosonfirst"
+      ]
+    },
+    {
+      "id": "us-fl-vero-beach-barrier-island",
+      "level": "neighbourhood",
+      "name": "Vero Beach barrier island (beachside)",
+      "parent": "us-fl-vero-beach",
+      "country": "us",
+      "crosswalk": [],
+      "crosswalk_pending": [
+        "wikidata",
+        "osm",
+        "geonames",
+        "whosonfirst"
+      ],
+      "definition": {
+        "note": "The county's evacuation Zone A names the barrier island. No city page that draws the beachside boundary was read, so the boundary is open and the founder should confirm the choice.",
+        "url": "https://verobeach.com/vero-beach-community/indian-river-county-emergency-management-division",
+        "status": "read"
+      }
+    },
+    {
+      "id": "gb",
+      "level": "country",
+      "name": "United Kingdom",
+      "parent": null,
+      "country": "gb",
+      "crosswalk": [],
+      "crosswalk_pending": [
+        "wikidata",
+        "osm",
+        "geonames",
+        "whosonfirst"
+      ]
+    },
+    {
+      "id": "gb-eng",
+      "level": "region",
+      "name": "England",
+      "parent": "gb",
+      "country": "gb",
+      "crosswalk": [],
+      "crosswalk_pending": [
+        "wikidata",
+        "osm",
+        "geonames",
+        "whosonfirst"
+      ]
+    },
+    {
+      "id": "gb-lon",
+      "level": "city",
+      "name": "London",
+      "parent": "gb-eng",
+      "country": "gb",
+      "crosswalk": [],
+      "crosswalk_pending": [
+        "wikidata",
+        "osm",
+        "geonames",
+        "whosonfirst"
+      ]
+    },
+    {
+      "id": "gb-lon-rbkc",
+      "level": "district",
+      "name": "Royal Borough of Kensington and Chelsea",
+      "parent": "gb-lon",
+      "country": "gb",
+      "crosswalk": [],
+      "crosswalk_pending": [
+        "wikidata",
+        "osm",
+        "geonames",
+        "whosonfirst"
+      ]
+    }
+  ]
+}
