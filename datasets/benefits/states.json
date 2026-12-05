@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.05-3",
+  "version": "2026.12.05-4",
   "checked": "2026-12-05",
-  "about": "The official place to apply, or the state program page, for 10 services in the 50 states and DC. Partial: see coverage. Entries with verified true were opened on the state's own page, or read as a search excerpt of that page (the entry note says which). All others came from a federal, national or third-party directory and were not confirmed on the state's page.",
+  "about": "The official place to apply, or the state program page, for 10 services in the 50 states and DC. Partial: see coverage. Entries with verified true were opened on the state's own page, or read as a search excerpt of that page (the entry note says which). A 211 entry is also verified when we opened the 211 provider's own page (via provider-page). All others came from a federal, national or third-party directory and were not confirmed on the state's page.",
   "programs": [
     "snap",
     "medicaid",
@@ -17,14 +17,14 @@
   "coverage": {
     "snap": 51,
     "medicaid": 51,
-    "tanf": 49,
+    "tanf": 51,
     "liheap": 45,
-    "wic": 33,
+    "wic": 51,
     "ui": 51,
     "sua": 51,
     "ship": 51,
     "aps": 51,
-    "211": 2
+    "211": 35
   },
   "national": [
     {
@@ -39,7 +39,7 @@
       },
       "verified": false,
       "checked": "2026-12-05",
-      "note": "A national pointer only. State and local 211 sites are not in this file yet."
+      "note": "A national pointer. Statewide 211 sites are in the state entries where we found one."
     }
   ],
   "states": [
@@ -523,6 +523,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "211 Arizona",
+          "agency": "Solari Crisis & Human Services",
+          "url": "https://211arizona.org/",
+          "infoUrl": "https://211arizona.org/about",
+          "via": "provider-page",
+          "source": {
+            "url": "https://211arizona.org/about",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The 211 provider's own About page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the provider's page. It says 211 Arizona is a program of Solari Crisis & Human Services and a statewide information and referral service."
         }
       ]
     },
@@ -599,6 +616,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
+        },
+        {
+          "program": "wic",
+          "name": "Arkansas WIC",
+          "agency": "Arkansas Department of Health",
+          "url": "https://healthy.arkansas.gov/programs-services/community-family-child-health/wic-women-infants-children/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://healthy.arkansas.gov/programs-services/community-family-child-health/wic-women-infants-children/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It says WIC is at all Local Health Units in Arkansas and you call to make an appointment. No online application."
         },
         {
           "program": "ui",
@@ -678,20 +712,20 @@
       "entries": [
         {
           "program": "snap",
-          "name": "California CalFresh (SNAP) on BenefitsCal",
+          "name": "California CalFresh (SNAP)",
           "agency": "California Department of Social Services",
-          "url": "https://benefitscal.com/",
-          "infoUrl": "https://www.ca.gov/departments/178/services/60/index.md",
+          "url": "https://calfresh.dss.ca.gov/food/index.html",
+          "infoUrl": "https://benefitscal.com/",
           "via": "state-page",
           "source": {
-            "url": "https://www.ca.gov/departments/178/services/60/index.md",
+            "url": "https://calfresh.dss.ca.gov/food/index.html",
             "method": "read",
             "read": "2026-12-05",
-            "note": "California state services page for food stamps, opened 2026-12-05. It lists the Department of Social Services and points to BenefitsCal."
+            "note": "The state page itself, opened on 2026-12-05."
           },
-          "verified": false,
+          "verified": true,
           "checked": "2026-12-05",
-          "note": "The ca.gov page points to BenefitsCal. We did not open benefitscal.com. The page says each county may have its own steps."
+          "note": "Opened the state page. It says CalFresh is a program of the California Department of Social Services, and you apply online at BenefitsCal, by phone, or in person at a county office. We did not open benefitscal.com."
         },
         {
           "program": "medicaid",
@@ -906,6 +940,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
         },
         {
+          "program": "wic",
+          "name": "Colorado WIC",
+          "agency": "Colorado Department of Public Health and Environment",
+          "url": "https://www.coloradowic.gov/eligibility/apply",
+          "infoUrl": "https://coloradowic.gov/eligibility",
+          "via": "state-page",
+          "source": {
+            "url": "https://www.coloradowic.gov/eligibility/apply",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It says to fill in the online referral form or contact a local WIC clinic; staff then contact you."
+        },
+        {
           "program": "ui",
           "name": "Colorado unemployment insurance",
           "agency": "Colorado Department of Labor and Employment",
@@ -972,6 +1023,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "211 Colorado",
+          "agency": "Seven non-profit organisations, including Mile High United Way",
+          "url": "https://211colorado.org/",
+          "infoUrl": null,
+          "via": "provider-page",
+          "source": {
+            "url": "https://211colorado.org/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The 211 provider's own home page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the provider's page. It says 211 Colorado is provided by seven non-profit organisations and serves all 64 counties."
         }
       ]
     },
@@ -1133,6 +1201,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm. This is a program for older adults (Protective Services for the Elderly)."
+        },
+        {
+          "program": "211",
+          "name": "211 Connecticut",
+          "agency": "United Way of Connecticut",
+          "url": "https://www.211ct.org/",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://unitedwayinc.org/resources/for-individuals/211-2/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "A local United Way page about 211, opened on 2026-12-05. Not the 211 provider's own page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "A local United Way page gives www.211ct.org and says 211 is supported by Connecticut United Ways and the State of Connecticut. We did not open 211ct.org. The provider name United Way of Connecticut is from search result titles."
         }
       ]
     },
@@ -1209,6 +1294,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
+        },
+        {
+          "program": "wic",
+          "name": "Delaware WIC",
+          "agency": "Delaware Health and Social Services",
+          "url": "https://dhss.delaware.gov/dph/chca/dphwicparapp01/",
+          "infoUrl": "https://dhss.delaware.gov/dph/chca/dphwichominf01/",
+          "via": "state-page",
+          "source": {
+            "url": "https://dhss.delaware.gov/dph/chca/dphwicparapp01/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It lists who can apply for WIC. It gives no application steps. The WIC home page is infoUrl (seen in a search result, not opened)."
         },
         {
           "program": "ui",
@@ -1355,6 +1457,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page. The ACF list shows the address without https://; we added it."
         },
         {
+          "program": "wic",
+          "name": "DC WIC",
+          "agency": "DC Health",
+          "url": "https://dchealth.dc.gov/service/apply-wic",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://dchealth.dc.gov/service/apply-wic",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the DC Health page. It says to call your local WIC site; staff check eligibility and set an appointment."
+        },
+        {
           "program": "ui",
           "name": "District of Columbia unemployment insurance",
           "agency": "District of Columbia Department of Employment Services",
@@ -1421,6 +1540,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "DC 211 Warmline",
+          "agency": null,
+          "url": "https://211warmline.dc.gov/page/211-faqs",
+          "infoUrl": "https://211warmline.dc.gov/page/get-help",
+          "via": "state-page",
+          "source": {
+            "url": "https://211warmline.dc.gov/page/211-faqs",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the DC government page. It calls the 211 Warmline a non-crisis, non-emergency information and referral line for social service needs. It does not name the agency that runs it."
         }
       ]
     },
@@ -1804,6 +1940,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
         },
         {
+          "program": "wic",
+          "name": "Hawaii WIC",
+          "agency": "Hawaii State Department of Health, WIC Services Branch",
+          "url": "https://health.hawaii.gov/wic/program_details/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://health.hawaii.gov/wic/program_details/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It says to call and set an appointment with the nearest WIC clinic. No online application."
+        },
+        {
           "program": "ui",
           "name": "Hawaii unemployment insurance",
           "agency": "Hawaii Department of Labor and Industrial Relations",
@@ -1870,6 +2023,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "AUW 211 (Hawaii)",
+          "agency": "Aloha United Way",
+          "url": "https://auw211.org/",
+          "infoUrl": "https://auw211.org/about",
+          "via": "provider-page",
+          "source": {
+            "url": "https://auw211.org/about",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The 211 provider's own About page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the provider's page. It says AUW 211 is operated by Aloha United Way and is Hawaii's only comprehensive statewide information and referral helpline."
         }
       ]
     },
@@ -1929,6 +2099,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "Seen in a search result on the state site. Not opened. "
+        },
+        {
+          "program": "wic",
+          "name": "Idaho WIC",
+          "agency": "Idaho Department of Health and Welfare",
+          "url": "https://healthandwelfare.idaho.gov/services-programs/food-assistance/apply-wic",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://healthandwelfare.idaho.gov/services-programs/food-assistance/apply-wic",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It says to find a local WIC clinic and contact it for a first appointment. WIC is delivered by the seven public health districts and two tribal health agencies."
         },
         {
           "program": "ui",
@@ -2175,6 +2362,23 @@
           "verified": true,
           "checked": "2026-12-05",
           "note": "Opened. The page covers reporting abuse, neglect, exploitation and self-neglect through a 24-hour line. It names other lines for nursing and supportive living facilities."
+        },
+        {
+          "program": "211",
+          "name": "211 Illinois",
+          "agency": "211 Illinois (funded by the Illinois Department of Human Services)",
+          "url": "https://211illinois.org/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://omb.illinois.gov/public/gata/csfa/Program.aspx?CSFA=2627",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "Illinois state grant catalogue page for the United 211 program, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state's grant catalogue page. It says 211 Illinois is the lead entity for 211 in the state, funded through the Department of Human Services, and gives 211illinois.org. We did not open 211illinois.org itself."
         }
       ]
     },
@@ -2336,6 +2540,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "Indiana 211",
+          "agency": "Indiana Family and Social Services Administration",
+          "url": "https://www.in.gov/fssa/indiana-211/about-us/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.in.gov/fssa/indiana-211/about-us/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It says Indiana 211 is a division of the Family and Social Services Administration and serves all 92 counties."
         }
       ]
     },
@@ -2480,6 +2701,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "211 Iowa",
+          "agency": "211 Iowa coalition (United Way of Central Iowa and others)",
+          "url": "https://211iowa.org/",
+          "infoUrl": null,
+          "via": "provider-page",
+          "source": {
+            "url": "https://www.unitedwaydm.org/news/211-iowas-lifeline-to-help",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "United Way of Central Iowa news page, opened on 2026-12-05. It is a coalition member's page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "United Way of Central Iowa says a statewide coalition runs 211 Iowa in all 99 counties, and gives the address 211iowa.org (we added https). We did not open 211iowa.org."
         }
       ]
     },
@@ -2641,6 +2879,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "United Way 211 (Kansas)",
+          "agency": "United Way of the Plains",
+          "url": "https://unitedwayplains.org/211-information-and-referral/",
+          "infoUrl": null,
+          "via": "provider-page",
+          "source": {
+            "url": "https://unitedwayplains.org/211-information-and-referral/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The 211 provider's own page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the provider's page. It says 211 is free and statewide across Kansas; seven northeast Kansas counties use a separate directory."
         }
       ]
     },
@@ -2963,6 +3218,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "211 Louisiana Statewide Network",
+          "agency": null,
+          "url": "http://www.louisiana211.org",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://lla.la.gov/resources/ombudsman-resources",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "Louisiana Legislative Auditor, Child Ombudsman resources page, opened on 2026-12-05."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "A state page (Louisiana Legislative Auditor) lists the 211 Louisiana Statewide Network with this http address. We did not open the 211 site. The operator is not named."
         }
       ]
     },
@@ -3041,6 +3313,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
         },
         {
+          "program": "wic",
+          "name": "Maine WIC",
+          "agency": "Maine Department of Health and Human Services (Maine CDC)",
+          "url": "https://www.maine.gov/dhhs/mecdc/healthy-living/wic/apply-and-get-started",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.maine.gov/dhhs/mecdc/healthy-living/wic/apply-and-get-started",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It says to call your nearest WIC office or contact the WIC team to set an appointment. The page text did not name the agency; the agency is from the maine.gov/dhhs/mecdc address."
+        },
+        {
           "program": "ui",
           "name": "Maine unemployment insurance",
           "agency": "Maine Department of Labor",
@@ -3107,6 +3396,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "211 Maine",
+          "agency": "United Ways of Maine, Maine DHHS and The Opportunity Alliance",
+          "url": "https://211maine.org/",
+          "infoUrl": "https://211maine.org/about/",
+          "via": "provider-page",
+          "source": {
+            "url": "https://211maine.org/about/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The 211 provider's own About page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the provider's page. It says 211 Maine is a collaboration of the United Ways of Maine, the Maine Department of Health and Human Services and The Opportunity Alliance, and has been statewide since 2006."
         }
       ]
     },
@@ -3120,18 +3426,18 @@
           "program": "snap",
           "name": "Maryland SNAP (Food Supplement Program)",
           "agency": "Maryland Department of Human Services",
-          "url": "https://benefits.maryland.gov/home/",
-          "infoUrl": "https://mydhr.benefits.maryland.gov/dashboardClient/index.html",
+          "url": "https://dhs.maryland.gov/supplemental-nutrition-assistance-program/applying-for-the-food-supplement-program/",
+          "infoUrl": "https://benefits.maryland.gov/home/",
           "via": "state-page",
           "source": {
-            "url": "https://benefits.maryland.gov/home/",
+            "url": "https://dhs.maryland.gov/supplemental-nutrition-assistance-program/applying-for-the-food-supplement-program/",
             "method": "read",
             "read": "2026-12-05",
-            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+            "note": "The state page itself, opened on 2026-12-05."
           },
-          "verified": false,
+          "verified": true,
           "checked": "2026-12-05",
-          "note": "Read as a search excerpt. The portal page says you can apply for help with food. The excerpt does not use the word SNAP, so this is not confirmed."
+          "note": "Opened the state page. It says you apply for SNAP online through MarylandBenefits.gov, or ask your local department of social services for an application in person, by phone or by mail."
         },
         {
           "program": "medicaid",
@@ -3268,6 +3574,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "211 Maryland",
+          "agency": "Maryland Information Network",
+          "url": "https://211md.org/",
+          "infoUrl": "https://211md.org/about",
+          "via": "provider-page",
+          "source": {
+            "url": "https://211md.org/about",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The 211 provider's own About page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the provider's page. It says the Maryland Information Network, a nonprofit, has powered 211 Maryland since 2010, through regional call centers across the state."
         }
       ]
     },
@@ -3429,6 +3752,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "Mass 211",
+          "agency": "Mass 211 (founded by United Way organisations)",
+          "url": "https://www.mass211.org/",
+          "infoUrl": "https://mass211.org/about-us",
+          "via": "provider-page",
+          "source": {
+            "url": "https://mass211.org/about-us",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The 211 provider's own About page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the provider's page. It calls Mass 211 a statewide resource navigation hub, founded in 2006 by United Way organisations."
         }
       ]
     },
@@ -3590,6 +3930,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "Michigan 2-1-1",
+          "agency": "Michigan 2-1-1 (seven regional contact centers)",
+          "url": "https://mi211.org/",
+          "infoUrl": "https://mi211.org/about-2-1-1",
+          "via": "provider-page",
+          "source": {
+            "url": "https://mi211.org/about-2-1-1",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The 211 provider's own About page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the provider's page. It describes one statewide service with seven regional contact centers across Michigan."
         }
       ]
     },
@@ -3734,6 +4091,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "United Way 211 (Minnesota)",
+          "agency": "Greater Twin Cities United Way",
+          "url": "https://211unitedway.org/",
+          "infoUrl": "https://211unitedway.org/about-211",
+          "via": "provider-page",
+          "source": {
+            "url": "https://211unitedway.org/about-211",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The 211 provider's own About page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the provider's page. It says Greater Twin Cities United Way runs the largest call center, and three contact centers across the state share one database."
         }
       ]
     },
@@ -3810,6 +4184,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page. The ACF list shows the address without https://; we added it."
+        },
+        {
+          "program": "wic",
+          "name": "Mississippi WIC",
+          "agency": "Mississippi State Department of Health",
+          "url": "https://msdh.ms.gov/Page/41,25323,128.html",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://msdh.ms.gov/Page/41,25323,128.html",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page, titled Apply for WIC in Mississippi. The page names the agency as MSDH. The summary we read did not give the steps. The page gave a newer canonical address: msdh.ms.gov/programs-services/womens-health/wic-nutrition-program/about-wic-and-how-to-apply."
         },
         {
           "program": "ui",
@@ -4039,6 +4430,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "2-1-1 Missouri (United Way)",
+          "agency": "United Way",
+          "url": "https://www.211helps.org/",
+          "infoUrl": "https://mo211.myresourcedirectory.com/",
+          "via": "state-page",
+          "source": {
+            "url": "https://dss.mo.gov/helpful-resources",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "Missouri Department of Social Services helpful resources page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It lists 2-1-1 Missouri, United Way, with this address, and a resource directory as infoUrl. It does not say the service is statewide. We did not open 211helps.org."
         }
       ]
     },
@@ -4115,6 +4523,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
+        },
+        {
+          "program": "wic",
+          "name": "Montana WIC",
+          "agency": "Montana Department of Public Health and Human Services",
+          "url": "https://dphhs.mt.gov/ecfsd/wic/Eligibility",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://dphhs.mt.gov/ecfsd/wic/Eligibility",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It says you still need to visit your local WIC clinic to apply; the eligibility questionnaire is not an application."
         },
         {
           "program": "ui",
@@ -4261,6 +4686,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
         },
         {
+          "program": "wic",
+          "name": "Nebraska WIC",
+          "agency": "Nebraska Department of Health and Human Services",
+          "url": "https://dhhs.ne.gov/Pages/Eligibility-and-How-to-Apply.aspx",
+          "infoUrl": "https://dhhs.ne.gov/pages/wic-about.aspx",
+          "via": "state-page",
+          "source": {
+            "url": "https://dhhs.ne.gov/Pages/Eligibility-and-How-to-Apply.aspx",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It says there is no online application: find a WIC clinic, call it for an in-person appointment, and bring proof of identity, income and address."
+        },
+        {
           "program": "ui",
           "name": "Nebraska unemployment insurance",
           "agency": "Nebraska Department of Labor",
@@ -4327,6 +4769,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "Nebraska 211",
+          "agency": null,
+          "url": "https://ne211.org/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://nlcblogs.nebraska.gov/nlcblog/2010/12/09/ne211-org",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "Nebraska Library Commission blog post, likely from 2010, opened on 2026-12-05."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "A Nebraska Library Commission post says Nebraska has a 211 service at ne211.org. The post is old and does not name the operator. We did not open ne211.org."
         }
       ]
     },
@@ -4339,19 +4798,19 @@
         {
           "program": "snap",
           "name": "Nevada SNAP (Access Nevada)",
-          "agency": "Nevada Division of Welfare and Supportive Services",
-          "url": "https://dwss.nv.gov/",
+          "agency": null,
+          "url": "https://www.dss.nv.gov/snap",
           "infoUrl": null,
           "via": "state-page",
           "source": {
-            "url": "https://idcnv.dwss.nv.gov/",
-            "method": "found",
+            "url": "https://www.dss.nv.gov/snap",
+            "method": "read",
             "read": "2026-12-05",
-            "note": "Seen in a search result on the state's own site. Not opened."
+            "note": "The state page itself, opened on 2026-12-05."
           },
-          "verified": false,
+          "verified": true,
           "checked": "2026-12-05",
-          "note": "Seen in search results on the state site. The excerpts did not name SNAP, so this is the agency home page only. Find the SNAP page before relying on it."
+          "note": "Opened the state page. It says the quickest way to apply for SNAP is online through Access Nevada, or by paper application at a local Social Services Office. The page text did not name the agency; the state's welfare site has moved from dwss.nv.gov to dss.nv.gov."
         },
         {
           "program": "medicaid",
@@ -4488,6 +4947,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "Nevada 211",
+          "agency": "Financial Guidance Center, under contract to the state",
+          "url": "https://www.nevada211.org/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://adsd.nv.gov/layouts/Page_Style_1.aspx?id=353474",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "Nevada Aging and Disability Services Division page on Nevada 211, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It says Nevada 211 was created under NRS 232.359, is free and statewide, is online at nevada211.org, and that the state contracted Financial Guidance Center to run it in 2015. The operator may have changed since."
         }
       ]
     },
@@ -4547,6 +5023,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "Read as a search excerpt. NH EASY says you can apply for cash assistance. The excerpt does not name TANF or the program name, so it is not confirmed."
+        },
+        {
+          "program": "wic",
+          "name": "New Hampshire WIC",
+          "agency": "New Hampshire Department of Health and Human Services",
+          "url": "https://www.dhhs.nh.gov/programs-services/population-health/women-infants-children-nutrition-program/wic-eligibility",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.dhhs.nh.gov/programs-services/population-health/women-infants-children-nutrition-program/wic-eligibility",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It says to call the state WIC line or the local WIC agency nearest you. The page text did not name the agency; the agency is from the dhhs.nh.gov address."
         },
         {
           "program": "ui",
@@ -4837,6 +5330,23 @@
           "note": "The federal list gives a 2020 flyer as the eligibility link, so it may be out of date."
         },
         {
+          "program": "tanf",
+          "name": "New Mexico TANF (NM Works)",
+          "agency": "New Mexico Health Care Authority",
+          "url": "https://www.hsd.state.nm.us/lookingforassistance/temporary_assistance_for_needy_families",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.hsd.state.nm.us/lookingforassistance/temporary_assistance_for_needy_families",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It says TANF is known in New Mexico as NMWorks, and you apply online through the YesNM portal, by phone, or at a local Income Support Division office. The page is on the old Human Services Department host but is titled for the Health Care Authority."
+        },
+        {
           "program": "liheap",
           "name": "New Mexico LIHEAP (home energy help)",
           "agency": "HSD/Income Support Division",
@@ -4852,6 +5362,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
+        },
+        {
+          "program": "wic",
+          "name": "New Mexico WIC",
+          "agency": "New Mexico Department of Health",
+          "url": "https://nmhealth.org/about/phd/fhb/wic/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://nmhealth.org/about/phd/fhb/wic/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page for the New Mexico WIC Program. It gives no application steps and points to the program's own NMWIC website, whose address we did not get. The agency is from the page's NMDOH logo."
         },
         {
           "program": "ui",
@@ -5242,6 +5769,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "NC 211",
+          "agency": "United Way of North Carolina and local United Ways",
+          "url": "https://nc211.org/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.ncbroadband.gov/211",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "North Carolina Division of Broadband and Digital Equity page on NC 211, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It says NC 211 is powered by United Way of North Carolina and 47 local United Ways, and links to nc211.org. We did not open nc211.org."
         }
       ]
     },
@@ -5318,6 +5862,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page. The ACF list shows the address without https://; we added it."
+        },
+        {
+          "program": "wic",
+          "name": "North Dakota WIC",
+          "agency": "North Dakota Department of Health and Human Services",
+          "url": "https://hhs.nd.gov/food-programs/WIC/apply",
+          "infoUrl": "https://www.hhs.nd.gov/food-programs/WIC",
+          "via": "state-page",
+          "source": {
+            "url": "https://hhs.nd.gov/food-programs/WIC/apply",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It says applying at a WIC clinic is the only way to apply; call a clinic to schedule an in-person appointment."
         },
         {
           "program": "ui",
@@ -5547,6 +6108,23 @@
           "verified": true,
           "checked": "2026-12-05",
           "note": "Opened. The page covers vulnerable adults 60 and older. You can report online with an OH|ID login or by phone. The page does not say outright that it is the official site, but it uses ODJFS names."
+        },
+        {
+          "program": "211",
+          "name": "Ohio 211",
+          "agency": "Ohio 211, with the Ohio Department of Children and Youth",
+          "url": "https://ohio211.org/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://content.govdelivery.com/accounts/OHIOGOVERNOR/bulletins/4101810",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "Ohio Governor's release of 2026-04-14, sent through the state's GovDelivery account, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the Governor's release. It says the Department of Children and Youth is combining Ohio 211's 13 regional providers into one statewide system for all 88 counties, to be in place by the end of June 2026, at ohio211.org."
         }
       ]
     },
@@ -5869,6 +6447,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "211info (Oregon)",
+          "agency": "211info",
+          "url": "https://www.211info.org/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.oregon.gov/OHA/HSD/OHP/Pages/Community-Resources.aspx",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "Oregon Health Authority community resources page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It lists 211info at www.211info.org for housing and other needs. It does not say the service is statewide. We did not open 211info.org."
         }
       ]
     },
@@ -6030,6 +6625,23 @@
           "verified": true,
           "checked": "2026-12-05",
           "note": "Opened. This APS covers adults 18 to 59 with a disability. Adults 60 and older are served by the Department of Aging, which the older CMS-style link pointed to."
+        },
+        {
+          "program": "211",
+          "name": "PA 211",
+          "agency": "United Way of Pennsylvania",
+          "url": "https://www.pa211.org/",
+          "infoUrl": "https://www.pa211.org/faqs/",
+          "via": "provider-page",
+          "source": {
+            "url": "https://www.pa211.org/faqs/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The 211 provider's own FAQ page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the provider's page. It says 211 gives all residents of Pennsylvania access, through seven regional sites. The footer names United Way of Pennsylvania."
         }
       ]
     },
@@ -6108,6 +6720,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page. The ACF list gives an http link."
         },
         {
+          "program": "wic",
+          "name": "Rhode Island WIC",
+          "agency": "Rhode Island Department of Health",
+          "url": "https://health.ri.gov/women-infants-and-children/check-eligibility-and-apply-wic",
+          "infoUrl": "https://health.ri.gov/women-infants-and-children",
+          "via": "state-page",
+          "source": {
+            "url": "https://health.ri.gov/women-infants-and-children/check-eligibility-and-apply-wic",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It says to use the online screener; if you may be eligible you get a link to the online enrollment form, and staff contact you to set an appointment. The page text did not name the agency; the agency is from the health.ri.gov address."
+        },
+        {
           "program": "ui",
           "name": "Rhode Island unemployment insurance",
           "agency": "Rhode Island Department of Labor and Training",
@@ -6174,6 +6803,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "211 Rhode Island",
+          "agency": "United Way of Rhode Island",
+          "url": "https://unitedwayri.org/get-help/2-1-1/",
+          "infoUrl": null,
+          "via": "provider-page",
+          "source": {
+            "url": "https://unitedwayri.org/get-help/2-1-1/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The 211 provider's own page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the provider's page, titled 211 Rhode Island, United Way of Rhode Island. It says a real person in Rhode Island answers day or night. It does not state its coverage area."
         }
       ]
     },
@@ -6335,6 +6981,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "SC 211",
+          "agency": "United Way",
+          "url": "https://sc211.org/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://dss.sc.gov/about/other-resources-helping-agencies-for-sc-families/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "South Carolina Department of Social Services resources page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It lists SC 211 under Statewide Assistance Search Portals, at sc211.org; dialing 211 connects you with a United Way agent."
         }
       ]
     },
@@ -6413,6 +7076,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page. The ACF list gives an http link."
         },
         {
+          "program": "wic",
+          "name": "South Dakota WIC",
+          "agency": "South Dakota Department of Health",
+          "url": "https://www.sd.gov/wic",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://doh.sd.gov/press-releases/wic-program-announces-new-income-guidelines-2025/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "South Dakota Department of Health press release, 2025, opened on 2026-12-05. It names the state WIC page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The Department of Health's 2025 press release says you can apply online through the state WIC page or call your local WIC office. We could not open the state WIC page itself."
+        },
+        {
           "program": "ui",
           "name": "South Dakota unemployment insurance",
           "agency": "South Dakota Department of Labor and Regulation, Division of Reemployment Assistance",
@@ -6479,6 +7159,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "211 Helpline (South Dakota)",
+          "agency": "Helpline Center",
+          "url": "https://www.helplinecenter.org/services/211-helpline/",
+          "infoUrl": null,
+          "via": "provider-page",
+          "source": {
+            "url": "https://www.helplinecenter.org/services/211-helpline/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The 211 provider's own page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the provider's page. It says 211 has been reachable in South Dakota since 2001 and lists over 6,000 local resources across the state. It does not use the word statewide."
         }
       ]
     },
@@ -6652,19 +7349,19 @@
         {
           "program": "snap",
           "name": "Texas SNAP food benefits",
-          "agency": null,
-          "url": "https://www.yourtexasbenefits.com/Learn/Home#tab-apply",
-          "infoUrl": "https://www.hhs.texas.gov/services/food/snap-food-benefits",
-          "via": "federal-directory",
+          "agency": "Texas Health and Human Services Commission",
+          "url": "https://hhs.texas.gov/services/food",
+          "infoUrl": null,
+          "via": "state-page",
           "source": {
-            "url": "https://www.fna.usda.gov/snap-directory-entry/texas",
+            "url": "https://hhs.texas.gov/services/food",
             "method": "read",
             "read": "2026-12-05",
-            "note": "USDA SNAP state directory entry for Texas, with the state SNAP site and the online application link."
+            "note": "The state page itself, opened on 2026-12-05."
           },
-          "verified": false,
+          "verified": true,
           "checked": "2026-12-05",
-          "note": "Links come from the USDA entry. We tried yourtexasbenefits.com. It showed only an error message, so nothing is confirmed."
+          "note": "Opened the state page. It describes SNAP and its Apply for Benefits link goes to yourtexasbenefits.com. It lists no SNAP phone line or office."
         },
         {
           "program": "medicaid",
@@ -6682,6 +7379,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The apply and eligibility links are the same page."
+        },
+        {
+          "program": "tanf",
+          "name": "Texas TANF cash help",
+          "agency": "Texas Health and Human Services",
+          "url": "https://hhs.texas.gov/services/financial/cash",
+          "infoUrl": "https://hhs.texas.gov/services/financial",
+          "via": "state-page",
+          "source": {
+            "url": "https://hhs.texas.gov/services/financial/cash",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It says TANF gives cash to help families pay for basic living needs. The page text names HHS only; the full agency name is from the hhs.texas.gov address. The summary we read did not give the way to apply."
         },
         {
           "program": "liheap",
@@ -6784,6 +7498,23 @@
           "verified": true,
           "checked": "2026-12-05",
           "note": "Opened. The page gives a reporting line and says to call 911 in an emergency. It has no online form."
+        },
+        {
+          "program": "211",
+          "name": "2-1-1 Texas",
+          "agency": null,
+          "url": "https://www.211texas.org/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://crcg.hhs.texas.gov/find-resources-near-me/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "Texas Health and Human Services (CRCG) page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It calls 2-1-1 Texas a free, anonymous social service hotline open all day, every day, at www.211texas.org. It does not name the operator. We did not open 211texas.org."
         }
       ]
     },
@@ -6945,6 +7676,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "211 Utah",
+          "agency": "United Ways of Utah",
+          "url": "https://211utah.org/",
+          "infoUrl": "https://211utah.org/about/",
+          "via": "provider-page",
+          "source": {
+            "url": "https://211utah.org/about/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The 211 provider's own About page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the provider's page. It says 211 Utah is run by United Way of Salt Lake, United Way of Central and Southern Utah and United Way of Northern Utah, and became one statewide system in 2012."
         }
       ]
     },
@@ -7023,6 +7771,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
         },
         {
+          "program": "wic",
+          "name": "Vermont WIC",
+          "agency": "Vermont Department of Health",
+          "url": "https://healthvermont.gov/ApplyToWIC",
+          "infoUrl": "https://www.healthvermont.gov/wic",
+          "via": "state-page",
+          "source": {
+            "url": "https://healthvermont.gov/ApplyToWIC",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It says to apply with the online form, by text, or through your local WIC office."
+        },
+        {
           "program": "ui",
           "name": "Vermont unemployment insurance",
           "agency": "Vermont Department of Labor",
@@ -7089,6 +7854,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "Vermont 211",
+          "agency": "United Ways of Vermont",
+          "url": "https://vermont211.org/",
+          "infoUrl": "https://vermont211.org/about-vermont-211",
+          "via": "provider-page",
+          "source": {
+            "url": "https://vermont211.org/about-vermont-211",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The 211 provider's own About page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the provider's page. It says United Ways of Vermont oversees Vermont 211, a single centralised statewide information and referral service."
         }
       ]
     },
@@ -7250,6 +8032,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "211 Virginia",
+          "agency": "Virginia Department of Social Services",
+          "url": "https://211virginia.org/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.dss.virginia.gov/newsroom/all-news/press-release/2026/211-virginia-marks-20-years-of-connecting-virginians-to-support-and-community.php",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "Virginia Department of Social Services press release, February 2026, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state release. It says the Department of Social Services runs 211 Virginia, a statewide service, with community partners, at 211Virginia.org."
         }
       ]
     },
@@ -7394,6 +8193,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "Washington 211",
+          "agency": "Washington 211",
+          "url": "https://wa211.org/",
+          "infoUrl": "https://wa211.org/about-2-1-1/",
+          "via": "provider-page",
+          "source": {
+            "url": "https://wa211.org/about-2-1-1/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The 211 provider's own About page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the provider's page. It says Washington 211 is a nonprofit, a program of United Way Worldwide, and you can dial 211 from anywhere in Washington State."
         }
       ]
     },
@@ -7472,6 +8288,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
         },
         {
+          "program": "wic",
+          "name": "West Virginia WIC",
+          "agency": "West Virginia Department of Health and Human Resources",
+          "url": "https://dhhr.wv.gov/wic/apply/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://dhhr.wv.gov/wic/apply/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. Its Apply Now button leads to the online household application. The page names WVDHHR; West Virginia has since split DHHR, so the agency name may be old."
+        },
+        {
           "program": "ui",
           "name": "West Virginia unemployment insurance",
           "agency": "WorkForce West Virginia",
@@ -7538,6 +8371,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "West Virginia 211",
+          "agency": "United Ways of West Virginia",
+          "url": "http://www.wv211.org/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://bfa.wv.gov/page/west-virginia-211",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "West Virginia state page on West Virginia 211, opened on 2026-12-05."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "A state page says WV 211 is a collaborative project of the United Ways of West Virginia and gives this http address. We did not open the 211 site, so the https address is not confirmed."
         }
       ]
     },
@@ -7699,6 +8549,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "211 Wisconsin",
+          "agency": null,
+          "url": "https://211wisconsin.communityos.org",
+          "infoUrl": null,
+          "via": "provider-page",
+          "source": {
+            "url": "https://211wisconsin.communityos.org",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The 211 Wisconsin site, opened on 2026-12-05."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Opened the 211 Wisconsin site. The text we read names no operator and does not say the service is statewide, so it is not verified."
         }
       ]
     },
@@ -7777,6 +8644,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page. The ACF list gives an http link."
         },
         {
+          "program": "wic",
+          "name": "Wyoming WIC",
+          "agency": "Wyoming Department of Health",
+          "url": "https://health.wyo.gov/publichealth/wic/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://health.wyo.gov/publichealth/wic/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened the state page. It points to an Apply for WIC page and a See If I Qualify link, and suggests contacting your local WIC clinic. We did not open the apply page."
+        },
+        {
           "program": "ui",
           "name": "Wyoming unemployment insurance",
           "agency": "Wyoming Department of Workforce Services",
@@ -7843,6 +8727,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "Wyoming 211",
+          "agency": null,
+          "url": "https://wyoming211.org/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://health.wyo.gov/publichealth/prevention/wivpp/suicide-prevention/other-helplines/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "Wyoming Department of Health other helplines page, opened on 2026-12-05."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The Department of Health page lists Wyoming 211 at wyoming211.org, without a scheme (we added https). It does not name the operator. We did not open the 211 site."
         }
       ]
     }

@@ -1,0 +1,18 @@
+{
+  "format": "alyrova-placeviews-audits/1",
+  "version": "2026.12.05-1",
+  "runs": [],
+  "drafting_notes": [
+    {
+      "date": "2026-12-05",
+      "by": "claude-code-session",
+      "kind": "drafting corrections, not an independent verification",
+      "notes": [
+        "The federal land at Pelican Island is run by the US Fish and Wildlife Service, not the National Park Service; the fact says so.",
+        "The Village Halloween Parade sources disagree on first year and route end, so the fact is marked disputed and states neither.",
+        "Facts name offices, never office holders, so no individual appears in the data.",
+        "Where a page failed to load, the fact is single-source and says which page failed."
+      ]
+    }
+  ]
+}

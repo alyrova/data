@@ -47,16 +47,16 @@ Each file is `{ version, checked, about, programs }`. A program has:
 An entry has `program` (one of `snap`, `medicaid`, `tanf`, `liheap`, `wic`, `ui`, `sua`, `ship`, `aps`, `211`), the `name`, `agency`
 (null when the source did not name one), `url`, `infoUrl`, `via` (where we got the link), its `source`, and `verified`.
 
-`verified: true` means we opened the state's own page, or read it as a search excerpt, and it matched; the entry note says which. `verified: false` means we took the link from a federal, national or third-party directory, or only saw it in a search result, and did not confirm it on the state's page. Some links may be out of date, and a few are plain `http`. `via` says where each link came from.
+`verified: true` means we opened the state's own page, or read it as a search excerpt, and it matched; the entry note says which. `verified: false` means we took the link from a federal, national or third-party directory, or only saw it in a search result, and did not confirm it on the state's page. Some links may be out of date, and a few are plain `http`. `via` says where each link came from. For 211, `via: provider-page` means the 211 provider's own site: most 211 services are run by a United Way or another nonprofit, not the state, so a 211 entry is verified when we opened the provider's own page or a state page that names it.
 
-Counts per service (entries, then how many are verified): SNAP 51 (47 verified), Medicaid 51 (6 verified), TANF 49 (33 verified), LIHEAP 45 (0 verified), WIC 33 (8 verified), Unemployment Insurance 51 (5 verified), State Unit on Aging 51 (0 verified), SHIP 51 (0 verified), Adult Protective Services 51 (6 verified), 211 2 (0 verified).
+Counts per service (entries, then how many are verified): SNAP 51 (51 verified), Medicaid 51 (6 verified), TANF 51 (35 verified), LIHEAP 45 (0 verified), WIC 51 (25 verified), Unemployment Insurance 51 (5 verified), State Unit on Aging 51 (0 verified), SHIP 51 (0 verified), Adult Protective Services 51 (6 verified), 211 35 (26 verified).
 
 ## What is missing
 
 - **Federal.** The pages for NSLP, SBP, WIC, TANF, Section 8 and others gave little on documents, decision times and appeals. Those
   values are marked in `unread` and need a read of the program page. TANF and LIHEAP pages on acf.gov would not load.
-- **States.** Full coverage (51 entries): Medicaid, State Unit on Aging, SHIP, Adult Protective Services. Partial: SNAP, TANF, LIHEAP, Unemployment Insurance. Not yet here: WIC, 211. `coverage` in `states.json` shows the counts. Most SNAP, TANF, WIC and 211 entries need a search per state, because the federal directories do not list state links.
-- **Verification.** 105 of 435 state entries are verified. Many verified entries were read as a search excerpt of the state's own page, not opened in full. The rest need the state page opened.
+- **States.** Full coverage (51 entries): SNAP, Medicaid, TANF, WIC, Unemployment Insurance, State Unit on Aging, SHIP, Adult Protective Services. Partial: LIHEAP (6 states missing), 211 (35 states). For 211 we found no single statewide page for AL, AK, AR, CA, FL, GA, KY, MS, MT, NH, NY, ND and TN: several of these run 211 through regional United Ways, and for others no official or provider page came up in search. Idaho and New Jersey 211 are still unconfirmed. `coverage` in `states.json` shows the counts.
+- **Verification.** 154 of 488 state entries are verified. Many verified entries were read as a search excerpt of the state's own page, not opened in full. The rest need the state page opened.
 
 ## Update cadence
 
