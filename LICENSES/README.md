@@ -23,6 +23,8 @@ One file per source. A dataset names its sources in `schema.json` (`x-upstream`)
 | [us-census-boundaries.md](us-census-boundaries.md) | US Census Bureau cartographic boundaries, via us-atlas | US Government work; ISC for the TopoJSON | places |
 | [us-government-works.md](us-government-works.md) | US federal agencies (BLS, CMS, IRS, FAA, FEMA, CDC and others) | Not under copyright (17 U.S.C. 105) | most datasets |
 | [national-statistics-offices.md](national-statistics-offices.md) | Statistics Canada, INE (Spain), Istat, INEGI, SingStat | Each office's open licence | costs |
+| [openstreetmap.md](openstreetmap.md) | OpenStreetMap | ODbL 1.0 (share-alike, in `.odbl.json` files only) | placeviews (no values yet) |
+| [whosonfirst.md](whosonfirst.md) | Who's On First | Mixed, per source; link to the licence | placeviews (no values yet) |
 | [publishers-link-only.md](publishers-link-only.md) | Everyone else we link to | Not individually checked | all datasets |
 
 ## What we did not do

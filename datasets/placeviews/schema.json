@@ -1,0 +1,638 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://alyrova.com/open/data/schemas/placeviews.json",
+  "title": "Alyrova data: Place views",
+  "description": "Canonical place views: a place tree and sourced facts by section. Every fact has sources, a last-read date and a verification state. Organisations are referred to by org_ref and live in the directory dataset.",
+  "x-licence": "CC-BY-4.0",
+  "x-upstream": [
+    "us-government-works",
+    "publishers-link-only",
+    "openstreetmap",
+    "whosonfirst"
+  ],
+  "x-files": [
+    {
+      "path": "places.json",
+      "def": "Places",
+      "unique": [
+        {
+          "at": "places",
+          "key": "id"
+        }
+      ]
+    },
+    {
+      "path": "facts/gb.json",
+      "def": "FactFile",
+      "unique": [
+        {
+          "at": "facts",
+          "key": "id"
+        }
+      ]
+    },
+    {
+      "path": "facts/us.json",
+      "def": "FactFile",
+      "unique": [
+        {
+          "at": "facts",
+          "key": "id"
+        }
+      ]
+    },
+    {
+      "path": "facts/us-ca.json",
+      "def": "FactFile",
+      "unique": [
+        {
+          "at": "facts",
+          "key": "id"
+        }
+      ]
+    },
+    {
+      "path": "facts/us-fl.json",
+      "def": "FactFile",
+      "unique": [
+        {
+          "at": "facts",
+          "key": "id"
+        }
+      ]
+    },
+    {
+      "path": "facts/us-ny.json",
+      "def": "FactFile",
+      "unique": [
+        {
+          "at": "facts",
+          "key": "id"
+        }
+      ]
+    },
+    {
+      "path": "osm-crosswalk.odbl.json",
+      "def": "OsmFile",
+      "licence": "ODbL-1.0"
+    },
+    {
+      "path": "audits.json",
+      "def": "Audits",
+      "unique": [
+        {
+          "at": "runs",
+          "key": "id"
+        }
+      ]
+    }
+  ],
+  "$defs": {
+    "Places": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "format",
+        "version",
+        "places"
+      ],
+      "properties": {
+        "format": {
+          "const": "alyrova-placeviews/1"
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^\\d{4}\\.\\d{2}\\.\\d{2}-\\d+$"
+        },
+        "places": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "level",
+              "name",
+              "parent",
+              "country",
+              "crosswalk",
+              "crosswalk_pending"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z]{2}(-[a-z0-9]+)*$"
+              },
+              "level": {
+                "enum": [
+                  "country",
+                  "region",
+                  "county",
+                  "city",
+                  "district",
+                  "neighbourhood"
+                ]
+              },
+              "name": {
+                "type": "string"
+              },
+              "parent": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "pattern": "^[a-z]{2}(-[a-z0-9]+)*$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "country": {
+                "type": "string",
+                "pattern": "^[a-z]{2}$"
+              },
+              "crosswalk": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "system",
+                    "id",
+                    "status",
+                    "last_read"
+                  ],
+                  "properties": {
+                    "system": {
+                      "enum": [
+                        "alyrova-places",
+                        "wikidata",
+                        "geonames",
+                        "whosonfirst",
+                        "census",
+                        "ons"
+                      ]
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "status": {
+                      "enum": [
+                        "read",
+                        "found"
+                      ]
+                    },
+                    "last_read": {
+                      "type": "string",
+                      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                    }
+                  }
+                }
+              },
+              "crosswalk_pending": {
+                "type": "array",
+                "items": {
+                  "enum": [
+                    "wikidata",
+                    "osm",
+                    "geonames",
+                    "whosonfirst",
+                    "census",
+                    "ons"
+                  ]
+                }
+              },
+              "definition": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "note",
+                  "url",
+                  "status"
+                ],
+                "properties": {
+                  "note": {
+                    "type": "string"
+                  },
+                  "url": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "status": {
+                    "enum": [
+                      "read",
+                      "found"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "FactFile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "format",
+        "chain",
+        "facts"
+      ],
+      "properties": {
+        "format": {
+          "const": "alyrova-placeviews-facts/1"
+        },
+        "chain": {
+          "type": "string"
+        },
+        "facts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "place",
+              "section",
+              "topic",
+              "statement",
+              "sources",
+              "single_source",
+              "last_read",
+              "researched_by",
+              "verification",
+              "verified_by"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z]{2}(-[a-z0-9]+)*/[a-z]+/[a-z0-9-]+$"
+              },
+              "place": {
+                "type": "string",
+                "pattern": "^[a-z]{2}(-[a-z0-9]+)*$"
+              },
+              "section": {
+                "enum": [
+                  "civic",
+                  "services",
+                  "providers",
+                  "chains",
+                  "customs",
+                  "calendar",
+                  "complaints"
+                ]
+              },
+              "topic": {
+                "type": "string",
+                "pattern": "^[a-z0-9-]+$"
+              },
+              "statement": {
+                "type": "string",
+                "minLength": 20,
+                "maxLength": 900
+              },
+              "authority": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "name",
+                  "kind",
+                  "org_ref",
+                  "org_ref_status"
+                ],
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "kind": {
+                    "enum": [
+                      "government",
+                      "utility",
+                      "company",
+                      "nonprofit"
+                    ]
+                  },
+                  "org_ref": {
+                    "type": "string",
+                    "pattern": "^org:[a-z0-9-]+$"
+                  },
+                  "org_ref_status": {
+                    "enum": [
+                      "pending-directory",
+                      "resolved"
+                    ]
+                  }
+                }
+              },
+              "issue": {
+                "enum": [
+                  "civil",
+                  "company-complaint",
+                  "licence",
+                  "ordinance",
+                  "ticket"
+                ]
+              },
+              "rung": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 9
+              },
+              "resolve": {
+                "type": "string"
+              },
+              "event_kind": {
+                "enum": [
+                  "holiday",
+                  "festival",
+                  "parade",
+                  "signature-event"
+                ]
+              },
+              "when": {
+                "type": "string"
+              },
+              "sources": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "url",
+                    "publisher",
+                    "tier",
+                    "status",
+                    "read_on"
+                  ],
+                  "properties": {
+                    "url": {
+                      "type": "string",
+                      "format": "uri"
+                    },
+                    "publisher": {
+                      "type": "string"
+                    },
+                    "title": {
+                      "type": "string"
+                    },
+                    "tier": {
+                      "enum": [
+                        "official",
+                        "secondary"
+                      ]
+                    },
+                    "status": {
+                      "enum": [
+                        "read",
+                        "found"
+                      ]
+                    },
+                    "read_on": {
+                      "oneOf": [
+                        {
+                          "type": "string",
+                          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "single_source": {
+                "type": "boolean"
+              },
+              "single_source_reason": {
+                "type": "string"
+              },
+              "last_read": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              },
+              "researched_by": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "role",
+                  "model_class"
+                ],
+                "properties": {
+                  "role": {
+                    "type": "string"
+                  },
+                  "model_class": {
+                    "enum": [
+                      "small",
+                      "standard",
+                      "deep"
+                    ]
+                  }
+                }
+              },
+              "verification": {
+                "enum": [
+                  "researched",
+                  "verified",
+                  "disputed"
+                ]
+              },
+              "verified_by": {
+                "oneOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "kind",
+                      "role",
+                      "model_class",
+                      "on"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "const": "worker"
+                      },
+                      "role": {
+                        "type": "string"
+                      },
+                      "model_class": {
+                        "enum": [
+                          "small",
+                          "standard",
+                          "deep"
+                        ]
+                      },
+                      "on": {
+                        "type": "string",
+                        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                      }
+                    }
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "kind",
+                      "audit",
+                      "on"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "const": "person"
+                      },
+                      "audit": {
+                        "type": "string"
+                      },
+                      "on": {
+                        "type": "string",
+                        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                      }
+                    }
+                  }
+                ]
+              },
+              "conflict_note": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "OsmFile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "format",
+        "licence",
+        "attribution",
+        "entries"
+      ],
+      "properties": {
+        "format": {
+          "const": "alyrova-placeviews-osm/1"
+        },
+        "licence": {
+          "const": "ODbL-1.0"
+        },
+        "attribution": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        },
+        "entries": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "place",
+              "osm_type",
+              "osm_id",
+              "last_read"
+            ],
+            "properties": {
+              "place": {
+                "type": "string",
+                "pattern": "^[a-z]{2}(-[a-z0-9]+)*$"
+              },
+              "osm_type": {
+                "enum": [
+                  "node",
+                  "way",
+                  "relation"
+                ]
+              },
+              "osm_id": {
+                "type": "integer"
+              },
+              "last_read": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              }
+            }
+          }
+        }
+      }
+    },
+    "Audits": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "format",
+        "version",
+        "runs"
+      ],
+      "properties": {
+        "format": {
+          "const": "alyrova-placeviews-audits/1"
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^\\d{4}\\.\\d{2}\\.\\d{2}-\\d+$"
+        },
+        "runs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "date",
+              "release",
+              "sample_size",
+              "errors_found",
+              "error_rate",
+              "auditor"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "date": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              },
+              "release": {
+                "type": "string"
+              },
+              "sample_size": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "errors_found": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "error_rate": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "auditor": {
+                "type": "string"
+              },
+              "notes": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "drafting_notes": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        }
+      }
+    }
+  }
+}

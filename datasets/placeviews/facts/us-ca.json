@@ -1,0 +1,155 @@
+{
+  "format": "alyrova-placeviews-facts/1",
+  "chain": "us-ca",
+  "facts": [
+    {
+      "id": "us-ca-sf/civic/elections",
+      "place": "us-ca-sf",
+      "section": "civic",
+      "topic": "elections",
+      "statement": "The San Francisco Department of Elections runs voting for the City and County. It keeps voter records (about 500,000 voters), makes ballots and the voter information pamphlet, mails vote-by-mail ballots, recruits poll workers, runs polling places, offers registration and early voting at the City Hall Voting Center, reports results and runs the official canvass.",
+      "authority": {
+        "name": "San Francisco Department of Elections",
+        "kind": "government",
+        "org_ref": "org:sf-department-of-elections",
+        "org_ref_status": "pending-directory"
+      },
+      "sources": [
+        {
+          "url": "https://www.sf.gov/departments/department-elections",
+          "publisher": "City and County of San Francisco",
+          "tier": "official",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "Department of Elections"
+        },
+        {
+          "url": "https://sfelections.sfgov.org/about-us",
+          "publisher": "San Francisco Department of Elections",
+          "tier": "official",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "Mission and responsibilities"
+        }
+      ],
+      "single_source": true,
+      "single_source_reason": "Both pages are the City and its department, so they are not independent.",
+      "last_read": "2026-12-05",
+      "researched_by": {
+        "role": "claude-code-session (place-researcher steps done by hand)",
+        "model_class": "standard"
+      },
+      "verification": "researched",
+      "verified_by": null
+    },
+    {
+      "id": "us-ca-sf/complaints/parking-ticket",
+      "place": "us-ca-sf",
+      "section": "complaints",
+      "topic": "parking-ticket",
+      "statement": "The SFMTA issues and handles parking and transit citations. To protest, file within 21 days of the issue date or the first courtesy notice, and do not pay first. Step 1 is an administrative review by SFMTA staff. Step 2, only after a denial, is a hearing with a hearing officer; ask within 25 days of the denial letter, usually with a deposit equal to the fine, with waivers available. Step 3 is a new hearing at San Francisco Superior Court within 30 days. Unpaid tickets can block vehicle registration renewal through the state DMV.",
+      "authority": {
+        "name": "San Francisco Municipal Transportation Agency",
+        "kind": "government",
+        "org_ref": "org:sfmta",
+        "org_ref_status": "pending-directory"
+      },
+      "issue": "ticket",
+      "rung": 1,
+      "resolve": "Pay online, by mail or in person, or protest within 21 days; then hearing; then Superior Court.",
+      "sources": [
+        {
+          "url": "https://www.sfmta.com/getting-around/drive-park/citations/contest-citation",
+          "publisher": "San Francisco Municipal Transportation Agency",
+          "tier": "official",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "Contest a citation"
+        },
+        {
+          "url": "https://sf.gov/es/node/263",
+          "publisher": "City and County of San Francisco",
+          "tier": "official",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "Pay a parking ticket or transit citation"
+        }
+      ],
+      "single_source": false,
+      "last_read": "2026-12-05",
+      "researched_by": {
+        "role": "claude-code-session (place-researcher steps done by hand)",
+        "model_class": "standard"
+      },
+      "verification": "researched",
+      "verified_by": null
+    },
+    {
+      "id": "us-ca-sf/providers/water-sewer-power",
+      "place": "us-ca-sf",
+      "section": "providers",
+      "topic": "water-sewer-power",
+      "statement": "The San Francisco Public Utilities Commission provides drinking water and sewer service. It also supplies electricity to residents and businesses through its CleanPowerSF program.",
+      "authority": {
+        "name": "San Francisco Public Utilities Commission",
+        "kind": "government",
+        "org_ref": "org:sfpuc",
+        "org_ref_status": "pending-directory"
+      },
+      "sources": [
+        {
+          "url": "https://www.sfpuc.gov/about-us/who-we-are/our-mission",
+          "publisher": "San Francisco Public Utilities Commission",
+          "tier": "official",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "Our mission"
+        }
+      ],
+      "single_source": true,
+      "single_source_reason": "Only the SFPUC page was read. The City's CleanPowerSF page could not be fetched, so the PG&E delivery and billing split is not recorded.",
+      "last_read": "2026-12-05",
+      "researched_by": {
+        "role": "claude-code-session (place-researcher steps done by hand)",
+        "model_class": "standard"
+      },
+      "verification": "researched",
+      "verified_by": null
+    },
+    {
+      "id": "us-ca-sf-mission/calendar/carnaval",
+      "place": "us-ca-sf-mission",
+      "section": "calendar",
+      "topic": "carnaval",
+      "statement": "Carnaval San Francisco is held in the Mission District over Memorial Day weekend. It is a free two-day festival, and the Grand Parade runs on the Sunday morning through the Mission. The 2025 parade was its 47th year. Muni routes are rerouted for the parade. The city page read is from 2019, so check this year's SFMTA notice for streets and times.",
+      "event_kind": "parade",
+      "when": "Memorial Day weekend (Saturday and Sunday before the last Monday in May)",
+      "sources": [
+        {
+          "url": "https://www.sfmta.com/node/19183",
+          "publisher": "San Francisco Municipal Transportation Agency",
+          "tier": "official",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "Memorial Day weekend: Carnaval festival and parade in the Mission"
+        },
+        {
+          "url": "https://abc7news.com/post/san-franciscos-mission-district-dazzles-carnaval-grand-parade/16547469/",
+          "publisher": "ABC7 News",
+          "tier": "secondary",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "Mission District dazzles with Carnaval Grand Parade"
+        }
+      ],
+      "single_source": false,
+      "last_read": "2026-12-05",
+      "researched_by": {
+        "role": "claude-code-session (place-researcher steps done by hand)",
+        "model_class": "standard"
+      },
+      "verification": "researched",
+      "verified_by": null
+    }
+  ]
+}

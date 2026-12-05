@@ -1,0 +1,122 @@
+{
+  "format": "alyrova-placeviews-facts/1",
+  "chain": "us",
+  "facts": [
+    {
+      "id": "us/calendar/federal-holidays",
+      "place": "us",
+      "section": "calendar",
+      "topic": "federal-holidays",
+      "statement": "US law sets 11 federal holidays: New Year's Day (January 1), Birthday of Martin Luther King Jr. (third Monday in January), Washington's Birthday (third Monday in February), Memorial Day (last Monday in May), Juneteenth (June 19), Independence Day (July 4), Labor Day (first Monday in September), Columbus Day (second Monday in October), Veterans Day (November 11), Thanksgiving (fourth Thursday in November) and Christmas (December 25). A holiday on a weekend is usually observed on the nearest weekday. Private firms, states and cities set their own days off.",
+      "authority": {
+        "name": "US Office of Personnel Management",
+        "kind": "government",
+        "org_ref": "org:us-opm",
+        "org_ref_status": "pending-directory"
+      },
+      "event_kind": "holiday",
+      "when": "Annual, on the date rules listed",
+      "sources": [
+        {
+          "url": "https://uscode.house.gov/us/usc/119-118/t5/s6103/",
+          "publisher": "US House Office of the Law Revision Counsel",
+          "tier": "official",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "5 U.S.C. 6103"
+        },
+        {
+          "url": "https://www.opm.gov/Operating_Status_Schedules/fedhol",
+          "publisher": "US Office of Personnel Management",
+          "tier": "official",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "Federal holidays"
+        }
+      ],
+      "single_source": false,
+      "last_read": "2026-12-05",
+      "researched_by": {
+        "role": "claude-code-session (place-researcher steps done by hand)",
+        "model_class": "standard"
+      },
+      "verification": "researched",
+      "verified_by": null
+    },
+    {
+      "id": "us/complaints/ticket-federal-land",
+      "place": "us",
+      "section": "complaints",
+      "topic": "ticket-federal-land",
+      "statement": "A ticket written on federal land, such as a national park, is a violation notice in a US District Court case. The Central Violations Bureau takes payments. You can pay online or by mail. The notice says whether you must appear in court. If appearance is optional you may pay the listed amount, or plead not guilty and ask for a hearing. A moving violation can still be reported to the state motor vehicle agency.",
+      "authority": {
+        "name": "Central Violations Bureau, US Courts",
+        "kind": "government",
+        "org_ref": "org:us-courts-cvb",
+        "org_ref_status": "pending-directory"
+      },
+      "issue": "ticket",
+      "rung": 1,
+      "resolve": "Pay the listed amount online or by mail when appearance is optional, or plead not guilty and ask for a hearing in the District Court named on the notice.",
+      "sources": [
+        {
+          "url": "https://cvb.uscourts.gov",
+          "publisher": "US Courts, Central Violations Bureau",
+          "tier": "official",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "Central Violations Bureau"
+        },
+        {
+          "url": "https://www.caed.uscourts.gov/caednew/assets/File/HBK/CVB%20Violation%20Information%20-%20Yosemite%20Court.pdf",
+          "publisher": "US District Court, Eastern District of California",
+          "tier": "official",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "Violation information, Yosemite court"
+        }
+      ],
+      "single_source": true,
+      "single_source_reason": "Both pages are US Courts pages, so they are not independent.",
+      "last_read": "2026-12-05",
+      "researched_by": {
+        "role": "claude-code-session (place-researcher steps done by hand)",
+        "model_class": "standard"
+      },
+      "verification": "researched",
+      "verified_by": null
+    },
+    {
+      "id": "us/civic/who-runs-elections",
+      "place": "us",
+      "section": "civic",
+      "topic": "who-runs-elections",
+      "statement": "Each US state and territory runs its own elections in its own way. The US Election Assistance Commission does not run voting. It points voters to each state's election office and to a directory of local election offices, and tells voters to confirm rules there.",
+      "authority": {
+        "name": "US Election Assistance Commission",
+        "kind": "government",
+        "org_ref": "org:us-eac",
+        "org_ref_status": "pending-directory"
+      },
+      "sources": [
+        {
+          "url": "https://www.eac.gov/voters/register-and-vote-in-your-state",
+          "publisher": "US Election Assistance Commission",
+          "tier": "official",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "Register and vote in your state"
+        }
+      ],
+      "single_source": true,
+      "single_source_reason": "Only the EAC page was read. The USA.gov voting page was not reachable.",
+      "last_read": "2026-12-05",
+      "researched_by": {
+        "role": "claude-code-session (place-researcher steps done by hand)",
+        "model_class": "standard"
+      },
+      "verification": "researched",
+      "verified_by": null
+    }
+  ]
+}
