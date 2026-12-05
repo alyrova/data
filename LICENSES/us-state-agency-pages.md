@@ -6,6 +6,8 @@
   contact pages of five: California DMV, Texas Department of Public Safety (driver licence), New York DMV, Florida Department of
   Highway Safety and Motor Vehicles and the Ohio Bureau of Motor Vehicles, on 5 December 2026. For the other states the row is a
   link taken from the atlas dataset, with the atlas run's own date and its own word for how sure it was ("opened" or "seen").
+- **Benefits dataset:** `datasets/benefits/states.json` links the Medicaid, Adult Protective Services and SHIP pages of the 50 states and
+  DC. We took each link from a federal or national directory and did not open the state page, so each entry is `verified: false`.
 - **What we took:** facts in our own words: a phone number, its hours, a postal address, a link. We copied no text, table or
   graphic.
 - **Limits:** the Pennsylvania contact page was too long for our reader to reach its contact details, so that row is link only.

@@ -15,6 +15,7 @@ Sizes are for version 2026.12.1. Each folder has `README.md` (what it is, fields
 | Dataset | What it holds | Size | Licence notes |
 | ------- | ------------- | ---: | ------------- |
 | [atlas](datasets/atlas/) | Registries, regulators and agencies by country, region and city; recognised bodies; help lines; every country and region | 1.6 MB | Unicode CLDR for `places.json` |
+| [benefits](datasets/benefits/) | US public benefits: 44 federal programs and where to apply in each state (partial) | 260 KB | US federal facts; link only |
 | [companies](datasets/companies/) | Rewards programs and their terms, facts only | 36 KB | Link only |
 | [costs](datasets/costs/) | What life stages cost by place; what cloud services cost | 181 KB | Five foreign statistics offices, with credit lines |
 | [directory](datasets/directory/) | Organisations and the channels to reach them: phone, post, web, representatives, automated access | 230 KB | US federal facts; link only |

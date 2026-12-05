@@ -1,0 +1,570 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://alyrova.com/open/data/schemas/benefits.json",
+  "title": "Alyrova data: Benefits",
+  "description": "US public benefits: federal programs and the state places to apply. Structural schema for the files in this dataset. Facts and links only. Not legal advice.",
+  "x-licence": "CC-BY-4.0",
+  "x-upstream": [
+    "us-government-works",
+    "us-state-agency-pages",
+    "publishers-link-only"
+  ],
+  "x-files": [
+    {
+      "path": "federal.json",
+      "def": "Federal",
+      "unique": [
+        {
+          "at": "programs",
+          "key": "id"
+        }
+      ]
+    },
+    {
+      "path": "states.json",
+      "def": "States",
+      "unique": [
+        {
+          "at": "states",
+          "key": "id"
+        }
+      ]
+    }
+  ],
+  "$defs": {
+    "Federal": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "version",
+        "checked",
+        "about",
+        "programs"
+      ],
+      "properties": {
+        "version": {
+          "type": "string",
+          "pattern": "^\\d{4}\\.\\d{2}\\.\\d{2}-\\d+$"
+        },
+        "checked": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "about": {
+          "type": "string"
+        },
+        "programs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Program"
+          }
+        }
+      }
+    },
+    "Program": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "category",
+        "status",
+        "agency",
+        "authority",
+        "runBy",
+        "runByNote",
+        "whoItsFor",
+        "eligibility",
+        "whatYouGet",
+        "howToApply",
+        "documents",
+        "timeToDecide",
+        "appeal",
+        "representative",
+        "officialUrl",
+        "sources",
+        "unread",
+        "checked",
+        "note"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^us(-[a-z0-9]+)+$",
+          "description": "Stable. Never reused or renamed."
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "category": {
+          "enum": [
+            "food",
+            "health",
+            "income",
+            "housing-energy",
+            "connectivity",
+            "older-adults",
+            "work",
+            "legal-tax",
+            "disaster"
+          ]
+        },
+        "status": {
+          "enum": [
+            "active",
+            "ended"
+          ]
+        },
+        "agency": {
+          "type": "string",
+          "minLength": 1
+        },
+        "authority": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "cite",
+              "statedOnPage"
+            ],
+            "properties": {
+              "cite": {
+                "type": "string",
+                "minLength": 1
+              },
+              "statedOnPage": {
+                "type": "boolean",
+                "description": "True when the program page we read names the law. The section numbers come from the US Code."
+              }
+            }
+          }
+        },
+        "runBy": {
+          "enum": [
+            "federal",
+            "state",
+            "local",
+            "mixed"
+          ],
+          "description": "Who handles applications and decisions day to day. local means a county, city or local agency."
+        },
+        "runByNote": {
+          "type": "string"
+        },
+        "whoItsFor": {
+          "type": "string"
+        },
+        "eligibility": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "incomeTest",
+            "assetTest",
+            "age",
+            "disability",
+            "citizenship",
+            "other"
+          ],
+          "properties": {
+            "incomeTest": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+            },
+            "assetTest": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+            },
+            "age": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "disability": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "citizenship": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "other": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "description": "Factors only. This is not a decision about any person."
+        },
+        "whatYouGet": {
+          "type": "string"
+        },
+        "howToApply": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "method",
+              "url",
+              "note"
+            ],
+            "properties": {
+              "method": {
+                "enum": [
+                  "online",
+                  "phone",
+                  "in-person",
+                  "mail"
+                ]
+              },
+              "url": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^https?://"
+              },
+              "note": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "documents": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "timeToDecide": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "text",
+            "basis"
+          ],
+          "properties": {
+            "text": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "basis": {
+              "enum": [
+                "published",
+                "not-published"
+              ]
+            }
+          }
+        },
+        "appeal": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "text",
+            "url"
+          ],
+          "properties": {
+            "text": {
+              "type": "string"
+            },
+            "url": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "pattern": "^https?://"
+            }
+          }
+        },
+        "representative": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "allowed",
+            "how"
+          ],
+          "properties": {
+            "allowed": {
+              "enum": [
+                "yes",
+                "no",
+                "varies",
+                "unclear",
+                "not-applicable"
+              ]
+            },
+            "how": {
+              "type": "string"
+            }
+          }
+        },
+        "officialUrl": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://"
+        },
+        "sources": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "url",
+              "method",
+              "read",
+              "note"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^e\\d+$"
+              },
+              "url": {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https?://"
+              },
+              "method": {
+                "enum": [
+                  "read",
+                  "found"
+                ],
+                "description": "read: we opened the page. found: seen in a search result, not opened."
+              },
+              "read": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              },
+              "note": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        },
+        "unread": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Fields whose value is general knowledge of the program and not text we read on the page. Confirm before relying on them."
+        },
+        "checked": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "States": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "version",
+        "checked",
+        "about",
+        "programs",
+        "coverage",
+        "national",
+        "states"
+      ],
+      "properties": {
+        "version": {
+          "type": "string",
+          "pattern": "^\\d{4}\\.\\d{2}\\.\\d{2}-\\d+$"
+        },
+        "checked": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "about": {
+          "type": "string"
+        },
+        "programs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/StateProgram"
+          }
+        },
+        "coverage": {
+          "type": "object",
+          "description": "How many states have an entry for each program. 51 means all 50 states and DC."
+        },
+        "national": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Entry"
+          }
+        },
+        "states": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/State"
+          }
+        }
+      }
+    },
+    "StateProgram": {
+      "enum": [
+        "snap",
+        "medicaid",
+        "tanf",
+        "liheap",
+        "wic",
+        "ui",
+        "sua",
+        "ship",
+        "aps",
+        "211"
+      ]
+    },
+    "State": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "region",
+        "placeId",
+        "entries"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^us-[a-z]{2}$"
+        },
+        "name": {
+          "type": "string"
+        },
+        "region": {
+          "type": "string",
+          "pattern": "^US-[A-Z]{2}$"
+        },
+        "placeId": {
+          "type": "string"
+        },
+        "entries": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Entry"
+          }
+        }
+      }
+    },
+    "Entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "program",
+        "name",
+        "url",
+        "source",
+        "verified",
+        "checked",
+        "note"
+      ],
+      "properties": {
+        "program": {
+          "$ref": "#/$defs/StateProgram"
+        },
+        "name": {
+          "type": "string"
+        },
+        "agency": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://"
+        },
+        "infoUrl": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https?://"
+        },
+        "via": {
+          "enum": [
+            "state-page",
+            "federal-directory",
+            "federal-technical-assistance-center",
+            "third-party-directory"
+          ],
+          "description": "Where we got the link."
+        },
+        "source": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "method",
+            "read",
+            "note"
+          ],
+          "properties": {
+            "url": {
+              "type": "string",
+              "format": "uri",
+              "pattern": "^https?://"
+            },
+            "method": {
+              "enum": [
+                "read",
+                "found"
+              ],
+              "description": "read: we opened the page. found: seen in a search result, not opened."
+            },
+            "read": {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            "note": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        },
+        "verified": {
+          "type": "boolean",
+          "description": "True only when we opened the state's own page and confirmed the entry."
+        },
+        "checked": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    }
+  }
+}
