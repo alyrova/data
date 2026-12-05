@@ -2,7 +2,8 @@
 
 Most of the data points to a page. It does not copy the page. This covers the long list of sites we link to and did not read the
 terms of one by one: state and local governments, regulators, insurers, banks, platforms, airlines, hotels, trade bodies, news
-sites and surveys. Examples: Genworth (CareScout), the National Funeral Directors Association, AAA, the National Association of
+sites and surveys. It also covers the nonprofit help-line operators and the non-US government pages in the help-lines dataset.
+Examples: Genworth (CareScout), the National Funeral Directors Association, AAA, the National Association of
 Insurance Commissioners, the vendors in the platform records, and the sites in the cost records.
 
 - **What we keep:** a fact in our own words (a rate, a date, a rule, a name, a price), the page it came from, the day we read it

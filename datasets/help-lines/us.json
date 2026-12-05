@@ -1,0 +1,1195 @@
+{
+  "version": "2026.12.05-1",
+  "checked": "2026-12-05",
+  "about": "National crisis and help lines in the United States, each checked on the operator's or the owning government's own page. If someone is in danger now, call your local emergency number (911 in the United States).",
+  "lines": [
+    {
+      "id": "us-911",
+      "name": "911 (emergency services)",
+      "operator": "Local 911 call centres (public safety answering points)",
+      "authority": "National 911 Program, housed in the National Highway Traffic Safety Administration (U.S. Department of Transportation). The FCC sets the text-to-911 rules.",
+      "situations": [
+        "general"
+      ],
+      "channels": [
+        {
+          "type": "phone",
+          "value": "911",
+          "label": "Call",
+          "keyword": null,
+          "note": "The 911.gov page says to use your local emergency number if it differs."
+        },
+        {
+          "type": "text",
+          "value": "911",
+          "label": "Text where available",
+          "keyword": null,
+          "note": "Text-to-911 works only where the local 911 call centre has chosen to accept texts. The FCC page read is dated 22 December 2015, so check with your local call centre."
+        }
+      ],
+      "hours": null,
+      "languages": [],
+      "languagesNote": null,
+      "cost": null,
+      "confidentiality": null,
+      "serves": "Anyone in the United States who needs police, fire or an ambulance right now.",
+      "url": "https://911.gov/calling-911",
+      "alsoRead": [
+        "https://www.fcc.gov/general/best-practices-implementing-text-911"
+      ],
+      "officialHosts": [
+        "911.gov",
+        "fcc.gov"
+      ],
+      "method": "read",
+      "checked": "2026-12-05",
+      "verified": true,
+      "sourceKind": "government",
+      "note": "911.gov says the website does not handle emergencies. If someone is in danger now, call 911."
+    },
+    {
+      "id": "us-988-lifeline",
+      "name": "988 Suicide & Crisis Lifeline",
+      "operator": "Vibrant Emotional Health administers the Lifeline, a network of local crisis centres.",
+      "authority": "Funded by SAMHSA (U.S. Department of Health and Human Services).",
+      "situations": [
+        "suicide",
+        "mental-health"
+      ],
+      "channels": [
+        {
+          "type": "phone",
+          "value": "988",
+          "label": "Call",
+          "keyword": null,
+          "note": null
+        },
+        {
+          "type": "text",
+          "value": "988",
+          "label": "Text",
+          "keyword": null,
+          "note": null
+        },
+        {
+          "type": "chat",
+          "value": "https://chat.988lifeline.org/",
+          "label": null,
+          "keyword": null,
+          "note": "Chat from the 988lifeline.org site."
+        },
+        {
+          "type": "video-relay",
+          "value": "988",
+          "label": "Video relay",
+          "keyword": null,
+          "note": "SAMHSA says deaf users can dial 988 from a videophone through a video relay service."
+        }
+      ],
+      "hours": "24 hours a day, 7 days a week.",
+      "languages": [
+        "en",
+        "es"
+      ],
+      "languagesNote": "The 988lifeline.org page says Spanish text and chat began in July 2023 and links to interpretation services.",
+      "cost": "Free. SAMHSA says no payment or insurance information is needed.",
+      "confidentiality": "The 988lifeline.org page links to a confidentiality policy. Read it there.",
+      "serves": "People in suicidal crisis or emotional distress, in the United States and its territories.",
+      "url": "https://988lifeline.org/about/",
+      "alsoRead": [
+        "https://www.samhsa.gov/resource/988/988-key-messages",
+        "https://www.samhsa.gov/newsroom/press-announcements/20260515/samhsa-awards-225-million-administer-988-lifeline"
+      ],
+      "officialHosts": [
+        "988lifeline.org",
+        "samhsa.gov"
+      ],
+      "method": "read",
+      "checked": "2026-12-05",
+      "verified": true,
+      "sourceKind": "operator",
+      "note": "Veterans press 1 is a separate record (us-veterans-crisis-line). The pages read do not list a Spanish press-2 option or a TTY number."
+    },
+    {
+      "id": "us-veterans-crisis-line",
+      "name": "Veterans Crisis Line",
+      "operator": "Veterans Crisis Line. The pages carry U.S. Department of Veterans Affairs branding and do not name a separate operator.",
+      "authority": "U.S. Department of Veterans Affairs (from the site branding).",
+      "situations": [
+        "veterans",
+        "suicide",
+        "mental-health"
+      ],
+      "channels": [
+        {
+          "type": "phone",
+          "value": "988",
+          "label": "Call",
+          "keyword": null,
+          "note": "Dial 988, then press 1."
+        },
+        {
+          "type": "text",
+          "value": "838255",
+          "label": "Text",
+          "keyword": null,
+          "note": null
+        },
+        {
+          "type": "chat",
+          "value": "https://www.veteranscrisisline.net/get-help-now/chat/",
+          "label": "Chat",
+          "keyword": null,
+          "note": null
+        }
+      ],
+      "hours": "Every day, around the clock.",
+      "languages": [],
+      "languagesNote": null,
+      "cost": "Free.",
+      "confidentiality": "Confidential. You choose how much to share. Personal details are used for local care referrals with your permission, in emergencies, or as the law requires.",
+      "serves": "Veterans, service members, National Guard and Reserve members, and the people who support them. You do not need to be enrolled in VA benefits or care.",
+      "url": "https://veteranscrisisline.net/",
+      "alsoRead": [
+        "https://www.veteranscrisisline.net/about/988"
+      ],
+      "officialHosts": [
+        "veteranscrisisline.net"
+      ],
+      "method": "read",
+      "checked": "2026-12-05",
+      "verified": true,
+      "sourceKind": "operator",
+      "note": "No TTY number is listed on the pages read. From overseas the site lists region-specific numbers."
+    },
+    {
+      "id": "us-national-domestic-violence-hotline",
+      "name": "National Domestic Violence Hotline",
+      "operator": "The National Domestic Violence Hotline, a 501(c)(3) nonprofit in Austin, Texas.",
+      "authority": "Its largest single funding source is an annual federal grant from the HHS Family Violence Prevention and Services Office, with other support from individuals, companies and foundations.",
+      "situations": [
+        "domestic-violence"
+      ],
+      "channels": [
+        {
+          "type": "phone",
+          "value": "1-800-799-7233",
+          "label": "Call",
+          "keyword": null,
+          "note": "800.799.SAFE."
+        },
+        {
+          "type": "text",
+          "value": "88788",
+          "label": "Text",
+          "keyword": "START",
+          "note": "Message and data rates may apply. Text STOP to opt out."
+        },
+        {
+          "type": "chat",
+          "value": "https://www.thehotline.org/",
+          "label": "Chat",
+          "keyword": null,
+          "note": "The site offers a live advocate chat. The page read gives no chat hours."
+        },
+        {
+          "type": "video-relay",
+          "value": "855-812-1001",
+          "label": "Deaf Hotline videophone",
+          "keyword": null,
+          "note": "The Deaf Hotline is a separate videophone helpline for people who are deaf or hard of hearing."
+        }
+      ],
+      "hours": "24 hours a day, seven days a week, 365 days a year.",
+      "languages": [
+        "en",
+        "es"
+      ],
+      "languagesNote": "The about page says support is available in over 200 languages. There is a Spanish site at espanol.thehotline.org.",
+      "cost": "Free. It gives no cash or vouchers but can refer you to local help.",
+      "confidentiality": "The Hotline says it works to safeguard the confidentiality of the people it serves.",
+      "serves": "People living with relationship abuse, and friends, family and others worried about someone.",
+      "url": "https://www.thehotline.org/about/",
+      "alsoRead": [
+        "https://www.thehotline.org/?p=4845"
+      ],
+      "officialHosts": [
+        "thehotline.org"
+      ],
+      "method": "read",
+      "checked": "2026-12-05",
+      "verified": true,
+      "sourceKind": "operator",
+      "note": null
+    },
+    {
+      "id": "us-rainn-sexual-assault-hotline",
+      "name": "National Sexual Assault Hotline (RAINN)",
+      "operator": "RAINN",
+      "authority": null,
+      "situations": [
+        "sexual-assault"
+      ],
+      "channels": [
+        {
+          "type": "phone",
+          "value": "1-800-656-4673",
+          "label": "Call",
+          "keyword": null,
+          "note": "800.656.HOPE."
+        },
+        {
+          "type": "text",
+          "value": "64673",
+          "label": "Text",
+          "keyword": "HOPE",
+          "note": null
+        },
+        {
+          "type": "chat",
+          "value": "https://hotline.rainn.org/",
+          "label": "Chat",
+          "keyword": null,
+          "note": null
+        }
+      ],
+      "hours": "Open around the clock, every day.",
+      "languages": [
+        "en",
+        "es"
+      ],
+      "languagesNote": null,
+      "cost": "No charge.",
+      "confidentiality": "The RAINN contact page describes the hotline as confidential.",
+      "serves": "People affected by sexual assault.",
+      "url": "https://rainn.org/contact",
+      "alsoRead": [],
+      "officialHosts": [
+        "rainn.org"
+      ],
+      "method": "read",
+      "checked": "2026-12-05",
+      "verified": true,
+      "sourceKind": "operator",
+      "note": "The page read does not name a funder. The help-and-healing hotline page failed to load on 2026-12-05."
+    },
+    {
+      "id": "us-national-human-trafficking-hotline",
+      "name": "National Human Trafficking Hotline",
+      "operator": "Compass Connections. Earlier public materials named Polaris as the operator; the page read on 2026-12-05 names Compass Connections.",
+      "authority": "Funded by the Administration for Children and Families (U.S. HHS) through a financial assistance award, which the page puts at $7 million a year.",
+      "situations": [
+        "trafficking"
+      ],
+      "channels": [
+        {
+          "type": "phone",
+          "value": "1-888-373-7888",
+          "label": "Call",
+          "keyword": null,
+          "note": null
+        },
+        {
+          "type": "text",
+          "value": "233733",
+          "label": "Text",
+          "keyword": "JOIN",
+          "note": "Text JOIN to opt in and STOP to opt out. Message and data rates may apply."
+        },
+        {
+          "type": "chat",
+          "value": "https://humantraffickinghotline.org/chat",
+          "label": "Live chat",
+          "keyword": null,
+          "note": null
+        },
+        {
+          "type": "tty",
+          "value": "711",
+          "label": "TTY",
+          "keyword": null,
+          "note": "Dial 711 for relay, then give 1-888-373-7888."
+        }
+      ],
+      "hours": "Advocates are available 24/7 for phone reports. The page gives no separate hours for text or chat.",
+      "languages": [
+        "en",
+        "es"
+      ],
+      "languagesNote": "Interpreters are available by phone only. The website is in English and Spanish.",
+      "cost": null,
+      "confidentiality": "Reports can be confidential or anonymous. Staff are mandated reporters: if a report involves someone aged 17 or under being harmed, or anyone in immediate danger, and you give identifying details, they may tell police or child protective services.",
+      "serves": "People reporting possible trafficking, and victims and survivors who want referrals to services.",
+      "url": "https://humantraffickinghotline.org/en/report-trafficking",
+      "alsoRead": [],
+      "officialHosts": [
+        "humantraffickinghotline.org"
+      ],
+      "method": "read",
+      "checked": "2026-12-05",
+      "verified": true,
+      "sourceKind": "operator",
+      "note": null
+    },
+    {
+      "id": "us-childhelp-national-child-abuse-hotline",
+      "name": "Childhelp National Child Abuse Hotline",
+      "operator": "Childhelp",
+      "authority": null,
+      "situations": [
+        "child-abuse"
+      ],
+      "channels": [
+        {
+          "type": "phone",
+          "value": "1-800-422-4453",
+          "label": "Call",
+          "keyword": null,
+          "note": null
+        },
+        {
+          "type": "text",
+          "value": "1-800-422-4453",
+          "label": "Text",
+          "keyword": "GO",
+          "note": null
+        },
+        {
+          "type": "chat",
+          "value": "https://childhelphotline.org/how-it-works/",
+          "label": "Chat",
+          "keyword": null,
+          "note": "A live chat button is on this page. The page read gives no separate chat address."
+        }
+      ],
+      "hours": "24/7.",
+      "languages": [],
+      "languagesNote": "Interpretation is available in 170 languages on crisis calls.",
+      "cost": null,
+      "confidentiality": "Counsellors generally do not ask for names or exact addresses. Information may be shared with authorities if a child under 18 is being harmed, if a caller says they will act on suicidal thoughts, or as the law requires.",
+      "serves": "People concerned about or affected by child abuse, including survivors and their loved ones.",
+      "url": "https://childhelphotline.org/how-it-works/",
+      "alsoRead": [],
+      "officialHosts": [
+        "childhelphotline.org"
+      ],
+      "method": "read",
+      "checked": "2026-12-05",
+      "verified": true,
+      "sourceKind": "operator",
+      "note": "The page says this is not a reporting line, is not connected to emergency services and does not replace 911."
+    },
+    {
+      "id": "us-eldercare-locator",
+      "name": "Eldercare Locator",
+      "operator": "Administration on Aging, part of the Administration for Community Living. The page calls the Eldercare Locator a public service of the Administration on Aging.",
+      "authority": "Administration on Aging, Administration for Community Living.",
+      "situations": [
+        "elder-abuse",
+        "general"
+      ],
+      "channels": [
+        {
+          "type": "phone",
+          "value": "1-800-677-1116",
+          "label": "Call",
+          "keyword": null,
+          "note": null
+        },
+        {
+          "type": "tty",
+          "value": "711",
+          "label": "TTY",
+          "keyword": null,
+          "note": "Dial 711 and ask the relay operator to connect you to 1-800-677-1116."
+        },
+        {
+          "type": "chat",
+          "value": "https://eldercare.acl.gov/",
+          "label": "Chat",
+          "keyword": null,
+          "note": "The contact page has a Start Online Chat link. Text chat runs in weekday hours."
+        }
+      ],
+      "hours": "8 a.m. to 9 p.m. Eastern, Monday to Friday. After hours you can get a local agency number. Voicemails are returned the next business day.",
+      "languages": [
+        "en",
+        "es"
+      ],
+      "languagesNote": "A Spanish-speaking specialist is available. Interpretation for 150 languages is offered in business hours.",
+      "cost": null,
+      "confidentiality": null,
+      "serves": "Older adults and their caregivers.",
+      "url": "https://eldercare.acl.gov/Public/About/Contact_Info/Index.aspx",
+      "alsoRead": [
+        "https://eldercare.acl.gov/Public/About/Index.aspx"
+      ],
+      "officialHosts": [
+        "eldercare.acl.gov"
+      ],
+      "method": "read",
+      "checked": "2026-12-05",
+      "verified": true,
+      "sourceKind": "government",
+      "note": "Finds local aging services. To report abuse, use Adult Protective Services (us-aps-napsa-finder)."
+    },
+    {
+      "id": "us-aps-napsa-finder",
+      "name": "Adult Protective Services finder (NAPSA)",
+      "operator": "National Adult Protective Services Association (NAPSA), a national nonprofit 501(c)(3) organisation.",
+      "authority": null,
+      "situations": [
+        "elder-abuse"
+      ],
+      "channels": [
+        {
+          "type": "web",
+          "value": "https://www.napsa-now.org/help-in-your-area/",
+          "label": null,
+          "keyword": null,
+          "note": "State-by-state Adult Protective Services reporting numbers and websites."
+        }
+      ],
+      "hours": null,
+      "languages": [],
+      "languagesNote": null,
+      "cost": null,
+      "confidentiality": null,
+      "serves": "Anyone who needs the Adult Protective Services office for their state or territory.",
+      "url": "https://www.napsa-now.org/about/menu-of-services/",
+      "alsoRead": [
+        "https://www.justice.gov/elderjustice/support"
+      ],
+      "officialHosts": [
+        "napsa-now.org",
+        "justice.gov"
+      ],
+      "method": "read",
+      "checked": "2026-12-05",
+      "verified": true,
+      "sourceKind": "operator",
+      "note": "The U.S. Department of Justice elder justice page also points to this finder and says to call 911 for immediate danger."
+    },
+    {
+      "id": "us-samhsa-national-helpline",
+      "name": "SAMHSA National Helpline",
+      "operator": "SAMHSA. Trained information specialists answer and refer callers to local treatment and support. They do not give counselling.",
+      "authority": "SAMHSA (U.S. Department of Health and Human Services).",
+      "situations": [
+        "addiction",
+        "mental-health"
+      ],
+      "channels": [
+        {
+          "type": "phone",
+          "value": "1-800-662-4357",
+          "label": "Call",
+          "keyword": null,
+          "note": "1-800-662-HELP."
+        },
+        {
+          "type": "tty",
+          "value": "1-800-487-4889",
+          "label": "TTY",
+          "keyword": null,
+          "note": null
+        },
+        {
+          "type": "text",
+          "value": "435748",
+          "label": "Text (HELP4U)",
+          "keyword": null,
+          "note": "Send your 5-digit ZIP code. Text is English only. Message and data rates may apply."
+        }
+      ],
+      "hours": "24/7, every day of the year.",
+      "languages": [
+        "en",
+        "es"
+      ],
+      "languagesNote": "By phone, English and Spanish. Text is English only.",
+      "cost": "Free. People without insurance may be referred to state-funded or sliding-scale programmes.",
+      "confidentiality": "Calls are confidential. The service does not ask for personal information, though it may ask for a ZIP code.",
+      "serves": "People and family members facing mental health or substance use disorders.",
+      "url": "https://www.samhsa.gov/find-help/helplines/national-helpline",
+      "alsoRead": [],
+      "officialHosts": [
+        "samhsa.gov"
+      ],
+      "method": "read",
+      "checked": "2026-12-05",
+      "verified": true,
+      "sourceKind": "government",
+      "note": null
+    },
+    {
+      "id": "us-poison-help",
+      "name": "Poison Help line",
+      "operator": "Local accredited poison centres, reached through one national number.",
+      "authority": "Health Resources and Services Administration (HRSA), U.S. HHS, funds the line and the Poison Help website.",
+      "situations": [
+        "poison"
+      ],
+      "channels": [
+        {
+          "type": "phone",
+          "value": "1-800-222-1222",
+          "label": "Call",
+          "keyword": null,
+          "note": null
+        },
+        {
+          "type": "web",
+          "value": "https://poisonhelp.hrsa.gov/",
+          "label": null,
+          "keyword": null,
+          "note": "Poison Help website."
+        }
+      ],
+      "hours": "Expert guidance 24 hours a day, 7 days a week.",
+      "languages": [],
+      "languagesNote": "Interpretation is offered in over 100 languages (one page line says 161).",
+      "cost": "Free.",
+      "confidentiality": "Calls are confidential.",
+      "serves": "Callers anywhere in the United States and many territories. You speak with a specially trained nurse, pharmacist or doctor.",
+      "url": "https://poisonhelp.hrsa.gov/about-us",
+      "alsoRead": [
+        "https://poisonhelp.hrsa.gov/faq/calling-poison-help"
+      ],
+      "officialHosts": [
+        "poisonhelp.hrsa.gov"
+      ],
+      "method": "read",
+      "checked": "2026-12-05",
+      "verified": true,
+      "sourceKind": "government",
+      "note": "For someone who has collapsed or is not breathing, call 911."
+    },
+    {
+      "id": "us-disaster-distress-helpline",
+      "name": "Disaster Distress Helpline",
+      "operator": "SAMHSA, with counsellors from a network of crisis call centres.",
+      "authority": "SAMHSA (U.S. HHS).",
+      "situations": [
+        "disaster",
+        "mental-health"
+      ],
+      "channels": [
+        {
+          "type": "phone",
+          "value": "1-800-985-5990",
+          "label": "Call",
+          "keyword": null,
+          "note": "Press 2 for Spanish."
+        },
+        {
+          "type": "text",
+          "value": "1-800-985-5990",
+          "label": "Text",
+          "keyword": null,
+          "note": "No separate keyword or short code is listed. Standard text and data rates apply."
+        },
+        {
+          "type": "video-relay",
+          "value": "1-800-985-5990",
+          "label": "Relay",
+          "keyword": null,
+          "note": "Deaf and hard-of-hearing callers can use their preferred relay provider."
+        }
+      ],
+      "hours": "24/7, all year.",
+      "languages": [
+        "en",
+        "es"
+      ],
+      "languagesNote": "Live interpreters in over 100 languages. Less common languages may need a scheduled callback.",
+      "cost": "The call is toll-free. Text and data rates apply to texts.",
+      "confidentiality": "You do not have to give identifying information. SAMHSA says it will not sell phone numbers.",
+      "serves": "Anyone in the U.S. or its territories in distress after a natural or human-caused disaster: survivors, loved ones, first responders, relief workers, clergy and caregivers.",
+      "url": "https://www.samhsa.gov/find-help/helplines/disaster-distress-helpline",
+      "alsoRead": [],
+      "officialHosts": [
+        "samhsa.gov"
+      ],
+      "method": "read",
+      "checked": "2026-12-05",
+      "verified": true,
+      "sourceKind": "government",
+      "note": null
+    },
+    {
+      "id": "us-211",
+      "name": "211",
+      "operator": "United Way Worldwide runs 211.org. Local 211 services are run by more than 200 organisations, including United Ways, Goodwill, Community Action partnerships and crisis centres.",
+      "authority": "211.org says the FCC designated 211 for this purpose in 2000.",
+      "situations": [
+        "general",
+        "homelessness",
+        "food",
+        "benefits"
+      ],
+      "channels": [
+        {
+          "type": "phone",
+          "value": "211",
+          "label": "Call",
+          "keyword": null,
+          "note": "Web chat and text are offered in some areas. Find yours with the location search on 211.org."
+        },
+        {
+          "type": "web",
+          "value": "https://211.org/",
+          "label": null,
+          "keyword": null,
+          "note": "Search by location to find your local 211."
+        }
+      ],
+      "hours": "211.org says it is available 24/7. Check your local service.",
+      "languages": [],
+      "languagesNote": "Not listed on the page read. The site has a Spanish version.",
+      "cost": "211.org describes it as a free information and referral service.",
+      "confidentiality": "Calls are private and you can stay anonymous.",
+      "serves": "Anyone looking for help. Most requests are about housing, food, transport and health care.",
+      "url": "https://211.org/about-us",
+      "alsoRead": [],
+      "officialHosts": [
+        "211.org"
+      ],
+      "method": "read",
+      "checked": "2026-12-05",
+      "verified": true,
+      "sourceKind": "operator",
+      "note": null
+    },
+    {
+      "id": "us-trevor-project",
+      "name": "The Trevor Project",
+      "operator": "The Trevor Project",
+      "authority": null,
+      "situations": [
+        "lgbtq-youth",
+        "suicide",
+        "mental-health"
+      ],
+      "channels": [
+        {
+          "type": "phone",
+          "value": "1-866-488-7386",
+          "label": "Call",
+          "keyword": null,
+          "note": null
+        },
+        {
+          "type": "text",
+          "value": "678-678",
+          "label": "Text",
+          "keyword": "START",
+          "note": "Message and data rates may apply."
+        },
+        {
+          "type": "chat",
+          "value": "https://www.thetrevorproject.org/get-help/",
+          "label": "Chat",
+          "keyword": null,
+          "note": "Use the Start Chat option."
+        },
+        {
+          "type": "tty",
+          "value": "1-866-803-3699",
+          "label": "TTY",
+          "keyword": null,
+          "note": null
+        }
+      ],
+      "hours": "24/7, every day of the year.",
+      "languages": [],
+      "languagesNote": null,
+      "cost": "Free.",
+      "confidentiality": "Conversations are confidential and you can share as little or as much as you want. Counsellors may contact a child welfare agency or emergency service if there is abuse or a clear concern about imminent suicide.",
+      "serves": "LGBTQ+ young people, anywhere in the United States.",
+      "url": "https://www.thetrevorproject.org/get-help",
+      "alsoRead": [],
+      "officialHosts": [
+        "thetrevorproject.org"
+      ],
+      "method": "read",
+      "checked": "2026-12-05",
+      "verified": true,
+      "sourceKind": "operator",
+      "note": "Languages are not listed on the page read."
+    },
+    {
+      "id": "us-trans-lifeline",
+      "name": "Trans Lifeline",
+      "operator": "Trans Lifeline. Operators are trans or nonbinary peers.",
+      "authority": null,
+      "situations": [
+        "lgbtq",
+        "mental-health"
+      ],
+      "channels": [
+        {
+          "type": "phone",
+          "value": "1-877-565-8860",
+          "label": "Call",
+          "keyword": null,
+          "note": "Press 2 for Spanish-speaking operators."
+        }
+      ],
+      "hours": "Monday to Friday, 10 a.m. to 6 p.m. Pacific (1 p.m. to 9 p.m. Eastern). Some holidays are closed.",
+      "languages": [
+        "en",
+        "es"
+      ],
+      "languagesNote": null,
+      "cost": null,
+      "confidentiality": "Anonymous and confidential. Operators do not call 911, emergency services or police unless you ask them to. They may report credible threats of violence to others and follow child abuse and neglect laws.",
+      "serves": "Trans and questioning people. You can call for any reason, even if you are not in crisis.",
+      "url": "https://translifeline.org/hotline/",
+      "alsoRead": [],
+      "officialHosts": [
+        "translifeline.org"
+      ],
+      "method": "read",
+      "checked": "2026-12-05",
+      "verified": true,
+      "sourceKind": "operator",
+      "note": "The page read says text or chat support was not yet available and that callbacks are not offered. Check the page for holiday closures."
+    },
+    {
+      "id": "us-stronghearts-native-helpline",
+      "name": "StrongHearts Native Helpline",
+      "operator": "StrongHearts Native Helpline, with the National Indigenous Women's Resource Center (NIWRC) named as a partner.",
+      "authority": "Supported by a grant from the Administration for Children and Families, Office of Family Violence Prevention and Services (U.S. HHS).",
+      "situations": [
+        "domestic-violence",
+        "sexual-assault"
+      ],
+      "channels": [
+        {
+          "type": "phone",
+          "value": "1-844-762-8483",
+          "label": "Call",
+          "keyword": null,
+          "note": "1-844-7NATIVE."
+        },
+        {
+          "type": "text",
+          "value": "1-844-762-8483",
+          "label": "Text",
+          "keyword": null,
+          "note": "The page lists no keyword or short code."
+        },
+        {
+          "type": "chat",
+          "value": "https://strongheartshelpline.org/get-help",
+          "label": "Chat",
+          "keyword": null,
+          "note": "Use the chat icon on this page."
+        }
+      ],
+      "hours": "24/7/365 for calls, texts and chat.",
+      "languages": [],
+      "languagesNote": null,
+      "cost": "No cost.",
+      "confidentiality": "The page says calls are filtered to remove identifying details, texts are anonymous, and chats are private and anonymous. Text logs stay on your phone.",
+      "serves": "Native Americans and Alaska Natives affected by domestic, dating and sexual violence. Chat and text are not open to people aged 12 and under. Phone is open to all ages.",
+      "url": "https://strongheartshelpline.org/get-help",
+      "alsoRead": [],
+      "officialHosts": [
+        "strongheartshelpline.org"
+      ],
+      "method": "read",
+      "checked": "2026-12-05",
+      "verified": true,
+      "sourceKind": "operator",
+      "note": "Advocates cannot connect callers to 911. If you are in immediate danger, hang up and dial 911."
+    },
+    {
+      "id": "us-national-runaway-safeline",
+      "name": "National Runaway Safeline",
+      "operator": "National Runaway Switchboard, doing business as National Runaway Safeline (Chicago).",
+      "authority": "Federal grant from the Family and Youth Services Bureau, Administration for Children and Families (U.S. HHS).",
+      "situations": [
+        "runaway",
+        "homelessness"
+      ],
+      "channels": [
+        {
+          "type": "phone",
+          "value": "1-800-786-2929",
+          "label": "Call",
+          "keyword": null,
+          "note": "1-800-RUNAWAY."
+        },
+        {
+          "type": "text",
+          "value": "1-800-786-2929",
+          "label": "Text",
+          "keyword": null,
+          "note": "The page lists no keyword or short code."
+        },
+        {
+          "type": "chat",
+          "value": "https://www.1800runaway.org/get-help",
+          "label": "Chat",
+          "keyword": null,
+          "note": "Live chat opens from this page."
+        }
+      ],
+      "hours": "24/7.",
+      "languages": [],
+      "languagesNote": null,
+      "cost": "Free.",
+      "confidentiality": "Private. Conversations with staff are not shared.",
+      "serves": "Young people in crisis. The page read describes ages 12 to 24.",
+      "url": "https://www.1800runaway.org/get-help",
+      "alsoRead": [],
+      "officialHosts": [
+        "1800runaway.org"
+      ],
+      "method": "read",
+      "checked": "2026-12-05",
+      "verified": true,
+      "sourceKind": "operator",
+      "note": null
+    },
+    {
+      "id": "us-crisis-text-line",
+      "name": "Crisis Text Line",
+      "operator": "Crisis Text Line. Responders are trained volunteer crisis counsellors, not medical professionals.",
+      "authority": null,
+      "situations": [
+        "mental-health",
+        "suicide"
+      ],
+      "channels": [
+        {
+          "type": "text",
+          "value": "741741",
+          "label": "Text",
+          "keyword": "CONNECT",
+          "note": "The page also lists HOME, START and HELLO, and HOLA for Spanish. Carrier rates may apply."
+        },
+        {
+          "type": "chat",
+          "value": "https://connect.crisistextline.org/chat",
+          "label": "Web chat",
+          "keyword": null,
+          "note": null
+        }
+      ],
+      "hours": "24/7.",
+      "languages": [
+        "en",
+        "es"
+      ],
+      "languagesNote": null,
+      "cost": "Free. Message and data rates may apply from your carrier.",
+      "confidentiality": "The page describes the service as confidential and links a privacy policy and a digital rights page.",
+      "serves": "Anyone who needs mental health support.",
+      "url": "https://www.crisistextline.org/get-help-hub/",
+      "alsoRead": [],
+      "officialHosts": [
+        "crisistextline.org"
+      ],
+      "method": "read",
+      "checked": "2026-12-05",
+      "verified": true,
+      "sourceKind": "operator",
+      "note": "The page also lists a WhatsApp option and says usual wait is about five minutes."
+    },
+    {
+      "id": "us-national-maternal-mental-health-hotline",
+      "name": "National Maternal Mental Health Hotline",
+      "operator": "HRSA Maternal and Child Health Bureau. The page sits on its site and names no separate operator.",
+      "authority": "Health Resources and Services Administration (U.S. HHS), from the host site.",
+      "situations": [
+        "mental-health",
+        "maternal-health"
+      ],
+      "channels": [
+        {
+          "type": "phone",
+          "value": "1-833-852-6262",
+          "label": "Call",
+          "keyword": null,
+          "note": "1-833-TLC-MAMA."
+        },
+        {
+          "type": "text",
+          "value": "1-833-852-6262",
+          "label": "Text",
+          "keyword": null,
+          "note": "The page lists no keyword."
+        },
+        {
+          "type": "tty",
+          "value": "711",
+          "label": "TTY",
+          "keyword": null,
+          "note": "Dial 711, then 1-833-852-6262, or use your preferred relay service."
+        },
+        {
+          "type": "chat",
+          "value": "https://mchb.hrsa.gov/net/mchb-web-chat/chat.html",
+          "label": "Web chat",
+          "keyword": null,
+          "note": null
+        }
+      ],
+      "hours": "24/7, every day.",
+      "languages": [
+        "en",
+        "es"
+      ],
+      "languagesNote": "Interpreters for 60 other languages.",
+      "cost": "Free.",
+      "confidentiality": "Calls and texts are confidential.",
+      "serves": "Pregnant women, new parents and their families, before, during and after pregnancy.",
+      "url": "https://mchb.hrsa.gov/national-maternal-mental-health-hotline/faq",
+      "alsoRead": [],
+      "officialHosts": [
+        "mchb.hrsa.gov"
+      ],
+      "method": "read",
+      "checked": "2026-12-05",
+      "verified": true,
+      "sourceKind": "government",
+      "note": "The page says this is not a crisis line. For suicidal crisis call or text 988. If someone is in imminent danger, call 911."
+    },
+    {
+      "id": "us-fema-helpline",
+      "name": "FEMA disaster assistance helpline",
+      "operator": "FEMA",
+      "authority": "FEMA, part of the U.S. Department of Homeland Security.",
+      "situations": [
+        "disaster",
+        "benefits"
+      ],
+      "channels": [
+        {
+          "type": "phone",
+          "value": "1-800-621-3362",
+          "label": "Call",
+          "keyword": null,
+          "note": "1-800-621-FEMA."
+        },
+        {
+          "type": "tty",
+          "value": "1-800-462-7585",
+          "label": "TTY",
+          "keyword": null,
+          "note": null
+        },
+        {
+          "type": "video-relay",
+          "value": "1-800-621-3362",
+          "label": "Video relay",
+          "keyword": null,
+          "note": "Video relay service or 711."
+        },
+        {
+          "type": "phone",
+          "value": "1-800-745-0243",
+          "label": "Internet help desk",
+          "keyword": null,
+          "note": "For account access, lost passwords or site errors. Open 24 hours."
+        },
+        {
+          "type": "web",
+          "value": "https://www.disasterassistance.gov/",
+          "label": null,
+          "keyword": null,
+          "note": "FEMA's disaster assistance site. The page read does not describe the application steps."
+        }
+      ],
+      "hours": "7 a.m. to 11 p.m. Eastern, seven days a week.",
+      "languages": [],
+      "languagesNote": null,
+      "cost": null,
+      "confidentiality": null,
+      "serves": "People affected by a disaster who need help with FEMA assistance.",
+      "url": "https://www.disasterassistance.gov/help/contact-us",
+      "alsoRead": [],
+      "officialHosts": [
+        "disasterassistance.gov"
+      ],
+      "method": "read",
+      "checked": "2026-12-05",
+      "verified": true,
+      "sourceKind": "government",
+      "note": null
+    },
+    {
+      "id": "us-ncmec",
+      "name": "National Center for Missing & Exploited Children",
+      "operator": "National Center for Missing & Exploited Children (NCMEC)",
+      "authority": "The site says it is funded in part by a grant from the Office of Juvenile Justice and Delinquency Prevention, U.S. Department of Justice. The Department says it does not operate, control or endorse the site.",
+      "situations": [
+        "missing-child",
+        "child-abuse"
+      ],
+      "channels": [
+        {
+          "type": "phone",
+          "value": "1-800-843-5678",
+          "label": "24-hour call centre",
+          "keyword": null,
+          "note": "1-800-THE-LOST."
+        },
+        {
+          "type": "web",
+          "value": "https://report.cybertip.org/",
+          "label": null,
+          "keyword": null,
+          "note": "CyberTipline report form for online exploitation of children."
+        }
+      ],
+      "hours": "The call centre is described as 24-hour.",
+      "languages": [
+        "en",
+        "es"
+      ],
+      "languagesNote": null,
+      "cost": null,
+      "confidentiality": null,
+      "serves": "Families and anyone reporting a missing child or the sexual exploitation of a child.",
+      "url": "https://www.missingkids.org/gethelpnow/quickreport",
+      "alsoRead": [],
+      "officialHosts": [
+        "missingkids.org",
+        "cybertip.org"
+      ],
+      "method": "read",
+      "checked": "2026-12-05",
+      "verified": true,
+      "sourceKind": "operator",
+      "note": "If a child is in immediate danger, call 911."
+    },
+    {
+      "id": "us-national-parent-youth-helpline",
+      "name": "National Parent & Youth Helpline (National Parent Helpline)",
+      "operator": "Parents Anonymous, Inc.",
+      "authority": null,
+      "situations": [
+        "parenting",
+        "child-abuse"
+      ],
+      "channels": [
+        {
+          "type": "phone",
+          "value": "1-855-427-2736",
+          "label": "Call",
+          "keyword": null,
+          "note": null
+        }
+      ],
+      "hours": "24 hours a day, 7 days a week.",
+      "languages": [],
+      "languagesNote": "Counsellors support callers in their own language. The page lists no languages.",
+      "cost": "Free.",
+      "confidentiality": "The page describes the service as confidential.",
+      "serves": "Parents, children and youth, anywhere in the United States.",
+      "url": "https://www.parentsanonymous.org/",
+      "alsoRead": [],
+      "officialHosts": [
+        "parentsanonymous.org"
+      ],
+      "method": "read",
+      "checked": "2026-12-05",
+      "verified": true,
+      "sourceKind": "operator",
+      "note": "The page read lists phone only. It names no funder."
+    },
+    {
+      "id": "us-social-security",
+      "name": "Social Security national phone line",
+      "operator": "Social Security Administration",
+      "authority": "Social Security Administration.",
+      "situations": [
+        "benefits"
+      ],
+      "channels": [
+        {
+          "type": "phone",
+          "value": "1-800-772-1213",
+          "label": "Call",
+          "keyword": null,
+          "note": null
+        },
+        {
+          "type": "tty",
+          "value": "1-800-325-0778",
+          "label": "TTY",
+          "keyword": null,
+          "note": null
+        }
+      ],
+      "hours": "8 a.m. to 7 p.m. local time, Monday to Friday. Automated services run 24 hours a day.",
+      "languages": [],
+      "languagesNote": "The contact page has a Spanish version. It does not describe interpreter services.",
+      "cost": "Toll-free number. The page does not otherwise state a cost.",
+      "confidentiality": null,
+      "serves": "Anyone who cannot use online services: beneficiaries, people who have applied, and people asking for a Social Security card or an office location.",
+      "url": "https://ssa.gov/agency/contact/phone.html",
+      "alsoRead": [],
+      "officialHosts": [
+        "ssa.gov"
+      ],
+      "method": "read",
+      "checked": "2026-12-05",
+      "verified": true,
+      "sourceKind": "government",
+      "note": null
+    },
+    {
+      "id": "us-medicare-helpline",
+      "name": "1-800-MEDICARE",
+      "operator": "Centers for Medicare & Medicaid Services (CMS)",
+      "authority": "CMS, part of the U.S. Department of Health and Human Services.",
+      "situations": [
+        "benefits"
+      ],
+      "channels": [
+        {
+          "type": "phone",
+          "value": "1-800-633-4227",
+          "label": "Call",
+          "keyword": null,
+          "note": "1-800-MEDICARE."
+        },
+        {
+          "type": "tty",
+          "value": "1-877-486-2048",
+          "label": "TTY",
+          "keyword": null,
+          "note": null
+        },
+        {
+          "type": "chat",
+          "value": "https://www.medicare.gov/talk-to-someone",
+          "label": "Live chat",
+          "keyword": null,
+          "note": "The page offers a Start a live chat option."
+        }
+      ],
+      "hours": "24 hours a day, 7 days a week, except some federal holidays.",
+      "languages": [],
+      "languagesNote": null,
+      "cost": null,
+      "confidentiality": null,
+      "serves": "People with Medicare and people who are applying.",
+      "url": "https://www.medicare.gov/talk-to-someone",
+      "alsoRead": [],
+      "officialHosts": [
+        "medicare.gov"
+      ],
+      "method": "read",
+      "checked": "2026-12-05",
+      "verified": true,
+      "sourceKind": "government",
+      "note": "The page also names State Health Insurance Assistance Programs (SHIP) for free local counselling, at shiphelp.org."
+    }
+  ]
+}

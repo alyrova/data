@@ -1,0 +1,2422 @@
+{
+  "version": "2026.12.05-1",
+  "checked": "2026-12-05",
+  "about": "Emergency numbers and national suicide or crisis lines by country. Only entries read on an official page are marked verified. If someone is in danger now, call your local emergency number.",
+  "countries": [
+    {
+      "country": "us",
+      "name": "United States",
+      "emergency": null,
+      "crisisLines": [],
+      "seeAlso": "us.json",
+      "note": "See us.json for 911, 988 and the other national lines."
+    },
+    {
+      "country": "in",
+      "name": "India",
+      "emergency": {
+        "id": "in-emergency",
+        "numbers": [
+          {
+            "value": "112",
+            "label": "Single emergency number",
+            "note": "A 2019 Ministry of Home Affairs press release says the Emergency Response Support System gives one number, 112, reached by call, SMS, email or app."
+          }
+        ],
+        "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1585706",
+        "alsoRead": [],
+        "officialHosts": [
+          "pib.gov.in"
+        ],
+        "method": "read",
+        "checked": "2026-12-05",
+        "verified": false,
+        "sourceKind": "government",
+        "note": "The page is from 2019, so it is not counted as verified. The MHA ERSS page read in 2026 shows only a Dial 112 banner."
+      },
+      "crisisLines": [
+        {
+          "id": "in-tele-manas",
+          "name": "Tele-MANAS",
+          "operator": "Part of the National Mental Health Programme. The Ministry of Health and Family Welfare guides its roll-out.",
+          "authority": null,
+          "situations": [
+            "mental-health",
+            "suicide"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "14416",
+              "label": "Call (short code)",
+              "keyword": null,
+              "note": null
+            },
+            {
+              "type": "phone",
+              "value": "1-800-891-4416",
+              "label": "Call (toll-free)",
+              "keyword": null,
+              "note": null
+            }
+          ],
+          "hours": "24x7.",
+          "languages": [],
+          "languagesNote": null,
+          "cost": null,
+          "confidentiality": null,
+          "serves": "People in India who want counselling and mental health support. The page also describes video consultations with specialists and referrals.",
+          "url": "https://dghs.mohfw.gov.in/national-mental-health-programme.php",
+          "alsoRead": [],
+          "officialHosts": [
+            "dghs.mohfw.gov.in"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": true,
+          "sourceKind": "government",
+          "note": "Languages are not listed on the page read."
+        }
+      ],
+      "seeAlso": null,
+      "note": null
+    },
+    {
+      "country": "cn",
+      "name": "China",
+      "emergency": {
+        "id": "cn-emergency",
+        "numbers": [
+          {
+            "value": "110",
+            "label": "Police",
+            "note": null
+          },
+          {
+            "value": "119",
+            "label": "Fire and rescue",
+            "note": null
+          },
+          {
+            "value": "120",
+            "label": "Medical emergencies",
+            "note": null
+          }
+        ],
+        "url": "https://english.shanghai.gov.cn/en-FAQs-StudyinShanghai/20250915/7d1f3333482d46b499c329622deed2cf.html",
+        "alsoRead": [],
+        "officialHosts": [
+          "english.shanghai.gov.cn"
+        ],
+        "method": "read",
+        "checked": "2026-12-05",
+        "verified": true,
+        "sourceKind": "government",
+        "note": "A Shanghai municipal government page for students. It lists the three national numbers. English support may be limited."
+      },
+      "crisisLines": [
+        {
+          "id": "cn-12356",
+          "name": "12356 mental health assistance hotline",
+          "operator": null,
+          "authority": "Announced by the National Health Commission.",
+          "situations": [
+            "mental-health",
+            "suicide"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "12356",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            }
+          ],
+          "hours": null,
+          "languages": [],
+          "languagesNote": null,
+          "cost": null,
+          "confidentiality": null,
+          "serves": "People in the provinces where it has launched.",
+          "url": "https://en.nhc.gov.cn/2025-02/14/c_86392.htm",
+          "alsoRead": [],
+          "officialHosts": [
+            "en.nhc.gov.cn"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": true,
+          "sourceKind": "government",
+          "note": "February 2025 article: 18 provincial-level regions had launched it and others were preparing to. It is not yet available everywhere. The article gives no hours, cost or operator."
+        }
+      ],
+      "seeAlso": null,
+      "note": null
+    },
+    {
+      "country": "id",
+      "name": "Indonesia",
+      "emergency": {
+        "id": "id-emergency",
+        "numbers": [
+          {
+            "value": "119",
+            "label": "Urgent health problems (PSC 119)",
+            "note": null
+          }
+        ],
+        "url": "https://kemkes.go.id/eng/terjadi-darurat-kesehatan-saat-mudik-hubungi-119",
+        "alsoRead": [],
+        "officialHosts": [
+          "kemkes.go.id"
+        ],
+        "method": "read",
+        "checked": "2026-12-05",
+        "verified": false,
+        "sourceKind": "government",
+        "note": "The Ministry of Health page is dated 12 June 2018, so it is not counted as verified. It says the line runs 24 hours."
+      },
+      "crisisLines": [
+        {
+          "id": "id-healing119",
+          "name": "Healing119.id",
+          "operator": "Ministry of Health (Kemenkes)",
+          "authority": null,
+          "situations": [
+            "mental-health",
+            "suicide"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "119",
+              "label": "Call",
+              "keyword": null,
+              "note": "From a mobile phone, dial 119 and then extension 8."
+            },
+            {
+              "type": "web",
+              "value": "https://www.healing119.id/",
+              "label": null,
+              "keyword": null,
+              "note": "The site has a WhatsApp button and a call option."
+            }
+          ],
+          "hours": "24 hours. There may be a queue at busy times.",
+          "languages": [],
+          "languagesNote": null,
+          "cost": "Free, no registration.",
+          "confidentiality": null,
+          "serves": "Anyone in Indonesia, of any age. Overseas, only chat is reliably available.",
+          "url": "https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/FAQ_Cegah_Bunuh_Diri%2C_Dukung_Kesehatan_Jiwa__Kenali_Layanan_Healing119.id.pdf",
+          "alsoRead": [],
+          "officialHosts": [
+            "kesprimkom.kemkes.go.id",
+            "healing119.id"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": true,
+          "sourceKind": "government",
+          "note": "Sessions run up to 30 minutes, extendable to 60. Offers emotional support and basic counselling, not long-term therapy."
+        }
+      ],
+      "seeAlso": null,
+      "note": null
+    },
+    {
+      "country": "pk",
+      "name": "Pakistan",
+      "emergency": {
+        "id": "pk-emergency",
+        "numbers": [
+          {
+            "value": "1122",
+            "label": "Rescue 1122 (Punjab)",
+            "note": "The page read is for the Punjab Emergency Service. It also lists 1192 for lost-person enquiries and complaints."
+          }
+        ],
+        "url": "https://rescue.gov.pk/",
+        "alsoRead": [],
+        "officialHosts": [
+          "rescue.gov.pk"
+        ],
+        "method": "read",
+        "checked": "2026-12-05",
+        "verified": true,
+        "sourceKind": "government",
+        "note": "Covers Punjab only on this page. The page gives no hours."
+      },
+      "crisisLines": [],
+      "seeAlso": null,
+      "note": null
+    },
+    {
+      "country": "ng",
+      "name": "Nigeria",
+      "emergency": {
+        "id": "ng-emergency",
+        "numbers": [
+          {
+            "value": "112",
+            "label": "National emergency number",
+            "note": "Toll-free."
+          }
+        ],
+        "url": "https://ncc.gov.ng/node/1397",
+        "alsoRead": [],
+        "officialHosts": [
+          "ncc.gov.ng"
+        ],
+        "method": "read",
+        "checked": "2026-12-05",
+        "verified": false,
+        "sourceKind": "government",
+        "note": "The Nigerian Communications Commission page is from 2020 and lists the FCT and 17 states as live, so it is not counted as verified. Coverage may have changed."
+      },
+      "crisisLines": [],
+      "seeAlso": null,
+      "note": null
+    },
+    {
+      "country": "br",
+      "name": "Brazil",
+      "emergency": {
+        "id": "br-emergency",
+        "numbers": [
+          {
+            "value": "190",
+            "label": "Military police",
+            "note": null
+          },
+          {
+            "value": "193",
+            "label": "Military fire brigade",
+            "note": null
+          }
+        ],
+        "url": "https://www.gov.br/en/state-services/servico_estadual?id=19800",
+        "alsoRead": [],
+        "officialHosts": [
+          "gov.br"
+        ],
+        "method": "read",
+        "checked": "2026-12-05",
+        "verified": false,
+        "sourceKind": "government",
+        "note": "A Minas Gerais state service page names these numbers. It does not name 192 (SAMU), so this is not counted as verified for the country."
+      },
+      "crisisLines": [
+        {
+          "id": "br-cvv",
+          "name": "Centro de Valorização da Vida (CVV)",
+          "operator": "CVV, a nonprofit civil association.",
+          "authority": "The Ministry of Health funded free calls to 188 through an agreement (2018 article).",
+          "situations": [
+            "suicide",
+            "mental-health"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "188",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            }
+          ],
+          "hours": null,
+          "languages": [],
+          "languagesNote": null,
+          "cost": "Free calls from every state since July 2018 (per the article).",
+          "confidentiality": null,
+          "serves": "People in Brazil seeking emotional support and suicide prevention.",
+          "url": "https://www.conass.org.br/prevencao-ao-suicidio-conta-com-ligacao-gratuita-em-todo-pais/",
+          "alsoRead": [],
+          "officialHosts": [
+            "conass.org.br"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": false,
+          "sourceKind": "secondary",
+          "note": "From a 2018 article by the national council of state health secretaries, not the CVV page. The article also mentions email, chat and in-person service."
+        }
+      ],
+      "seeAlso": null,
+      "note": null
+    },
+    {
+      "country": "bd",
+      "name": "Bangladesh",
+      "emergency": null,
+      "crisisLines": [
+        {
+          "id": "bd-kaan-pete-roi",
+          "name": "Kaan Pete Roi helpline",
+          "operator": "Kaan Pete Roi, staffed by trained volunteers.",
+          "authority": null,
+          "situations": [
+            "suicide",
+            "mental-health"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "+880 9612-119911",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            }
+          ],
+          "hours": "Daily, 3:00 p.m. to 3:00 a.m. Closed on holidays.",
+          "languages": [],
+          "languagesNote": null,
+          "cost": null,
+          "confidentiality": "The page describes the listening as confidential, compassionate and open-minded.",
+          "serves": "People who need emotional support or have thoughts of suicide.",
+          "url": "https://kaanpeteroi.org/helpline-service/",
+          "alsoRead": [],
+          "officialHosts": [
+            "kaanpeteroi.org"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": true,
+          "sourceKind": "operator",
+          "note": "The page names a separate admin line that is not for support calls. Languages are not stated."
+        }
+      ],
+      "seeAlso": null,
+      "note": null
+    },
+    {
+      "country": "et",
+      "name": "Ethiopia",
+      "emergency": {
+        "id": "et-emergency",
+        "numbers": [
+          {
+            "value": "911",
+            "label": "Police and emergency",
+            "note": null
+          },
+          {
+            "value": "907",
+            "label": "Ambulance (Addis Ababa only)",
+            "note": null
+          }
+        ],
+        "url": "https://www.gov.uk/foreign-travel-advice/ethiopia/getting-help",
+        "alsoRead": [],
+        "officialHosts": [
+          "gov.uk"
+        ],
+        "method": "read",
+        "checked": "2026-12-05",
+        "verified": false,
+        "sourceKind": "secondary",
+        "note": "From UK government travel advice, not an Ethiopian authority."
+      },
+      "crisisLines": [],
+      "seeAlso": null,
+      "note": null
+    },
+    {
+      "country": "mx",
+      "name": "Mexico",
+      "emergency": {
+        "id": "mx-emergency",
+        "numbers": [
+          {
+            "value": "911",
+            "label": "National emergency number",
+            "note": "Calls are handled by emergency call centres (CALLE) across the country."
+          }
+        ],
+        "url": "https://www.gob.mx/cms/uploads/attachment/file/911650/Llamadas_de_emergencia_9-1-1_202401.pdf",
+        "alsoRead": [],
+        "officialHosts": [
+          "gob.mx"
+        ],
+        "method": "read",
+        "checked": "2026-12-05",
+        "verified": true,
+        "sourceKind": "government",
+        "note": "A federal statistics report on 9-1-1 calls to March 2024. It does not say whether calls are free."
+      },
+      "crisisLines": [
+        {
+          "id": "mx-linea-de-la-vida",
+          "name": "Línea de la Vida",
+          "operator": null,
+          "authority": null,
+          "situations": [
+            "suicide",
+            "mental-health"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "800 911 2000",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            }
+          ],
+          "hours": null,
+          "languages": [],
+          "languagesNote": null,
+          "cost": null,
+          "confidentiality": null,
+          "serves": "People who want to talk to someone who will listen. The page says suicide can be prevented.",
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/757863/09sept_infografi_a2_instagram.pdf",
+          "alsoRead": [],
+          "officialHosts": [
+            "gob.mx"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": true,
+          "sourceKind": "government",
+          "note": "The page links the Conadic site but does not name the operator or the hours."
+        }
+      ],
+      "seeAlso": null,
+      "note": null
+    },
+    {
+      "country": "jp",
+      "name": "Japan",
+      "emergency": {
+        "id": "jp-emergency",
+        "numbers": [
+          {
+            "value": "110",
+            "label": "Police",
+            "note": null
+          },
+          {
+            "value": "119",
+            "label": "Fire and ambulance",
+            "note": null
+          }
+        ],
+        "url": "https://www.moj.go.jp/isa/content/001392815.pdf",
+        "alsoRead": [],
+        "officialHosts": [
+          "moj.go.jp"
+        ],
+        "method": "read",
+        "checked": "2026-12-05",
+        "verified": true,
+        "sourceKind": "government",
+        "note": "A guide from the Immigration Services Agency. It does not say whether calls are free."
+      },
+      "crisisLines": [
+        {
+          "id": "jp-yorisoi-hotline",
+          "name": "Yorisoi Hotline",
+          "operator": "General Incorporated Association Social Inclusion Support Center.",
+          "authority": null,
+          "situations": [
+            "mental-health",
+            "suicide",
+            "domestic-violence"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "0120-279-338",
+              "label": "Call (toll-free)",
+              "keyword": null,
+              "note": null
+            }
+          ],
+          "hours": "24 hours.",
+          "languages": [],
+          "languagesNote": "The phone menu offers specialist support, including foreign languages.",
+          "cost": "Toll-free number.",
+          "confidentiality": null,
+          "serves": "People in difficulty in Japan.",
+          "url": "https://www.mhlw.go.jp/mamorouyokokoro/soudan/tel/index.html",
+          "alsoRead": [],
+          "officialHosts": [
+            "mhlw.go.jp"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": true,
+          "sourceKind": "government",
+          "note": "Listed on the Ministry of Health, Labour and Welfare page. That page gives other numbers for Fukushima Prefecture and for IP phones."
+        },
+        {
+          "id": "jp-inochi-no-denwa",
+          "name": "Inochi no Denwa",
+          "operator": "General Incorporated Association Japan Inochi no Denwa Federation.",
+          "authority": null,
+          "situations": [
+            "suicide",
+            "mental-health"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "0120-783-556",
+              "label": "Call (toll-free)",
+              "keyword": null,
+              "note": null
+            },
+            {
+              "type": "phone",
+              "value": "0570-783-556",
+              "label": "Call (navi dial, charged)",
+              "keyword": null,
+              "note": null
+            }
+          ],
+          "hours": "Toll-free line: daily 16:00 to 21:00, and from 08:00 to 08:00 the next day on the 10th of each month. Navi dial: 10:00 to 22:00.",
+          "languages": [],
+          "languagesNote": null,
+          "cost": "The toll-free line is free. The navi dial is charged at NTT Docomo Business rates.",
+          "confidentiality": null,
+          "serves": "People in Japan who need someone to talk to.",
+          "url": "https://www.mhlw.go.jp/mamorouyokokoro/soudan/tel/index.html",
+          "alsoRead": [],
+          "officialHosts": [
+            "mhlw.go.jp"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": true,
+          "sourceKind": "government",
+          "note": null
+        },
+        {
+          "id": "jp-kokoro-sodan-dial",
+          "name": "Kokoro no Kenko Sodan Tsuji Dial",
+          "operator": "Prefecture and designated-city public mental health services.",
+          "authority": null,
+          "situations": [
+            "mental-health"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "0570-064-556",
+              "label": "Call (navi dial, charged)",
+              "keyword": null,
+              "note": null
+            }
+          ],
+          "hours": "Varies by prefecture.",
+          "languages": [],
+          "languagesNote": null,
+          "cost": "Charged at NTT Docomo Business rates.",
+          "confidentiality": null,
+          "serves": "People in Japan. The call connects to the public mental health line of the place you call from.",
+          "url": "https://www.mhlw.go.jp/mamorouyokokoro/soudan/tel/index.html",
+          "alsoRead": [],
+          "officialHosts": [
+            "mhlw.go.jp"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": true,
+          "sourceKind": "government",
+          "note": "050 IP phones cannot connect. Use the prefecture-specific numbers on the ministry page."
+        }
+      ],
+      "seeAlso": null,
+      "note": null
+    },
+    {
+      "country": "ph",
+      "name": "Philippines",
+      "emergency": null,
+      "crisisLines": [
+        {
+          "id": "ph-ncmh-crisis-hotline",
+          "name": "NCMH Crisis Hotline (Kamusta Ka? Tara Usap Tayo)",
+          "operator": "National Center for Mental Health, Department of Health.",
+          "authority": null,
+          "situations": [
+            "mental-health",
+            "suicide"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "1553",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            },
+            {
+              "type": "phone",
+              "value": "0917 899 8727",
+              "label": "Call (mobile)",
+              "keyword": null,
+              "note": null
+            },
+            {
+              "type": "phone",
+              "value": "7-989-8727",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            }
+          ],
+          "hours": "24/7.",
+          "languages": [],
+          "languagesNote": null,
+          "cost": null,
+          "confidentiality": null,
+          "serves": "People in the Philippines in mental health crisis.",
+          "url": "https://www.who.int/philippines/news/detail/10-09-2020-doh-and-who-promote-holistic-mental-health-wellness-in-light-of-world-suicide-prevention-day",
+          "alsoRead": [],
+          "officialHosts": [
+            "who.int"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": false,
+          "sourceKind": "secondary",
+          "note": "From a 2020 WHO news item, not the NCMH page."
+        }
+      ],
+      "seeAlso": null,
+      "note": null
+    },
+    {
+      "country": "vn",
+      "name": "Vietnam",
+      "emergency": null,
+      "crisisLines": [
+        {
+          "id": "vn-child-protection-111",
+          "name": "National Child Protection Hotline 111",
+          "operator": "Childcare and Protection Department, Ministry of Labour, Invalids and Social Affairs.",
+          "authority": null,
+          "situations": [
+            "child-abuse"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "111",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            }
+          ],
+          "hours": "Described as round the clock.",
+          "languages": [],
+          "languagesNote": null,
+          "cost": "Callers pay no call or consultancy fees (2017 article).",
+          "confidentiality": null,
+          "serves": "Children and people reporting harm to children.",
+          "url": "https://en.vietnamplus.vn/new-helpline-for-child-protection-111-to-be-launched-post118330.vnp",
+          "alsoRead": [],
+          "officialHosts": [
+            "en.vietnamplus.vn"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": false,
+          "sourceKind": "secondary",
+          "note": "From a September 2017 state news article about the planned launch. Current status not confirmed."
+        }
+      ],
+      "seeAlso": null,
+      "note": null
+    },
+    {
+      "country": "tr",
+      "name": "Türkiye",
+      "emergency": {
+        "id": "tr-emergency",
+        "numbers": [
+          {
+            "value": "112",
+            "label": "Urgent illness or injury (ambulance)",
+            "note": "Toll-free, 24 hours. The Ministry of Health runs the service."
+          }
+        ],
+        "url": "https://www.mfa.gov.tr/ilk-yardim-ve-acil-saclik-hizmetleri.en.mfa",
+        "alsoRead": [],
+        "officialHosts": [
+          "mfa.gov.tr"
+        ],
+        "method": "read",
+        "checked": "2026-12-05",
+        "verified": true,
+        "sourceKind": "government",
+        "note": "The page does not list police or fire numbers."
+      },
+      "crisisLines": [],
+      "seeAlso": null,
+      "note": null
+    },
+    {
+      "country": "de",
+      "name": "Germany",
+      "emergency": {
+        "id": "de-emergency",
+        "numbers": [
+          {
+            "value": "112",
+            "label": "Ambulance and fire",
+            "note": null
+          },
+          {
+            "value": "110",
+            "label": "Police",
+            "note": null
+          }
+        ],
+        "url": "https://gesund.bund.de/wege-im-gesundheitswesen/dfsfd/default-acb501b0d0f8632093873bb2dabc0c1b/soforthilfe",
+        "alsoRead": [],
+        "officialHosts": [
+          "gesund.bund.de"
+        ],
+        "method": "read",
+        "checked": "2026-12-05",
+        "verified": true,
+        "sourceKind": "government",
+        "note": "Federal health information portal."
+      },
+      "crisisLines": [
+        {
+          "id": "de-telefonseelsorge",
+          "name": "TelefonSeelsorge",
+          "operator": "Run by the Protestant and Catholic churches (per the federal family portal).",
+          "authority": null,
+          "situations": [
+            "suicide",
+            "mental-health"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "116 123",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            },
+            {
+              "type": "phone",
+              "value": "0800 111 0 111",
+              "label": "Call (Protestant)",
+              "keyword": null,
+              "note": null
+            },
+            {
+              "type": "phone",
+              "value": "0800 111 0 222",
+              "label": "Call (Catholic)",
+              "keyword": null,
+              "note": null
+            }
+          ],
+          "hours": "Around the clock.",
+          "languages": [],
+          "languagesNote": null,
+          "cost": "The federal health portal lists 116 123 among free lines.",
+          "confidentiality": null,
+          "serves": "People in crisis in Germany. Chat and email are also offered on the TelefonSeelsorge website.",
+          "url": "https://familienportal.de/familienportal/lebenslagen/krise-und-konflikt/krisetelefone-anlaufstellen",
+          "alsoRead": [
+            "https://gesund.bund.de/wege-im-gesundheitswesen/dfsfd/default-acb501b0d0f8632093873bb2dabc0c1b/soforthilfe"
+          ],
+          "officialHosts": [
+            "familienportal.de",
+            "gesund.bund.de"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": true,
+          "sourceKind": "government",
+          "note": "The family portal lists the two 0800 numbers. The health portal lists 116 123 and does not list the 0800 numbers."
+        },
+        {
+          "id": "de-nummer-gegen-kummer",
+          "name": "Nummer gegen Kummer (children and youth)",
+          "operator": "Trained counsellors (organisation not named on the page read).",
+          "authority": null,
+          "situations": [
+            "general",
+            "child-abuse"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "116 111",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            }
+          ],
+          "hours": null,
+          "languages": [],
+          "languagesNote": null,
+          "cost": "Listed among free lines.",
+          "confidentiality": "Calls are anonymous. Chat and email are also possible.",
+          "serves": "Children and young people.",
+          "url": "https://gesund.bund.de/wege-im-gesundheitswesen/dfsfd/default-acb501b0d0f8632093873bb2dabc0c1b/soforthilfe",
+          "alsoRead": [],
+          "officialHosts": [
+            "gesund.bund.de"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": true,
+          "sourceKind": "government",
+          "note": "Opening hours are not given on the page read."
+        }
+      ],
+      "seeAlso": null,
+      "note": null
+    },
+    {
+      "country": "gb",
+      "name": "United Kingdom",
+      "emergency": {
+        "id": "gb-emergency",
+        "numbers": [
+          {
+            "value": "999",
+            "label": "National emergency number",
+            "note": null
+          },
+          {
+            "value": "112",
+            "label": "European number, also works in the UK",
+            "note": null
+          }
+        ],
+        "url": "https://gov.uk/guidance/999-and-112-the-uks-national-emergency-numbers",
+        "alsoRead": [],
+        "officialHosts": [
+          "gov.uk"
+        ],
+        "method": "read",
+        "checked": "2026-12-05",
+        "verified": true,
+        "sourceKind": "government",
+        "note": "The page does not cover emergency SMS registration or cost."
+      },
+      "crisisLines": [
+        {
+          "id": "gb-samaritans",
+          "name": "Samaritans",
+          "operator": "Samaritans, trained volunteers at more than 200 branches across the UK and Ireland.",
+          "authority": null,
+          "situations": [
+            "suicide",
+            "mental-health"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "116 123",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            },
+            {
+              "type": "phone",
+              "value": "0808 164 0123",
+              "label": "Call (Welsh language)",
+              "keyword": null,
+              "note": null
+            },
+            {
+              "type": "tty",
+              "value": "18001 116 123",
+              "label": "Relay UK",
+              "keyword": null,
+              "note": "Relay UK for people who are d/Deaf, hard of hearing or have a speech impairment."
+            }
+          ],
+          "hours": "Any time, day or night.",
+          "languages": [
+            "en",
+            "cy"
+          ],
+          "languagesNote": null,
+          "cost": "Free from landlines and mobiles. No credit needed.",
+          "confidentiality": "Calls are confidential, even after a caller's death, with exceptions such as serious risk of harm, safeguarding, court orders and abuse of volunteers. Your number is not shown to the volunteer.",
+          "serves": "Anyone in the UK or Ireland.",
+          "url": "https://www.samaritans.org/how-we-can-help/contact-samaritan/",
+          "alsoRead": [],
+          "officialHosts": [
+            "samaritans.org"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": true,
+          "sourceKind": "operator",
+          "note": "Web chat is a small pilot. The UK email service has closed. Repeated heavy use (100 calls or 20 hours in 30 days) may lead to limits."
+        }
+      ],
+      "seeAlso": null,
+      "note": null
+    },
+    {
+      "country": "fr",
+      "name": "France",
+      "emergency": {
+        "id": "fr-emergency",
+        "numbers": [
+          {
+            "value": "112",
+            "label": "All emergency services",
+            "note": "The EU page says 112 is the only number that reaches emergency services in all EU countries. Calls are free from fixed and mobile phones."
+          }
+        ],
+        "url": "https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency/",
+        "alsoRead": [],
+        "officialHosts": [
+          "europa.eu"
+        ],
+        "method": "read",
+        "checked": "2026-12-05",
+        "verified": true,
+        "sourceKind": "government",
+        "note": "The page does not list a country's own numbers. Some EU countries also keep national numbers."
+      },
+      "crisisLines": [
+        {
+          "id": "fr-3114",
+          "name": "3114, numéro national de prévention du suicide",
+          "operator": "Nurses and psychologists in regional response centres run by healthcare establishments.",
+          "authority": null,
+          "situations": [
+            "suicide",
+            "mental-health"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "3114",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            }
+          ],
+          "hours": "24/7, anywhere in France.",
+          "languages": [],
+          "languagesNote": null,
+          "cost": "Free.",
+          "confidentiality": null,
+          "serves": "People with suicidal thoughts, their families and friends, and health professionals who want specialist advice.",
+          "url": "https://www.sante.fr/le-numero-national-de-prevention-du-suicide-0",
+          "alsoRead": [],
+          "officialHosts": [
+            "sante.fr"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": true,
+          "sourceKind": "government",
+          "note": "The page describes a phone line only. It links the line to the SAMU when emergency help is needed. It does not list France's own emergency numbers (15, 17, 18)."
+        }
+      ],
+      "seeAlso": null,
+      "note": null
+    },
+    {
+      "country": "za",
+      "name": "South Africa",
+      "emergency": {
+        "id": "za-emergency",
+        "numbers": [
+          {
+            "value": "112",
+            "label": "From a mobile phone",
+            "note": null
+          },
+          {
+            "value": "10111",
+            "label": "Police",
+            "note": null
+          },
+          {
+            "value": "10177",
+            "label": "Ambulance",
+            "note": null
+          }
+        ],
+        "url": "https://www.gov.za/sites/default/files/gcis_documents/contacts.pdf",
+        "alsoRead": [],
+        "officialHosts": [
+          "gov.za"
+        ],
+        "method": "read",
+        "checked": "2026-12-05",
+        "verified": false,
+        "sourceKind": "government",
+        "note": "An undated government contact list. Not counted as verified."
+      },
+      "crisisLines": [
+        {
+          "id": "za-suicide-crisis-line",
+          "name": "Suicide Crisis Line (SADAG)",
+          "operator": "South African Depression and Anxiety Group (SADAG), as named in the government list.",
+          "authority": null,
+          "situations": [
+            "suicide",
+            "mental-health"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "0800 567 567",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            }
+          ],
+          "hours": null,
+          "languages": [],
+          "languagesNote": null,
+          "cost": null,
+          "confidentiality": null,
+          "serves": "People in South Africa in suicidal crisis.",
+          "url": "https://www.gov.za/sites/default/files/gcis_documents/contacts.pdf",
+          "alsoRead": [],
+          "officialHosts": [
+            "gov.za"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": false,
+          "sourceKind": "government",
+          "note": "From an undated government list. The SADAG site was not read."
+        },
+        {
+          "id": "za-sadag-mental-health-line",
+          "name": "SADAG Mental Health Line",
+          "operator": "SADAG, as named in the government list.",
+          "authority": null,
+          "situations": [
+            "mental-health"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "011 234 4837",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            }
+          ],
+          "hours": null,
+          "languages": [],
+          "languagesNote": null,
+          "cost": null,
+          "confidentiality": null,
+          "serves": "People in South Africa.",
+          "url": "https://www.gov.za/sites/default/files/gcis_documents/contacts.pdf",
+          "alsoRead": [],
+          "officialHosts": [
+            "gov.za"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": false,
+          "sourceKind": "government",
+          "note": "From an undated government list."
+        },
+        {
+          "id": "za-lifeline",
+          "name": "Lifeline",
+          "operator": "Not named in the government list.",
+          "authority": null,
+          "situations": [
+            "mental-health"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "0861 322 322",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            }
+          ],
+          "hours": null,
+          "languages": [],
+          "languagesNote": null,
+          "cost": null,
+          "confidentiality": null,
+          "serves": "People in South Africa.",
+          "url": "https://www.gov.za/sites/default/files/gcis_documents/contacts.pdf",
+          "alsoRead": [],
+          "officialHosts": [
+            "gov.za"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": false,
+          "sourceKind": "government",
+          "note": "From an undated government list."
+        }
+      ],
+      "seeAlso": null,
+      "note": null
+    },
+    {
+      "country": "it",
+      "name": "Italy",
+      "emergency": {
+        "id": "it-emergency",
+        "numbers": [
+          {
+            "value": "112",
+            "label": "All emergency services",
+            "note": "The EU page says 112 is the only number that reaches emergency services in all EU countries. Calls are free from fixed and mobile phones."
+          }
+        ],
+        "url": "https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency/",
+        "alsoRead": [],
+        "officialHosts": [
+          "europa.eu"
+        ],
+        "method": "read",
+        "checked": "2026-12-05",
+        "verified": true,
+        "sourceKind": "government",
+        "note": "The page does not list a country's own numbers. Some EU countries also keep national numbers."
+      },
+      "crisisLines": [],
+      "seeAlso": null,
+      "note": "The Ministry of Health page on 112 blocked our reader on 2026-12-05. No national Italian crisis line was verified."
+    },
+    {
+      "country": "co",
+      "name": "Colombia",
+      "emergency": null,
+      "crisisLines": [
+        {
+          "id": "co-linea-106",
+          "name": "Línea 106",
+          "operator": "Published by the Ministerio de Salud y Protección Social. The page does not name who runs the line.",
+          "authority": null,
+          "situations": [
+            "mental-health",
+            "suicide"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "106",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            }
+          ],
+          "hours": "24/7.",
+          "languages": [],
+          "languagesNote": null,
+          "cost": "Free.",
+          "confidentiality": "The page says it is confidential.",
+          "serves": "People in Colombia who need active listening, emotional support, psychological first aid or crisis help.",
+          "url": "https://minsalud.gov.co/salud/publica/salud-mental/Paginas/linea-106.aspx",
+          "alsoRead": [],
+          "officialHosts": [
+            "minsalud.gov.co"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": true,
+          "sourceKind": "government",
+          "note": "The page does not cover the 123 emergency number."
+        }
+      ],
+      "seeAlso": null,
+      "note": null
+    },
+    {
+      "country": "es",
+      "name": "Spain",
+      "emergency": {
+        "id": "es-emergency",
+        "numbers": [
+          {
+            "value": "112",
+            "label": "Emergency number",
+            "note": "The Línea 024 page says to dial 112 for an imminent, life-threatening emergency."
+          }
+        ],
+        "url": "https://www.sanidad.gob.es/linea024/home.htm",
+        "alsoRead": [
+          "https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency/"
+        ],
+        "officialHosts": [
+          "sanidad.gob.es",
+          "europa.eu"
+        ],
+        "method": "read",
+        "checked": "2026-12-05",
+        "verified": true,
+        "sourceKind": "government",
+        "note": null
+      },
+      "crisisLines": [
+        {
+          "id": "es-linea-024",
+          "name": "Línea 024, atención a la conducta suicida",
+          "operator": "Ministerio de Sanidad promotes the line. The online chat is run by Cruz Roja.",
+          "authority": null,
+          "situations": [
+            "suicide",
+            "mental-health"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "024",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            },
+            {
+              "type": "web",
+              "value": "https://www.sanidad.gob.es/linea024/home.htm",
+              "label": null,
+              "keyword": null,
+              "note": "The online chat run by Cruz Roja is offered from this page."
+            },
+            {
+              "type": "video-relay",
+              "value": "https://www.sanidad.gob.es/linea024/home.htm",
+              "label": "Sign language",
+              "keyword": null,
+              "note": "Sign-language video interpretation (SVIsual) is offered from this page."
+            }
+          ],
+          "hours": "24 hours a day, 365 days a year.",
+          "languages": [],
+          "languagesNote": null,
+          "cost": "Free.",
+          "confidentiality": "Confidential, and reachable from anywhere in Spain.",
+          "serves": "People with suicidal thoughts or behaviour, and their families and close contacts.",
+          "url": "https://www.sanidad.gob.es/linea024/home.htm",
+          "alsoRead": [
+            "https://www.sanidad.gob.es/en/linea024/home.htm"
+          ],
+          "officialHosts": [
+            "sanidad.gob.es"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": true,
+          "sourceKind": "government",
+          "note": "The page does not list spoken languages for the phone line. It does not replace in-person care."
+        }
+      ],
+      "seeAlso": null,
+      "note": null
+    },
+    {
+      "country": "ca",
+      "name": "Canada",
+      "emergency": {
+        "id": "ca-emergency",
+        "numbers": [
+          {
+            "value": "911",
+            "label": "Emergency number",
+            "note": "Text with 9-1-1 is for Deaf, hard of hearing or speech-impaired people who register with their wireless provider first. Availability depends on the local call centre."
+          }
+        ],
+        "url": "https://crtc.gc.ca/eng/phone/911/can.htm",
+        "alsoRead": [],
+        "officialHosts": [
+          "crtc.gc.ca"
+        ],
+        "method": "read",
+        "checked": "2026-12-05",
+        "verified": true,
+        "sourceKind": "government",
+        "note": "The page does not say what 9-1-1 costs."
+      },
+      "crisisLines": [
+        {
+          "id": "ca-988",
+          "name": "9-8-8 Suicide Crisis Helpline",
+          "operator": "Led and coordinated by the Centre for Addiction and Mental Health (CAMH).",
+          "authority": "Funded by the Government of Canada.",
+          "situations": [
+            "suicide",
+            "mental-health"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "988",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            },
+            {
+              "type": "text",
+              "value": "988",
+              "label": "Text",
+              "keyword": null,
+              "note": null
+            }
+          ],
+          "hours": "24/7/365.",
+          "languages": [],
+          "languagesNote": null,
+          "cost": null,
+          "confidentiality": null,
+          "serves": "People in Canada thinking about suicide, and people supporting them.",
+          "url": "https://988.ca/about",
+          "alsoRead": [],
+          "officialHosts": [
+            "988.ca"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": true,
+          "sourceKind": "operator",
+          "note": "Languages and cost are not stated on the page read."
+        }
+      ],
+      "seeAlso": null,
+      "note": null
+    },
+    {
+      "country": "pl",
+      "name": "Poland",
+      "emergency": {
+        "id": "pl-emergency",
+        "numbers": [
+          {
+            "value": "112",
+            "label": "All emergency services",
+            "note": "The EU page says 112 is the only number that reaches emergency services in all EU countries. Calls are free from fixed and mobile phones."
+          }
+        ],
+        "url": "https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency/",
+        "alsoRead": [],
+        "officialHosts": [
+          "europa.eu"
+        ],
+        "method": "read",
+        "checked": "2026-12-05",
+        "verified": true,
+        "sourceKind": "government",
+        "note": "The page does not list a country's own numbers. Some EU countries also keep national numbers."
+      },
+      "crisisLines": [
+        {
+          "id": "pl-116-123",
+          "name": "Kryzysowy Telefon Zaufania 116 123",
+          "operator": null,
+          "authority": null,
+          "situations": [
+            "mental-health",
+            "suicide"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "116 123",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            }
+          ],
+          "hours": "Daily, 14:00 to 22:00.",
+          "languages": [],
+          "languagesNote": null,
+          "cost": null,
+          "confidentiality": null,
+          "serves": "Adults in emotional crisis.",
+          "url": "https://www.nfz.gov.pl/gfx/nfz/userfiles/_public/dla_pacjenta/fop/telefony_wsparcia.pdf",
+          "alsoRead": [],
+          "officialHosts": [
+            "nfz.gov.pl"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": true,
+          "sourceKind": "government",
+          "note": "A National Health Fund list of support lines. It does not name the operator or the cost."
+        }
+      ],
+      "seeAlso": null,
+      "note": null
+    },
+    {
+      "country": "sa",
+      "name": "Saudi Arabia",
+      "emergency": null,
+      "crisisLines": [
+        {
+          "id": "sa-psychological-consultation",
+          "name": "Psychological Consultation Center",
+          "operator": "Run by the National Committee for Mental Health Promotion.",
+          "authority": "Listed by the Ministry of Health.",
+          "situations": [
+            "mental-health"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "920033360",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            }
+          ],
+          "hours": "8 a.m. to 8 p.m., except Saturdays, 1 p.m. to 8 p.m.",
+          "languages": [],
+          "languagesNote": null,
+          "cost": null,
+          "confidentiality": null,
+          "serves": "People who want to talk to trained mental health professionals.",
+          "url": "https://www.moh.gov.sa/en/ministry/information-and-services/pages/psychiatry.aspx",
+          "alsoRead": [],
+          "officialHosts": [
+            "moh.gov.sa"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": true,
+          "sourceKind": "government",
+          "note": "Not a 24-hour line. The page does not give an emergency number. It also names the 937 service for medical consultations by voice and the Qareboon text counselling app."
+        }
+      ],
+      "seeAlso": null,
+      "note": null
+    },
+    {
+      "country": "np",
+      "name": "Nepal",
+      "emergency": null,
+      "crisisLines": [
+        {
+          "id": "np-1166",
+          "name": "National Suicide Prevention Helpline",
+          "operator": "Transcultural Psychosocial Organization (TPO) Nepal, with technical and financial support from WHO.",
+          "authority": null,
+          "situations": [
+            "suicide",
+            "mental-health"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "1166",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            }
+          ],
+          "hours": "24/7.",
+          "languages": [],
+          "languagesNote": null,
+          "cost": "Free from the national telecom operator. Standard rates from private operators.",
+          "confidentiality": null,
+          "serves": "People in Nepal.",
+          "url": "https://www.who.int/southeastasia/news/feature-stories/detail/nepal-suicide-prevention-helpline",
+          "alsoRead": [],
+          "officialHosts": [
+            "who.int"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": false,
+          "sourceKind": "secondary",
+          "note": "From a WHO feature story, not the operator's page."
+        }
+      ],
+      "seeAlso": null,
+      "note": null
+    },
+    {
+      "country": "th",
+      "name": "Thailand",
+      "emergency": null,
+      "crisisLines": [
+        {
+          "id": "th-1323",
+          "name": "Department of Mental Health hotline 1323",
+          "operator": "Department of Mental Health, as listed by the Thai government information system.",
+          "authority": null,
+          "situations": [
+            "mental-health",
+            "suicide"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "1323",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            }
+          ],
+          "hours": null,
+          "languages": [],
+          "languagesNote": null,
+          "cost": null,
+          "confidentiality": null,
+          "serves": "People in Thailand.",
+          "url": "https://thailand.go.th/event-detail/003_004",
+          "alsoRead": [],
+          "officialHosts": [
+            "thailand.go.th"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": true,
+          "sourceKind": "government",
+          "note": "The page gives no hours. It does not list 191 or 1669."
+        }
+      ],
+      "seeAlso": null,
+      "note": null
+    },
+    {
+      "country": "au",
+      "name": "Australia",
+      "emergency": {
+        "id": "au-emergency",
+        "numbers": [
+          {
+            "value": "000",
+            "label": "Triple Zero",
+            "note": null
+          }
+        ],
+        "url": "https://lifeline.org.au/get-help/services",
+        "alsoRead": [],
+        "officialHosts": [
+          "lifeline.org.au"
+        ],
+        "method": "read",
+        "checked": "2026-12-05",
+        "verified": false,
+        "sourceKind": "secondary",
+        "note": "Lifeline's page says to call Triple Zero if life is in danger. It is not the page of the body that runs 000."
+      },
+      "crisisLines": [
+        {
+          "id": "au-lifeline",
+          "name": "Lifeline",
+          "operator": "Lifeline Australia, a registered ACNC charity.",
+          "authority": null,
+          "situations": [
+            "suicide",
+            "mental-health"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "13 11 14",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            },
+            {
+              "type": "text",
+              "value": "0477 13 11 14",
+              "label": "Text",
+              "keyword": null,
+              "note": null
+            },
+            {
+              "type": "chat",
+              "value": "https://lifeline.org.au/chat",
+              "label": "Chat",
+              "keyword": null,
+              "note": null
+            }
+          ],
+          "hours": "24/7.",
+          "languages": [
+            "en"
+          ],
+          "languagesNote": "The page says crisis support is delivered in English.",
+          "cost": null,
+          "confidentiality": null,
+          "serves": "People in Australia in crisis.",
+          "url": "https://lifeline.org.au/get-help/services",
+          "alsoRead": [],
+          "officialHosts": [
+            "lifeline.org.au"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": true,
+          "sourceKind": "operator",
+          "note": "The page does not state the cost."
+        }
+      ],
+      "seeAlso": null,
+      "note": null
+    },
+    {
+      "country": "nz",
+      "name": "New Zealand",
+      "emergency": {
+        "id": "nz-emergency",
+        "numbers": [
+          {
+            "value": "111",
+            "label": "Emergency",
+            "note": "For immediate physical danger."
+          }
+        ],
+        "url": "https://www.mhwc.govt.nz/where-to-get-support/",
+        "alsoRead": [],
+        "officialHosts": [
+          "mhwc.govt.nz"
+        ],
+        "method": "read",
+        "checked": "2026-12-05",
+        "verified": true,
+        "sourceKind": "government",
+        "note": null
+      },
+      "crisisLines": [
+        {
+          "id": "nz-1737",
+          "name": "1737, need to talk?",
+          "operator": null,
+          "authority": null,
+          "situations": [
+            "mental-health",
+            "suicide"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "1737",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            },
+            {
+              "type": "text",
+              "value": "1737",
+              "label": "Text",
+              "keyword": null,
+              "note": null
+            }
+          ],
+          "hours": "Any time.",
+          "languages": [],
+          "languagesNote": null,
+          "cost": "Free call or text.",
+          "confidentiality": null,
+          "serves": "Anyone who wants support from a trained counsellor.",
+          "url": "https://www.mhwc.govt.nz/where-to-get-support/",
+          "alsoRead": [],
+          "officialHosts": [
+            "mhwc.govt.nz"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": true,
+          "sourceKind": "government",
+          "note": "The page does not name the operator."
+        },
+        {
+          "id": "nz-lifeline",
+          "name": "Lifeline Aotearoa",
+          "operator": "Lifeline (the page links lifeline.org.nz).",
+          "authority": null,
+          "situations": [
+            "mental-health",
+            "suicide"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "0800 543 354",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            },
+            {
+              "type": "text",
+              "value": "4357",
+              "label": "Text",
+              "keyword": null,
+              "note": "HELP."
+            }
+          ],
+          "hours": null,
+          "languages": [],
+          "languagesNote": null,
+          "cost": "Free.",
+          "confidentiality": null,
+          "serves": "People in New Zealand.",
+          "url": "https://www.mhwc.govt.nz/where-to-get-support/",
+          "alsoRead": [],
+          "officialHosts": [
+            "mhwc.govt.nz"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": true,
+          "sourceKind": "government",
+          "note": "The page gives no hours."
+        },
+        {
+          "id": "nz-suicide-crisis-helpline",
+          "name": "Suicide Crisis Helpline",
+          "operator": null,
+          "authority": null,
+          "situations": [
+            "suicide"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "0508 828 865",
+              "label": "Call",
+              "keyword": null,
+              "note": "0508 TAUTOKO."
+            }
+          ],
+          "hours": null,
+          "languages": [],
+          "languagesNote": null,
+          "cost": "Free.",
+          "confidentiality": null,
+          "serves": "People in New Zealand thinking about suicide, and their supporters.",
+          "url": "https://www.mhwc.govt.nz/where-to-get-support/",
+          "alsoRead": [],
+          "officialHosts": [
+            "mhwc.govt.nz"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": true,
+          "sourceKind": "government",
+          "note": "The page gives no hours and does not name the operator."
+        }
+      ],
+      "seeAlso": null,
+      "note": null
+    },
+    {
+      "country": "ie",
+      "name": "Ireland",
+      "emergency": {
+        "id": "ie-emergency",
+        "numbers": [
+          {
+            "value": "112",
+            "label": "Emergency",
+            "note": null
+          },
+          {
+            "value": "999",
+            "label": "Emergency",
+            "note": null
+          }
+        ],
+        "url": "https://www.hse.ie/mental-health/services-support/get-urgent-help/",
+        "alsoRead": [],
+        "officialHosts": [
+          "hse.ie"
+        ],
+        "method": "read",
+        "checked": "2026-12-05",
+        "verified": true,
+        "sourceKind": "government",
+        "note": "The Health Service Executive page says to call 112 or 999 if you or someone else is about to be harmed."
+      },
+      "crisisLines": [
+        {
+          "id": "ie-samaritans",
+          "name": "Samaritans",
+          "operator": "Samaritans",
+          "authority": null,
+          "situations": [
+            "suicide",
+            "mental-health"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "116 123",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            }
+          ],
+          "hours": "Any time, day or night.",
+          "languages": [],
+          "languagesNote": null,
+          "cost": null,
+          "confidentiality": "The HSE page says calls are confidential and non-judgmental.",
+          "serves": "Anyone in Ireland.",
+          "url": "https://www.hse.ie/mental-health/services-support/get-urgent-help/",
+          "alsoRead": [
+            "https://www.samaritans.org/how-we-can-help/contact-samaritan/"
+          ],
+          "officialHosts": [
+            "hse.ie",
+            "samaritans.org"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": true,
+          "sourceKind": "government",
+          "note": "The Samaritans page says 116 123 is free and covers the UK and Ireland."
+        },
+        {
+          "id": "ie-text-about-it",
+          "name": "Text About It",
+          "operator": null,
+          "authority": null,
+          "situations": [
+            "mental-health",
+            "suicide"
+          ],
+          "channels": [
+            {
+              "type": "text",
+              "value": "50808",
+              "label": "Text",
+              "keyword": "HELLO",
+              "note": null
+            }
+          ],
+          "hours": "Any time.",
+          "languages": [],
+          "languagesNote": null,
+          "cost": "Free.",
+          "confidentiality": "Anonymous chat with a trained volunteer.",
+          "serves": "People in Ireland.",
+          "url": "https://www.hse.ie/mental-health/services-support/get-urgent-help/",
+          "alsoRead": [],
+          "officialHosts": [
+            "hse.ie"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": true,
+          "sourceKind": "government",
+          "note": "The page does not name the operator."
+        },
+        {
+          "id": "ie-childline",
+          "name": "Childline",
+          "operator": null,
+          "authority": null,
+          "situations": [
+            "general",
+            "child-abuse"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "1800 66 66 66",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            },
+            {
+              "type": "chat",
+              "value": "https://childline.ie/",
+              "label": "Chat",
+              "keyword": null,
+              "note": "The HSE page names childline.ie for online chat."
+            }
+          ],
+          "hours": "At any time.",
+          "languages": [],
+          "languagesNote": null,
+          "cost": null,
+          "confidentiality": null,
+          "serves": "Children and young people.",
+          "url": "https://www.hse.ie/mental-health/services-support/get-urgent-help/",
+          "alsoRead": [],
+          "officialHosts": [
+            "hse.ie",
+            "childline.ie"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": true,
+          "sourceKind": "government",
+          "note": "The page does not name the operator."
+        }
+      ],
+      "seeAlso": null,
+      "note": null
+    },
+    {
+      "country": "nl",
+      "name": "Netherlands",
+      "emergency": {
+        "id": "nl-emergency",
+        "numbers": [
+          {
+            "value": "112",
+            "label": "Emergency number",
+            "note": "The operator connects you to police, fire brigade or ambulance."
+          }
+        ],
+        "url": "https://www.government.nl/faq/emergency-number-112/when-can-i-call-112",
+        "alsoRead": [
+          "https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency/"
+        ],
+        "officialHosts": [
+          "government.nl",
+          "europa.eu"
+        ],
+        "method": "read",
+        "checked": "2026-12-05",
+        "verified": true,
+        "sourceKind": "government",
+        "note": "The page does not say whether calls are free."
+      },
+      "crisisLines": [
+        {
+          "id": "nl-113",
+          "name": "113 Zelfmoordpreventie",
+          "operator": "Stichting 113 Zelfmoordpreventie, an independent care provider with professionals and volunteers.",
+          "authority": null,
+          "situations": [
+            "suicide",
+            "mental-health"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "113",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            }
+          ],
+          "hours": "24 hours a day, 7 days a week.",
+          "languages": [],
+          "languagesNote": null,
+          "cost": "Free.",
+          "confidentiality": "People can use it anonymously.",
+          "serves": "People with suicidal thoughts and their relatives.",
+          "url": "https://www.rijksoverheid.nl/contact/contactgids/stichting-113-zelfmoordpreventie",
+          "alsoRead": [],
+          "officialHosts": [
+            "rijksoverheid.nl"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": true,
+          "sourceKind": "government",
+          "note": "The page does not list the 0800-0113 number."
+        }
+      ],
+      "seeAlso": null,
+      "note": null
+    },
+    {
+      "country": "ch",
+      "name": "Switzerland",
+      "emergency": {
+        "id": "ch-emergency",
+        "numbers": [
+          {
+            "value": "112",
+            "label": "Emergency, via the police alarm centre",
+            "note": null
+          },
+          {
+            "value": "117",
+            "label": "Police",
+            "note": null
+          },
+          {
+            "value": "118",
+            "label": "Fire brigade",
+            "note": null
+          },
+          {
+            "value": "144",
+            "label": "Ambulance",
+            "note": null
+          }
+        ],
+        "url": "https://www.ch.ch/de/brand",
+        "alsoRead": [],
+        "officialHosts": [
+          "ch.ch"
+        ],
+        "method": "read",
+        "checked": "2026-12-05",
+        "verified": true,
+        "sourceKind": "government",
+        "note": "The federal ch.ch portal."
+      },
+      "crisisLines": [
+        {
+          "id": "ch-143-dargebotene-hand",
+          "name": "143, Die Dargebotene Hand",
+          "operator": null,
+          "authority": null,
+          "situations": [
+            "mental-health",
+            "suicide"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "143",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            }
+          ],
+          "hours": null,
+          "languages": [],
+          "languagesNote": null,
+          "cost": "ch.ch says a call costs 20 to 70 Rappen.",
+          "confidentiality": null,
+          "serves": "People in Switzerland who need someone to talk to.",
+          "url": "https://www.ch.ch/de/brand",
+          "alsoRead": [],
+          "officialHosts": [
+            "ch.ch"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": true,
+          "sourceKind": "government",
+          "note": "The page does not name the operator or the hours."
+        },
+        {
+          "id": "ch-147-pro-juventute",
+          "name": "147, Pro Juventute",
+          "operator": "Pro Juventute",
+          "authority": null,
+          "situations": [
+            "general",
+            "child-abuse"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "147",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            }
+          ],
+          "hours": null,
+          "languages": [],
+          "languagesNote": null,
+          "cost": null,
+          "confidentiality": null,
+          "serves": "Children and young people.",
+          "url": "https://www.ch.ch/de/brand",
+          "alsoRead": [],
+          "officialHosts": [
+            "ch.ch"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": true,
+          "sourceKind": "government",
+          "note": null
+        }
+      ],
+      "seeAlso": null,
+      "note": null
+    },
+    {
+      "country": "pt",
+      "name": "Portugal",
+      "emergency": {
+        "id": "pt-emergency",
+        "numbers": [
+          {
+            "value": "112",
+            "label": "Single European emergency number",
+            "note": "The gov.pt page says calls are free and the line is available 24/7."
+          }
+        ],
+        "url": "https://www.gov.pt/guias/contactos-de-emergencia-em-portugal",
+        "alsoRead": [],
+        "officialHosts": [
+          "gov.pt"
+        ],
+        "method": "read",
+        "checked": "2026-12-05",
+        "verified": true,
+        "sourceKind": "government",
+        "note": null
+      },
+      "crisisLines": [
+        {
+          "id": "pt-1411",
+          "name": "Linha de prevenção do suicídio 1411",
+          "operator": "Psychologists and nurses specialised in mental health and psychiatry. Coordinated by SPMS, part of SNS 24.",
+          "authority": null,
+          "situations": [
+            "suicide",
+            "mental-health"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "1411",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            }
+          ],
+          "hours": null,
+          "languages": [],
+          "languagesNote": null,
+          "cost": null,
+          "confidentiality": null,
+          "serves": "People in Portugal in suicidal crisis.",
+          "url": "https://portugal.gov.pt/pt/gc25/comunicacao/noticias/nova-linha-de-prevencao-do-suicidio-entra-em-funcionamento",
+          "alsoRead": [],
+          "officialHosts": [
+            "portugal.gov.pt"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": true,
+          "sourceKind": "government",
+          "note": "Government news item. The line began on 10 September 2025. The page gives no hours or cost."
+        }
+      ],
+      "seeAlso": null,
+      "note": null
+    },
+    {
+      "country": "sg",
+      "name": "Singapore",
+      "emergency": {
+        "id": "sg-emergency",
+        "numbers": [
+          {
+            "value": "995",
+            "label": "Ambulance and fire",
+            "note": "Run by the Singapore Civil Defence Force."
+          },
+          {
+            "value": "70995",
+            "label": "SMS for people who are deaf, hard of hearing or speech-impaired",
+            "note": "Include the service you need and the exact location."
+          }
+        ],
+        "url": "https://scdf.gov.sg/home/about-us/information-on-ems",
+        "alsoRead": [],
+        "officialHosts": [
+          "scdf.gov.sg"
+        ],
+        "method": "read",
+        "checked": "2026-12-05",
+        "verified": true,
+        "sourceKind": "government",
+        "note": "The page does not cover police (999)."
+      },
+      "crisisLines": [
+        {
+          "id": "sg-national-mindline",
+          "name": "National Mindline 1771",
+          "operator": null,
+          "authority": null,
+          "situations": [
+            "mental-health",
+            "suicide"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "1771",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            },
+            {
+              "type": "chat",
+              "value": "https://www.mindline.sg/",
+              "label": "Chat",
+              "keyword": null,
+              "note": "Online chat at mindline.sg."
+            },
+            {
+              "type": "text",
+              "value": "6669 1771",
+              "label": "WhatsApp",
+              "keyword": null,
+              "note": "WhatsApp."
+            }
+          ],
+          "hours": "24/7.",
+          "languages": [],
+          "languagesNote": null,
+          "cost": null,
+          "confidentiality": null,
+          "serves": "People in Singapore.",
+          "url": "https://www.moh.gov.sg/seeking-healthcare/find-a-facility-or-service/mental-health-services/",
+          "alsoRead": [],
+          "officialHosts": [
+            "moh.gov.sg",
+            "mindline.sg"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": true,
+          "sourceKind": "government",
+          "note": "Listed on the Ministry of Health page, which does not name the operator."
+        },
+        {
+          "id": "sg-samaritans-of-singapore",
+          "name": "Samaritans of Singapore",
+          "operator": "Samaritans of Singapore",
+          "authority": null,
+          "situations": [
+            "suicide"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "1767",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            }
+          ],
+          "hours": "24/7.",
+          "languages": [],
+          "languagesNote": null,
+          "cost": null,
+          "confidentiality": null,
+          "serves": "Anyone who is feeling suicidal.",
+          "url": "https://www.moh.gov.sg/seeking-healthcare/find-a-facility-or-service/mental-health-services/",
+          "alsoRead": [],
+          "officialHosts": [
+            "moh.gov.sg"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": true,
+          "sourceKind": "government",
+          "note": "The Ministry of Health page lists the number as 1767."
+        }
+      ],
+      "seeAlso": null,
+      "note": null
+    },
+    {
+      "country": "hk",
+      "name": "Hong Kong",
+      "emergency": {
+        "id": "hk-emergency",
+        "numbers": [
+          {
+            "value": "999",
+            "label": "Emergency calls",
+            "note": "The Hong Kong Police page says the 999 line handles emergency calls around the clock."
+          }
+        ],
+        "url": "https://www.police.gov.hk/ppp_en/01_about_us/pp_operation.html",
+        "alsoRead": [],
+        "officialHosts": [
+          "police.gov.hk"
+        ],
+        "method": "read",
+        "checked": "2026-12-05",
+        "verified": true,
+        "sourceKind": "government",
+        "note": "The page does not mention SMS access."
+      },
+      "crisisLines": [
+        {
+          "id": "hk-sbhk-scic",
+          "name": "Suicide Crisis Intervention Centre (Samaritan Befrienders Hong Kong)",
+          "operator": "Samaritan Befrienders Hong Kong",
+          "authority": "Listed by the Social Welfare Department.",
+          "situations": [
+            "suicide",
+            "mental-health"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "2341 7227",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            }
+          ],
+          "hours": "Monday to Friday 9:00 a.m. to 10:00 p.m.; Saturday 9:00 a.m. to 5:00 p.m.; closed Sundays and public holidays. Breaks 1 to 2 p.m. and 6 to 7 p.m.",
+          "languages": [],
+          "languagesNote": null,
+          "cost": null,
+          "confidentiality": null,
+          "serves": "People at moderate or high risk of suicide.",
+          "url": "https://swd.gov.hk/en/pubsvc/family/cat_support/suicidepre",
+          "alsoRead": [],
+          "officialHosts": [
+            "swd.gov.hk"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": true,
+          "sourceKind": "government",
+          "note": "These are office hours, not a 24-hour line. The page describes the core service as round the clock but does not say the phone line is staffed then."
+        }
+      ],
+      "seeAlso": null,
+      "note": null
+    },
+    {
+      "country": "ae",
+      "name": "United Arab Emirates",
+      "emergency": {
+        "id": "ae-emergency",
+        "numbers": [
+          {
+            "value": "999",
+            "label": "Police",
+            "note": null
+          },
+          {
+            "value": "998",
+            "label": "Ambulance",
+            "note": null
+          },
+          {
+            "value": "997",
+            "label": "Fire (Civil Defence)",
+            "note": null
+          }
+        ],
+        "url": "https://u.ae/en/information-and-services/justice-safety-and-the-law/handling-emergencies",
+        "alsoRead": [],
+        "officialHosts": [
+          "u.ae"
+        ],
+        "method": "read",
+        "checked": "2026-12-05",
+        "verified": true,
+        "sourceKind": "government",
+        "note": null
+      },
+      "crisisLines": [],
+      "seeAlso": null,
+      "note": "The u.ae page lists no national crisis line."
+    }
+  ]
+}

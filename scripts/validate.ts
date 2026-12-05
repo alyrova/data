@@ -14,6 +14,7 @@ import { fileURLToPath } from "node:url";
 import _Ajv from "ajv/dist/2020.js";
 import _addFormats from "ajv-formats";
 import { validateDirectory } from "./lib/directory.ts";
+import { validateHelpLines } from "./lib/help-lines.ts";
 import { currentBlock, dataFiles, hostsBlock } from "./lib/hosts.ts";
 import { findDuplicateKeys } from "./lib/json-scan.ts";
 
@@ -239,6 +240,20 @@ export function validateRepo(root: string): Report {
     try {
       const spec = JSON.parse(readText(path.join(datasetsDir, "directory", "schema.json"))) as DatasetSchema;
       for (const e of validateDirectory(
+        root,
+        (spec["x-files"] ?? []).map((f) => f.path),
+      ))
+        err(e);
+    } catch {
+      // the schema problem is already reported above
+    }
+  }
+
+  // The help-lines dataset has rules a schema cannot hold: published numbers, official hosts and what counts as verified.
+  if (names.includes("help-lines")) {
+    try {
+      const spec = JSON.parse(readText(path.join(datasetsDir, "help-lines", "schema.json"))) as DatasetSchema;
+      for (const e of validateHelpLines(
         root,
         (spec["x-files"] ?? []).map((f) => f.path),
       ))
