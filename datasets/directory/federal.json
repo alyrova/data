@@ -1,0 +1,3173 @@
+{
+  "version": "2026.12.05-1",
+  "checked": "2026-12-05",
+  "about": "US federal departments and the agencies people deal with most.",
+  "orgs": [
+    {
+      "id": "us-irs",
+      "name": "Internal Revenue Service",
+      "kind": "government-agency",
+      "sector": "tax",
+      "place": {
+        "country": "us",
+        "region": null,
+        "placeId": "US",
+        "level": "national"
+      },
+      "website": "https://www.irs.gov/",
+      "officialHosts": [
+        "irs.gov"
+      ],
+      "refs": {
+        "atlas": [
+          "us-irs"
+        ],
+        "atlasAgencies": [],
+        "processes": [
+          "us-irs.tds-request-transcript",
+          "us-irs.tin-matching",
+          "us-irs.iris-file-information-returns"
+        ],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "phone-individuals",
+          "type": "phone",
+          "purpose": [
+            "tax-questions"
+          ],
+          "audience": "individual",
+          "value": "+1-800-829-1040",
+          "hours": "Mon-Fri 7am-7pm local time; Alaska and Hawaii follow Pacific time",
+          "languages": [
+            "en",
+            "es"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-business",
+          "type": "phone",
+          "purpose": [
+            "tax-questions"
+          ],
+          "audience": "business",
+          "value": "+1-800-829-4933",
+          "hours": "Mon-Fri 7am-7pm local time",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-nonprofit",
+          "type": "phone",
+          "purpose": [
+            "tax-questions"
+          ],
+          "audience": "business",
+          "value": "+1-877-829-5500",
+          "hours": "Mon-Fri 8am-5pm local time",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-estate-gift",
+          "type": "phone",
+          "purpose": [
+            "estate-gift-tax"
+          ],
+          "audience": "any",
+          "value": "+1-866-699-4083",
+          "hours": "Mon-Fri 10am-2pm Eastern",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-excise",
+          "type": "phone",
+          "purpose": [
+            "excise-tax"
+          ],
+          "audience": "business",
+          "value": "+1-866-699-4096",
+          "hours": "Mon-Fri 8am-6pm Eastern",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "tty",
+          "type": "tty",
+          "purpose": [
+            "accessibility"
+          ],
+          "audience": "any",
+          "value": "+1-800-829-4059",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-interpreter",
+          "type": "phone",
+          "purpose": [
+            "tax-questions",
+            "interpreter"
+          ],
+          "audience": "any",
+          "value": "+1-833-553-9895",
+          "hours": "Mon-Fri 7am-7pm local time",
+          "languages": [
+            "es",
+            "zh",
+            "ko",
+            "vi",
+            "ru",
+            "ht"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "For languages other than English and Spanish; Spanish callers use the individual line.",
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-appointments",
+          "type": "phone",
+          "purpose": [
+            "appointments"
+          ],
+          "audience": "any",
+          "value": "+1-844-545-5640",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Books a visit to a local Taxpayer Assistance Center. Visits are by appointment and cover limited topics.",
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "portal-individual",
+          "type": "portal",
+          "purpose": [
+            "account",
+            "transcripts",
+            "refund-status"
+          ],
+          "audience": "individual",
+          "value": "https://www.irs.gov/your-account",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "in-person-locator",
+          "type": "in-person",
+          "purpose": [
+            "in-person"
+          ],
+          "audience": "any",
+          "value": "https://apps.irs.gov/app/officeLocator/index.jsp",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Taxpayer Assistance Center finder. No fax contact is printed on the page we read.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "yes",
+        "via": [
+          {
+            "kind": "form",
+            "name": "Form 2848, Power of Attorney and Declaration of Representative",
+            "url": "https://www.irs.gov/instructions/i2848"
+          },
+          {
+            "kind": "form",
+            "name": "Form 8821, Tax Information Authorization (shares information; does not let the holder speak for the taxpayer)",
+            "url": null
+          }
+        ],
+        "note": "The representative must be eligible to practice before the IRS. File online, by mail or by fax (the fax number is in the form's where-to-file chart, not copied here). Wet signature for mail or fax; an electronic signature needs the online route. The IRS records the authority on its Centralized Authorization File.",
+        "evidence": [
+          "e2"
+        ]
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.irs.gov/help/let-us-help-you",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        },
+        {
+          "id": "e2",
+          "url": "https://www.irs.gov/instructions/i2848",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        }
+      ],
+      "status": "read",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-ssa",
+      "name": "Social Security Administration",
+      "kind": "government-agency",
+      "sector": "social-security",
+      "place": {
+        "country": "us",
+        "region": null,
+        "placeId": "US",
+        "level": "national"
+      },
+      "website": "https://www.ssa.gov/",
+      "officialHosts": [
+        "ssa.gov"
+      ],
+      "refs": {
+        "atlas": [
+          "us-ssa"
+        ],
+        "atlasAgencies": [],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "phone-national",
+          "type": "phone",
+          "purpose": [
+            "general",
+            "benefits"
+          ],
+          "audience": "any",
+          "value": "+1-800-772-1213",
+          "hours": "Mon-Fri 8am-7pm local time; automated services 24 hours",
+          "languages": [
+            "en",
+            "es"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Shorter waits early in the day, later in the week and later in the month, the page says.",
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "tty",
+          "type": "tty",
+          "purpose": [
+            "accessibility"
+          ],
+          "audience": "any",
+          "value": "+1-800-325-0778",
+          "hours": "Mon-Fri 8am-7pm local time",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "yes",
+        "via": [
+          {
+            "kind": "form",
+            "name": "Form SSA-1696, Appointment of Representative",
+            "url": "https://www.ssa.gov/forms/ssa-1696.html"
+          },
+          {
+            "kind": "written-statement",
+            "name": "A signed written statement appointing the person (the form is optional)",
+            "url": "https://www.ssa.gov/forms/ssa-1696.html"
+          }
+        ],
+        "note": "A representative may be an attorney or a qualified non-attorney. The page says a fee needs SSA's approval first. The appointment can be done online (the representative starts it), by mail, by fax (no number printed) or at a local office.",
+        "evidence": [
+          "e2"
+        ]
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.ssa.gov/agency/contact/phone.html",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        },
+        {
+          "id": "e2",
+          "url": "https://www.ssa.gov/forms/ssa-1696.html",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        }
+      ],
+      "status": "read",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-uscis",
+      "name": "U.S. Citizenship and Immigration Services",
+      "kind": "government-agency",
+      "sector": "immigration",
+      "place": {
+        "country": "us",
+        "region": null,
+        "placeId": "US",
+        "level": "national"
+      },
+      "website": "https://www.uscis.gov/",
+      "officialHosts": [
+        "uscis.gov"
+      ],
+      "refs": {
+        "atlas": [
+          "us-uscis"
+        ],
+        "atlasAgencies": [],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "phone-national",
+          "type": "phone",
+          "purpose": [
+            "general",
+            "case-help"
+          ],
+          "audience": "any",
+          "value": "+1-800-375-5283",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Hours are not printed on the page we read.",
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "tdd",
+          "type": "tty",
+          "purpose": [
+            "accessibility"
+          ],
+          "audience": "any",
+          "value": "+1-800-767-1833",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-military",
+          "type": "phone",
+          "purpose": [
+            "military-help"
+          ],
+          "audience": "any",
+          "value": "+1-877-247-4645",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "The military help line, also written 1-877-CIS-4MIL.",
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "web-contact",
+          "type": "portal",
+          "purpose": [
+            "contact",
+            "appointments"
+          ],
+          "audience": "any",
+          "value": "https://www.uscis.gov/about-us/contact-us",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "The page points to online case status and to field-office appointments made on the website.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "unclear",
+        "via": [],
+        "note": "The page says it gives case details only to authorised people, such as petitioners, applicants and attorneys of record. It does not name a form on that page.",
+        "evidence": [
+          "e1"
+        ]
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.uscis.gov/about-us/contact-us",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        }
+      ],
+      "status": "read",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-state-passports",
+      "name": "U.S. Passports (Department of State)",
+      "kind": "government-program",
+      "sector": "identity",
+      "place": {
+        "country": "us",
+        "region": null,
+        "placeId": "US",
+        "level": "national"
+      },
+      "website": "https://travel.state.gov/en/passports.html",
+      "officialHosts": [
+        "state.gov"
+      ],
+      "refs": {
+        "atlas": [
+          "us-state-passports"
+        ],
+        "atlasAgencies": [],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web-contact",
+          "type": "portal",
+          "purpose": [
+            "contact",
+            "status"
+          ],
+          "audience": "any",
+          "value": "https://travel.state.gov/en/passports/contact-support/us-passports.html",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://travel.state.gov/en/passports/contact-support/us-passports.html",
+          "method": "found",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": "Seen in a search result. The page could not be opened on the day."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-va",
+      "name": "U.S. Department of Veterans Affairs",
+      "kind": "government-department",
+      "sector": "veterans",
+      "place": {
+        "country": "us",
+        "region": null,
+        "placeId": "US",
+        "level": "national"
+      },
+      "website": "https://www.va.gov/",
+      "officialHosts": [
+        "va.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "phone-myva411",
+          "type": "phone",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "+1-800-698-2411",
+          "hours": "24 hours, every day",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "The contact page says the main information line runs 24 hours. The number comes from the search result title.",
+          "evidence": [
+            "e1",
+            "e2"
+          ]
+        },
+        {
+          "id": "relay",
+          "type": "tty",
+          "purpose": [
+            "accessibility"
+          ],
+          "audience": "any",
+          "value": "711",
+          "hours": "24 hours, every day",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Telecommunications relay.",
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "ask-va",
+          "type": "web-form",
+          "purpose": [
+            "general",
+            "benefits"
+          ],
+          "audience": "any",
+          "value": "https://www.va.gov/contact-us/ask-va/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": {
+            "text": "Replies usually come within 7 business days, the page says.",
+            "basis": "published"
+          },
+          "note": "Questions about yourself, a family member or another Veteran need a sign-in.",
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "virtual-agent",
+          "type": "chat",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "https://www.va.gov/contact-us/virtual-agent/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "A chatbot that points to pages. It does not connect to a person.",
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "find-locations",
+          "type": "in-person",
+          "purpose": [
+            "in-person"
+          ],
+          "audience": "any",
+          "value": "https://www.va.gov/find-locations",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.va.gov/contact-us/",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        },
+        {
+          "id": "e2",
+          "url": "https://news.va.gov/82379/1-800-myva411/",
+          "method": "found",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": "The number is in the title of a VA news page seen in a search result. The contact page we read does not print it."
+        }
+      ],
+      "status": "read",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-medicare",
+      "name": "Medicare (Centers for Medicare and Medicaid Services)",
+      "kind": "government-program",
+      "sector": "health",
+      "place": {
+        "country": "us",
+        "region": null,
+        "placeId": "US",
+        "level": "national"
+      },
+      "website": "https://www.medicare.gov/",
+      "officialHosts": [
+        "medicare.gov",
+        "cms.gov"
+      ],
+      "refs": {
+        "atlas": [
+          "us-medicare",
+          "us-cms"
+        ],
+        "atlasAgencies": [],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "phone-1800-medicare",
+          "type": "phone",
+          "purpose": [
+            "general",
+            "claims",
+            "enrolment"
+          ],
+          "audience": "any",
+          "value": "+1-800-633-4227",
+          "hours": "24 hours, every day, except some federal holidays",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "tty",
+          "type": "tty",
+          "purpose": [
+            "accessibility"
+          ],
+          "audience": "any",
+          "value": "+1-877-486-2048",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "live-chat",
+          "type": "chat",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "https://www.medicare.gov/talk-to-someone",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.medicare.gov/talk-to-someone",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        }
+      ],
+      "status": "read",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": "The page also points to State Health Insurance Assistance Programs for free counselling (shiphelp.org, an outside host, so not listed as a channel here)."
+    },
+    {
+      "id": "us-usps",
+      "name": "U.S. Postal Service",
+      "kind": "government-agency",
+      "sector": "postal",
+      "place": {
+        "country": "us",
+        "region": null,
+        "placeId": "US",
+        "level": "national"
+      },
+      "website": "https://www.usps.com/",
+      "officialHosts": [
+        "usps.com"
+      ],
+      "refs": {
+        "atlas": [
+          "us-usps"
+        ],
+        "atlasAgencies": [],
+        "processes": [
+          "us-usps.ncoalink-processing"
+        ],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "phone-customer-care",
+          "type": "phone",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "+1-800-275-8777",
+          "hours": "Mon-Fri 8am-8:30pm Eastern; Sat 8am-6pm Eastern",
+          "languages": [
+            "en",
+            "es"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-tech-support",
+          "type": "phone",
+          "purpose": [
+            "online-services",
+            "claims"
+          ],
+          "audience": "any",
+          "value": "+1-800-344-7779",
+          "hours": "Mon-Fri 8am-8:30pm Eastern; Sat 8am-6pm Eastern",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Click-N-Ship, claims, PO Boxes, the Postal Store and USPS accounts.",
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-tracking",
+          "type": "phone",
+          "purpose": [
+            "tracking"
+          ],
+          "audience": "any",
+          "value": "+1-800-222-1811",
+          "hours": "Mon-Fri 8am-8:30pm Eastern; Sat 8am-6pm Eastern",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "help-form",
+          "type": "web-form",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "https://emailus.usps.com/s/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "relay",
+          "type": "tty",
+          "purpose": [
+            "accessibility"
+          ],
+          "audience": "any",
+          "value": "711",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Dial 711 for the state relay service.",
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "find-location",
+          "type": "in-person",
+          "purpose": [
+            "in-person"
+          ],
+          "audience": "any",
+          "value": "https://tools.usps.com/find-location.htm",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.usps.com/help/contact-us.htm",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        }
+      ],
+      "status": "read",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-ftc",
+      "name": "Federal Trade Commission",
+      "kind": "government-agency",
+      "sector": "consumer-protection",
+      "place": {
+        "country": "us",
+        "region": null,
+        "placeId": "US",
+        "level": "national"
+      },
+      "website": "https://www.ftc.gov/",
+      "officialHosts": [
+        "ftc.gov",
+        "identitytheft.gov",
+        "donotcall.gov"
+      ],
+      "refs": {
+        "atlas": [
+          "us-ftc"
+        ],
+        "atlasAgencies": [],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "phone-consumer-response",
+          "type": "phone",
+          "purpose": [
+            "complaints",
+            "fraud"
+          ],
+          "audience": "any",
+          "value": "+1-877-382-4357",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "The Consumer Response Center, also written 1-877-FTC-HELP. Hours are not printed.",
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-headquarters",
+          "type": "phone",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "+1-202-326-2222",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "postal-headquarters",
+          "type": "postal",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "Federal Trade Commission, 600 Pennsylvania Avenue, NW, Washington, DC 20580",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "report-fraud",
+          "type": "web-form",
+          "purpose": [
+            "fraud",
+            "complaints"
+          ],
+          "audience": "any",
+          "value": "https://reportfraud.ftc.gov",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "identity-theft",
+          "type": "web-form",
+          "purpose": [
+            "identity-theft"
+          ],
+          "audience": "any",
+          "value": "https://www.identitytheft.gov",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "do-not-call",
+          "type": "web-form",
+          "purpose": [
+            "unwanted-calls"
+          ],
+          "audience": "any",
+          "value": "https://www.donotcall.gov",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.ftc.gov/about-ftc/contact",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        }
+      ],
+      "status": "read",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-cfpb",
+      "name": "Consumer Financial Protection Bureau",
+      "kind": "government-agency",
+      "sector": "consumer-finance",
+      "place": {
+        "country": "us",
+        "region": null,
+        "placeId": "US",
+        "level": "national"
+      },
+      "website": "https://www.consumerfinance.gov/",
+      "officialHosts": [
+        "consumerfinance.gov"
+      ],
+      "refs": {
+        "atlas": [
+          "us-cfpb"
+        ],
+        "atlasAgencies": [],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "complaint-form",
+          "type": "web-form",
+          "purpose": [
+            "complaints"
+          ],
+          "audience": "any",
+          "value": "https://www.consumerfinance.gov/complaint/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": {
+            "text": "Most companies respond within 15 days. Some cases get a final response within 60 days.",
+            "basis": "published"
+          },
+          "note": "The page says the online form takes 7 to 10 minutes.",
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-complaints",
+          "type": "phone",
+          "purpose": [
+            "complaints"
+          ],
+          "audience": "any",
+          "value": "+1-855-411-2372",
+          "hours": "Mon-Fri 9am-6pm Eastern, except federal holidays",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "The page says a phone complaint takes 25 to 30 minutes.",
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "tty",
+          "type": "tty",
+          "purpose": [
+            "accessibility"
+          ],
+          "audience": "any",
+          "value": "+1-855-729-2372",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "yes",
+        "via": [
+          {
+            "kind": "written-statement",
+            "name": "Say who you are and your relationship to the consumer; the company may ask for signed written proof of permission",
+            "url": "https://www.consumerfinance.gov/complaint/"
+          }
+        ],
+        "note": "Someone may submit for a consumer. They must disclose the relationship, and the company may require signed proof.",
+        "evidence": [
+          "e1"
+        ]
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.consumerfinance.gov/complaint/",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        }
+      ],
+      "status": "read",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-fcc",
+      "name": "Federal Communications Commission",
+      "kind": "government-agency",
+      "sector": "communications",
+      "place": {
+        "country": "us",
+        "region": null,
+        "placeId": "US",
+        "level": "national"
+      },
+      "website": "https://www.fcc.gov/",
+      "officialHosts": [
+        "fcc.gov"
+      ],
+      "refs": {
+        "atlas": [
+          "us-fcc"
+        ],
+        "atlasAgencies": [],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "phone-consumer",
+          "type": "phone",
+          "purpose": [
+            "complaints",
+            "general"
+          ],
+          "audience": "any",
+          "value": "+1-888-225-5322",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Also written 1-888-CALL-FCC. Hours are not printed.",
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "asl-video",
+          "type": "phone",
+          "purpose": [
+            "complaints",
+            "accessibility"
+          ],
+          "audience": "any",
+          "value": "+1-844-432-2275",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "ASL video call line.",
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "postal-complaints",
+          "type": "postal",
+          "purpose": [
+            "complaints"
+          ],
+          "audience": "any",
+          "value": "Federal Communications Commission, Consumer and Governmental Affairs Bureau, Consumer Inquiries and Complaints Division, 45 L Street NE, Washington, DC 20554",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "consumer-complaint-center",
+          "type": "portal",
+          "purpose": [
+            "complaints"
+          ],
+          "audience": "any",
+          "value": "https://consumercomplaints.fcc.gov/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": {
+            "text": "For billing or service complaints about a phone provider, the provider has 30 days to answer the consumer and copy the FCC.",
+            "basis": "published"
+          },
+          "note": null,
+          "evidence": [
+            "e2"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.fcc.gov/consumers/guides/filing-informal-complaint",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        },
+        {
+          "id": "e2",
+          "url": "https://consumercomplaints.fcc.gov/hc/en-us/articles/360058831291-Paper-Version-of-Complaint-Form",
+          "method": "found",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": "Seen in a search result. Not opened."
+        }
+      ],
+      "status": "read",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-usda",
+      "name": "U.S. Department of Agriculture",
+      "kind": "government-department",
+      "sector": "agriculture",
+      "place": {
+        "country": "us",
+        "region": null,
+        "placeId": "US",
+        "level": "national"
+      },
+      "website": "https://www.usda.gov/",
+      "officialHosts": [
+        "usda.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web-contact",
+          "type": "portal",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "https://www.usda.gov/contact-us",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "The page prints no phone number or mailing address, only two role mailboxes for site feedback and the press. Not copied here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.usda.gov/contact-us",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-commerce",
+      "name": "U.S. Department of Commerce",
+      "kind": "government-department",
+      "sector": "commerce",
+      "place": {
+        "country": "us",
+        "region": null,
+        "placeId": "US",
+        "level": "national"
+      },
+      "website": "https://www.commerce.gov/",
+      "officialHosts": [
+        "commerce.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web-contact",
+          "type": "portal",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "https://www.commerce.gov/opog/contact-us",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.commerce.gov/opog/contact-us",
+          "method": "found",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": "Seen in a search result. The page could not be opened on the day."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-dod",
+      "name": "U.S. Department of Defense (also styled Department of War)",
+      "kind": "government-department",
+      "sector": "defence",
+      "place": {
+        "country": "us",
+        "region": null,
+        "placeId": "US",
+        "level": "national"
+      },
+      "website": "https://www.war.gov/",
+      "officialHosts": [
+        "war.gov",
+        "defense.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "help-center",
+          "type": "portal",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "https://www.war.gov/Contact/Help-Center/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "The page lists help topics and crisis resources. It prints no general phone number or mailing address.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.war.gov/Contact/Help-Center/",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-ed",
+      "name": "U.S. Department of Education",
+      "kind": "government-department",
+      "sector": "education",
+      "place": {
+        "country": "us",
+        "region": null,
+        "placeId": "US",
+        "level": "national"
+      },
+      "website": "https://www.ed.gov/",
+      "officialHosts": [
+        "ed.gov"
+      ],
+      "refs": {
+        "atlas": [
+          "us-ed"
+        ],
+        "atlasAgencies": [],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "postal-headquarters",
+          "type": "postal",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "U.S. Department of Education, 400 Maryland Ave, SW, Washington, DC 20202",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "relay",
+          "type": "tty",
+          "purpose": [
+            "accessibility"
+          ],
+          "audience": "any",
+          "value": "711",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "web-contact",
+          "type": "portal",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "https://www.ed.gov/about/contact-us",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "student-aid-contact",
+          "type": "portal",
+          "purpose": [
+            "student-aid"
+          ],
+          "audience": "any",
+          "value": "https://studentaid.ed.gov/sa/contact",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Federal Student Aid contact page. Link only.",
+          "evidence": [
+            "e2"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.ed.gov/about/contact-us",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        },
+        {
+          "id": "e2",
+          "url": "https://studentaid.ed.gov/sa/contact",
+          "method": "found",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": "Seen in a search result. Not opened."
+        }
+      ],
+      "status": "read",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-doe",
+      "name": "U.S. Department of Energy",
+      "kind": "government-department",
+      "sector": "energy",
+      "place": {
+        "country": "us",
+        "region": null,
+        "placeId": "US",
+        "level": "national"
+      },
+      "website": "https://www.energy.gov/",
+      "officialHosts": [
+        "energy.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "postal-headquarters",
+          "type": "postal",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "U.S. Department of Energy, 1000 Independence Ave. SW, Washington, DC 20585",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "contact-form",
+          "type": "web-form",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "https://www.energy.gov/contact-us",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "The form lets the sender choose a reply by email, letter or fax.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.energy.gov/contact-us",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        }
+      ],
+      "status": "read",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-hhs",
+      "name": "U.S. Department of Health and Human Services",
+      "kind": "government-department",
+      "sector": "health",
+      "place": {
+        "country": "us",
+        "region": null,
+        "placeId": "US",
+        "level": "national"
+      },
+      "website": "https://www.hhs.gov/",
+      "officialHosts": [
+        "hhs.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "phone-call-center",
+          "type": "phone",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "+1-877-696-6775",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Hours are not printed.",
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "postal-headquarters",
+          "type": "postal",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "U.S. Department of Health and Human Services, Hubert H. Humphrey Building, 200 Independence Avenue, S.W., Washington, D.C. 20201",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "report-fraud-oig",
+          "type": "web-form",
+          "purpose": [
+            "fraud"
+          ],
+          "audience": "any",
+          "value": "https://oig.hhs.gov/fraud/report-fraud/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.hhs.gov/about/contact-us/index.html",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        }
+      ],
+      "status": "read",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-dhs",
+      "name": "U.S. Department of Homeland Security",
+      "kind": "government-department",
+      "sector": "homeland-security",
+      "place": {
+        "country": "us",
+        "region": null,
+        "placeId": "US",
+        "level": "national"
+      },
+      "website": "https://www.dhs.gov/",
+      "officialHosts": [
+        "dhs.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "direct-contact",
+          "type": "portal",
+          "purpose": [
+            "general",
+            "complaints"
+          ],
+          "audience": "any",
+          "value": "https://www.dhs.gov/direct-contact-information",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "The page prints no department phone or mailing address. It sends people to the component that runs each service.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.dhs.gov/direct-contact-information",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-hud",
+      "name": "U.S. Department of Housing and Urban Development",
+      "kind": "government-department",
+      "sector": "housing",
+      "place": {
+        "country": "us",
+        "region": null,
+        "placeId": "US",
+        "level": "national"
+      },
+      "website": "https://www.hud.gov/",
+      "officialHosts": [
+        "hud.gov",
+        "hudoig.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "phone-customer-service",
+          "type": "phone",
+          "purpose": [
+            "general",
+            "rental-assistance"
+          ],
+          "audience": "any",
+          "value": "+1-800-955-2232",
+          "hours": "Mon-Fri 9am-5pm Eastern",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-housing-counselor",
+          "type": "phone",
+          "purpose": [
+            "housing-counselling"
+          ],
+          "audience": "any",
+          "value": "+1-800-569-4287",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-fha",
+          "type": "phone",
+          "purpose": [
+            "fha",
+            "homeownership"
+          ],
+          "audience": "any",
+          "value": "+1-800-225-5342",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "FHA Resource Center.",
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "tty-fha",
+          "type": "tty",
+          "purpose": [
+            "accessibility"
+          ],
+          "audience": "any",
+          "value": "+1-800-877-8339",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-multifamily-complaints",
+          "type": "phone",
+          "purpose": [
+            "complaints"
+          ],
+          "audience": "any",
+          "value": "+1-800-685-8470",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Multifamily housing complaint line.",
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "postal-headquarters",
+          "type": "postal",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "U.S. Department of Housing and Urban Development, 451 7th Street S.W., Washington, DC 20410",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "report-discrimination",
+          "type": "web-form",
+          "purpose": [
+            "complaints",
+            "fair-housing"
+          ],
+          "audience": "any",
+          "value": "https://www.hud.gov/reporthousingdiscrimination",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "local-offices",
+          "type": "in-person",
+          "purpose": [
+            "in-person"
+          ],
+          "audience": "any",
+          "value": "https://www.hud.gov/contactus/local",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.hud.gov/contactus",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        }
+      ],
+      "status": "read",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-doi",
+      "name": "U.S. Department of the Interior",
+      "kind": "government-department",
+      "sector": "interior",
+      "place": {
+        "country": "us",
+        "region": null,
+        "placeId": "US",
+        "level": "national"
+      },
+      "website": "https://www.doi.gov/",
+      "officialHosts": [
+        "doi.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "phone-main",
+          "type": "phone",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "+1-202-208-3100",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "relay",
+          "type": "tty",
+          "purpose": [
+            "accessibility"
+          ],
+          "audience": "any",
+          "value": "711",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "postal-headquarters",
+          "type": "postal",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "Department of the Interior, 1849 C Street, N.W., Washington DC 20240",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "message-form",
+          "type": "web-form",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "https://www.doi.gov/contact-us",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.doi.gov/contact-us",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        }
+      ],
+      "status": "read",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-doj",
+      "name": "U.S. Department of Justice",
+      "kind": "government-department",
+      "sector": "justice",
+      "place": {
+        "country": "us",
+        "region": null,
+        "placeId": "US",
+        "level": "national"
+      },
+      "website": "https://www.justice.gov/",
+      "officialHosts": [
+        "justice.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "phone-switchboard",
+          "type": "phone",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "+1-202-514-2000",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-comment-line",
+          "type": "phone",
+          "purpose": [
+            "comments"
+          ],
+          "audience": "any",
+          "value": "+1-202-353-1555",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "relay",
+          "type": "tty",
+          "purpose": [
+            "accessibility"
+          ],
+          "audience": "any",
+          "value": "711",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "postal-headquarters",
+          "type": "postal",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "U.S. Department of Justice, 950 Pennsylvania Avenue, NW, Washington, DC 20530-0001",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "contact-form",
+          "type": "web-form",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "https://www.justice.gov/doj/webform/your-message-department-justice",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.justice.gov/contact-us",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        }
+      ],
+      "status": "read",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-dol",
+      "name": "U.S. Department of Labor",
+      "kind": "government-department",
+      "sector": "labour",
+      "place": {
+        "country": "us",
+        "region": null,
+        "placeId": "US",
+        "level": "national"
+      },
+      "website": "https://www.dol.gov/",
+      "officialHosts": [
+        "dol.gov"
+      ],
+      "refs": {
+        "atlas": [
+          "us-ebsa",
+          "us-dol-whd",
+          "us-dol-eta-oui"
+        ],
+        "atlasAgencies": [],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "phone-general",
+          "type": "phone",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "+1-866-487-2365",
+          "hours": "Mon-Fri 8am-8pm Eastern",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Also written 1-866-4-USA-DOL.",
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-osha",
+          "type": "phone",
+          "purpose": [
+            "workplace-safety",
+            "complaints"
+          ],
+          "audience": "any",
+          "value": "+1-800-321-6742",
+          "hours": "24 hours, every day",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "OSHA.",
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-whd",
+          "type": "phone",
+          "purpose": [
+            "wages",
+            "complaints"
+          ],
+          "audience": "any",
+          "value": "+1-866-487-9243",
+          "hours": "Mon-Fri 8am-4:30pm local time; hours vary by region",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Wage and Hour Division.",
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-ebsa",
+          "type": "phone",
+          "purpose": [
+            "benefit-plans"
+          ],
+          "audience": "any",
+          "value": "+1-866-444-3272",
+          "hours": "Mon-Fri 8:30am-4:30pm Eastern",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Employee Benefits Security Administration.",
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "relay",
+          "type": "tty",
+          "purpose": [
+            "accessibility"
+          ],
+          "audience": "any",
+          "value": "711",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "postal-headquarters",
+          "type": "postal",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "U.S. Department of Labor, 200 Constitution Ave NW, Washington, DC 20210",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.dol.gov/general/contact/contact-phone-call-center",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        }
+      ],
+      "status": "read",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-dos",
+      "name": "U.S. Department of State",
+      "kind": "government-department",
+      "sector": "foreign-affairs",
+      "place": {
+        "country": "us",
+        "region": null,
+        "placeId": "US",
+        "level": "national"
+      },
+      "website": "https://www.state.gov/",
+      "officialHosts": [
+        "state.gov"
+      ],
+      "refs": {
+        "atlas": [
+          "us-dos-consular"
+        ],
+        "atlasAgencies": [],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web-contact",
+          "type": "portal",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "https://www.state.gov/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. For passports see us-state-passports.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.state.gov/contact-us-bureau-of-international-organization-affairs",
+          "method": "found",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": "Seen in a search result. It is a bureau page, not a department-level contact page."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-dot",
+      "name": "U.S. Department of Transportation",
+      "kind": "government-department",
+      "sector": "transportation",
+      "place": {
+        "country": "us",
+        "region": null,
+        "placeId": "US",
+        "level": "national"
+      },
+      "website": "https://www.transportation.gov/",
+      "officialHosts": [
+        "transportation.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "phone-customer-service",
+          "type": "phone",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "+1-202-366-4000",
+          "hours": "Mon-Fri 8:30am-5:30pm Eastern, except federal holidays",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-toll-free",
+          "type": "phone",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "+1-855-368-4200",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "relay",
+          "type": "tty",
+          "purpose": [
+            "accessibility"
+          ],
+          "audience": "any",
+          "value": "711",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "postal-headquarters",
+          "type": "postal",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "U.S. Department of Transportation, 1200 New Jersey Ave, SE, Washington, DC 20590",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.transportation.gov/contact-us",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        }
+      ],
+      "status": "read",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-treasury",
+      "name": "U.S. Department of the Treasury",
+      "kind": "government-department",
+      "sector": "treasury",
+      "place": {
+        "country": "us",
+        "region": null,
+        "placeId": "US",
+        "level": "national"
+      },
+      "website": "https://home.treasury.gov/",
+      "officialHosts": [
+        "treasury.gov"
+      ],
+      "refs": {
+        "atlas": [
+          "us-treasury"
+        ],
+        "atlasAgencies": [],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "phone-general",
+          "type": "phone",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "+1-202-622-2000",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "relay",
+          "type": "tty",
+          "purpose": [
+            "accessibility"
+          ],
+          "audience": "any",
+          "value": "711",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "postal-headquarters",
+          "type": "postal",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "Department of the Treasury, 1500 Pennsylvania Avenue, NW, Washington, D.C. 20220",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "report-scam",
+          "type": "web-form",
+          "purpose": [
+            "fraud"
+          ],
+          "audience": "any",
+          "value": "https://home.treasury.gov/services/report-fraud-waste-and-abuse/report-scam-attempts",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://home.treasury.gov/utility/contact",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        }
+      ],
+      "status": "read",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    }
+  ]
+}

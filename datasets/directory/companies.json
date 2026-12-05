@@ -1,0 +1,1599 @@
+{
+  "version": "2026.12.05-1",
+  "checked": "2026-12-05",
+  "about": "Large US companies people deal with most.",
+  "orgs": [
+    {
+      "id": "co-chase",
+      "name": "Chase (JPMorgan Chase consumer banking)",
+      "kind": "company",
+      "sector": "bank",
+      "place": {
+        "country": "us",
+        "region": null,
+        "placeId": "US",
+        "level": "national"
+      },
+      "website": "https://www.chase.com/",
+      "officialHosts": [
+        "chase.com"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": [
+          "chase-ultimate-rewards"
+        ]
+      },
+      "channels": [
+        {
+          "id": "phone-cards",
+          "type": "phone",
+          "purpose": [
+            "cards"
+          ],
+          "audience": "any",
+          "value": "+1-800-432-3117",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Hours are not printed.",
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-personal-banking",
+          "type": "phone",
+          "purpose": [
+            "banking",
+            "support"
+          ],
+          "audience": "any",
+          "value": "+1-800-935-9935",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-auto",
+          "type": "phone",
+          "purpose": [
+            "auto-loans"
+          ],
+          "audience": "any",
+          "value": "+1-800-336-6675",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-home-lending",
+          "type": "phone",
+          "purpose": [
+            "mortgage"
+          ],
+          "audience": "any",
+          "value": "+1-800-848-9136",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-investing",
+          "type": "phone",
+          "purpose": [
+            "investing"
+          ],
+          "audience": "any",
+          "value": "+1-800-392-5749",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "customer-service",
+          "type": "portal",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "https://www.chase.com/digital/customer-service",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "The page also lists social media support. It says to leave out account numbers and personal details there.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "restricted",
+        "termsUrl": "https://www.chase.com/digital/resources/terms-of-use",
+        "apiUrl": null,
+        "note": "The terms count unidentified agents, AI agents, robots, scripts and similar software as unauthorised use of its systems. They allow an AI agent only if it identifies itself. We read only part of that sentence.",
+        "evidence": [
+          "e2"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.chase.com/digital/customer-service",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        },
+        {
+          "id": "e2",
+          "url": "https://www.chase.com/digital/resources/terms-of-use",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        }
+      ],
+      "status": "read",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "co-bank-of-america",
+      "name": "Bank of America",
+      "kind": "company",
+      "sector": "bank",
+      "place": {
+        "country": "us",
+        "region": null,
+        "placeId": "US",
+        "level": "national"
+      },
+      "website": "https://www.bankofamerica.com/",
+      "officialHosts": [
+        "bankofamerica.com"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [],
+        "processes": [],
+        "platforms": [
+          "bank-of-america"
+        ],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "phone-general",
+          "type": "phone",
+          "purpose": [
+            "banking",
+            "lost-card"
+          ],
+          "audience": "any",
+          "value": "+1-800-432-1000",
+          "hours": "Mon-Fri 8am-11pm Eastern; Sat-Sun 8am-8pm Eastern",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-spanish",
+          "type": "phone",
+          "purpose": [
+            "banking"
+          ],
+          "audience": "any",
+          "value": "+1-800-688-6086",
+          "hours": "Mon-Fri 8am-11pm Eastern; Sat-Sun 8am-8pm Eastern",
+          "languages": [
+            "es"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "postal-general",
+          "type": "postal",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "Bank of America, PO Box 25118, Tampa, FL 33622-5118",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "restricted",
+        "termsUrl": "https://www.bankofamerica.com/online-banking/service-agreement.go",
+        "apiUrl": null,
+        "note": "Its customer guidance says never to share your user ID or password with an outside service, AI tools included. It offers a secure way to connect eligible third-party services: you start at the third party and are sent to the bank to log in and choose what to share. We could not open its online banking agreement.",
+        "evidence": [
+          "e2",
+          "e3"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.bankofamerica.com/customer-service/contact-us/checking-savings/",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        },
+        {
+          "id": "e2",
+          "url": "https://web.bankofamerica.com/en/security/library/agentic-ai",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        },
+        {
+          "id": "e3",
+          "url": "https://www.bankofamerica.com/online-banking/service-agreement.go",
+          "method": "found",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": "Seen in a search result. The page could not be opened on the day."
+        }
+      ],
+      "status": "read",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "co-wells-fargo",
+      "name": "Wells Fargo",
+      "kind": "company",
+      "sector": "bank",
+      "place": {
+        "country": "us",
+        "region": null,
+        "placeId": "US",
+        "level": "national"
+      },
+      "website": "https://www.wellsfargo.com/",
+      "officialHosts": [
+        "wellsfargo.com"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "phone-general-banking",
+          "type": "phone",
+          "purpose": [
+            "banking",
+            "debit-cards"
+          ],
+          "audience": "any",
+          "value": "+1-800-869-3557",
+          "hours": "24 hours, every day",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-online-banking",
+          "type": "phone",
+          "purpose": [
+            "online-banking"
+          ],
+          "audience": "any",
+          "value": "+1-800-956-4442",
+          "hours": "24 hours, every day",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-credit-cards",
+          "type": "phone",
+          "purpose": [
+            "cards"
+          ],
+          "audience": "any",
+          "value": "+1-800-642-4720",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Hours are not printed.",
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-home-mortgage",
+          "type": "phone",
+          "purpose": [
+            "mortgage"
+          ],
+          "audience": "any",
+          "value": "+1-866-234-8271",
+          "hours": "Mon-Fri 7am-10pm Central; Sat 8am-2pm Central",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-auto-loans",
+          "type": "phone",
+          "purpose": [
+            "auto-loans"
+          ],
+          "audience": "any",
+          "value": "+1-800-289-8004",
+          "hours": "Mon-Thu 7am-10pm Central; Fri 7am-9pm Central; Sat 7am-5:30pm Central",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "relay",
+          "type": "tty",
+          "purpose": [
+            "accessibility"
+          ],
+          "audience": "any",
+          "value": "711",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "The page says it accepts all relay calls, including 711.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "unclear",
+        "termsUrl": "https://www.wellsfargo.com/privacy-security/terms/",
+        "apiUrl": null,
+        "note": "We read the website terms. They have no sentence on robots, scrapers or AI agents. They say the bank may use automated processes to detect misuse.",
+        "evidence": [
+          "e2"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.wellsfargo.com/help/contact-us/",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        },
+        {
+          "id": "e2",
+          "url": "https://www.wellsfargo.com/privacy-security/terms/",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        }
+      ],
+      "status": "read",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "co-capital-one",
+      "name": "Capital One",
+      "kind": "company",
+      "sector": "bank",
+      "place": {
+        "country": "us",
+        "region": null,
+        "placeId": "US",
+        "level": "national"
+      },
+      "website": "https://www.capitalone.com/",
+      "officialHosts": [
+        "capitalone.com"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [],
+        "processes": [],
+        "platforms": [
+          "capital-one"
+        ],
+        "insurers": [],
+        "companies": [
+          "capital-one-rewards"
+        ]
+      },
+      "channels": [
+        {
+          "id": "phone-bank",
+          "type": "phone",
+          "purpose": [
+            "banking"
+          ],
+          "audience": "any",
+          "value": "+1-800-655-2265",
+          "hours": "Every day 8am-11pm Eastern",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "help-center",
+          "type": "portal",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "https://www.capitalone.com/help-center/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "branch-locator",
+          "type": "in-person",
+          "purpose": [
+            "in-person"
+          ],
+          "audience": "any",
+          "value": "https://locations.capitalone.com/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "forbidden",
+        "termsUrl": "https://www.capitalone.com/digital/corporate-terms/",
+        "apiUrl": null,
+        "note": "The online banking terms bar using any robot, spider or other automatic device to monitor or copy the service without prior written permission. They also bar automated systems from the Paze wallet.",
+        "evidence": [
+          "e2"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.capitalone.com/bank/customer-service/",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        },
+        {
+          "id": "e2",
+          "url": "https://www.capitalone.com/digital/corporate-terms/",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        }
+      ],
+      "status": "read",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": "Phone line is for bank accounts. Card lines were not on the page read."
+    },
+    {
+      "id": "co-american-express",
+      "name": "American Express",
+      "kind": "company",
+      "sector": "bank",
+      "place": {
+        "country": "us",
+        "region": null,
+        "placeId": "US",
+        "level": "national"
+      },
+      "website": "https://www.americanexpress.com/",
+      "officialHosts": [
+        "americanexpress.com"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [],
+        "processes": [],
+        "platforms": [
+          "american-express"
+        ],
+        "insurers": [],
+        "companies": [
+          "amex-membership-rewards"
+        ]
+      },
+      "channels": [
+        {
+          "id": "phone-personal-cards",
+          "type": "phone",
+          "purpose": [
+            "cards",
+            "support"
+          ],
+          "audience": "individual",
+          "value": "+1-800-528-4800",
+          "hours": "24 hours, every day",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-payments",
+          "type": "phone",
+          "purpose": [
+            "payments"
+          ],
+          "audience": "any",
+          "value": "+1-800-472-9297",
+          "hours": "24 hours, every day",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-small-business-cards",
+          "type": "phone",
+          "purpose": [
+            "cards",
+            "support"
+          ],
+          "audience": "business",
+          "value": "+1-800-492-3344",
+          "hours": "24 hours, every day",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-savings",
+          "type": "phone",
+          "purpose": [
+            "savings"
+          ],
+          "audience": "any",
+          "value": "+1-800-446-6307",
+          "hours": "24 hours, every day",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-checking",
+          "type": "phone",
+          "purpose": [
+            "checking"
+          ],
+          "audience": "any",
+          "value": "+1-877-221-2639",
+          "hours": "24 hours, every day",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-membership-rewards",
+          "type": "phone",
+          "purpose": [
+            "rewards"
+          ],
+          "audience": "any",
+          "value": "+1-800-297-3276",
+          "hours": "Mon-Fri 8am-11:59pm Eastern; Sat-Sun 8am-6:30pm Eastern",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "postal-general-inquiries",
+          "type": "postal",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "American Express, P.O. Box 981535, El Paso, TX 79998-1535",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "postal-bill-payment",
+          "type": "postal",
+          "purpose": [
+            "payments"
+          ],
+          "audience": "any",
+          "value": "American Express, P.O. Box 96001, Los Angeles, CA 90096-8000",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "tty-personal-cards",
+          "type": "tty",
+          "purpose": [
+            "accessibility"
+          ],
+          "audience": "any",
+          "value": "+1-800-528-4800",
+          "hours": "24 hours, every day",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Dial 711, then the personal cards number.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "forbidden",
+        "termsUrl": "https://www.americanexpress.com/us/legal-disclosures/website-rules-and-regulations.html",
+        "apiUrl": null,
+        "note": "The website terms bar access to the resources through any automated script or routine, including robots, spiders, bots and web crawlers, and bar data mining tools.",
+        "evidence": [
+          "e2"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.americanexpress.com/en-us/support/contacts/",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        },
+        {
+          "id": "e2",
+          "url": "https://www.americanexpress.com/us/legal-disclosures/website-rules-and-regulations.html",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        }
+      ],
+      "status": "read",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "co-verizon",
+      "name": "Verizon",
+      "kind": "company",
+      "sector": "telecom",
+      "place": {
+        "country": "us",
+        "region": null,
+        "placeId": "US",
+        "level": "national"
+      },
+      "website": "https://www.verizon.com/",
+      "officialHosts": [
+        "verizon.com"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "phone-prepaid",
+          "type": "phone",
+          "purpose": [
+            "prepaid",
+            "support"
+          ],
+          "audience": "any",
+          "value": "+1-888-294-6804",
+          "hours": "Mon-Sat 8am-7pm Eastern; Sun 8am-5pm Eastern",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-business",
+          "type": "phone",
+          "purpose": [
+            "support"
+          ],
+          "audience": "business",
+          "value": "+1-800-465-4054",
+          "hours": "Mon-Fri 8am-9pm Eastern",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-accessibility",
+          "type": "phone",
+          "purpose": [
+            "accessibility",
+            "support"
+          ],
+          "audience": "any",
+          "value": "+1-888-262-1999",
+          "hours": "Mon-Fri 8am-5pm Eastern",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "postal-payments",
+          "type": "postal",
+          "purpose": [
+            "payments"
+          ],
+          "audience": "any",
+          "value": "Verizon Wireless, PO Box 408, Newark, NJ 07101-0408",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "forbidden",
+        "termsUrl": "https://www.verizon.com/support/website-use-legal/",
+        "apiUrl": null,
+        "note": "The website terms list robots, spiders and other programmatic or automatic devices among prohibited uses. They also bar systematic collection of content, data mining included.",
+        "evidence": [
+          "e2"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.verizon.com/digital/nsa/nos/ui/contactus/callus-schedulecallback",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        },
+        {
+          "id": "e2",
+          "url": "https://www.verizon.com/support/website-use-legal/",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        }
+      ],
+      "status": "read",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": "The page we read does not print the main consumer wireless support number."
+    },
+    {
+      "id": "co-att",
+      "name": "AT&T",
+      "kind": "company",
+      "sector": "telecom",
+      "place": {
+        "country": "us",
+        "region": null,
+        "placeId": "US",
+        "level": "national"
+      },
+      "website": "https://www.att.com/",
+      "officialHosts": [
+        "att.com"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [],
+        "processes": [],
+        "platforms": [
+          "att"
+        ],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "support-contact",
+          "type": "portal",
+          "purpose": [
+            "support"
+          ],
+          "audience": "any",
+          "value": "https://www.att.com/cfd/contact/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "unclear",
+        "termsUrl": "https://www.att.com/legal/terms.attWebsiteTermsOfUse.html",
+        "apiUrl": null,
+        "note": "We read the website terms. They have no sentence on robots, scrapers or AI agents.",
+        "evidence": [
+          "e2"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.att.com/cfd/contact/",
+          "method": "found",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": "Seen in a search result. The site's robots rules blocked our reader on the day."
+        },
+        {
+          "id": "e2",
+          "url": "https://www.att.com/legal/terms.attWebsiteTermsOfUse.html",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "co-state-farm",
+      "name": "State Farm",
+      "kind": "company",
+      "sector": "insurer",
+      "place": {
+        "country": "us",
+        "region": null,
+        "placeId": "US",
+        "level": "national"
+      },
+      "website": "https://www.statefarm.com/",
+      "officialHosts": [
+        "statefarm.com"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [],
+        "processes": [],
+        "platforms": [],
+        "insurers": [
+          "state-farm"
+        ],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "phone-claims",
+          "type": "phone",
+          "purpose": [
+            "claims"
+          ],
+          "audience": "any",
+          "value": "+1-800-732-5246",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Auto, home and property claims, also written 800-SF-CLAIM. Hours are not printed.",
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-customer-care",
+          "type": "phone",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "+1-800-782-8332",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Also written 800-STATE-FARM. Hours are not printed.",
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-24h",
+          "type": "phone",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "+1-800-440-0998",
+          "hours": "24 hours, every day",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-roadside",
+          "type": "phone",
+          "purpose": [
+            "roadside"
+          ],
+          "audience": "any",
+          "value": "+1-877-627-5757",
+          "hours": "24 hours, every day",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "file-claim",
+          "type": "web-form",
+          "purpose": [
+            "claims"
+          ],
+          "audience": "any",
+          "value": "https://reportloss.claims.statefarm.com/start-claim",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "track-claim",
+          "type": "portal",
+          "purpose": [
+            "claims"
+          ],
+          "audience": "any",
+          "value": "https://www.statefarm.com/claims/check-existing-claim",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "comment-form",
+          "type": "web-form",
+          "purpose": [
+            "complaints",
+            "general"
+          ],
+          "audience": "any",
+          "value": "https://apps.statefarm.com/CustomerForms/GeneralContactUsForm.htm",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "postal-general",
+          "type": "postal",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "State Farm Insurance, PO Box 680001, Dallas, TX 75368-0001",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "relay",
+          "type": "tty",
+          "purpose": [
+            "accessibility"
+          ],
+          "audience": "any",
+          "value": "711",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "unclear",
+        "termsUrl": "https://www.statefarm.com/customer-care/disclosures/terms-of-use",
+        "apiUrl": null,
+        "note": "We read the website terms. They have no sentence on robots, scrapers or AI agents.",
+        "evidence": [
+          "e2"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.statefarm.com/contact-us",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        },
+        {
+          "id": "e2",
+          "url": "https://www.statefarm.com/customer-care/disclosures/terms-of-use",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        }
+      ],
+      "status": "read",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "co-delta",
+      "name": "Delta Air Lines",
+      "kind": "company",
+      "sector": "airline",
+      "place": {
+        "country": "us",
+        "region": null,
+        "placeId": "US",
+        "level": "national"
+      },
+      "website": "https://www.delta.com/",
+      "officialHosts": [
+        "delta.com"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [],
+        "processes": [],
+        "platforms": [
+          "airline-loyalty"
+        ],
+        "insurers": [],
+        "companies": [
+          "skymiles"
+        ]
+      },
+      "channels": [
+        {
+          "id": "phone-sales-service",
+          "type": "phone",
+          "purpose": [
+            "reservations",
+            "general"
+          ],
+          "audience": "any",
+          "value": "+1-800-221-1212",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Hours are not printed.",
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-skymiles",
+          "type": "phone",
+          "purpose": [
+            "loyalty"
+          ],
+          "audience": "any",
+          "value": "+1-800-323-2323",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-spanish",
+          "type": "phone",
+          "purpose": [
+            "reservations"
+          ],
+          "audience": "any",
+          "value": "+1-800-511-9629",
+          "hours": null,
+          "languages": [
+            "es"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-refund-status",
+          "type": "phone",
+          "purpose": [
+            "refunds"
+          ],
+          "audience": "any",
+          "value": "+1-800-847-0578",
+          "hours": "Mon-Fri 8am-7pm Eastern; closed weekends and U.S. holidays",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-baggage",
+          "type": "phone",
+          "purpose": [
+            "baggage"
+          ],
+          "audience": "any",
+          "value": "+1-800-325-8224",
+          "hours": "Every day 6am-midnight Eastern",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-accessible-travel",
+          "type": "phone",
+          "purpose": [
+            "accessibility"
+          ],
+          "audience": "any",
+          "value": "+1-404-209-3434",
+          "hours": "24 hours, every day",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "relay",
+          "type": "tty",
+          "purpose": [
+            "accessibility"
+          ],
+          "audience": "any",
+          "value": "711",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "comment-complaint-form",
+          "type": "web-form",
+          "purpose": [
+            "complaints"
+          ],
+          "audience": "any",
+          "value": "https://www.delta.com/us/en/need-help/overview?commentComplaintsForm",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "message-us",
+          "type": "chat",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "https://www.delta.com/us/en/need-help/overview",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Messaging. The page lists it for hearing and speech impaired customers, with agents from 6am to 11pm Eastern.",
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "postal-customer-care",
+          "type": "postal",
+          "purpose": [
+            "complaints"
+          ],
+          "audience": "any",
+          "value": "Delta Air Lines, Inc., Customer Care, P.O. Box 20980, Department 980, Atlanta, GA 30320-2980",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "restricted",
+        "termsUrl": "https://www.delta.com/us/en/legal/ai-terms-of-use",
+        "apiUrl": null,
+        "note": "Its AI terms let a person use Delta's own AI tools. They bar bots that overload its systems, use of its content to train AI, getting around security and hiding who you are. They do not say whether an AI agent may book for another person.",
+        "evidence": [
+          "e2"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.delta.com/us/en/need-help/overview",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        },
+        {
+          "id": "e2",
+          "url": "https://www.delta.com/us/en/legal/ai-terms-of-use",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        }
+      ],
+      "status": "read",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    }
+  ]
+}

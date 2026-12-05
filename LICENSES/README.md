@@ -21,10 +21,12 @@ One file per source. A dataset names its sources in `schema.json` (`x-upstream`)
 | [wikidata.md](wikidata.md) | Wikidata | CC0 1.0 | sources (no values yet) |
 | [unicode-cldr.md](unicode-cldr.md) | Unicode CLDR release 48 | Unicode License v3 | atlas |
 | [us-census-boundaries.md](us-census-boundaries.md) | US Census Bureau cartographic boundaries, via us-atlas | US Government work; ISC for the TopoJSON | places |
-| [us-government-works.md](us-government-works.md) | US federal agencies (BLS, CMS, IRS, FAA, FEMA, CDC and others) | Not under copyright (17 U.S.C. 105) | most datasets |
+| [us-government-works.md](us-government-works.md) | US federal agencies (BLS, CMS, IRS, FAA, FEMA, CDC and others) | Not under copyright (17 U.S.C. 105) | most datasets, benefits |
 | [national-statistics-offices.md](national-statistics-offices.md) | Statistics Canada, INE (Spain), Istat, INEGI, SingStat | Each office's open licence | costs |
 | [openstreetmap.md](openstreetmap.md) | OpenStreetMap | ODbL 1.0 (share-alike, in `.odbl.json` files only) | placeviews (no values yet) |
 | [whosonfirst.md](whosonfirst.md) | Who's On First | Mixed, per source; link to the licence | placeviews (no values yet) |
+| [us-state-agency-pages.md](us-state-agency-pages.md) | Motor vehicle and benefits agency pages of the 50 states and DC | Link only; facts in our own words | directory, benefits |
+| [company-official-pages.md](company-official-pages.md) | Support and legal pages of nine large companies | Link only; facts in our own words | directory |
 | [publishers-link-only.md](publishers-link-only.md) | Everyone else we link to | Not individually checked | all datasets |
 
 ## What we did not do
