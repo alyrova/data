@@ -3,7 +3,7 @@
 - Official pages first: the office, agency, utility or court named in the fact. A second page from a different owner checks it. A
   secondary page (a local directory, a news site) can back a fact but never counts as the official source.
 - Every source says whether it was `read` (we opened it) or `found` (seen in a search result only). Only `read` counts toward two sources.
-- Read on 5 December 2026. The pages were fetched through a web fetch tool that returns a summary, so the separate verifier (PLC-1) must re-read each one.
+- Read on 5 December 2026. The pages were fetched through a web fetch tool that returns a summary, so the separate verifier (PRD 136) must re-read each one.
 
 ## Not read, and why
 
@@ -11,7 +11,7 @@
 - GeoNames and the UK Open Government Licence terms: pages did not load, so they have no file in `LICENSES/`.
 - Indian River County's own emergency management and Tax Collector pages: not returned by search or empty, so those facts use a directory page and say so.
 - Gas service in Vero Beach, internet providers, grocery chains and customs for visitors: not researched in this release.
-- Google Civic Information API, Open Civic Data, Democracy Works, Ballotpedia, OpenStates, the USPS locator, EIA, FCC and OpenEI: not read. See the research page in alyrova/cloud.
+- Google Civic Information API, Open Civic Data, Democracy Works, Ballotpedia, OpenStates, the USPS locator, EIA, FCC and OpenEI: not read. See the research page (page 135) in alyrova/cloud.
 
 ## Hosts we link to
 

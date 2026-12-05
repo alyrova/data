@@ -3,7 +3,7 @@
 Canonical views of places: a tree from country to neighbourhood, and sourced facts for each place in these sections: civic, services,
 providers, chains, customs, calendar, and complaints and enforcement.
 
-Part of [Alyrova open data](../../README.md). Served on <https://alyrova.com/open/data/>. The design is PRD PLC-1 in alyrova/cloud, and the
+Part of [Alyrova open data](../../README.md). Served on <https://alyrova.com/open/data/>. The design is PRD 136 (requirements `PLC-`) in alyrova/cloud, and the
 public methods page is at <https://alyrova.com/open/data/methods/>.
 
 ## Why a new dataset
@@ -11,8 +11,9 @@ public methods page is at <https://alyrova.com/open/data/methods/>.
 `atlas` lists bodies and help lines by country, region and city. `places` compares US states and metros on measures. Neither has a
 neighbourhood level, a ladder of who to contact, a calendar, or a per-fact record of sources and checks. Adding those to either would
 change a schema that alyrova/cloud already reads. So place views are a new dataset that points at the others by id (`crosswalk`) and
-never copies them. Organisations are not described here. A fact names the authority with `org_ref` (`org:<slug>`), which will resolve to
-the directory dataset. Until that dataset is merged, `org_ref_status` is `pending-directory`.
+never copies them. Organisations are not described here. A fact names the authority with `org_ref`, the directory id of the organisation (`us-opm`,
+`us-ca-sfmta`, `co-fpl`; see PRD 133). The ids here follow the directory's id rules, but the directory dataset is not merged, so
+`org_ref_status` is `pending-directory` and each id must be matched when it is.
 
 ## Files
 
@@ -46,7 +47,7 @@ has not run, so every fact shows as `researched` (one as `disputed`). Gaps are l
 ## Update cadence
 
 A slow, steady cadence. Each place is re-read at least yearly, providers and chains twice a year. Each release has a person's audit of a random
-sample, and its error rate goes in `audits.json`. See PLC-1.
+sample, and its error rate goes in `audits.json`. See PRD 136.
 
 ## Privacy
 

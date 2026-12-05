@@ -11,7 +11,7 @@
       "authority": {
         "name": "UK Government",
         "kind": "government",
-        "org_ref": "org:gb-gov-uk",
+        "org_ref": "gb-govuk",
         "org_ref_status": "pending-directory"
       },
       "event_kind": "holiday",
@@ -52,7 +52,7 @@
       "authority": {
         "name": "London Tribunals",
         "kind": "government",
-        "org_ref": "org:gb-london-tribunals",
+        "org_ref": "gb-london-tribunals",
         "org_ref_status": "pending-directory"
       },
       "issue": "ticket",
@@ -94,7 +94,7 @@
       "authority": {
         "name": "Royal Borough of Kensington and Chelsea, Electoral Services",
         "kind": "government",
-        "org_ref": "org:gb-rbkc-electoral-services",
+        "org_ref": "gb-rbkc-electoral-services",
         "org_ref_status": "pending-directory"
       },
       "sources": [
@@ -126,7 +126,7 @@
       "authority": {
         "name": "Royal Borough of Kensington and Chelsea",
         "kind": "government",
-        "org_ref": "org:gb-rbkc",
+        "org_ref": "gb-rbkc",
         "org_ref_status": "pending-directory"
       },
       "event_kind": "parade",

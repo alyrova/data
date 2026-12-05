@@ -11,7 +11,7 @@
       "authority": {
         "name": "US Office of Personnel Management",
         "kind": "government",
-        "org_ref": "org:us-opm",
+        "org_ref": "us-opm",
         "org_ref_status": "pending-directory"
       },
       "event_kind": "holiday",
@@ -52,7 +52,7 @@
       "authority": {
         "name": "Central Violations Bureau, US Courts",
         "kind": "government",
-        "org_ref": "org:us-courts-cvb",
+        "org_ref": "us-uscourts-cvb",
         "org_ref_status": "pending-directory"
       },
       "issue": "ticket",
@@ -95,7 +95,7 @@
       "authority": {
         "name": "US Election Assistance Commission",
         "kind": "government",
-        "org_ref": "org:us-eac",
+        "org_ref": "us-eac",
         "org_ref_status": "pending-directory"
       },
       "sources": [

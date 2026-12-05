@@ -11,7 +11,7 @@
       "authority": {
         "name": "Florida Department of Highway Safety and Motor Vehicles",
         "kind": "government",
-        "org_ref": "org:fl-dhsmv",
+        "org_ref": "us-fl-dhsmv",
         "org_ref_status": "pending-directory"
       },
       "issue": "ticket",
@@ -46,7 +46,7 @@
       "authority": {
         "name": "Indian River County Supervisor of Elections",
         "kind": "government",
-        "org_ref": "org:fl-indian-river-supervisor-of-elections",
+        "org_ref": "us-fl-indian-river-soe",
         "org_ref_status": "pending-directory"
       },
       "sources": [
@@ -85,7 +85,7 @@
       "authority": {
         "name": "Indian River County Clerk of Court",
         "kind": "government",
-        "org_ref": "org:fl-indian-river-clerk",
+        "org_ref": "us-fl-indian-river-clerk",
         "org_ref_status": "pending-directory"
       },
       "issue": "ticket",
@@ -127,7 +127,7 @@
       "authority": {
         "name": "Indian River County Tax Collector",
         "kind": "government",
-        "org_ref": "org:fl-indian-river-tax-collector",
+        "org_ref": "us-fl-indian-river-tax-collector",
         "org_ref_status": "pending-directory"
       },
       "sources": [
@@ -159,7 +159,7 @@
       "authority": {
         "name": "Indian River County Emergency Management",
         "kind": "government",
-        "org_ref": "org:fl-indian-river-emergency-management",
+        "org_ref": "us-fl-indian-river-em",
         "org_ref_status": "pending-directory"
       },
       "sources": [
@@ -191,7 +191,7 @@
       "authority": {
         "name": "US Fish and Wildlife Service, Pelican Island National Wildlife Refuge",
         "kind": "government",
-        "org_ref": "org:us-fws-pelican-island",
+        "org_ref": "us-fws-pelican-island",
         "org_ref_status": "pending-directory"
       },
       "sources": [
@@ -231,7 +231,7 @@
       "authority": {
         "name": "Florida Power & Light",
         "kind": "utility",
-        "org_ref": "org:fpl",
+        "org_ref": "co-fpl",
         "org_ref_status": "pending-directory"
       },
       "sources": [
@@ -278,7 +278,7 @@
       "authority": {
         "name": "City of Vero Beach Utilities",
         "kind": "utility",
-        "org_ref": "org:vero-beach-utilities",
+        "org_ref": "us-fl-vero-beach-utilities",
         "org_ref_status": "pending-directory"
       },
       "sources": [
@@ -318,7 +318,7 @@
       "authority": {
         "name": "Florida Fish and Wildlife Conservation Commission",
         "kind": "government",
-        "org_ref": "org:fl-fwc",
+        "org_ref": "us-fl-fwc",
         "org_ref_status": "pending-directory"
       },
       "sources": [

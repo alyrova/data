@@ -11,7 +11,7 @@
       "authority": {
         "name": "New York State Board of Elections",
         "kind": "government",
-        "org_ref": "org:ny-state-board-of-elections",
+        "org_ref": "us-ny-boe",
         "org_ref_status": "pending-directory"
       },
       "sources": [
@@ -43,7 +43,7 @@
       "authority": {
         "name": "New York City Board of Elections",
         "kind": "government",
-        "org_ref": "org:nyc-board-of-elections",
+        "org_ref": "us-ny-nyc-boe",
         "org_ref_status": "pending-directory"
       },
       "sources": [
@@ -82,7 +82,7 @@
       "authority": {
         "name": "New York City Department of Finance",
         "kind": "government",
-        "org_ref": "org:nyc-department-of-finance",
+        "org_ref": "us-ny-nyc-dof",
         "org_ref_status": "pending-directory"
       },
       "issue": "ticket",

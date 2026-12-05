@@ -11,7 +11,7 @@
       "authority": {
         "name": "San Francisco Department of Elections",
         "kind": "government",
-        "org_ref": "org:sf-department-of-elections",
+        "org_ref": "us-ca-sf-elections",
         "org_ref_status": "pending-directory"
       },
       "sources": [
@@ -51,7 +51,7 @@
       "authority": {
         "name": "San Francisco Municipal Transportation Agency",
         "kind": "government",
-        "org_ref": "org:sfmta",
+        "org_ref": "us-ca-sfmta",
         "org_ref_status": "pending-directory"
       },
       "issue": "ticket",
@@ -93,7 +93,7 @@
       "authority": {
         "name": "San Francisco Public Utilities Commission",
         "kind": "government",
-        "org_ref": "org:sfpuc",
+        "org_ref": "us-ca-sfpuc",
         "org_ref_status": "pending-directory"
       },
       "sources": [
