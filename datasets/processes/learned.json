@@ -9,9 +9,10 @@
     "research:scenarios",
     "research:start-from-zero",
     "research:states-legal",
-    "research:structure-studio"
+    "research:structure-studio",
+    "research:for-good-academy"
   ],
-  "merged": "2026-11-20",
+  "merged": "2026-12-05",
   "processes": [
     {
       "id": "openai.export-chatgpt-data",
@@ -4451,6 +4452,342 @@
         "checked": "2026-11-20"
       },
       "learnedFrom": "research:structure-studio"
+    },
+    {
+      "id": "us-fema.apply-disaster-assistance",
+      "name": "Apply for FEMA disaster assistance",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "us-fema",
+      "authorityText": null,
+      "entities": ["person"],
+      "steps": [
+        {
+          "text": "Check that the President has declared a disaster for your area. FEMA help is open only after a declaration.",
+          "kind": null
+        },
+        {
+          "text": "Apply on DisasterAssistance.gov, in the FEMA app, by phone at 800-621-3362, or at a Disaster Recovery Center.",
+          "kind": "apply"
+        },
+        {
+          "text": "Wait for FEMA's decision letter.",
+          "kind": "wait"
+        },
+        {
+          "text": "Appeal in writing within 60 days of the date on the letter. Give your application number, disaster number and proof of loss.",
+          "kind": null
+        },
+        {
+          "text": "Wait for the appeal decision. FEMA says it decides within 90 days.",
+          "kind": "wait"
+        }
+      ],
+      "documents": [],
+      "produces": [],
+      "source": {
+        "url": "https://www.fema.gov/vi/node/566796",
+        "status": "read",
+        "checked": "2026-12-05"
+      },
+      "learnedFrom": "research:for-good-academy"
+    },
+    {
+      "id": "us-irs.close-a-business",
+      "name": "Close a business with the IRS",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "us-irs",
+      "authorityText": null,
+      "entities": ["person", "llc", "corporation", "partnership"],
+      "steps": [
+        {
+          "text": "File the final income tax return for your type of business and check the final return box.",
+          "kind": "file"
+        },
+        {
+          "text": "Pay final wages and make the final federal tax deposits.",
+          "kind": "pay"
+        },
+        {
+          "text": "File the final Form 941 or 944 for the quarter of the final wages, with the closed-business box checked.",
+          "kind": "file"
+        },
+        {
+          "text": "File Form 940 for the year of the final wages, with the final box checked.",
+          "kind": "file"
+        },
+        {
+          "text": "File a Form W-2 for each worker, and send Copy A to the Social Security Administration with Form W-3.",
+          "kind": "file"
+        },
+        {
+          "text": "File Form 1099-NEC for contractors who meet the IRS paying threshold.",
+          "kind": "file"
+        },
+        {
+          "text": "File Form 966 if a corporation adopts a plan to dissolve.",
+          "kind": "file"
+        },
+        {
+          "text": "Pay any tax owed.",
+          "kind": "pay"
+        },
+        {
+          "text": "Send the IRS a letter to cancel the EIN and close the business account, after all returns are filed and taxes are paid.",
+          "kind": null
+        },
+        {
+          "text": "Keep employment tax records at least four years, and property records until the limit ends for the year you dispose of the property.",
+          "kind": "record"
+        }
+      ],
+      "documents": [],
+      "produces": [],
+      "source": {
+        "url": "https://www.irs.gov/businesses/small-businesses-self-employed/closing-a-business",
+        "status": "read",
+        "checked": "2026-12-05"
+      },
+      "learnedFrom": "research:for-good-academy"
+    },
+    {
+      "id": "us-sba.close-a-business",
+      "name": "Close a business: the SBA steps",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "us-sba",
+      "authorityText": null,
+      "entities": ["person", "llc", "corporation", "partnership"],
+      "steps": [
+        {
+          "text": "Decide to close. Co-owners must all agree, and the decision is written down to follow the company's formation papers.",
+          "kind": null
+        },
+        {
+          "text": "File dissolution papers in each state where the LLC or corporation is registered.",
+          "kind": "file"
+        },
+        {
+          "text": "Cancel registrations, permits, licenses and business names you no longer need.",
+          "kind": null
+        },
+        {
+          "text": "Follow employment and labor laws, including the WARN Act guidance on pay for workers after closing.",
+          "kind": null
+        },
+        {
+          "text": "File final income and sales tax returns, cancel the EIN and tell federal and state tax agencies.",
+          "kind": "file"
+        },
+        {
+          "text": "Keep tax and employment records for the time the law requires. Common guidance is three to seven years.",
+          "kind": "record"
+        }
+      ],
+      "documents": [],
+      "produces": [],
+      "source": {
+        "url": "https://www.sba.gov/business-guide/manage-your-business/close-or-sell-your-business",
+        "status": "read",
+        "checked": "2026-12-05"
+      },
+      "learnedFrom": "research:for-good-academy"
+    },
+    {
+      "id": "us-dol-eta.warn-notice",
+      "name": "Give WARN Act notice of a plant closing or mass layoff",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": null,
+      "authorityText": "us-dol-eta",
+      "entities": ["llc", "corporation", "partnership"],
+      "steps": [
+        {
+          "text": "Check that the employer has 100 or more employees. Workers with under six months of service in the past 12 months, or under 20 hours a week on average, generally do not count.",
+          "kind": null
+        },
+        {
+          "text": "Check that the event is a plant closing or a mass layoff of 50 or more employees at a single site.",
+          "kind": null
+        },
+        {
+          "text": "Give written notice at least 60 calendar days ahead.",
+          "kind": null
+        },
+        {
+          "text": "Send the notice to affected employees, their representatives, the local chief elected official and the state dislocated worker unit.",
+          "kind": null
+        },
+        {
+          "text": "Check state law. Some states have their own plant closing laws.",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": [],
+      "source": {
+        "url": "https://www.dol.gov/node/21784",
+        "status": "read",
+        "checked": "2026-12-05"
+      },
+      "learnedFrom": "research:for-good-academy"
+    },
+    {
+      "id": "us-courts.chapter-11-case",
+      "name": "Reorganize a business in Chapter 11",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": null,
+      "authorityText": "us-courts-bankruptcy",
+      "entities": ["person", "llc", "corporation", "partnership"],
+      "steps": [
+        {
+          "text": "File a petition. The debtor usually files, and some creditors can file against a debtor.",
+          "kind": "file"
+        },
+        {
+          "text": "Keep running the business as debtor in possession, with reports to the court and the U.S. trustee.",
+          "kind": "record"
+        },
+        {
+          "text": "Propose a plan of reorganization with a disclosure statement. A Subchapter V case generally needs no separate disclosure statement.",
+          "kind": null
+        },
+        {
+          "text": "Wait while creditors vote by class. A class accepts when holders of two-thirds of the claim amount and more than half of the claims vote yes.",
+          "kind": "wait"
+        },
+        {
+          "text": "Attend the confirmation hearing, where the court approves a plan that meets the legal tests.",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": [],
+      "source": {
+        "url": "https://www.uscourts.gov/FederalCourts/Bankruptcy/BankruptcyBasics/Chapter11.aspx",
+        "status": "read",
+        "checked": "2026-12-05"
+      },
+      "learnedFrom": "research:for-good-academy"
+    },
+    {
+      "id": "us-courts.chapter-7-case",
+      "name": "Liquidate a business in Chapter 7",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": null,
+      "authorityText": "us-courts-bankruptcy",
+      "entities": ["person", "llc", "corporation", "partnership"],
+      "steps": [
+        {
+          "text": "File a petition.",
+          "kind": "file"
+        },
+        {
+          "text": "Receive a case trustee, who runs the case.",
+          "kind": "receive"
+        },
+        {
+          "text": "Wait while the trustee gathers and sells the assets that are not exempt.",
+          "kind": "wait"
+        },
+        {
+          "text": "Wait while the trustee reviews certain payments made to creditors shortly before filing, such as within 90 days, which may be undone.",
+          "kind": "wait"
+        },
+        {
+          "text": "Receive the sale money in ranked classes. Each class is paid in full before the next. Owners are paid only if money is left.",
+          "kind": "receive"
+        },
+        {
+          "text": "Note that a discharge is only for individuals, not for partnerships or corporations.",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": [],
+      "source": {
+        "url": "https://www.uscourts.gov/FederalCourts/Bankruptcy/BankruptcyBasics/Chapter7.aspx",
+        "status": "read",
+        "checked": "2026-12-05"
+      },
+      "learnedFrom": "research:for-good-academy"
+    },
+    {
+      "id": "us-irs.trust-final-return",
+      "name": "File the final tax return of a trust",
+      "country": "us",
+      "jurisdiction": "US",
+      "authority": "us-irs",
+      "authorityText": null,
+      "entities": ["trust", "estate"],
+      "steps": [
+        {
+          "text": "File Form 1041 with the Final return box checked in item F.",
+          "kind": "file"
+        },
+        {
+          "text": "Pass unused loss carryovers and excess deductions on termination to the beneficiaries on Schedule K-1, Box 11, with codes A to F.",
+          "kind": null
+        },
+        {
+          "text": "File by the due date. For a calendar-year trust it is April 15, and Form 7004 gives an automatic extension.",
+          "kind": "file"
+        }
+      ],
+      "documents": [],
+      "produces": [],
+      "source": {
+        "url": "https://www.irs.gov/instructions/i1041",
+        "status": "read",
+        "checked": "2026-12-05"
+      },
+      "learnedFrom": "research:for-good-academy"
+    },
+    {
+      "id": "us-me.trust-termination",
+      "name": "Wind up and distribute a trust (Maine, Uniform Trust Code)",
+      "country": "us",
+      "jurisdiction": "US-ME",
+      "authority": null,
+      "authorityText": "us-me-legislature",
+      "entities": ["trust"],
+      "steps": [
+        {
+          "text": "Confirm that a termination event has happened under the trust terms or state law.",
+          "kind": null
+        },
+        {
+          "text": "Keep qualified beneficiaries reasonably informed.",
+          "kind": "record"
+        },
+        {
+          "text": "Send beneficiaries a report at the end of the trust: property and liabilities, receipts and disbursements, the trustee's pay and a list of assets with values.",
+          "kind": null
+        },
+        {
+          "text": "Send a proposed distribution if you choose. A beneficiary has 30 days to object, if the notice states the right and the time.",
+          "kind": null
+        },
+        {
+          "text": "Distribute the trust property promptly to the people entitled. A reasonable reserve may be kept for debts, expenses and taxes.",
+          "kind": null
+        },
+        {
+          "text": "Do not rely on a release that was induced by improper conduct, or signed without knowledge of the beneficiary's rights and the material facts.",
+          "kind": null
+        }
+      ],
+      "documents": [],
+      "produces": [],
+      "source": {
+        "url": "https://legislature.maine.gov/statutes/18-B/title18-Bsec817.html",
+        "status": "read",
+        "checked": "2026-12-05"
+      },
+      "learnedFrom": "research:for-good-academy"
     }
   ]
 }
