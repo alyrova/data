@@ -1,0 +1,4458 @@
+{
+  "version": "2026.12.05-1",
+  "checked": "2026-12-05",
+  "about": "The motor vehicle agency of each US state and DC. Link only unless a row says otherwise.",
+  "orgs": [
+    {
+      "id": "us-al-dmv",
+      "name": "Alabama Law Enforcement Agency, Driver License Division",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-AL",
+        "placeId": "US-AL",
+        "level": "region"
+      },
+      "website": "https://www.alea.gov/dps/driver-license",
+      "officialHosts": [
+        "alea.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-AL",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://www.alea.gov/dps/driver-license",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.alea.gov/dps/driver-license",
+          "method": "atlas",
+          "read": "2026-12-01",
+          "by": "agent:claude",
+          "note": "Opened by the atlas run on the checked date. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-ak-dmv",
+      "name": "Alaska Division of Motor Vehicles",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-AK",
+        "placeId": "US-AK",
+        "level": "region"
+      },
+      "website": "https://dmv.alaska.gov/home/",
+      "officialHosts": [
+        "dmv.alaska.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-AK",
+            "role": "driving"
+          }
+        ],
+        "processes": [
+          "us-ak.transfer-vehicle"
+        ],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://dmv.alaska.gov/home/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://dmv.alaska.gov/home/",
+          "method": "atlas",
+          "read": "2026-11-20",
+          "by": "agent:claude",
+          "note": "Opened by the atlas run on the checked date. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-az-dmv",
+      "name": "Arizona Department of Transportation, Motor Vehicle Division",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-AZ",
+        "placeId": "US-AZ",
+        "level": "region"
+      },
+      "website": "https://azdot.gov/mvd",
+      "officialHosts": [
+        "azdot.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-AZ",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://azdot.gov/mvd",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://azdot.gov/mvd",
+          "method": "atlas",
+          "read": "2026-12-02",
+          "by": "agent:claude",
+          "note": "Opened by the atlas run on the checked date. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-ar-dmv",
+      "name": "Arkansas Department of Finance and Administration, Office of Driver Services",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-AR",
+        "placeId": "US-AR",
+        "level": "region"
+      },
+      "website": "https://www.dfa.arkansas.gov/",
+      "officialHosts": [
+        "dfa.arkansas.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-AR",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://www.dfa.arkansas.gov/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.dfa.arkansas.gov/",
+          "method": "atlas",
+          "read": "2026-12-02",
+          "by": "agent:claude",
+          "note": "Opened by the atlas run on the checked date. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-ca-dmv",
+      "name": "California Department of Motor Vehicles",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-CA",
+        "placeId": "US-CA",
+        "level": "region"
+      },
+      "website": "https://www.dmv.ca.gov/portal/",
+      "officialHosts": [
+        "dmv.ca.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-CA",
+            "role": "driving"
+          }
+        ],
+        "processes": [
+          "us-ca.register-out-of-state-vehicle"
+        ],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://www.dmv.ca.gov/portal/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-customer-service",
+          "type": "phone",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "+1-800-777-0133",
+          "hours": "Mon-Fri 8am-5pm (time zone not printed)",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e2"
+          ]
+        },
+        {
+          "id": "tty",
+          "type": "tty",
+          "purpose": [
+            "accessibility"
+          ],
+          "audience": "any",
+          "value": "+1-800-368-4327",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e2"
+          ]
+        },
+        {
+          "id": "postal-driver-licence",
+          "type": "postal",
+          "purpose": [
+            "driver-licence"
+          ],
+          "audience": "any",
+          "value": "Driver's License Inquiries, Department of Motor Vehicles, PO Box 942890, Sacramento, CA 94290-0001",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e2"
+          ]
+        },
+        {
+          "id": "postal-vehicle-registration",
+          "type": "postal",
+          "purpose": [
+            "vehicle-registration"
+          ],
+          "audience": "any",
+          "value": "Vehicle Registration Operations, Department of Motor Vehicles, PO Box 942869, Sacramento, CA 94269-0001",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e2"
+          ]
+        },
+        {
+          "id": "chat",
+          "type": "chat",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "https://www.dmv.ca.gov/portal/contacting-dmv/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "The page lists a live agent chat and a virtual assistant. Chat hours are not printed.",
+          "evidence": [
+            "e2"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.dmv.ca.gov/portal/",
+          "method": "atlas",
+          "read": "2026-12-02",
+          "by": "agent:claude",
+          "note": "Opened by the atlas run on the checked date. See the atlas record for this state."
+        },
+        {
+          "id": "e2",
+          "url": "https://www.dmv.ca.gov/portal/contacting-dmv/",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        }
+      ],
+      "status": "read",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-co-dmv",
+      "name": "Colorado Department of Revenue, Division of Motor Vehicles",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-CO",
+        "placeId": "US-CO",
+        "level": "region"
+      },
+      "website": "https://dmv.colorado.gov/",
+      "officialHosts": [
+        "dmv.colorado.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-CO",
+            "role": "driving"
+          }
+        ],
+        "processes": [
+          "us-co.register-vehicle-new-resident"
+        ],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://dmv.colorado.gov/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://dmv.colorado.gov/",
+          "method": "atlas",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Opened by the atlas run on the checked date. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-ct-dmv",
+      "name": "Connecticut Department of Motor Vehicles",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-CT",
+        "placeId": "US-CT",
+        "level": "region"
+      },
+      "website": "https://portal.ct.gov/DMV",
+      "officialHosts": [
+        "portal.ct.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-CT",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://portal.ct.gov/DMV",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://portal.ct.gov/DMV",
+          "method": "atlas",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Opened by the atlas run on the checked date. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-de-dmv",
+      "name": "Delaware Division of Motor Vehicles",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-DE",
+        "placeId": "US-DE",
+        "level": "region"
+      },
+      "website": "https://dmv.de.gov/",
+      "officialHosts": [
+        "dmv.de.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-DE",
+            "role": "driving"
+          }
+        ],
+        "processes": [
+          "us-de.register-vehicle-new-resident"
+        ],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://dmv.de.gov/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://dmv.de.gov/",
+          "method": "atlas",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Opened by the atlas run on the checked date. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-dc-dmv",
+      "name": "District of Columbia Department of Motor Vehicles",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-DC",
+        "placeId": "US-DC",
+        "level": "region"
+      },
+      "website": "https://dmv.dc.gov/",
+      "officialHosts": [
+        "dmv.dc.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-DC",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://dmv.dc.gov/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://dmv.dc.gov/",
+          "method": "atlas",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Opened by the atlas run on the checked date. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-fl-dmv",
+      "name": "Florida Department of Highway Safety and Motor Vehicles",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-FL",
+        "placeId": "US-FL",
+        "level": "region"
+      },
+      "website": "https://www.flhsmv.gov/",
+      "officialHosts": [
+        "flhsmv.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-FL",
+            "role": "driving"
+          }
+        ],
+        "processes": [
+          "us-fl.driver-licence-new-resident",
+          "us-fl.register-vehicle-new-resident"
+        ],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://www.flhsmv.gov/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-customer-service",
+          "type": "phone",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "+1-850-617-2000",
+          "hours": "Mon-Fri 7am-5:45pm Eastern; automated information 24 hours",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "County tax collector offices handle many driver licence and registration visits. The page links a locator and prints no county numbers.",
+          "evidence": [
+            "e2"
+          ]
+        },
+        {
+          "id": "phone-crash-reports",
+          "type": "phone",
+          "purpose": [
+            "crash-reports"
+          ],
+          "audience": "any",
+          "value": "+1-850-617-3416",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e2"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.flhsmv.gov/",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        },
+        {
+          "id": "e2",
+          "url": "https://www.flhsmv.gov/contact-us/",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        }
+      ],
+      "status": "read",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-ga-dmv",
+      "name": "Georgia Department of Driver Services",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-GA",
+        "placeId": "US-GA",
+        "level": "region"
+      },
+      "website": "https://dds.georgia.gov/",
+      "officialHosts": [
+        "dds.georgia.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-GA",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://dds.georgia.gov/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://dds.georgia.gov/",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-hi-dmv",
+      "name": "Hawaii Department of Transportation (county offices issue the licenses)",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-HI",
+        "placeId": "US-HI",
+        "level": "region"
+      },
+      "website": "https://hidot.hawaii.gov/driverslicense/",
+      "officialHosts": [
+        "hidot.hawaii.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-HI",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://hidot.hawaii.gov/driverslicense/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://hidot.hawaii.gov/driverslicense/",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-id-dmv",
+      "name": "Idaho Transportation Department, Division of Motor Vehicles",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-ID",
+        "placeId": "US-ID",
+        "level": "region"
+      },
+      "website": "https://itd.idaho.gov/itddmv/",
+      "officialHosts": [
+        "itd.idaho.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-ID",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://itd.idaho.gov/itddmv/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://itd.idaho.gov/itddmv/",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-il-dmv",
+      "name": "Illinois Secretary of State, Driver Services Department",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-IL",
+        "placeId": "US-IL",
+        "level": "region"
+      },
+      "website": "https://www.ilsos.gov/",
+      "officialHosts": [
+        "ilsos.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-IL",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://www.ilsos.gov/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.ilsos.gov/",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-in-dmv",
+      "name": "Indiana Bureau of Motor Vehicles",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-IN",
+        "placeId": "US-IN",
+        "level": "region"
+      },
+      "website": "https://www.in.gov/bmv/",
+      "officialHosts": [
+        "in.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-IN",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://www.in.gov/bmv/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.in.gov/bmv/",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-ia-dmv",
+      "name": "Iowa Department of Transportation, Motor Vehicle Division",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-IA",
+        "placeId": "US-IA",
+        "level": "region"
+      },
+      "website": "https://iowadot.gov/driversvehicles",
+      "officialHosts": [
+        "iowadot.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-IA",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://iowadot.gov/driversvehicles",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://iowadot.gov/driversvehicles",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-ks-dmv",
+      "name": "Kansas Department of Revenue, Division of Vehicles",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-KS",
+        "placeId": "US-KS",
+        "level": "region"
+      },
+      "website": "https://www.ksrevenue.gov/dovindex.html",
+      "officialHosts": [
+        "ksrevenue.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-KS",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://www.ksrevenue.gov/dovindex.html",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.ksrevenue.gov/dovindex.html",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-ky-dmv",
+      "name": "Kentucky Transportation Cabinet, Division of Driver Licensing",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-KY",
+        "placeId": "US-KY",
+        "level": "region"
+      },
+      "website": "https://drive.ky.gov/Pages/index.aspx",
+      "officialHosts": [
+        "drive.ky.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-KY",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://drive.ky.gov/Pages/index.aspx",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://drive.ky.gov/Pages/index.aspx",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-la-dmv",
+      "name": "Louisiana Office of Motor Vehicles",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-LA",
+        "placeId": "US-LA",
+        "level": "region"
+      },
+      "website": "https://www.expresslane.org/",
+      "officialHosts": [
+        "expresslane.org"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-LA",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://www.expresslane.org/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.expresslane.org/",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-me-dmv",
+      "name": "Maine Bureau of Motor Vehicles",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-ME",
+        "placeId": "US-ME",
+        "level": "region"
+      },
+      "website": "https://www.maine.gov/sos/bmv/",
+      "officialHosts": [
+        "maine.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-ME",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://www.maine.gov/sos/bmv/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.maine.gov/sos/bmv/",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-md-dmv",
+      "name": "Maryland Motor Vehicle Administration",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-MD",
+        "placeId": "US-MD",
+        "level": "region"
+      },
+      "website": "https://mva.maryland.gov/Pages/default.aspx",
+      "officialHosts": [
+        "mva.maryland.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-MD",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://mva.maryland.gov/Pages/default.aspx",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://mva.maryland.gov/Pages/default.aspx",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-ma-dmv",
+      "name": "Massachusetts Registry of Motor Vehicles",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-MA",
+        "placeId": "US-MA",
+        "level": "region"
+      },
+      "website": "https://www.mass.gov/orgs/massachusetts-registry-of-motor-vehicles",
+      "officialHosts": [
+        "mass.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-MA",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://www.mass.gov/orgs/massachusetts-registry-of-motor-vehicles",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.mass.gov/orgs/massachusetts-registry-of-motor-vehicles",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-mi-dmv",
+      "name": "Michigan Department of State",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-MI",
+        "placeId": "US-MI",
+        "level": "region"
+      },
+      "website": "https://www.michigan.gov/sos",
+      "officialHosts": [
+        "michigan.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-MI",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://www.michigan.gov/sos",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.michigan.gov/sos",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-mn-dmv",
+      "name": "Minnesota Department of Public Safety, Driver and Vehicle Services",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-MN",
+        "placeId": "US-MN",
+        "level": "region"
+      },
+      "website": "https://onlineservices.dps.mn.gov/EServices/_/",
+      "officialHosts": [
+        "onlineservices.dps.mn.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-MN",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://onlineservices.dps.mn.gov/EServices/_/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://onlineservices.dps.mn.gov/EServices/_/",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-ms-dmv",
+      "name": "Mississippi Department of Public Safety, Driver Service Bureau",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-MS",
+        "placeId": "US-MS",
+        "level": "region"
+      },
+      "website": "https://www.driverservicebureau.dps.ms.gov/",
+      "officialHosts": [
+        "driverservicebureau.dps.ms.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-MS",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://www.driverservicebureau.dps.ms.gov/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.driverservicebureau.dps.ms.gov/",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-mo-dmv",
+      "name": "Missouri Department of Revenue, Driver License Bureau",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-MO",
+        "placeId": "US-MO",
+        "level": "region"
+      },
+      "website": "https://dor.mo.gov/",
+      "officialHosts": [
+        "dor.mo.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-MO",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://dor.mo.gov/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://dor.mo.gov/",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-mt-dmv",
+      "name": "Montana Department of Justice, Motor Vehicle Division",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-MT",
+        "placeId": "US-MT",
+        "level": "region"
+      },
+      "website": "https://mvdmt.gov/",
+      "officialHosts": [
+        "mvdmt.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-MT",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://mvdmt.gov/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://mvdmt.gov/",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-ne-dmv",
+      "name": "Nebraska Department of Motor Vehicles",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-NE",
+        "placeId": "US-NE",
+        "level": "region"
+      },
+      "website": "https://dmv.nebraska.gov/",
+      "officialHosts": [
+        "dmv.nebraska.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-NE",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://dmv.nebraska.gov/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://dmv.nebraska.gov/",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-nv-dmv",
+      "name": "Nevada Department of Motor Vehicles",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-NV",
+        "placeId": "US-NV",
+        "level": "region"
+      },
+      "website": "https://dmv.nv.gov/",
+      "officialHosts": [
+        "dmv.nv.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-NV",
+            "role": "driving"
+          }
+        ],
+        "processes": [
+          "us-nv.register-vehicle-new-resident"
+        ],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://dmv.nv.gov/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://dmv.nv.gov/",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-nh-dmv",
+      "name": "New Hampshire Division of Motor Vehicles",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-NH",
+        "placeId": "US-NH",
+        "level": "region"
+      },
+      "website": "https://www.dmv.nh.gov/",
+      "officialHosts": [
+        "dmv.nh.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-NH",
+            "role": "driving"
+          }
+        ],
+        "processes": [
+          "us-nh.register-vehicle-new-resident"
+        ],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://www.dmv.nh.gov/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.dmv.nh.gov/",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-nj-dmv",
+      "name": "New Jersey Motor Vehicle Commission",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-NJ",
+        "placeId": "US-NJ",
+        "level": "region"
+      },
+      "website": "https://www.nj.gov/mvc/index.html",
+      "officialHosts": [
+        "nj.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-NJ",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://www.nj.gov/mvc/index.html",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.nj.gov/mvc/index.html",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-nm-dmv",
+      "name": "New Mexico Motor Vehicle Division",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-NM",
+        "placeId": "US-NM",
+        "level": "region"
+      },
+      "website": "https://www.mvd.newmexico.gov/",
+      "officialHosts": [
+        "mvd.newmexico.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-NM",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://www.mvd.newmexico.gov/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.mvd.newmexico.gov/",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-ny-dmv",
+      "name": "New York State Department of Motor Vehicles",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-NY",
+        "placeId": "US-NY",
+        "level": "region"
+      },
+      "website": "https://dmv.ny.gov/",
+      "officialHosts": [
+        "dmv.ny.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-NY",
+            "role": "driving"
+          }
+        ],
+        "processes": [
+          "us-ny.register-out-of-state-vehicle"
+        ],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://dmv.ny.gov/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-general",
+          "type": "phone",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "+1-518-486-9786",
+          "hours": "Weekdays 8am-4pm Eastern, except state holidays",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "The same line gives language assistance during business hours.",
+          "evidence": [
+            "e2"
+          ]
+        },
+        {
+          "id": "phone-general-toll-free",
+          "type": "phone",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "+1-800-698-2931",
+          "hours": "Weekdays 8am-4pm Eastern, except state holidays",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e2"
+          ]
+        },
+        {
+          "id": "tty-relay",
+          "type": "tty",
+          "purpose": [
+            "accessibility"
+          ],
+          "audience": "any",
+          "value": "+1-800-662-1220",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Or dial 711. Ask the operator to call 1-518-486-9786.",
+          "evidence": [
+            "e2"
+          ]
+        },
+        {
+          "id": "phone-title-services",
+          "type": "phone",
+          "purpose": [
+            "titles"
+          ],
+          "audience": "any",
+          "value": "+1-518-486-4714",
+          "hours": "Mon-Fri 8:30am-4pm Eastern",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e2"
+          ]
+        },
+        {
+          "id": "phone-road-test",
+          "type": "phone",
+          "purpose": [
+            "road-test"
+          ],
+          "audience": "any",
+          "value": "+1-518-402-2100",
+          "hours": "24 hours, every day",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e2"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://dmv.ny.gov/",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        },
+        {
+          "id": "e2",
+          "url": "https://dmv.ny.gov/contact-us/dmv-phone-numbers",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        }
+      ],
+      "status": "read",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-nc-dmv",
+      "name": "North Carolina Division of Motor Vehicles",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-NC",
+        "placeId": "US-NC",
+        "level": "region"
+      },
+      "website": "https://www.ncdot.gov/dmv/Pages/default.aspx",
+      "officialHosts": [
+        "ncdot.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-NC",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://www.ncdot.gov/dmv/Pages/default.aspx",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.ncdot.gov/dmv/Pages/default.aspx",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-nd-dmv",
+      "name": "North Dakota Department of Transportation, Driver License Division",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-ND",
+        "placeId": "US-ND",
+        "level": "region"
+      },
+      "website": "https://www.dot.nd.gov/",
+      "officialHosts": [
+        "dot.nd.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-ND",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://www.dot.nd.gov/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.dot.nd.gov/",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-oh-dmv",
+      "name": "Ohio Bureau of Motor Vehicles",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-OH",
+        "placeId": "US-OH",
+        "level": "region"
+      },
+      "website": "https://www.bmv.ohio.gov/",
+      "officialHosts": [
+        "bmv.ohio.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-OH",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://www.bmv.ohio.gov/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-general",
+          "type": "phone",
+          "purpose": [
+            "driver-licence",
+            "vehicle-registration",
+            "reinstatement"
+          ],
+          "audience": "any",
+          "value": "+1-844-644-6268",
+          "hours": "Mon-Fri 8am-5pm (time zone not printed)",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Also written 844-OHIOBMV.",
+          "evidence": [
+            "e2"
+          ]
+        },
+        {
+          "id": "phone-titles",
+          "type": "phone",
+          "purpose": [
+            "titles"
+          ],
+          "audience": "any",
+          "value": "+1-614-752-7671",
+          "hours": "Mon-Fri 8am-5pm (time zone not printed)",
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e2"
+          ]
+        },
+        {
+          "id": "postal-general",
+          "type": "postal",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "Ohio Bureau of Motor Vehicles, P.O. Box 16520, Columbus, Ohio 43216-6520",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": null,
+          "evidence": [
+            "e2"
+          ]
+        },
+        {
+          "id": "chat",
+          "type": "chat",
+          "purpose": [
+            "general"
+          ],
+          "audience": "any",
+          "value": "https://bmv.ohio.gov/about-contact.aspx",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Virtual assistant, Mon-Fri 8am-5pm.",
+          "evidence": [
+            "e2"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.bmv.ohio.gov/",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        },
+        {
+          "id": "e2",
+          "url": "https://bmv.ohio.gov/about-contact.aspx",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        }
+      ],
+      "status": "read",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-ok-dmv",
+      "name": "Service Oklahoma",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-OK",
+        "placeId": "US-OK",
+        "level": "region"
+      },
+      "website": "https://oklahoma.gov/service.html",
+      "officialHosts": [
+        "oklahoma.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-OK",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://oklahoma.gov/service.html",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://oklahoma.gov/service.html",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-or-dmv",
+      "name": "Oregon Department of Transportation, Driver and Motor Vehicle Services",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-OR",
+        "placeId": "US-OR",
+        "level": "region"
+      },
+      "website": "https://www.oregon.gov/odot/DMV/Pages/index.aspx",
+      "officialHosts": [
+        "oregon.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-OR",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://www.oregon.gov/odot/DMV/Pages/index.aspx",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.oregon.gov/odot/DMV/Pages/index.aspx",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-pa-dmv",
+      "name": "Pennsylvania Department of Transportation, Driver and Vehicle Services",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-PA",
+        "placeId": "US-PA",
+        "level": "region"
+      },
+      "website": "https://www.dmv.pa.gov/Pages/default.aspx",
+      "officialHosts": [
+        "dmv.pa.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-PA",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://www.dmv.pa.gov/Pages/default.aspx",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.dmv.pa.gov/Pages/default.aspx",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-ri-dmv",
+      "name": "Rhode Island Division of Motor Vehicles",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-RI",
+        "placeId": "US-RI",
+        "level": "region"
+      },
+      "website": "https://dmv.ri.gov/",
+      "officialHosts": [
+        "dmv.ri.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-RI",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://dmv.ri.gov/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://dmv.ri.gov/",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-sc-dmv",
+      "name": "South Carolina Department of Motor Vehicles",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-SC",
+        "placeId": "US-SC",
+        "level": "region"
+      },
+      "website": "https://scdmvonline.com/",
+      "officialHosts": [
+        "scdmvonline.com"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-SC",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://scdmvonline.com/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://scdmvonline.com/",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-sd-dmv",
+      "name": "South Dakota Department of Public Safety, Driver Licensing Program",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-SD",
+        "placeId": "US-SD",
+        "level": "region"
+      },
+      "website": "https://dps.sd.gov/driver-licensing",
+      "officialHosts": [
+        "dps.sd.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-SD",
+            "role": "driving"
+          }
+        ],
+        "processes": [
+          "us-sd.driver-licence-full-time-traveler",
+          "us-sd.title-vehicle",
+          "us-sd.title-boat",
+          "us-sd.driver-license-full-time-traveler"
+        ],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://dps.sd.gov/driver-licensing",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://dps.sd.gov/driver-licensing",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-tn-dmv",
+      "name": "Tennessee Department of Safety and Homeland Security, Driver Services Division",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-TN",
+        "placeId": "US-TN",
+        "level": "region"
+      },
+      "website": "https://www.tn.gov/content/tn/driver-services.html",
+      "officialHosts": [
+        "tn.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-TN",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://www.tn.gov/content/tn/driver-services.html",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.tn.gov/content/tn/driver-services.html",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-tx-dmv",
+      "name": "Texas Department of Public Safety, Driver License Division",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-TX",
+        "placeId": "US-TX",
+        "level": "region"
+      },
+      "website": "https://www.dps.texas.gov/section/driver-license",
+      "officialHosts": [
+        "dps.texas.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-TX",
+            "role": "driving"
+          }
+        ],
+        "processes": [
+          "us-tx.driver-licence-new-resident",
+          "us-tx.register-vehicle-new-resident",
+          "us-tx.title-boat"
+        ],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://www.dps.texas.gov/section/driver-license",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        },
+        {
+          "id": "phone-customer-service",
+          "type": "phone",
+          "purpose": [
+            "driver-licence"
+          ],
+          "audience": "any",
+          "value": "+1-512-424-2600",
+          "hours": "Mon-Fri 7am-5:30pm, except holidays (time zone not printed)",
+          "languages": [
+            "en",
+            "es"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "The page says Fridays and 7am to 8am are the best times.",
+          "evidence": [
+            "e2"
+          ]
+        },
+        {
+          "id": "contact-form",
+          "type": "web-form",
+          "purpose": [
+            "driver-licence"
+          ],
+          "audience": "any",
+          "value": "https://www.dps.texas.gov/section/driver-license/contact-us",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": {
+            "identity": [
+              "name",
+              "date of birth",
+              "Texas licence or ID number"
+            ],
+            "documents": [],
+            "note": "The form asks for these. Do not put them in a public record."
+          },
+          "responseTime": {
+            "text": "Replies may take four to five working days.",
+            "basis": "published"
+          },
+          "note": null,
+          "evidence": [
+            "e2"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.dps.texas.gov/section/driver-license",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        },
+        {
+          "id": "e2",
+          "url": "https://www.dps.texas.gov/section/driver-license/contact-us",
+          "method": "read",
+          "read": "2026-12-05",
+          "by": "agent:claude",
+          "note": null
+        }
+      ],
+      "status": "read",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": "Driver licences only. Vehicle titles and registration are handled by another Texas agency that is not in this row."
+    },
+    {
+      "id": "us-ut-dmv",
+      "name": "Utah Department of Public Safety, Driver License Division",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-UT",
+        "placeId": "US-UT",
+        "level": "region"
+      },
+      "website": "https://dld.utah.gov/",
+      "officialHosts": [
+        "dld.utah.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-UT",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://dld.utah.gov/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://dld.utah.gov/",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-vt-dmv",
+      "name": "Vermont Department of Motor Vehicles",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-VT",
+        "placeId": "US-VT",
+        "level": "region"
+      },
+      "website": "https://dmv.vermont.gov/",
+      "officialHosts": [
+        "dmv.vermont.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-VT",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://dmv.vermont.gov/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://dmv.vermont.gov/",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-va-dmv",
+      "name": "Virginia Department of Motor Vehicles",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-VA",
+        "placeId": "US-VA",
+        "level": "region"
+      },
+      "website": "https://www.dmv.virginia.gov/",
+      "officialHosts": [
+        "dmv.virginia.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-VA",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://www.dmv.virginia.gov/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.dmv.virginia.gov/",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-wa-dmv",
+      "name": "Washington State Department of Licensing",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-WA",
+        "placeId": "US-WA",
+        "level": "region"
+      },
+      "website": "https://www.dol.wa.gov/",
+      "officialHosts": [
+        "dol.wa.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-WA",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://www.dol.wa.gov/",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.dol.wa.gov/",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-wv-dmv",
+      "name": "West Virginia Division of Motor Vehicles",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-WV",
+        "placeId": "US-WV",
+        "level": "region"
+      },
+      "website": "https://transportation.wv.gov/dmv/Pages/default.aspx",
+      "officialHosts": [
+        "transportation.wv.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-WV",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://transportation.wv.gov/dmv/Pages/default.aspx",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://transportation.wv.gov/dmv/Pages/default.aspx",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-wi-dmv",
+      "name": "Wisconsin Department of Transportation, Division of Motor Vehicles",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-WI",
+        "placeId": "US-WI",
+        "level": "region"
+      },
+      "website": "https://wisconsindot.gov/Pages/online-srvcs/external/dmv.aspx",
+      "officialHosts": [
+        "wisconsindot.gov"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-WI",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://wisconsindot.gov/Pages/online-srvcs/external/dmv.aspx",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://wisconsindot.gov/Pages/online-srvcs/external/dmv.aspx",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-wy-dmv",
+      "name": "Wyoming Department of Transportation, Driver Services",
+      "kind": "government-agency",
+      "sector": "motor-vehicles",
+      "place": {
+        "country": "us",
+        "region": "US-WY",
+        "placeId": "US-WY",
+        "level": "region"
+      },
+      "website": "https://www.dot.state.wy.us/driverservices",
+      "officialHosts": [
+        "dot.state.wy.us"
+      ],
+      "refs": {
+        "atlas": [],
+        "atlasAgencies": [
+          {
+            "region": "US-WY",
+            "role": "driving"
+          }
+        ],
+        "processes": [],
+        "platforms": [],
+        "insurers": [],
+        "companies": []
+      },
+      "channels": [
+        {
+          "id": "web",
+          "type": "portal",
+          "purpose": [
+            "driving"
+          ],
+          "audience": "any",
+          "value": "https://www.dot.state.wy.us/driverservices",
+          "hours": null,
+          "languages": [
+            "en"
+          ],
+          "requires": null,
+          "responseTime": null,
+          "note": "Link only. We read no phone, hours or documents list here.",
+          "evidence": [
+            "e1"
+          ]
+        }
+      ],
+      "representation": {
+        "acceptsAgent": "not-read",
+        "via": [],
+        "note": null,
+        "evidence": []
+      },
+      "automatedAccess": {
+        "policy": "not-read",
+        "termsUrl": null,
+        "apiUrl": null,
+        "note": "We did not read this organisation's terms on automated access.",
+        "evidence": []
+      },
+      "evidence": [
+        {
+          "id": "e1",
+          "url": "https://www.dot.state.wy.us/driverservices",
+          "method": "found",
+          "read": "2026-12-03",
+          "by": "agent:claude",
+          "note": "Seen by the atlas run and not opened. See the atlas record for this state."
+        }
+      ],
+      "status": "link-only",
+      "claim": {
+        "state": "unclaimed"
+      },
+      "checked": "2026-12-05",
+      "note": null
+    }
+  ]
+}
