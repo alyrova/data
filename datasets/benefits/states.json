@@ -1,0 +1,3056 @@
+{
+  "version": "2026.12.05-1",
+  "checked": "2026-12-05",
+  "about": "The official place to apply, or the state program page, for 10 services in the 50 states and DC. Partial: see coverage. Every entry is verified false, because each came from a federal or national directory and none was confirmed on the state's own page.",
+  "programs": [
+    "snap",
+    "medicaid",
+    "tanf",
+    "liheap",
+    "wic",
+    "ui",
+    "sua",
+    "ship",
+    "aps",
+    "211"
+  ],
+  "coverage": {
+    "snap": 0,
+    "medicaid": 51,
+    "tanf": 0,
+    "liheap": 0,
+    "wic": 0,
+    "ui": 0,
+    "sua": 0,
+    "ship": 51,
+    "aps": 51,
+    "211": 0
+  },
+  "national": [
+    {
+      "program": "211",
+      "name": "211 national directory",
+      "url": "https://www.211.org/",
+      "source": {
+        "url": "https://www.211.org/",
+        "method": "found",
+        "read": "2026-12-05",
+        "note": "Seen in a search result. Not opened. 211 sends you to a local service by ZIP code or by dialing 211."
+      },
+      "verified": false,
+      "checked": "2026-12-05",
+      "note": "A national pointer only. State and local 211 sites are not in this file yet."
+    }
+  ],
+  "states": [
+    {
+      "id": "us-al",
+      "name": "Alabama",
+      "region": "US-AL",
+      "placeId": "US-AL",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Alabama Medicaid",
+          "agency": "Alabama Medicaid",
+          "url": "https://medicaid.alabama.gov/content/3.0_Apply/",
+          "infoUrl": "https://medicaid.alabama.gov/content/3.0_Apply/3.2_Qualifying.aspx",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Alabama Adult Protective Services",
+          "agency": null,
+          "url": "https://dhr.alabama.gov/adult-protective-services/",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/alabama/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-ak",
+      "name": "Alaska",
+      "region": "US-AK",
+      "placeId": "US-AK",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Alaska Medicaid",
+          "agency": "Alaska Medicaid",
+          "url": "http://dhss.alaska.gov/dpa/Pages/medicaid/default.aspx",
+          "infoUrl": "https://health.alaska.gov/en/services/division-of-public-assistance-dpa-services/apply-for-medicaid/",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Alaska Adult Protective Services",
+          "agency": null,
+          "url": "http://dhss.alaska.gov/dsds/Pages/aps/default.aspx",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/alaska/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-az",
+      "name": "Arizona",
+      "region": "US-AZ",
+      "placeId": "US-AZ",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "AHCCCS",
+          "agency": "AHCCCS",
+          "url": "https://azahcccs.gov/Members/GetCovered/apply.html",
+          "infoUrl": "https://azahcccs.gov/Resources/guidesmanualspolicies/eligibilitypolicy/eligibilitypolicymanual/index.html",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Arizona Adult Protective Services",
+          "agency": null,
+          "url": "https://des.az.gov/services/basic-needs/adult-protective-services",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/arizona/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-ar",
+      "name": "Arkansas",
+      "region": "US-AR",
+      "placeId": "US-AR",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Arkansas Medicaid",
+          "agency": "Arkansas Medicaid",
+          "url": "https://humanservices.arkansas.gov/divisions-shared-services/county-operations/health-care-programs/",
+          "infoUrl": "https://humanservices.arkansas.gov/divisions-shared-services/county-operations/medicaid-quick-reference-chart/",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Arkansas Adult Protective Services",
+          "agency": null,
+          "url": "https://humanservices.arkansas.gov/divisions-shared-services/aging-adult-behavioral-health-services/adult-protective-services/",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/arkansas/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-ca",
+      "name": "California",
+      "region": "US-CA",
+      "placeId": "US-CA",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Department of Health Care Services",
+          "agency": "Department of Health Care Services",
+          "url": "https://www.dhcs.ca.gov/services/medi-cal/eligibility/Pages/Programs.aspx",
+          "infoUrl": "https://www.dhcs.ca.gov/services/medi-cal/eligibility/Pages/Medi-Cal%20Eligibility%20Division.aspx",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "California Adult Protective Services",
+          "agency": null,
+          "url": "https://www.cdss.ca.gov/inforesources/adult-protective-services",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/california/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-co",
+      "name": "Colorado",
+      "region": "US-CO",
+      "placeId": "US-CO",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Health First Colorado",
+          "agency": "Health First Colorado",
+          "url": "https://www.healthfirstcolorado.com/apply-now/",
+          "infoUrl": "https://www.colorado.gov/hcpf/program-snapshots",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Colorado Adult Protective Services",
+          "agency": null,
+          "url": "https://cdhs.colorado.gov/aps",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/colorado/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-ct",
+      "name": "Connecticut",
+      "region": "US-CT",
+      "placeId": "US-CT",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Connecticut Medicaid (HUSKY)",
+          "agency": "Connecticut Medicaid (HUSKY)",
+          "url": "https://portal.ct.gov/DSS/Common-Elements/How-to-Apply-for-Services/How-to-Apply-for-Services",
+          "infoUrl": "https://portal.ct.gov/HUSKY/How-to-Qualify",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Connecticut Protective Services for the Elderly",
+          "agency": null,
+          "url": "https://portal.ct.gov/dss/social-work-services/social-work-services/report-elder-abuse",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm. This is a program for older adults (Protective Services for the Elderly)."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/connecticut/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-de",
+      "name": "Delaware",
+      "region": "US-DE",
+      "placeId": "US-DE",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Delaware Medicaid & Medical Assistance",
+          "agency": "Delaware Medicaid & Medical Assistance",
+          "url": "https://assist.dhss.delaware.gov/",
+          "infoUrl": "https://dhss.delaware.gov/dmma/home/medicaid/delaware-medicaid-eligibility/",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Delaware Adult Protective Services",
+          "agency": null,
+          "url": "http://dhss.delaware.gov/dsaapd/aps.html",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/delaware/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-dc",
+      "name": "District of Columbia",
+      "region": "US-DC",
+      "placeId": "US-DC",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "DC Medicaid",
+          "agency": "DC Medicaid",
+          "url": "https://www.dchealthlink.com/individuals/medicaid",
+          "infoUrl": "https://districtdirect.dc.gov/ua/eligibility/",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "District of Columbia Adult Protective Services",
+          "agency": null,
+          "url": "https://dcoa.dc.gov/page/adult-protective-services",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/district-of-columbia/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-fl",
+      "name": "Florida",
+      "region": "US-FL",
+      "placeId": "US-FL",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Florida Agency for Health Care Administration",
+          "agency": "Florida Agency for Health Care Administration",
+          "url": "https://myaccess.myflfamilies.com/",
+          "infoUrl": "https://www.myflfamilies.com/services/public-assistance",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Florida Adult Protective Services",
+          "agency": null,
+          "url": "https://www.myflfamilies.com/services/abuse/adult-protective-services",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/florida/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-ga",
+      "name": "Georgia",
+      "region": "US-GA",
+      "placeId": "US-GA",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Georgia Medicaid",
+          "agency": "Georgia Medicaid",
+          "url": "https://medicaid.georgia.gov/how-apply",
+          "infoUrl": "https://medicaid.georgia.gov/how-apply/basic-eligibility",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Georgia Adult Protective Services",
+          "agency": null,
+          "url": "http://aging.dhs.georgia.gov/adult-protective-services?vgnextoid=018267b27edb0010VgnVCM100000bf01010aRCRD",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/georgia/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-hi",
+      "name": "Hawaii",
+      "region": "US-HI",
+      "placeId": "US-HI",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Hawaii Med-QUEST Division",
+          "agency": "Hawaii Med-QUEST Division",
+          "url": "https://medquest.hawaii.gov/en/members-applicants/get-started/how-to-apply",
+          "infoUrl": "https://medical.mybenefits.hawaii.gov/home.html",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Hawaii Adult Protective Services",
+          "agency": null,
+          "url": "http://humanservices.hawaii.gov/ssd/home/adult-services/",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/hawaii/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-id",
+      "name": "Idaho",
+      "region": "US-ID",
+      "placeId": "US-ID",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Idaho Department of Health & Welfare",
+          "agency": "Idaho Department of Health & Welfare",
+          "url": "https://healthandwelfare.idaho.gov/services-programs/medicaid-health",
+          "infoUrl": "https://healthandwelfare.idaho.gov/services-programs/medicaid-health/about-medicaid-adults",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Idaho Adult Protective Services",
+          "agency": null,
+          "url": "https://aging.idaho.gov/adult-protective-services/",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/idaho/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-il",
+      "name": "Illinois",
+      "region": "US-IL",
+      "placeId": "US-IL",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Illinois Department of Healthcare and Family Services",
+          "agency": "Illinois Department of Healthcare and Family Services",
+          "url": "https://hfs.illinois.gov/medicalclients/medicaidguide/applying.html",
+          "infoUrl": "https://hfs.illinois.gov/medicalclients/medicaidguide/apply.html",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Illinois Adult Protective Services",
+          "agency": null,
+          "url": "http://www.illinois.gov/aging/ProtectionAdvocacy/Pages/abuse.aspx",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/illinois/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-in",
+      "name": "Indiana",
+      "region": "US-IN",
+      "placeId": "US-IN",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Indiana Family and Social Services Administration",
+          "agency": "Indiana Family and Social Services Administration",
+          "url": "https://fssabenefits.in.gov/bp/#/",
+          "infoUrl": "https://www.in.gov/fssa/dfr/medicaid-health-plans/",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Indiana Adult Protective Services",
+          "agency": null,
+          "url": "http://www.in.gov/fssa/da/3479.htm",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/indiana/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-ia",
+      "name": "Iowa",
+      "region": "US-IA",
+      "placeId": "US-IA",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Iowa Department of Human Services",
+          "agency": "Iowa Department of Human Services",
+          "url": "https://hhsservices.iowa.gov/apspssp/ssp.portal",
+          "infoUrl": "https://hhs.iowa.gov/medicaid/apply-medicaid/eligibility",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Iowa Dependent Adult Abuse Program",
+          "agency": null,
+          "url": "https://hhs.iowa.gov/contacts/child-or-dependent-adult-abuse-reporting",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/iowa/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-ks",
+      "name": "Kansas",
+      "region": "US-KS",
+      "placeId": "US-KS",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "KanCare",
+          "agency": "KanCare",
+          "url": "https://cssp.kees.ks.gov/apspssp/",
+          "infoUrl": "https://www.kancare.ks.gov/apply-now/eligibility",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Kansas Adult Protective Services",
+          "agency": null,
+          "url": "http://www.dcf.ks.gov/services/PPS/Pages/APS/AdultProtectiveServices.aspx",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/kansas/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-ky",
+      "name": "Kentucky",
+      "region": "US-KY",
+      "placeId": "US-KY",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Kentucky Cabinet for Health and Family Services",
+          "agency": "Kentucky Cabinet for Health and Family Services",
+          "url": "https://kynect.ky.gov/benefits/s/?language=en_US",
+          "infoUrl": "https://kynect.ky.gov/benefits/s/prescreening?retPage=Home&language=en_US",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Kentucky Adult Protective Services",
+          "agency": null,
+          "url": "https://prd.webapps.chfs.ky.gov/reportabuse/home.aspx",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/kentucky/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-la",
+      "name": "Louisiana",
+      "region": "US-LA",
+      "placeId": "US-LA",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Healthy Louisiana",
+          "agency": "Healthy Louisiana",
+          "url": "https://sspweb.lameds.ldh.la.gov/selfservice/",
+          "infoUrl": "https://ldh.la.gov/get-covered",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Louisiana Adult Protective Services",
+          "agency": null,
+          "url": "https://ldh.la.gov/index.cfm/page/120",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/louisiana/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-me",
+      "name": "Maine",
+      "region": "US-ME",
+      "placeId": "US-ME",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Maine Department of Health and Human Services",
+          "agency": "Maine Department of Health and Human Services",
+          "url": "https://www.mymaineconnection.gov/benefits",
+          "infoUrl": "https://www.maine.gov/dhhs/ofi/programs-services/health-care-assistance",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Maine Adult Protective Services",
+          "agency": null,
+          "url": "https://www.maine.gov/dhhs/oads/get-support/aps",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/maine/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-md",
+      "name": "Maryland",
+      "region": "US-MD",
+      "placeId": "US-MD",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Maryland Department of Health",
+          "agency": "Maryland Department of Health",
+          "url": "https://health.maryland.gov/mmcp/eligibility/Pages/apply.aspx",
+          "infoUrl": "https://health.maryland.gov/mmcp/eligibility/Pages/Home.aspx",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Maryland Adult Protective Services",
+          "agency": null,
+          "url": "http://dhr.maryland.gov/office-of-adult-services/adult-protective-services/",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/maryland/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-ma",
+      "name": "Massachusetts",
+      "region": "US-MA",
+      "placeId": "US-MA",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "MassHealth",
+          "agency": "MassHealth",
+          "url": "https://www.mahix.org/individual/",
+          "infoUrl": "https://www.mass.gov/information-for-masshealth-applicants",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Massachusetts Elder Abuse and Protective Services",
+          "agency": null,
+          "url": "http://www.mass.gov/elders/service-orgs-advocates/protective-services-program.html",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/massachusetts/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-mi",
+      "name": "Michigan",
+      "region": "US-MI",
+      "placeId": "US-MI",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Michigan Department of Health & Human Services",
+          "agency": "Michigan Department of Health & Human Services",
+          "url": "https://www.michigan.gov/mdhhs/assistance-programs/medicaid/portalhome/beneficiaries",
+          "infoUrl": "https://www.michigan.gov/mdhhs/assistance-programs/medicaid/health-care-programs-eligibility",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Michigan Adult Protective Services",
+          "agency": null,
+          "url": "http://www.michigan.gov/dhs/0,4562,7-124-7119-15663--,00.html",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/michigan/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-mn",
+      "name": "Minnesota",
+      "region": "US-MN",
+      "placeId": "US-MN",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Minnesota Department of Human Services",
+          "agency": "Minnesota Department of Human Services",
+          "url": "https://mn.gov/dhs/health-care/apply/",
+          "infoUrl": "https://mn.gov/dhs/health-care/",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Minnesota Adult Protective Services",
+          "agency": null,
+          "url": "http://www.dhs.state.mn.us/main/idcplg?IdcService=GET_DYNAMIC_CONVERSION&RevisionSelectionMethod=LatestReleased&dDocName=id_005710",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/minnesota/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-ms",
+      "name": "Mississippi",
+      "region": "US-MS",
+      "placeId": "US-MS",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Mississippi Division of Medicaid",
+          "agency": "Mississippi Division of Medicaid",
+          "url": "https://www.access.ms.gov/consumer/login/",
+          "infoUrl": "https://portal.ms-medicaid-mesa.com/ms/member/Home/tabid/55/Default.aspx",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Mississippi Adult Protective Services",
+          "agency": null,
+          "url": "https://www.mdhs.ms.gov/aging/adult-protective-services/",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/mississippi/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-mo",
+      "name": "Missouri",
+      "region": "US-MO",
+      "placeId": "US-MO",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Missouri Department of Social Services",
+          "agency": "Missouri Department of Social Services",
+          "url": "https://mydss.mo.gov/renew",
+          "infoUrl": "https://mydss.mo.gov/healthcare",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The federal list gives a renewal page as the enrollment link. Confirm the apply page on the state site."
+        },
+        {
+          "program": "aps",
+          "name": "Missouri Adult Protective Services",
+          "agency": null,
+          "url": "http://health.mo.gov/safety/abuse/",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/missouri/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-mt",
+      "name": "Montana",
+      "region": "US-MT",
+      "placeId": "US-MT",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Montana Department of Public Health and Human Services",
+          "agency": "Montana Department of Public Health and Human Services",
+          "url": "https://apply.mt.gov/",
+          "infoUrl": null,
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Montana Adult Protective Services",
+          "agency": null,
+          "url": "http://www.aps.mt.gov",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/montana/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-ne",
+      "name": "Nebraska",
+      "region": "US-NE",
+      "placeId": "US-NE",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Nebraska Department of Health and Human Services",
+          "agency": "Nebraska Department of Health and Human Services",
+          "url": "https://iserve.nebraska.gov/apply/start",
+          "infoUrl": "https://dhhs.ne.gov/pages/accessnebraska.aspx",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Nebraska Adult Protective Services",
+          "agency": null,
+          "url": "http://dhhs.ne.gov/Pages/Adult-Protective-Services.aspx",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/nebraska/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-nv",
+      "name": "Nevada",
+      "region": "US-NV",
+      "placeId": "US-NV",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Nevada Department of Health and Human Services",
+          "agency": "Nevada Department of Health and Human Services",
+          "url": "https://accessnevada.nv.gov/public/sign-in-page",
+          "infoUrl": "https://accessnevada.nv.gov/public/landing-page",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Nevada Adult Protective Services",
+          "agency": null,
+          "url": "http://adsd.nv.gov/Programs/Seniors/EPS/EPS_Prog/",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/nevada/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-nh",
+      "name": "New Hampshire",
+      "region": "US-NH",
+      "placeId": "US-NH",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "New Hampshire Department of Health and Human Services",
+          "agency": "New Hampshire Department of Health and Human Services",
+          "url": "https://nheasy.nh.gov/#/",
+          "infoUrl": "https://www.dhhs.nh.gov/apply-assistance",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "New Hampshire Adult Protective Services",
+          "agency": null,
+          "url": "https://www.dhhs.nh.gov/report-concern",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/new-hampshire/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-nj",
+      "name": "New Jersey",
+      "region": "US-NJ",
+      "placeId": "US-NJ",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "New Jersey Department of Human Services",
+          "agency": "New Jersey Department of Human Services",
+          "url": "https://www.njhelps.gov/",
+          "infoUrl": "https://njfamilycare.dhs.state.nj.us/who_eligbl.aspx",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "New Jersey Adult Protective Services",
+          "agency": null,
+          "url": "https://nj.gov/humanservices/doas/services/a-k/aps/",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/new-jersey/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-nm",
+      "name": "New Mexico",
+      "region": "US-NM",
+      "placeId": "US-NM",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "New Mexico Human Services Department",
+          "agency": "New Mexico Human Services Department",
+          "url": "https://yes.nm.gov/",
+          "infoUrl": "https://www.hsd.state.nm.us/wp-content/uploads/2020/12/English-Flyer-Coverage-Options-FINAL-2020-4-9.pdf",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The federal list gives a 2020 flyer as the eligibility link, so it may be out of date."
+        },
+        {
+          "program": "aps",
+          "name": "New Mexico Adult Protective Services",
+          "agency": null,
+          "url": "https://www.aging.nm.gov/protecting-adults/",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/new-mexico/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-ny",
+      "name": "New York",
+      "region": "US-NY",
+      "placeId": "US-NY",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "New York State Department of Health",
+          "agency": "New York State Department of Health",
+          "url": "https://www.health.ny.gov/health_care/medicaid/how_do_i_apply.htm",
+          "infoUrl": null,
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Bureau of Adult Services of the New York State Office of Children & Family Services",
+          "agency": null,
+          "url": "https://ocfs.ny.gov/programs/adult-svcs/contact.php#local-aps",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/new-york/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-nc",
+      "name": "North Carolina",
+      "region": "US-NC",
+      "placeId": "US-NC",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "North Carolina Medicaid",
+          "agency": "North Carolina Medicaid",
+          "url": "https://medicaid.ncdhhs.gov/apply",
+          "infoUrl": "https://ncgov.servicenowservices.com/sp_beneficiary?id=bnf_index",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "North Carolina Adult Protective Services",
+          "agency": null,
+          "url": "http://www.ncdhhs.gov/aging/adultsvcs/afs_aps.htm",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/north-carolina/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-nd",
+      "name": "North Dakota",
+      "region": "US-ND",
+      "placeId": "US-ND",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "North Dakota Department of Human Services",
+          "agency": "North Dakota Department of Human Services",
+          "url": "https://www.hhs.nd.gov/healthcare/medicaid/apply",
+          "infoUrl": "https://www.hhs.nd.gov/healthcare/medicaid/eligibility",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "North Dakota Adult Protective Services",
+          "agency": null,
+          "url": "https://www.hhs.nd.gov/adults-and-aging",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/north-dakota/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-oh",
+      "name": "Ohio",
+      "region": "US-OH",
+      "placeId": "US-OH",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Ohio Department of Medicaid",
+          "agency": "Ohio Department of Medicaid",
+          "url": "https://benefits.ohio.gov/",
+          "infoUrl": "https://medicaid.ohio.gov/families-and-individuals",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Ohio Adult Protective Services",
+          "agency": null,
+          "url": "http://jfs.ohio.gov/factsheets/APS_FactSheet.pdf",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/ohio/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-ok",
+      "name": "Oklahoma",
+      "region": "US-OK",
+      "placeId": "US-OK",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Oklahoma Health Care Authority",
+          "agency": "Oklahoma Health Care Authority",
+          "url": "https://oklahoma.gov/ohca/individuals/mysoonercare/apply-for-soonercare-online/apply-for-soonercare.html",
+          "infoUrl": "https://oklahoma.gov/ohca/individuals/mysoonercare/apply-for-soonercare-online/eligibility.html",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Oklahoma Adult Protective Services",
+          "agency": null,
+          "url": "https://oklahoma.gov/okdhs/services/cap/aps.html",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/oklahoma/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-or",
+      "name": "Oregon",
+      "region": "US-OR",
+      "placeId": "US-OR",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "OregONEligibility",
+          "agency": "OregONEligibility",
+          "url": "https://one.oregon.gov/UserRegistration/SettingUpAccount",
+          "infoUrl": "https://www.oregon.gov/oha/HSD/OHP/Pages/Splash.aspx",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Oregon Adult Protective Services",
+          "agency": null,
+          "url": "https://www.oregon.gov/odhs/report-abuse/Pages/default.aspx",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/oregon/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-pa",
+      "name": "Pennsylvania",
+      "region": "US-PA",
+      "placeId": "US-PA",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Pennsylvania Department of Human Services",
+          "agency": "Pennsylvania Department of Human Services",
+          "url": "https://www.compass.dhs.pa.gov/intake/#/getstarted",
+          "infoUrl": "https://www.compass.dhs.pa.gov/home/#/",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Pennsylvania Adult Protective Services",
+          "agency": null,
+          "url": "https://www.aging.pa.gov/aging-services/Pages/Report-Elder-Abuse.aspx",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/pennsylvania/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-ri",
+      "name": "Rhode Island",
+      "region": "US-RI",
+      "placeId": "US-RI",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Rhode Island Executive Office of Health and Human Services",
+          "agency": "Rhode Island Executive Office of Health and Human Services",
+          "url": "https://healthyrhode.ri.gov/HIXWebI3/CreateGenericUserAccount.action?accountFlow=true&request_locale=enUS",
+          "infoUrl": "https://eohhs.ri.gov/Consumer/ConsumerInformation.aspx",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Rhode Island Office of Healthy Aging - Adult Protective Services",
+          "agency": null,
+          "url": "https://www.oha.ri.gov/what-we-do/protect/elder-protective-services",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/rhode-island/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-sc",
+      "name": "South Carolina",
+      "region": "US-SC",
+      "placeId": "US-SC",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "South Carolina Health Connections Medicaid",
+          "agency": "South Carolina Health Connections Medicaid",
+          "url": "https://apply.scdhhs.gov/CitizenPortal/",
+          "infoUrl": "https://www.scdhhs.gov/members/getting-started",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "South Carolina Adult Protective Services",
+          "agency": null,
+          "url": "https://dss.sc.gov/adult-protection/adult-protective-services/",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/south-carolina/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-sd",
+      "name": "South Dakota",
+      "region": "US-SD",
+      "placeId": "US-SD",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "South Dakota Department of Social Services",
+          "agency": "South Dakota Department of Social Services",
+          "url": "https://eaportal.sd.gov/",
+          "infoUrl": "https://dss.sd.gov/economicassistance/medical_eligibility.aspx",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "South Dakota Adult Protective Services",
+          "agency": null,
+          "url": "https://dhs.sd.gov/en/ltss/adult-protective-services",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/south-dakota/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-tn",
+      "name": "Tennessee",
+      "region": "US-TN",
+      "placeId": "US-TN",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Tennessee Department of Health (TennCare)",
+          "agency": "Tennessee Department of Health (TennCare)",
+          "url": "https://tenncareconnect.tn.gov/",
+          "infoUrl": "https://www.tn.gov/tenncare/members-applicants/eligibility.html",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Tennessee Adult Protective Services",
+          "agency": null,
+          "url": "http://www.tennessee.gov/humanservices/article/adult-protective-services",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/tennessee/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-tx",
+      "name": "Texas",
+      "region": "US-TX",
+      "placeId": "US-TX",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Texas Health and Human Services",
+          "agency": "Texas Health and Human Services",
+          "url": "https://yourtexasbenefits.com/Learn/Home",
+          "infoUrl": null,
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The apply and eligibility links are the same page."
+        },
+        {
+          "program": "aps",
+          "name": "Texas Adult Protective Services",
+          "agency": null,
+          "url": "https://www.dfps.texas.gov/Contact_Us/report_abuse.asp",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/texas/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-ut",
+      "name": "Utah",
+      "region": "US-UT",
+      "placeId": "US-UT",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Utah Department of Health Medicaid",
+          "agency": "Utah Department of Health Medicaid",
+          "url": "https://medicaid.utah.gov/apply-medicaid/",
+          "infoUrl": "https://medicaid.utah.gov/medical-programs/",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Utah Adult Protective Services",
+          "agency": null,
+          "url": "http://daas.utah.gov/adult-protective-services/",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/utah/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-vt",
+      "name": "Vermont",
+      "region": "US-VT",
+      "placeId": "US-VT",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Vermont Health Connect",
+          "agency": "Vermont Health Connect",
+          "url": "https://portal.healthconnect.vermont.gov/VTHBELand/welcome.action",
+          "infoUrl": null,
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Vermont Adult Protective Services",
+          "agency": null,
+          "url": "https://dlp.vermont.gov/aps",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/vermont/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-va",
+      "name": "Virginia",
+      "region": "US-VA",
+      "placeId": "US-VA",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Virginia Department of Medical Assistance Services",
+          "agency": "Virginia Department of Medical Assistance Services",
+          "url": "https://www.dmas.virginia.gov/for-applicants/applying-for-medicaid/",
+          "infoUrl": "https://www.dmas.virginia.gov/for-applicants/eligibility-guidance/",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Virginia Adult Protective Services",
+          "agency": null,
+          "url": "https://www.dars.virginia.gov/aps/AdultProtServ.htm",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/virginia/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-wa",
+      "name": "Washington",
+      "region": "US-WA",
+      "placeId": "US-WA",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Washington State Health Care Authority",
+          "agency": "Washington State Health Care Authority",
+          "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/apply-or-renew-coverage",
+          "infoUrl": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care/eligibility-overview",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Washington Adult Protective Services",
+          "agency": null,
+          "url": "https://www.dshs.wa.gov/altsa/home-and-community-services/report-concerns-involving-vulnerable-adults",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/washington/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-wv",
+      "name": "West Virginia",
+      "region": "US-WV",
+      "placeId": "US-WV",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "West Virginia Department of Health and Human Resources",
+          "agency": "West Virginia Department of Health and Human Resources",
+          "url": "https://www.wvpath.wv.gov/application",
+          "infoUrl": "https://www.wvpath.wv.gov/programs&services",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "West Virginia Adult Protective Services",
+          "agency": null,
+          "url": "http://www.dhhr.wv.gov/bcf/Services/Pages/Adult-Protective-Services.aspx",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/west-virginia/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-wi",
+      "name": "Wisconsin",
+      "region": "US-WI",
+      "placeId": "US-WI",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Wisconsin Department of Health Services",
+          "agency": "Wisconsin Department of Health Services",
+          "url": "https://access.wi.gov/",
+          "infoUrl": "https://www.dhs.wisconsin.gov/forwardhealth/apply.htm",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Wisconsin Adult Protective Services",
+          "agency": null,
+          "url": "https://www.dhs.wisconsin.gov/aps/report.htm",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/wisconsin/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    },
+    {
+      "id": "us-wy",
+      "name": "Wyoming",
+      "region": "US-WY",
+      "placeId": "US-WY",
+      "entries": [
+        {
+          "program": "medicaid",
+          "name": "Wyoming Department of Health",
+          "agency": "Wyoming Department of Health",
+          "url": "https://health.wyo.gov/healthcarefin/apply/",
+          "infoUrl": "https://health.wyo.gov/healthcarefin/medicaid/programs-and-eligibility/",
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": null
+        },
+        {
+          "program": "aps",
+          "name": "Wyoming Adult Protective Services",
+          "agency": null,
+          "url": "https://dfs.wyo.gov/i-need-to-report/abuse-neglect-exploitation/",
+          "infoUrl": null,
+          "via": "third-party-directory",
+          "source": {
+            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "ship",
+          "name": "State Health Insurance Assistance Program",
+          "agency": null,
+          "url": "https://www.shiphelp.org/ships/wyoming/",
+          "infoUrl": null,
+          "via": "federal-technical-assistance-center",
+          "source": {
+            "url": "https://www.shiphelp.org/ships/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "SHIP Technical Assistance Center list of state SHIP pages (ACL-funded)."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "This is the SHIP center's page for the state, not the state's own page. The local program name is on that page."
+        }
+      ]
+    }
+  ]
+}

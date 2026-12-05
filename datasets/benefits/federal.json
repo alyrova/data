@@ -1,0 +1,3191 @@
+{
+  "version": "2026.12.05-1",
+  "checked": "2026-12-05",
+  "about": "US federal public benefit programs: who runs each one, who it is for, the factors that decide eligibility, how to apply, how to appeal and who may apply for someone else. Facts and links only. Not legal advice.",
+  "programs": [
+    {
+      "id": "us-aca-marketplace",
+      "name": "Health Insurance Marketplace (HealthCare.gov)",
+      "category": "health",
+      "status": "active",
+      "agency": "Centers for Medicare & Medicaid Services (CMS), HHS",
+      "authority": [
+        {
+          "cite": "Affordable Care Act section 1311, 42 U.S.C. 18031",
+          "statedOnPage": false
+        }
+      ],
+      "runBy": "mixed",
+      "runByNote": "HealthCare.gov serves states that use the federal Marketplace. Some states run their own Marketplace site.",
+      "whoItsFor": "People who need health coverage and do not get it through a job, Medicare or Medicaid.",
+      "eligibility": {
+        "incomeTest": "none-to-apply",
+        "assetTest": "no",
+        "age": null,
+        "disability": null,
+        "citizenship": "Generally citizens, nationals and lawfully present immigrants. Not stated on the page we read.",
+        "other": [
+          "Anyone can apply. Financial help depends on income. See the premium tax credit.",
+          "You can enroll in open enrollment or after a qualifying life change, such as a move, a new baby or losing coverage."
+        ]
+      },
+      "whatYouGet": "A chance to compare and buy private health plans. The application also checks whether you may be able to get Medicaid or CHIP.",
+      "howToApply": [
+        {
+          "method": "online",
+          "url": "https://www.healthcare.gov/quick-guide/dates-and-deadlines/",
+          "note": "Create an account on HealthCare.gov, apply, compare plans and enroll."
+        }
+      ],
+      "documents": [
+        "Not on the page we read. A checklist is on HealthCare.gov."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "Not on the page we read. HealthCare.gov has an appeals page.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "yes",
+        "how": "An authorized representative, or an assister, can help. Not stated on the page we read."
+      },
+      "officialUrl": "https://www.healthcare.gov/quick-guide/dates-and-deadlines/",
+      "sources": [
+        {
+          "url": "https://www.healthcare.gov/quick-guide/dates-and-deadlines/",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "On HealthCare.gov, open enrollment runs Nov 1 to Jan 15; coverage dates depend on when you pick a plan.",
+          "id": "e1"
+        }
+      ],
+      "unread": [
+        "authority",
+        "documents",
+        "appeal",
+        "representative",
+        "eligibility"
+      ],
+      "checked": "2026-12-05",
+      "note": "State-run Marketplaces may use other dates."
+    },
+    {
+      "id": "us-aca-ptc",
+      "name": "Premium Tax Credit (Marketplace financial help)",
+      "category": "health",
+      "status": "active",
+      "agency": "Internal Revenue Service (IRS), Treasury",
+      "authority": [
+        {
+          "cite": "Internal Revenue Code section 36B, 26 U.S.C. 36B",
+          "statedOnPage": false
+        }
+      ],
+      "runBy": "federal",
+      "runByNote": "The Marketplace works out advance payments. You settle the credit on your federal tax return with Form 8962.",
+      "whoItsFor": "People who buy a plan through the Marketplace and meet income and other rules.",
+      "eligibility": {
+        "incomeTest": "magi-percent-of-poverty",
+        "assetTest": "no",
+        "age": null,
+        "disability": null,
+        "citizenship": "Not stated on the page we read.",
+        "other": [
+          "You or a tax family member had Marketplace coverage for at least one month.",
+          "You were not eligible for affordable employer coverage with minimum value, or for Medicare, Medicaid or TRICARE, in those months.",
+          "Income is generally between 100 and 400 percent of the poverty level for the family size. The cap was removed for 2021 and 2022 only. Check the current year.",
+          "Married people filing separately are generally not eligible. You cannot be claimed as a dependent by someone else."
+        ]
+      },
+      "whatYouGet": "A credit that lowers your monthly premium (advance payments) or comes back as a refund or a lower tax bill.",
+      "howToApply": [
+        {
+          "method": "online",
+          "url": "https://www.healthcare.gov/quick-guide/dates-and-deadlines/",
+          "note": "Apply for financial help in your Marketplace application. Then file Form 8962 with your return."
+        }
+      ],
+      "documents": [
+        "Marketplace application information; Form 8962."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "Not on the page we read.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "yes",
+        "how": "A tax preparer or a person with power of attorney can file. Not stated on the page we read."
+      },
+      "officialUrl": "https://www.irs.gov/affordable-care-act/individuals-and-families/eligibility-for-the-premium-tax-credit",
+      "sources": [
+        {
+          "url": "https://www.irs.gov/affordable-care-act/individuals-and-families/eligibility-for-the-premium-tax-credit",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Eligibility factors and repayment rules.",
+          "id": "e1"
+        }
+      ],
+      "unread": [
+        "authority",
+        "documents",
+        "appeal",
+        "representative",
+        "timeToDecide"
+      ],
+      "checked": "2026-12-05",
+      "note": "Rules for the credit have changed by year. Check the current IRS page before relying on any income limit."
+    },
+    {
+      "id": "us-acp",
+      "name": "Affordable Connectivity Program (ACP)",
+      "category": "connectivity",
+      "status": "ended",
+      "agency": "Federal Communications Commission (FCC)",
+      "authority": [
+        {
+          "cite": "Infrastructure Investment and Jobs Act, Division F, section 60502, 47 U.S.C. 1752",
+          "statedOnPage": false
+        }
+      ],
+      "runBy": "federal",
+      "runByNote": "Ended. The FCC ran it with USAC.",
+      "whoItsFor": "It helped households with low income pay for home internet. It no longer accepts people.",
+      "eligibility": {
+        "incomeTest": "not-applicable",
+        "assetTest": "no",
+        "age": null,
+        "disability": null,
+        "citizenship": null,
+        "other": [
+          "The program has ended."
+        ]
+      },
+      "whatYouGet": "Nothing now. Benefits ended in May 2024 when funding ran out.",
+      "howToApply": [],
+      "documents": [
+        "Not applicable."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "Not applicable.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "not-applicable",
+        "how": "Not applicable."
+      },
+      "officialUrl": "https://www.fcc.gov/news-events/notes/2024/05/31/affordable-connectivity-program-looking-back-and-ahead",
+      "sources": [
+        {
+          "url": "https://www.fcc.gov/news-events/notes/2024/05/31/affordable-connectivity-program-looking-back-and-ahead",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "FCC note dated May 31, 2024, describes the program as ended and says benefits ended in May 2024.",
+          "id": "e1"
+        },
+        {
+          "url": "https://www.fcc.gov/acp",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "The program page still reads as if active (dated 2023). Do not use it for status.",
+          "id": "e2"
+        }
+      ],
+      "unread": [
+        "authority"
+      ],
+      "checked": "2026-12-05",
+      "note": "Use Lifeline instead. Check fcc.gov for any later program."
+    },
+    {
+      "id": "us-chip",
+      "name": "Children's Health Insurance Program (CHIP)",
+      "category": "health",
+      "status": "active",
+      "agency": "Centers for Medicare & Medicaid Services (CMS), HHS",
+      "authority": [
+        {
+          "cite": "Title XXI of the Social Security Act, 42 U.S.C. 1397aa et seq.",
+          "statedOnPage": true
+        }
+      ],
+      "runBy": "state",
+      "runByNote": "A joint federal and state program that states run, often under the same office as Medicaid.",
+      "whoItsFor": "Uninsured children under 19 in families who earn too much for Medicaid but cannot afford private coverage. Some states also cover pregnant people.",
+      "eligibility": {
+        "incomeTest": "magi",
+        "assetTest": "no",
+        "age": "Under 19 for children.",
+        "disability": "No diagnosis can be used to deny coverage.",
+        "citizenship": "Child must be a citizen or meet immigration rules, such as being a lawful permanent resident.",
+        "other": [
+          "Each state sets its own income range, which can run from about 170 to 400 percent of the poverty level.",
+          "The child must be uninsured and live in the state.",
+          "Children in some public institutions or covered by certain state employee plans are generally excluded."
+        ]
+      },
+      "whatYouGet": "Health coverage for the child. Services depend on the state.",
+      "howToApply": [
+        {
+          "method": "online",
+          "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+          "note": "Apply with your state Medicaid or CHIP agency, or through the single application used by Medicaid, CHIP and the Marketplace."
+        }
+      ],
+      "documents": [
+        "Not on the pages we read."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "Not on the page we read. Contact the state CHIP or Medicaid agency.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "yes",
+        "how": "A parent or caretaker applies for the child."
+      },
+      "officialUrl": "https://www.medicaid.gov/chip/chip-eligibility-enrollment",
+      "sources": [
+        {
+          "url": "https://www.medicaid.gov/chip/chip-eligibility-enrollment",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Eligibility factors and law.",
+          "id": "e1"
+        },
+        {
+          "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "State agency list.",
+          "id": "e2"
+        }
+      ],
+      "unread": [
+        "documents",
+        "timeToDecide",
+        "appeal",
+        "representative"
+      ],
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-coc",
+      "name": "Continuum of Care (CoC) Program",
+      "category": "housing-energy",
+      "status": "active",
+      "agency": "Department of Housing and Urban Development (HUD)",
+      "authority": [
+        {
+          "cite": "McKinney-Vento Homeless Assistance Act, 42 U.S.C. 11381 et seq.; 24 CFR part 578",
+          "statedOnPage": true
+        }
+      ],
+      "runBy": "local",
+      "runByNote": "Local Continuums of Care plan and apply for HUD funds. Nonprofits, states and local governments run the projects.",
+      "whoItsFor": "People experiencing homelessness, including individuals, families, youth, and people fleeing domestic violence, dating violence, sexual assault or stalking.",
+      "eligibility": {
+        "incomeTest": "varies",
+        "assetTest": "varies",
+        "age": null,
+        "disability": null,
+        "citizenship": "Not stated on the page we read.",
+        "other": [
+          "Project rules differ. Most are open to people who are homeless."
+        ]
+      },
+      "whatYouGet": "Housing and services such as rapid re-housing, supportive housing and help to connect with other benefits.",
+      "howToApply": [
+        {
+          "method": "phone",
+          "url": "https://www.hud.gov/hud-partners/community-coc",
+          "note": "The page does not say how a person gets help. In most places you start with the local coordinated entry. Dial 211 or find your local CoC on HUD Exchange."
+        }
+      ],
+      "documents": [
+        "Set by the project."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "Not stated on the page we read.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "varies",
+        "how": "Set by the project."
+      },
+      "officialUrl": "https://www.hud.gov/hud-partners/community-coc",
+      "sources": [
+        {
+          "url": "https://www.hud.gov/hud-partners/community-coc",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "What the CoC Program funds and who it serves.",
+          "id": "e1"
+        }
+      ],
+      "unread": [
+        "timeToDecide",
+        "appeal",
+        "representative"
+      ],
+      "checked": "2026-12-05",
+      "note": "No federal application. This is funding to local providers."
+    },
+    {
+      "id": "us-csfp",
+      "name": "Commodity Supplemental Food Program (CSFP)",
+      "category": "food",
+      "status": "active",
+      "agency": "USDA Food and Nutrition Administration (FNA; pages moved from fns.usda.gov to fna.usda.gov)",
+      "authority": [
+        {
+          "cite": "Agriculture and Consumer Protection Act of 1973, sections 4(a) and 5; 7 CFR part 247",
+          "statedOnPage": true
+        }
+      ],
+      "runBy": "state",
+      "runByNote": "State agencies and tribal organizations run it. Local agencies decide eligibility and give out the food packages.",
+      "whoItsFor": "Older adults, 60 and over, with low income, in places where the program runs.",
+      "eligibility": {
+        "incomeTest": "poverty-percent",
+        "assetTest": "not-stated",
+        "age": "Age 60 or older.",
+        "disability": null,
+        "citizenship": "Not stated on the pages we read.",
+        "other": [
+          "Income must be at or below a set percent of the federal poverty guidelines. The two USDA pages we read give different percents (150 and 130), so check with the state agency.",
+          "The state may require a nutrition risk check.",
+          "It runs in parts of all 50 states, DC, Puerto Rico and some tribes, not everywhere in each state."
+        ]
+      },
+      "whatYouGet": "A monthly box of USDA foods, such as milk, cheese, juice, cereal, rice, pasta, peanut butter, beans and canned meat, fruit and vegetables.",
+      "howToApply": [
+        {
+          "method": "phone",
+          "url": "https://www.fna.usda.gov/csfp/applicant-recipient",
+          "note": "Contact your state distributing agency. USDA links to its program contacts list."
+        }
+      ],
+      "documents": [
+        "Not stated on the pages we read."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "Not on the pages we read. Ask the state agency.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "varies",
+        "how": "Set by the state or local agency."
+      },
+      "officialUrl": "https://www.fna.usda.gov/csfp/factsheet",
+      "sources": [
+        {
+          "url": "https://www.fna.usda.gov/csfp/factsheet",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Fact sheet. States 150 percent of poverty.",
+          "id": "e1"
+        },
+        {
+          "url": "https://www.fna.usda.gov/csfp/applicant-recipient",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Applicant page. States 130 percent of poverty.",
+          "id": "e2"
+        }
+      ],
+      "unread": [
+        "representative"
+      ],
+      "checked": "2026-12-05",
+      "note": "The two USDA pages disagree on the income percent. Treat the percent as unconfirmed."
+    },
+    {
+      "id": "us-ctc",
+      "name": "Child Tax Credit (CTC) and Credit for Other Dependents",
+      "category": "income",
+      "status": "active",
+      "agency": "Internal Revenue Service (IRS), Treasury",
+      "authority": [
+        {
+          "cite": "Internal Revenue Code section 24, 26 U.S.C. 24",
+          "statedOnPage": false
+        }
+      ],
+      "runBy": "federal",
+      "runByNote": "The IRS. You claim it when you file a federal tax return, using Schedule 8812.",
+      "whoItsFor": "Families who claim a child under 17, or another dependent, on their federal return.",
+      "eligibility": {
+        "incomeTest": "tax-return-income",
+        "assetTest": "no",
+        "age": "The child must be under 17 at year end.",
+        "disability": null,
+        "citizenship": "The child must be a citizen, national or resident alien. Taxpayers and the child need valid Social Security numbers.",
+        "other": [
+          "The child lived with you more than half the year and did not provide over half their own support.",
+          "The credit phases out above set income levels.",
+          "The refundable part, the Additional Child Tax Credit, depends on earned income."
+        ]
+      },
+      "whatYouGet": "A tax credit per child. Part can be refundable.",
+      "howToApply": [
+        {
+          "method": "online",
+          "url": "https://www.irs.gov/credits-deductions/individuals/child-tax-credit",
+          "note": "File Form 1040 with Schedule 8812. The IRS Interactive Tax Assistant checks eligibility."
+        }
+      ],
+      "documents": [
+        "Social Security numbers for you and each child."
+      ],
+      "timeToDecide": {
+        "text": "Refunds that include the Additional Child Tax Credit cannot be issued before mid-February.",
+        "basis": "published"
+      },
+      "appeal": {
+        "text": "Not on the page we read.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "yes",
+        "how": "A tax preparer or a person with power of attorney can file. Not stated on the page we read."
+      },
+      "officialUrl": "https://www.irs.gov/credits-deductions/individuals/child-tax-credit",
+      "sources": [
+        {
+          "url": "https://www.irs.gov/credits-deductions/individuals/child-tax-credit",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Eligibility, how to claim, refund timing.",
+          "id": "e1"
+        }
+      ],
+      "unread": [
+        "authority",
+        "appeal",
+        "representative"
+      ],
+      "checked": "2026-12-05",
+      "note": "Amounts and phase-outs change. The record does not repeat them."
+    },
+    {
+      "id": "us-eitc",
+      "name": "Earned Income Tax Credit (EITC)",
+      "category": "income",
+      "status": "active",
+      "agency": "Internal Revenue Service (IRS), Treasury",
+      "authority": [
+        {
+          "cite": "Internal Revenue Code section 32, 26 U.S.C. 32",
+          "statedOnPage": false
+        }
+      ],
+      "runBy": "federal",
+      "runByNote": "The IRS. You claim it when you file a federal tax return.",
+      "whoItsFor": "Workers with low to moderate earned income, with or without children.",
+      "eligibility": {
+        "incomeTest": "earned-income",
+        "assetTest": "investment-income-limit",
+        "age": "For the credit without a qualifying child, at least 25 and under 65 at year end.",
+        "disability": null,
+        "citizenship": "You must be a citizen or resident alien for the whole year, with a valid Social Security number.",
+        "other": [
+          "You need earned income and investment income under a limit.",
+          "You, a spouse and any child you claim need valid Social Security numbers.",
+          "Special rules apply to separated spouses, military, clergy and people with disabilities.",
+          "For tax years starting in 2026 you may need Schedule 3-A (Federal Public Benefit)."
+        ]
+      },
+      "whatYouGet": "A refundable tax credit, which can be paid as a refund even if you owe no tax.",
+      "howToApply": [
+        {
+          "method": "online",
+          "url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/who-qualifies-for-the-earned-income-tax-credit-eitc",
+          "note": "File a tax return. The IRS has the EITC Assistant and free filing options. VITA sites help for free."
+        }
+      ],
+      "documents": [
+        "Social Security cards or numbers for you, a spouse and each child."
+      ],
+      "timeToDecide": {
+        "text": "Refunds that include the EITC or the Additional Child Tax Credit cannot be issued before mid-February.",
+        "basis": "published"
+      },
+      "appeal": {
+        "text": "Use the IRS notice that comes with a letter. Not on the page we read.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "yes",
+        "how": "A tax preparer or a person with power of attorney can file your return. Not stated on the page we read."
+      },
+      "officialUrl": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/who-qualifies-for-the-earned-income-tax-credit-eitc",
+      "sources": [
+        {
+          "url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/who-qualifies-for-the-earned-income-tax-credit-eitc",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Who qualifies.",
+          "id": "e1"
+        },
+        {
+          "url": "https://www.irs.gov/credits-deductions/individuals/child-tax-credit",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Refund timing for EITC and ACTC.",
+          "id": "e2"
+        }
+      ],
+      "unread": [
+        "authority",
+        "appeal",
+        "representative"
+      ],
+      "checked": "2026-12-05",
+      "note": "The age rule: at least 25 and under 65 at year end for the childless credit."
+    },
+    {
+      "id": "us-esg",
+      "name": "Emergency Solutions Grants (ESG)",
+      "category": "housing-energy",
+      "status": "active",
+      "agency": "Department of Housing and Urban Development (HUD)",
+      "authority": [
+        {
+          "cite": "McKinney-Vento Homeless Assistance Act, 42 U.S.C. 11371 et seq.; 24 CFR part 576",
+          "statedOnPage": true
+        }
+      ],
+      "runBy": "mixed",
+      "runByNote": "HUD funds states and local governments, which fund local providers of shelter and housing help.",
+      "whoItsFor": "People who are homeless or at risk of homelessness.",
+      "eligibility": {
+        "incomeTest": "varies",
+        "assetTest": "varies",
+        "age": null,
+        "disability": null,
+        "citizenship": "Not stated on the page we read.",
+        "other": [
+          "Eligibility depends on being homeless or at risk. Some activities have income limits, and providers may add their own rules."
+        ]
+      },
+      "whatYouGet": "Street outreach, emergency shelter, help to prevent homelessness and rapid re-housing.",
+      "howToApply": [
+        {
+          "method": "phone",
+          "url": "https://www.hudexchange.info/homelessness-assistance/coc-esg-virtual-binders/esg-eligible-activities/overview/",
+          "note": "People reach ESG services through local shelters and the community's coordinated entry. The page does not describe intake. Dial 211 or contact the local Continuum of Care."
+        }
+      ],
+      "documents": [
+        "Proof of homelessness status is documented by the provider."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "Not stated on the page we read.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "varies",
+        "how": "Set by the provider."
+      },
+      "officialUrl": "https://www.hudexchange.info/homelessness-assistance/coc-esg-virtual-binders/esg-eligible-activities/overview/",
+      "sources": [
+        {
+          "url": "https://www.hudexchange.info/homelessness-assistance/coc-esg-virtual-binders/esg-eligible-activities/overview/",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "ESG activities and who is served.",
+          "id": "e1"
+        }
+      ],
+      "unread": [
+        "timeToDecide",
+        "appeal",
+        "representative"
+      ],
+      "checked": "2026-12-05",
+      "note": "No federal application. This is funding to local providers."
+    },
+    {
+      "id": "us-extra-help",
+      "name": "Extra Help (Part D Low-Income Subsidy)",
+      "category": "health",
+      "status": "active",
+      "agency": "Social Security Administration (SSA)",
+      "authority": [
+        {
+          "cite": "Social Security Act section 1860D-14, 42 U.S.C. 1395w-114",
+          "statedOnPage": false
+        }
+      ],
+      "runBy": "federal",
+      "runByNote": "Social Security takes the application and decides. Medicare Part D plans apply the help.",
+      "whoItsFor": "People with Medicare who have limited income and resources and need help with prescription drug costs.",
+      "eligibility": {
+        "incomeTest": "income-and-resources",
+        "assetTest": "yes",
+        "age": null,
+        "disability": null,
+        "citizenship": "Not stated on the page we read.",
+        "other": [
+          "Eligibility depends on income and resources. You can apply before or after you join a Part D plan.",
+          "People who qualify for a Medicare Savings Program also get Extra Help."
+        ]
+      },
+      "whatYouGet": "Lower or no cost for Part D deductibles, premiums and copayments.",
+      "howToApply": [
+        {
+          "method": "online",
+          "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+          "note": "Apply on the Social Security site."
+        },
+        {
+          "method": "phone",
+          "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+          "note": "Call Social Security to set up an appointment. A TTY line is listed on the page."
+        }
+      ],
+      "documents": [
+        "The page has a prepare list that did not load for us."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "Not on the page we read. Social Security gives appeal steps in the decision letter.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "yes",
+        "how": "Someone can help you apply with your permission. Not stated on the page we read."
+      },
+      "officialUrl": "https://www.ssa.gov/medicare/part-d-extra-help",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Apply online or by phone.",
+          "id": "e1"
+        },
+        {
+          "url": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Medicare Savings Programs also give Extra Help.",
+          "id": "e2"
+        }
+      ],
+      "unread": [
+        "authority",
+        "documents",
+        "appeal",
+        "representative"
+      ],
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-fema-ia",
+      "name": "FEMA Individual Assistance",
+      "category": "disaster",
+      "status": "active",
+      "agency": "Federal Emergency Management Agency (FEMA), DHS",
+      "authority": [
+        {
+          "cite": "Robert T. Stafford Disaster Relief and Emergency Assistance Act, 42 U.S.C. 5121 et seq.",
+          "statedOnPage": false
+        }
+      ],
+      "runBy": "federal",
+      "runByNote": "FEMA, for areas the President has declared a disaster area for individual assistance. States and local groups also help.",
+      "whoItsFor": "People whose primary home was damaged in a declared disaster, and who have needs that insurance does not cover.",
+      "eligibility": {
+        "incomeTest": "none-stated",
+        "assetTest": "no",
+        "age": null,
+        "disability": null,
+        "citizenship": "Not stated on the page we read.",
+        "other": [
+          "Help is open only in counties named in the disaster declaration.",
+          "File an insurance claim first. FEMA cannot pay for losses insurance covers.",
+          "A state damage survey does not replace registering with FEMA."
+        ]
+      },
+      "whatYouGet": "Money and services for housing and other disaster-related needs.",
+      "howToApply": [
+        {
+          "method": "online",
+          "url": "https://www.disasterassistance.gov",
+          "note": "Register on DisasterAssistance.gov or the FEMA App."
+        },
+        {
+          "method": "phone",
+          "url": "https://www.fema.gov/fact-sheet/how-register-individual-assistance",
+          "note": "Call the FEMA Helpline, or visit a Disaster Recovery Center. The number is on the page."
+        }
+      ],
+      "documents": [
+        "A description of the damage, contact information, the address at the time of the disaster, a Social Security number, insurance details, household income, and bank details for direct deposit if you want it."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "You can appeal a FEMA determination letter. A Disaster Recovery Center or the helpline can help.",
+        "url": "https://www.fema.gov/fact-sheet/how-register-individual-assistance"
+      },
+      "representative": {
+        "allowed": "unclear",
+        "how": "The page we read does not say whether someone can apply for another person."
+      },
+      "officialUrl": "https://www.fema.gov/fact-sheet/how-register-individual-assistance",
+      "sources": [
+        {
+          "url": "https://www.fema.gov/fact-sheet/how-register-individual-assistance",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "How to register, documents, appeal. The example text covers a past disaster, so deadlines on that page do not apply to a new one.",
+          "id": "e1"
+        },
+        {
+          "url": "https://www.disasterassistance.gov",
+          "method": "found",
+          "read": "2026-12-05",
+          "note": "Where to register.",
+          "id": "e2"
+        }
+      ],
+      "unread": [
+        "authority",
+        "timeToDecide"
+      ],
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-hcv",
+      "name": "Housing Choice Voucher (Section 8)",
+      "category": "housing-energy",
+      "status": "active",
+      "agency": "Department of Housing and Urban Development (HUD)",
+      "authority": [
+        {
+          "cite": "Section 8 of the United States Housing Act of 1937, 42 U.S.C. 1437f",
+          "statedOnPage": false
+        }
+      ],
+      "runBy": "local",
+      "runByNote": "Local public housing agencies (about 2,000) run it with HUD funds. You apply to the agency, not HUD.",
+      "whoItsFor": "Households with low income, usually very low or extremely low for the area.",
+      "eligibility": {
+        "incomeTest": "hud-area-limits",
+        "assetTest": "no",
+        "age": null,
+        "disability": null,
+        "citizenship": "A U.S. citizen or an eligible non-citizen. The head of household needs a valid Social Security number.",
+        "other": [
+          "Income and household size are compared with HUD limits for the area.",
+          "Certain criminal histories can disqualify an applicant.",
+          "Waiting lists are often long and may be closed. Preferences, such as for veterans or people with disabilities, set your place."
+        ]
+      },
+      "whatYouGet": "A subsidy paid to your landlord for part of the rent. You pay about 30 percent of adjusted income, sometimes up to 40. The voucher can move with you.",
+      "howToApply": [
+        {
+          "method": "in-person",
+          "url": "https://www.hud.gov/helping-americans/housing-choice-vouchers-tenants",
+          "note": "Contact your local housing agency, found through HUD's directory. You can apply to several."
+        }
+      ],
+      "documents": [
+        "Income records, bank information, proof of other benefits, citizenship proof and Social Security cards."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "Not stated on the page we read. The agency's notice explains how to ask for an informal review or hearing.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "varies",
+        "how": "Set by the agency. Reasonable accommodations exist for people with disabilities."
+      },
+      "officialUrl": "https://www.hud.gov/helping-americans/housing-choice-vouchers-tenants",
+      "sources": [
+        {
+          "url": "https://www.hud.gov/helping-americans/housing-choice-vouchers-tenants",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Who runs it, eligibility, how to apply, waiting list.",
+          "id": "e1"
+        }
+      ],
+      "unread": [
+        "authority",
+        "timeToDecide",
+        "appeal",
+        "representative"
+      ],
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-hud-vash",
+      "name": "HUD-VA Supportive Housing (HUD-VASH)",
+      "category": "housing-energy",
+      "status": "active",
+      "agency": "Department of Housing and Urban Development (HUD)",
+      "authority": [
+        {
+          "cite": "Section 8(o)(19) of the United States Housing Act of 1937, 42 U.S.C. 1437f(o)(19)",
+          "statedOnPage": false
+        }
+      ],
+      "runBy": "local",
+      "runByNote": "Housing agencies run the vouchers. VA medical centers and clinics provide case management.",
+      "whoItsFor": "Veterans experiencing homelessness who need ongoing case management.",
+      "eligibility": {
+        "incomeTest": "none-stated",
+        "assetTest": "no",
+        "age": null,
+        "disability": null,
+        "citizenship": "Not stated on the pages we read.",
+        "other": [
+          "The page does not list detailed eligibility. VA staff decide.",
+          "A tribal version, Tribal HUD-VASH, serves American Indian and Alaska Native Veterans."
+        ]
+      },
+      "whatYouGet": "A housing voucher plus VA case management, health care connections and support to stay housed.",
+      "howToApply": [
+        {
+          "method": "phone",
+          "url": "https://department.va.gov/homeless/hud-vash/",
+          "note": "There is no formal application. A Veteran can call the National Call Center for Homeless Veterans, or contact a VA medical center. The number is on the VA page."
+        }
+      ],
+      "documents": [
+        "None stated."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "Not stated on the pages we read.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "unclear",
+        "how": "Referrals come through VA or a community provider. Not stated on the pages we read."
+      },
+      "officialUrl": "https://department.va.gov/homeless/hud-vash/",
+      "sources": [
+        {
+          "url": "https://department.va.gov/homeless/hud-vash/",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "VA page: eligibility summary, how to be referred.",
+          "id": "e1"
+        },
+        {
+          "url": "https://www.hud.gov/helping-americans/housing-choice-vouchers-homeless-veterans",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "HUD page: who runs it.",
+          "id": "e2"
+        }
+      ],
+      "unread": [
+        "authority",
+        "timeToDecide",
+        "appeal"
+      ],
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-lifeline",
+      "name": "Lifeline (phone and internet discount)",
+      "category": "connectivity",
+      "status": "active",
+      "agency": "Federal Communications Commission (FCC)",
+      "authority": [
+        {
+          "cite": "Communications Act section 254, 47 U.S.C. 254; 47 CFR part 54, subpart E",
+          "statedOnPage": false
+        }
+      ],
+      "runBy": "mixed",
+      "runByNote": "The FCC runs it. USAC, a nonprofit, runs the National Verifier. Phone and internet companies supply the service and the discount.",
+      "whoItsFor": "People with low income or who get certain benefits.",
+      "eligibility": {
+        "incomeTest": "poverty-percent-or-program",
+        "assetTest": "no",
+        "age": null,
+        "disability": null,
+        "citizenship": "Not stated on the page we read.",
+        "other": [
+          "Income at or below 135 percent of the poverty guidelines, or getting a qualifying benefit. The page names SNAP, Medicaid, federal public housing assistance, SSI and the Veterans and Survivors Pension, and some tribal programs.",
+          "One Lifeline benefit per household.",
+          "Eligibility is checked in a database or with documents, and re-checked every year."
+        ]
+      },
+      "whatYouGet": "A monthly discount on phone, internet or a bundle. A larger discount applies on tribal lands. You cannot get it on both a wireline and a wireless service.",
+      "howToApply": [
+        {
+          "method": "online",
+          "url": "https://www.usac.org/lifeline/get-started/",
+          "note": "Apply through the National Verifier, then sign up with a participating company."
+        },
+        {
+          "method": "phone",
+          "url": "https://www.fcc.gov/lifeline-consumers",
+          "note": "Call the Lifeline Support Center for help or a mailed application. The number is on the FCC page."
+        }
+      ],
+      "documents": [
+        "Not described in detail on the pages we read."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "Not on the pages we read.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "unclear",
+        "how": "Not stated on the pages we read."
+      },
+      "officialUrl": "https://www.fcc.gov/lifeline-consumers",
+      "sources": [
+        {
+          "url": "https://www.fcc.gov/lifeline-consumers",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "FCC consumer page (last updated 2020; benefit amounts may have changed).",
+          "id": "e1"
+        },
+        {
+          "url": "https://www.usac.org/lifeline/get-started/",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "USAC overview: apply, recertify.",
+          "id": "e2"
+        }
+      ],
+      "unread": [
+        "authority",
+        "documents",
+        "timeToDecide",
+        "appeal"
+      ],
+      "checked": "2026-12-05",
+      "note": "The FCC consumer page we read dates from 2020. Check the current discount."
+    },
+    {
+      "id": "us-liheap",
+      "name": "Low Income Home Energy Assistance Program (LIHEAP)",
+      "category": "housing-energy",
+      "status": "active",
+      "agency": "Administration for Children and Families (ACF), HHS",
+      "authority": [
+        {
+          "cite": "Low-Income Home Energy Assistance Act of 1981, 42 U.S.C. 8621 et seq.",
+          "statedOnPage": false
+        }
+      ],
+      "runBy": "state",
+      "runByNote": "ACF funds states, territories and tribes. They run their own programs through local offices.",
+      "whoItsFor": "Households with low income that need help paying to heat or cool their home. Renters can qualify.",
+      "eligibility": {
+        "incomeTest": "varies-by-state",
+        "assetTest": "varies",
+        "age": null,
+        "disability": null,
+        "citizenship": "Varies by grantee.",
+        "other": [
+          "Each grantee sets income limits by household size.",
+          "Some grantees treat people who get SNAP, TANF, SSI or certain veterans benefits as already eligible.",
+          "Funds are limited, so qualifying does not guarantee help."
+        ]
+      },
+      "whatYouGet": "Help with heating or cooling bills, crisis help such as a shutoff notice, and in some places weatherization.",
+      "howToApply": [
+        {
+          "method": "in-person",
+          "url": "https://acf.gov/ocs/faq/liheap-faqs-consumers",
+          "note": "Contact your local LIHEAP office. Some states take online applications; the LIHEAP Clearinghouse lists them. The federal government does not take applications."
+        },
+        {
+          "method": "phone",
+          "url": "https://acf.gov/ocs/faq/liheap-faqs-consumers",
+          "note": "The National Energy Assistance Referral Hotline can point you to local help. The number is on the ACF page."
+        }
+      ],
+      "documents": [
+        "Set by the grantee. Often proof of income, a bill and identity."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "You can appeal a local office decision. The denial notice should explain how. If it does not, contact the state LIHEAP office, then the federal office.",
+        "url": "https://acf.gov/ocs/faq/liheap-faqs-consumers"
+      },
+      "representative": {
+        "allowed": "varies",
+        "how": "Set by the local office. Not stated on the page we read."
+      },
+      "officialUrl": "https://acf.gov/ocs/faq/liheap-faqs-consumers",
+      "sources": [
+        {
+          "url": "https://acf.gov/ocs/faq/liheap-faqs-consumers",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Consumer FAQ.",
+          "id": "e1"
+        },
+        {
+          "url": "https://acf.gov/ocs/programs-services/liheap",
+          "method": "found",
+          "read": "2026-12-05",
+          "note": "Program page.",
+          "id": "e2"
+        }
+      ],
+      "unread": [
+        "authority",
+        "documents",
+        "timeToDecide",
+        "representative"
+      ],
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-lsc",
+      "name": "Legal Services Corporation (LSC) funded legal aid",
+      "category": "legal-tax",
+      "status": "active",
+      "agency": "Legal Services Corporation (LSC)",
+      "authority": [
+        {
+          "cite": "Legal Services Corporation Act, 42 U.S.C. 2996 et seq.",
+          "statedOnPage": false
+        }
+      ],
+      "runBy": "local",
+      "runByNote": "LSC is a federal grant-maker. Local nonprofit legal aid organizations it funds take cases.",
+      "whoItsFor": "People with low income who have a civil legal problem, such as eviction, family safety, veterans benefits or access to public benefits.",
+      "eligibility": {
+        "incomeTest": "local-program-rules",
+        "assetTest": "varies",
+        "age": null,
+        "disability": null,
+        "citizenship": "Not stated on the page we read.",
+        "other": [
+          "The page does not give income limits. Local programs set intake rules."
+        ]
+      },
+      "whatYouGet": "Free civil legal help from a local legal aid program. It does not cover criminal defense.",
+      "howToApply": [
+        {
+          "method": "online",
+          "url": "https://www.lsc.gov/about-lsc/what-civil-legal-aid",
+          "note": "Use LSC's Find Legal Help page to find a funded program near you."
+        }
+      ],
+      "documents": [
+        "Set by the program."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "Not applicable.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "unclear",
+        "how": "Set by the program."
+      },
+      "officialUrl": "https://www.lsc.gov/about-lsc/what-civil-legal-aid",
+      "sources": [
+        {
+          "url": "https://www.lsc.gov/about-lsc/what-civil-legal-aid",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "What LSC is and what its programs handle.",
+          "id": "e1"
+        }
+      ],
+      "unread": [
+        "authority",
+        "documents",
+        "timeToDecide"
+      ],
+      "checked": "2026-12-05",
+      "note": "LSC is a private nonprofit created by Congress, so its pages are link only: facts and a link."
+    },
+    {
+      "id": "us-medicaid",
+      "name": "Medicaid",
+      "category": "health",
+      "status": "active",
+      "agency": "Centers for Medicare & Medicaid Services (CMS), HHS",
+      "authority": [
+        {
+          "cite": "Title XIX of the Social Security Act, 42 U.S.C. 1396 et seq.",
+          "statedOnPage": false
+        }
+      ],
+      "runBy": "state",
+      "runByNote": "A joint federal and state program. Each state runs its own program and sets many rules within federal law.",
+      "whoItsFor": "People with low income, including children, pregnant people, parents, many adults, older adults and people with disabilities, depending on the state.",
+      "eligibility": {
+        "incomeTest": "magi-or-ssi-rules",
+        "assetTest": "varies",
+        "age": "Some groups depend on age, such as 65 and older.",
+        "disability": "Some groups depend on disability or blindness; they usually follow SSI income rules.",
+        "citizenship": "Generally citizens and certain qualified non-citizens, such as lawful permanent residents. You must live in the state where you apply.",
+        "other": [
+          "Most children, pregnant people, parents and adults use modified adjusted gross income (MAGI). MAGI has no asset test.",
+          "In states that expanded Medicaid, adults under 65 qualify with income up to 133 percent of the poverty level.",
+          "Required groups include people who get SSI."
+        ]
+      },
+      "whatYouGet": "Health coverage. The services depend on the state. Coverage can start on the application date or the first of that month, and can reach back up to three months.",
+      "howToApply": [
+        {
+          "method": "online",
+          "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+          "note": "Apply with your state Medicaid agency. The page lists each state's agency, apply link and phone. You can also use one application through HealthCare.gov."
+        },
+        {
+          "method": "phone",
+          "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+          "note": "Each state lists its own phone line."
+        }
+      ],
+      "documents": [
+        "Not on the pages we read. States usually ask for identity, residence, income and immigration status."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "You can ask for a fair hearing if you are denied, think the state's action was wrong, or think it did not act promptly.",
+        "url": "https://www.medicaid.gov/medicaid/eligibility-policy"
+      },
+      "representative": {
+        "allowed": "yes",
+        "how": "An authorized representative can apply and act for you. States have their own form. Not stated on the pages we read."
+      },
+      "officialUrl": "https://www.medicaid.gov/medicaid/eligibility-policy",
+      "sources": [
+        {
+          "url": "https://www.medicaid.gov/medicaid/eligibility-policy",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Who is covered, MAGI, citizenship, fair hearing.",
+          "id": "e1"
+        },
+        {
+          "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "How to apply; state list.",
+          "id": "e2"
+        }
+      ],
+      "unread": [
+        "authority",
+        "documents",
+        "timeToDecide",
+        "representative"
+      ],
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-medicaid-hcbs",
+      "name": "Medicaid home and community-based services (HCBS) waivers",
+      "category": "older-adults",
+      "status": "active",
+      "agency": "Centers for Medicare & Medicaid Services (CMS), HHS",
+      "authority": [
+        {
+          "cite": "Social Security Act section 1915(c), 42 U.S.C. 1396n(c)",
+          "statedOnPage": true
+        }
+      ],
+      "runBy": "state",
+      "runByNote": "States design and run their own waivers within federal rules. About 257 are active.",
+      "whoItsFor": "People who need long-term care and would otherwise need an institution, in a group the state picks, such as older adults, children, people with intellectual or developmental disabilities, or people with certain conditions.",
+      "eligibility": {
+        "incomeTest": "varies-by-state",
+        "assetTest": "varies",
+        "age": "Set by the waiver.",
+        "disability": "Needs the level of care the state requires for an institution.",
+        "citizenship": "Medicaid rules apply.",
+        "other": [
+          "States choose the target group and can cap how many people are served, so there can be waiting lists."
+        ]
+      },
+      "whatYouGet": "Long-term care at home or in the community, such as personal care, respite and home changes. The services depend on the waiver.",
+      "howToApply": [
+        {
+          "method": "phone",
+          "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+          "note": "Ask your state Medicaid agency or Area Agency on Aging about waivers. The CMS page does not describe how to enroll."
+        }
+      ],
+      "documents": [
+        "Set by the state."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "Medicaid fair hearing rights apply. Not stated on the HCBS page.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "varies",
+        "how": "Set by the state."
+      },
+      "officialUrl": "https://www.medicaid.gov/medicaid/home-community-based-services/home-community-based-services-authorities/home-community-based-services-1915c",
+      "sources": [
+        {
+          "url": "https://www.medicaid.gov/medicaid/home-community-based-services/home-community-based-services-authorities/home-community-based-services-1915c",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "What 1915(c) waivers are.",
+          "id": "e1"
+        }
+      ],
+      "unread": [
+        "documents",
+        "timeToDecide",
+        "appeal",
+        "representative"
+      ],
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-medicare-a",
+      "name": "Medicare Part A (Hospital Insurance)",
+      "category": "health",
+      "status": "active",
+      "agency": "Centers for Medicare & Medicaid Services (CMS), HHS",
+      "authority": [
+        {
+          "cite": "Title XVIII of the Social Security Act, 42 U.S.C. 1395 et seq.",
+          "statedOnPage": false
+        }
+      ],
+      "runBy": "federal",
+      "runByNote": "CMS runs Medicare. Social Security takes most sign-ups. Private insurers run Part D plans under Medicare rules.",
+      "whoItsFor": "People 65 and older, and some people under 65 with certain disabilities or conditions.",
+      "eligibility": {
+        "incomeTest": "none",
+        "assetTest": "no",
+        "age": "65 or older, or a qualifying disability or condition.",
+        "disability": "Under 65 with some disabilities, after getting Social Security disability benefits for 24 months, or with ALS or end-stage renal disease.",
+        "citizenship": "Not stated on the pages we read.",
+        "other": [
+          "Medicare has no income or asset test for these parts. Help with costs is a separate program (Extra Help and the Medicare Savings Programs)."
+        ]
+      },
+      "whatYouGet": "Helps cover inpatient hospital stays, skilled nursing facility care, hospice and home health care.",
+      "howToApply": [
+        {
+          "method": "online",
+          "url": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/how-do-i-sign-up-for-medicare",
+          "note": "Many people are enrolled automatically and get a card in the mail. Others sign up online with a my Social Security account."
+        },
+        {
+          "method": "phone",
+          "url": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/how-do-i-sign-up-for-medicare",
+          "note": "Call Social Security or visit a local Social Security office. Railroad workers use the Railroad Retirement Board."
+        }
+      ],
+      "documents": [
+        "The sign-up page does not list documents."
+      ],
+      "timeToDecide": {
+        "text": "After you sign up, the welcome package and card arrive in about 2 weeks.",
+        "basis": "published"
+      },
+      "appeal": {
+        "text": "Not on the pages we read. Medicare and Social Security each have appeal steps; ask when you get a decision letter.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "yes",
+        "how": "A person you appoint can help you sign up or deal with Social Security. Not stated on the pages we read."
+      },
+      "officialUrl": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
+      "sources": [
+        {
+          "url": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "What each part covers.",
+          "id": "e1"
+        },
+        {
+          "url": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/how-do-i-sign-up-for-medicare",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Enrolling, timing, penalties.",
+          "id": "e2"
+        }
+      ],
+      "unread": [
+        "authority",
+        "representative",
+        "appeal"
+      ],
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-medicare-b",
+      "name": "Medicare Part B (Medical Insurance)",
+      "category": "health",
+      "status": "active",
+      "agency": "Centers for Medicare & Medicaid Services (CMS), HHS",
+      "authority": [
+        {
+          "cite": "Title XVIII of the Social Security Act, 42 U.S.C. 1395 et seq.",
+          "statedOnPage": false
+        }
+      ],
+      "runBy": "federal",
+      "runByNote": "CMS runs Medicare. Social Security takes most sign-ups. Private insurers run Part D plans under Medicare rules.",
+      "whoItsFor": "People 65 and older, and some people under 65 with certain disabilities or conditions.",
+      "eligibility": {
+        "incomeTest": "premium-based",
+        "assetTest": "no",
+        "age": "65 or older, or a qualifying disability or condition.",
+        "disability": "Under 65 with some disabilities, after getting Social Security disability benefits for 24 months, or with ALS or end-stage renal disease.",
+        "citizenship": "Not stated on the pages we read.",
+        "other": [
+          "Medicare has no income or asset test for these parts. Help with costs is a separate program (Extra Help and the Medicare Savings Programs)."
+        ]
+      },
+      "whatYouGet": "Covers doctor and other provider services, outpatient care, home health care, medical equipment and many preventive services.",
+      "howToApply": [
+        {
+          "method": "online",
+          "url": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/how-do-i-sign-up-for-medicare",
+          "note": "Many people are enrolled automatically and get a card in the mail. Others sign up online with a my Social Security account."
+        },
+        {
+          "method": "phone",
+          "url": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/how-do-i-sign-up-for-medicare",
+          "note": "Call Social Security or visit a local Social Security office. Railroad workers use the Railroad Retirement Board."
+        }
+      ],
+      "documents": [
+        "The sign-up page does not list documents."
+      ],
+      "timeToDecide": {
+        "text": "After you sign up, the welcome package and card arrive in about 2 weeks.",
+        "basis": "published"
+      },
+      "appeal": {
+        "text": "Not on the pages we read. Medicare and Social Security each have appeal steps; ask when you get a decision letter.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "yes",
+        "how": "A person you appoint can help you sign up or deal with Social Security. Not stated on the pages we read."
+      },
+      "officialUrl": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
+      "sources": [
+        {
+          "url": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "What each part covers.",
+          "id": "e1"
+        },
+        {
+          "url": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/how-do-i-sign-up-for-medicare",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Enrolling, timing, penalties.",
+          "id": "e2"
+        }
+      ],
+      "unread": [
+        "authority",
+        "representative",
+        "appeal"
+      ],
+      "checked": "2026-12-05",
+      "note": "Part B has set sign-up windows and a late penalty. Check the dates on the sign-up page."
+    },
+    {
+      "id": "us-medicare-d",
+      "name": "Medicare Part D (Prescription drug coverage)",
+      "category": "health",
+      "status": "active",
+      "agency": "Centers for Medicare & Medicaid Services (CMS), HHS",
+      "authority": [
+        {
+          "cite": "Title XVIII of the Social Security Act, 42 U.S.C. 1395 et seq.",
+          "statedOnPage": false
+        }
+      ],
+      "runBy": "federal",
+      "runByNote": "CMS runs Medicare. Social Security takes most sign-ups. Private insurers run Part D plans under Medicare rules.",
+      "whoItsFor": "People 65 and older, and some people under 65 with certain disabilities or conditions.",
+      "eligibility": {
+        "incomeTest": "premium-based",
+        "assetTest": "no",
+        "age": "65 or older, or a qualifying disability or condition.",
+        "disability": "Under 65 with some disabilities, after getting Social Security disability benefits for 24 months, or with ALS or end-stage renal disease.",
+        "citizenship": "Not stated on the pages we read.",
+        "other": [
+          "Medicare has no income or asset test for these parts. Help with costs is a separate program (Extra Help and the Medicare Savings Programs)."
+        ]
+      },
+      "whatYouGet": "Helps pay for prescription drugs, through a stand-alone drug plan or a Medicare Advantage plan from a private insurer.",
+      "howToApply": [
+        {
+          "method": "online",
+          "url": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/how-do-i-sign-up-for-medicare",
+          "note": "Many people are enrolled automatically and get a card in the mail. Others sign up online with a my Social Security account."
+        },
+        {
+          "method": "phone",
+          "url": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/how-do-i-sign-up-for-medicare",
+          "note": "Call Social Security or visit a local Social Security office. Railroad workers use the Railroad Retirement Board."
+        }
+      ],
+      "documents": [
+        "The sign-up page does not list documents."
+      ],
+      "timeToDecide": {
+        "text": "After you sign up, the welcome package and card arrive in about 2 weeks.",
+        "basis": "published"
+      },
+      "appeal": {
+        "text": "Not on the pages we read. Medicare and Social Security each have appeal steps; ask when you get a decision letter.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "yes",
+        "how": "A person you appoint can help you sign up or deal with Social Security. Not stated on the pages we read."
+      },
+      "officialUrl": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
+      "sources": [
+        {
+          "url": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "What each part covers.",
+          "id": "e1"
+        },
+        {
+          "url": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/how-do-i-sign-up-for-medicare",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Enrolling, timing, penalties.",
+          "id": "e2"
+        }
+      ],
+      "unread": [
+        "authority",
+        "representative",
+        "appeal"
+      ],
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-msp",
+      "name": "Medicare Savings Programs (QMB, SLMB, QI, QDWI)",
+      "category": "health",
+      "status": "active",
+      "agency": "Centers for Medicare & Medicaid Services (CMS), HHS",
+      "authority": [
+        {
+          "cite": "Social Security Act section 1902(a)(10)(E), 42 U.S.C. 1396a(a)(10)(E)",
+          "statedOnPage": false
+        }
+      ],
+      "runBy": "state",
+      "runByNote": "Each state runs its program through its Medicaid agency and decides which program, if any, a person may qualify for.",
+      "whoItsFor": "People with Medicare who have limited income and resources and need help paying Medicare costs.",
+      "eligibility": {
+        "incomeTest": "income-and-resources",
+        "assetTest": "yes",
+        "age": null,
+        "disability": "QDWI is for working people with a disability who lost premium-free Part A.",
+        "citizenship": "Not stated on the page we read.",
+        "other": [
+          "Income and resources must fall below limits set each year. States count them differently and may go above the federal limits.",
+          "QMB can pay Part A and B premiums and cost sharing. SLMB and QI pay Part B premiums. QDWI pays Part A premiums.",
+          "QI is first come, first served and needs a new application every year."
+        ]
+      },
+      "whatYouGet": "Help paying Medicare premiums and, for QMB, deductibles and copays. Also Extra Help with drug costs.",
+      "howToApply": [
+        {
+          "method": "in-person",
+          "url": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs",
+          "note": "Contact your state Medicaid office. The page says to apply even if you think you may not qualify."
+        }
+      ],
+      "documents": [
+        "Not on the page we read."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "As a Medicaid-run program, a fair hearing is available. Not stated on the page we read.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "yes",
+        "how": "Same as Medicaid: an authorized representative can help in most states."
+      },
+      "officialUrl": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs",
+      "sources": [
+        {
+          "url": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Programs, who runs them, how to apply.",
+          "id": "e1"
+        }
+      ],
+      "unread": [
+        "authority",
+        "documents",
+        "appeal",
+        "representative"
+      ],
+      "checked": "2026-12-05",
+      "note": "Dollar limits change every year, so this record does not repeat them. See the Medicare page."
+    },
+    {
+      "id": "us-nslp",
+      "name": "National School Lunch Program (NSLP)",
+      "category": "food",
+      "status": "active",
+      "agency": "USDA Food and Nutrition Administration (FNA; pages moved from fns.usda.gov to fna.usda.gov)",
+      "authority": [
+        {
+          "cite": "Richard B. Russell National School Lunch Act, 42 U.S.C. 1751 et seq.",
+          "statedOnPage": true
+        }
+      ],
+      "runBy": "state",
+      "runByNote": "State agencies oversee it. Local school food authorities run lunches in schools.",
+      "whoItsFor": "Children at participating public and nonprofit private schools and residential child care institutions. Free or reduced-price lunch depends on household income.",
+      "eligibility": {
+        "incomeTest": "poverty-percent-or-categorical",
+        "assetTest": "no",
+        "age": "School-age children at participating schools.",
+        "disability": null,
+        "citizenship": "No citizenship test for the child.",
+        "other": [
+          "Free and reduced-price meals depend on household income or on getting certain benefits.",
+          "Some schools serve every student free under a community eligibility option."
+        ]
+      },
+      "whatYouGet": "Low-cost or free lunches on school days.",
+      "howToApply": [
+        {
+          "method": "in-person",
+          "url": null,
+          "note": "Fill in the household application from your child's school or district. Some children are certified without an application because the household gets other benefits."
+        }
+      ],
+      "documents": [
+        "Household size and income, or a benefit case number, on the school's application."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "Not on the page we read. A household can ask the school district about its hearing process when an application is denied.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "yes",
+        "how": "A parent or guardian signs the household application."
+      },
+      "officialUrl": "https://www.fna.usda.gov/nslp/national-school-lunch-program-nslp",
+      "sources": [
+        {
+          "url": "https://www.fna.usda.gov/nslp/national-school-lunch-program-nslp",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Overview; names the Richard B. Russell National School Lunch Act.",
+          "id": "e1"
+        }
+      ],
+      "unread": [
+        "eligibility",
+        "documents",
+        "appeal",
+        "representative",
+        "howToApply"
+      ],
+      "checked": "2026-12-05",
+      "note": "The USDA page did not list eligibility or application steps. The eligibility and apply fields come from general knowledge of the program and need a read of the school meals eligibility page."
+    },
+    {
+      "id": "us-oaa-aaa",
+      "name": "Older Americans Act services through Area Agencies on Aging (home-delivered meals, caregiver support)",
+      "category": "older-adults",
+      "status": "active",
+      "agency": "Administration for Community Living (ACL), HHS",
+      "authority": [
+        {
+          "cite": "Older Americans Act of 1965, 42 U.S.C. 3001 et seq.",
+          "statedOnPage": true
+        }
+      ],
+      "runBy": "local",
+      "runByNote": "ACL funds State Units on Aging. They fund Area Agencies on Aging (AAAs), run by counties, regional councils and nonprofits, which deliver services or contract with providers.",
+      "whoItsFor": "Older adults, and the family caregivers who help them. Priority goes to older people with the greatest social need.",
+      "eligibility": {
+        "incomeTest": "none-stated",
+        "assetTest": "no",
+        "age": "Funding is based on people 60 and older; the pages we read do not state an age rule for each service.",
+        "disability": null,
+        "citizenship": "Not stated on the pages we read.",
+        "other": [
+          "The pages we read do not describe an income test. States must put older people with the greatest social need first.",
+          "Home-delivered meals, nutrition counseling and the National Family Caregiver Support Program (information, training, support groups, respite and supplemental services) are among the services."
+        ]
+      },
+      "whatYouGet": "Meals brought to the home or picked up, caregiver information and training, respite care, and help finding other services.",
+      "howToApply": [
+        {
+          "method": "phone",
+          "url": "https://acl.gov/programs/aging-and-disability-networks/area-agencies-aging",
+          "note": "Use the Eldercare Locator at eldercare.acl.gov to find your Area Agency on Aging. The ACL page lists a toll-free number."
+        }
+      ],
+      "documents": [
+        "Not stated on the pages we read."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "Not stated on the pages we read.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "yes",
+        "how": "A family member or caregiver can contact the AAA for an older person. The caregiver program serves the caregiver directly."
+      },
+      "officialUrl": "https://acl.gov/programs/aging-and-disability-networks/area-agencies-aging",
+      "sources": [
+        {
+          "url": "https://acl.gov/programs/aging-and-disability-networks/area-agencies-aging",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "What AAAs are and how to find one.",
+          "id": "e1"
+        },
+        {
+          "url": "https://acl.gov/sites/default/files/nutrition/OAA.Guide-Accessible.pdf",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Guide to the Act: meals, caregiver program, who runs it.",
+          "id": "e2"
+        }
+      ],
+      "unread": [
+        "documents",
+        "timeToDecide",
+        "appeal"
+      ],
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-pace",
+      "name": "Program of All-Inclusive Care for the Elderly (PACE)",
+      "category": "older-adults",
+      "status": "active",
+      "agency": "Centers for Medicare & Medicaid Services (CMS), HHS",
+      "authority": [
+        {
+          "cite": "Social Security Act sections 1894 and 1934, 42 U.S.C. 1395eee and 1396u-4",
+          "statedOnPage": false
+        }
+      ],
+      "runBy": "mixed",
+      "runByNote": "PACE organizations deliver care. CMS and the state administer the program. Only some states offer it.",
+      "whoItsFor": "Older adults who need nursing home level care but can live safely in the community.",
+      "eligibility": {
+        "incomeTest": "none-for-pace-itself",
+        "assetTest": "no",
+        "age": "55 or older.",
+        "disability": "Need nursing home level care, as certified by the state.",
+        "citizenship": "Not stated on the pages we read.",
+        "other": [
+          "You must live in a PACE organization's service area.",
+          "PACE is offered only in some states under Medicaid.",
+          "If you join PACE, it becomes your source of Medicare and Medicaid benefits."
+        ]
+      },
+      "whatYouGet": "All care and services your PACE team approves, in one program, to help you stay at home.",
+      "howToApply": [
+        {
+          "method": "phone",
+          "url": "https://www.medicare.gov/health-drug-plans/health-plans/your-coverage-options/other-medicare-health-plans/PACE",
+          "note": "Use Medicare's plan finder to search for PACE in your area, or call your state Medicaid office."
+        }
+      ],
+      "documents": [
+        "Not stated on the pages we read."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "Not stated on the pages we read. CMS publishes a rights notice for participants.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "varies",
+        "how": "Set by the PACE organization."
+      },
+      "officialUrl": "https://www.medicaid.gov/medicaid/long-term-services-supports/program-of-all-inclusive-care-for-elderly",
+      "sources": [
+        {
+          "url": "https://www.medicaid.gov/medicaid/long-term-services-supports/program-of-all-inclusive-care-for-elderly",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Who it serves.",
+          "id": "e1"
+        },
+        {
+          "url": "https://www.medicare.gov/health-drug-plans/health-plans/your-coverage-options/other-medicare-health-plans/PACE",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "How to join, costs.",
+          "id": "e2"
+        }
+      ],
+      "unread": [
+        "authority",
+        "documents",
+        "timeToDecide",
+        "appeal",
+        "representative"
+      ],
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-public-housing",
+      "name": "Public housing",
+      "category": "housing-energy",
+      "status": "active",
+      "agency": "Department of Housing and Urban Development (HUD)",
+      "authority": [
+        {
+          "cite": "United States Housing Act of 1937, 42 U.S.C. 1437 et seq.",
+          "statedOnPage": false
+        }
+      ],
+      "runBy": "local",
+      "runByNote": "Local housing agencies (about 3,300) own and manage it. HUD funds them.",
+      "whoItsFor": "Households with low income, including older adults, people with disabilities and families.",
+      "eligibility": {
+        "incomeTest": "hud-area-limits",
+        "assetTest": "no",
+        "age": "Elderly status can matter.",
+        "disability": "Disability status can matter.",
+        "citizenship": "U.S. citizen or eligible immigration status.",
+        "other": [
+          "Gross income is compared with HUD limits for your county or metro area.",
+          "Agencies can deny applicants whose past behavior could harm other residents or the property."
+        ]
+      },
+      "whatYouGet": "A rental home under a lease with the housing agency. Rent is based on income.",
+      "howToApply": [
+        {
+          "method": "in-person",
+          "url": "https://www.hud.gov/helping-americans/public-housing",
+          "note": "Contact your local housing agency, or the HUD field office if you cannot reach it. The application is written. If you are found eligible you go on a waiting list."
+        }
+      ],
+      "documents": [
+        "Birth certificates or tax returns, a signed release so the agency can verify information."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "If found ineligible, the agency must explain why and you can request an informal hearing.",
+        "url": "https://www.hud.gov/helping-americans/public-housing"
+      },
+      "representative": {
+        "allowed": "varies",
+        "how": "Set by the agency."
+      },
+      "officialUrl": "https://www.hud.gov/helping-americans/public-housing",
+      "sources": [
+        {
+          "url": "https://www.hud.gov/helping-americans/public-housing",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Who runs it, eligibility, how to apply, appeal.",
+          "id": "e1"
+        }
+      ],
+      "unread": [
+        "authority",
+        "timeToDecide",
+        "representative"
+      ],
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-sbp",
+      "name": "School Breakfast Program (SBP)",
+      "category": "food",
+      "status": "active",
+      "agency": "USDA Food and Nutrition Administration (FNA; pages moved from fns.usda.gov to fna.usda.gov)",
+      "authority": [
+        {
+          "cite": "Child Nutrition Act of 1966, section 4, 42 U.S.C. 1773",
+          "statedOnPage": false
+        }
+      ],
+      "runBy": "state",
+      "runByNote": "USDA oversees it; state education agencies administer it; local school food authorities serve breakfast.",
+      "whoItsFor": "Children at participating schools and residential child care institutions. Free or reduced-price breakfast depends on household income.",
+      "eligibility": {
+        "incomeTest": "poverty-percent-or-categorical",
+        "assetTest": "no",
+        "age": "School-age children at participating schools.",
+        "disability": null,
+        "citizenship": "No citizenship test for the child.",
+        "other": [
+          "Uses the same household application and income rules as school lunch."
+        ]
+      },
+      "whatYouGet": "Breakfast on school days at low cost or free.",
+      "howToApply": [
+        {
+          "method": "in-person",
+          "url": null,
+          "note": "Use the same household application as school lunch, from the school or district."
+        }
+      ],
+      "documents": [
+        "Same as school lunch."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "Not on the page we read. Ask the school district.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "yes",
+        "how": "A parent or guardian signs the household application."
+      },
+      "officialUrl": "https://www.fna.usda.gov/sbp/school-breakfast-program",
+      "sources": [
+        {
+          "url": "https://www.fna.usda.gov/sbp/school-breakfast-program",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Who runs it: USDA, state agencies, school food authorities.",
+          "id": "e1"
+        }
+      ],
+      "unread": [
+        "authority",
+        "eligibility",
+        "documents",
+        "appeal",
+        "representative",
+        "howToApply"
+      ],
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-scsep",
+      "name": "Senior Community Service Employment Program (SCSEP)",
+      "category": "work",
+      "status": "active",
+      "agency": "Department of Labor (DOL)",
+      "authority": [
+        {
+          "cite": "Older Americans Act, Title V, 42 U.S.C. 3056 et seq.",
+          "statedOnPage": false
+        }
+      ],
+      "runBy": "mixed",
+      "runByNote": "State agencies and national nonprofit grantees run local programs.",
+      "whoItsFor": "Unemployed people 55 and older with low income who want paid work experience and a path to a job.",
+      "eligibility": {
+        "incomeTest": "poverty-percent",
+        "assetTest": "no",
+        "age": "55 or older.",
+        "disability": null,
+        "citizenship": "Not stated on the page we read.",
+        "other": [
+          "Family income at or below 125 percent of the federal poverty level.",
+          "Priority goes first to veterans and qualified spouses, then to people over 65, people with disabilities, people with low literacy or limited English, rural residents, people who are homeless or at risk, and others."
+        ]
+      },
+      "whatYouGet": "Paid training at a nonprofit or public site, about 20 hours a week at least at the highest applicable minimum wage, plus job search help.",
+      "howToApply": [
+        {
+          "method": "phone",
+          "url": "https://www.dol.gov/agencies/eta/seniors",
+          "note": "The page does not describe an application. Use CareerOneStop's Older Worker Program Finder or the DOL toll-free line listed on the page."
+        }
+      ],
+      "documents": [
+        "Not stated on the page we read."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "Not stated on the page we read.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "unclear",
+        "how": "Not stated on the page we read."
+      },
+      "officialUrl": "https://www.dol.gov/agencies/eta/seniors",
+      "sources": [
+        {
+          "url": "https://www.dol.gov/agencies/eta/seniors",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Who it serves, what you get, how to find a program.",
+          "id": "e1"
+        }
+      ],
+      "unread": [
+        "authority",
+        "documents",
+        "timeToDecide",
+        "appeal"
+      ],
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-sfsp",
+      "name": "Summer Food Service Program (SFSP, also called SUN Meals)",
+      "category": "food",
+      "status": "active",
+      "agency": "USDA Food and Nutrition Administration (FNA; pages moved from fns.usda.gov to fna.usda.gov)",
+      "authority": [
+        {
+          "cite": "Richard B. Russell National School Lunch Act, section 13, 42 U.S.C. 1761",
+          "statedOnPage": false
+        }
+      ],
+      "runBy": "state",
+      "runByNote": "State agencies approve sponsors such as schools, nonprofits and local governments, which serve the meals.",
+      "whoItsFor": "Children and teens 18 and under, in summer, at open sites in eligible areas.",
+      "eligibility": {
+        "incomeTest": "area-based",
+        "assetTest": "no",
+        "age": "18 and under.",
+        "disability": null,
+        "citizenship": "Not stated on the pages we read.",
+        "other": [
+          "Sites open to everyone in an area where many children are low income. No paperwork is stated on the page."
+        ]
+      },
+      "whatYouGet": "Free meals and snacks at schools, parks and other community sites.",
+      "howToApply": [
+        {
+          "method": "in-person",
+          "url": "https://www.fna.usda.gov/sfsp/participant",
+          "note": "Use the Summer Meals Site Finder to find a site, its hours and contact. The page does not mention registration."
+        }
+      ],
+      "documents": [
+        "None stated."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "Not applicable: it is not an application program.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "not-applicable",
+        "how": "No application. A caregiver can take a child to a site."
+      },
+      "officialUrl": "https://www.fna.usda.gov/sfsp",
+      "sources": [
+        {
+          "url": "https://www.fna.usda.gov/sfsp",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Overview and site finder.",
+          "id": "e1"
+        },
+        {
+          "url": "https://www.fna.usda.gov/sfsp/participant",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Families: who can eat and how to find a site.",
+          "id": "e2"
+        }
+      ],
+      "unread": [
+        "authority"
+      ],
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-ship",
+      "name": "State Health Insurance Assistance Program (SHIP)",
+      "category": "older-adults",
+      "status": "active",
+      "agency": "Administration for Community Living (ACL), HHS",
+      "authority": [
+        {
+          "cite": "Omnibus Budget Reconciliation Act of 1990; moved from CMS to ACL by the Consolidated Appropriations Act, 2014",
+          "statedOnPage": true
+        }
+      ],
+      "runBy": "state",
+      "runByNote": "ACL funds 54 grantees (states, DC and territories), usually the state unit on aging or the insurance department, with local partners and volunteers.",
+      "whoItsFor": "People with Medicare, their families and caregivers, especially people with limited income, people under 65 with disabilities and people who have Medicare and Medicaid.",
+      "eligibility": {
+        "incomeTest": "none",
+        "assetTest": "no",
+        "age": null,
+        "disability": null,
+        "citizenship": "Not applicable.",
+        "other": [
+          "Counseling is open to people with Medicare. The page we read does not say that it is free."
+        ]
+      },
+      "whatYouGet": "One-on-one counseling and education about Medicare choices.",
+      "howToApply": [
+        {
+          "method": "phone",
+          "url": "https://acl.gov/programs/connecting-people-services/state-health-insurance-assistance-program-ship",
+          "note": "Use shiphelp.org to find your local SHIP. The ACL page lists a toll-free number."
+        }
+      ],
+      "documents": [
+        "None stated."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "Not applicable. It is a counseling service.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "yes",
+        "how": "Families and caregivers are served too, per the page."
+      },
+      "officialUrl": "https://acl.gov/programs/connecting-people-services/state-health-insurance-assistance-program-ship",
+      "sources": [
+        {
+          "url": "https://acl.gov/programs/connecting-people-services/state-health-insurance-assistance-program-ship",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "What SHIP is, who it helps, who runs it.",
+          "id": "e1"
+        }
+      ],
+      "unread": [],
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-snap",
+      "name": "Supplemental Nutrition Assistance Program (SNAP)",
+      "category": "food",
+      "status": "active",
+      "agency": "USDA Food and Nutrition Administration (FNA; pages moved from fns.usda.gov to fna.usda.gov)",
+      "authority": [
+        {
+          "cite": "Food and Nutrition Act of 2008, 7 U.S.C. 2011 et seq.",
+          "statedOnPage": true
+        }
+      ],
+      "runBy": "state",
+      "runByNote": "States and their local offices take applications and decide. USDA sets the rules and pays for the benefits.",
+      "whoItsFor": "Households with low income who need help buying food.",
+      "eligibility": {
+        "incomeTest": "gross-and-net",
+        "assetTest": "yes",
+        "age": "No age test. Households with an older person (60+) or a disabled member have some special rules.",
+        "disability": "Disabled members: special rules, and only the net income test for the household.",
+        "citizenship": "Citizens and some lawfully present non-citizens; people without lawful status are not eligible.",
+        "other": [
+          "Most households pass a gross income test and a net income test, both set as percents of the poverty level.",
+          "Countable resources have a cap, higher for households with an older or disabled member. Many states use broad-based categorical eligibility, which can allow more.",
+          "Able-bodied adults without dependents have work rules and a time limit.",
+          "Students 18 to 49 enrolled at least half time are generally not eligible unless an exemption applies.",
+          "People who live together and buy and prepare food together form one household."
+        ]
+      },
+      "whatYouGet": "A monthly benefit on an EBT card for buying food. The amount is the maximum for the household size minus 30 percent of net income.",
+      "howToApply": [
+        {
+          "method": "online",
+          "url": "https://www.fna.usda.gov/snap/state-directory",
+          "note": "Your state sets how to apply. The state directory links to each state's SNAP office. Many states take online applications."
+        },
+        {
+          "method": "in-person",
+          "url": null,
+          "note": "Local SNAP office. Which methods exist depends on the state."
+        }
+      ],
+      "documents": [
+        "Not on the pages we read. States usually ask for identity, income, and housing and utility costs."
+      ],
+      "timeToDecide": {
+        "text": "The state agency generally decides within 30 days. Approved benefits can be backdated to the application date.",
+        "basis": "published"
+      },
+      "appeal": {
+        "text": "You can ask for a fair hearing within 90 days of the decision, by phone, in writing or in person.",
+        "url": "https://www.fna.usda.gov/snap/recipient/eligibility"
+      },
+      "representative": {
+        "allowed": "yes",
+        "how": "A person can be named as an authorized representative to apply, be interviewed or use the card. The state has its own form. Not stated on the pages we read."
+      },
+      "officialUrl": "https://www.fna.usda.gov/snap/recipient/eligibility",
+      "sources": [
+        {
+          "url": "https://www.fna.usda.gov/snap/recipient/eligibility",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Eligibility, 30-day decision, 90-day hearing.",
+          "id": "e1"
+        },
+        {
+          "url": "https://www.fna.usda.gov/snap/supplemental-nutrition-assistance-program",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Program page; links to the state directory.",
+          "id": "e2"
+        }
+      ],
+      "unread": [
+        "documents",
+        "representative"
+      ],
+      "checked": "2026-12-05",
+      "note": "Dollar limits change every October, so this record names the tests and not the amounts. The USDA apply page did not describe how to apply, so the state directory link is the way in."
+    },
+    {
+      "id": "us-ss-retirement",
+      "name": "Social Security retirement benefits",
+      "category": "income",
+      "status": "active",
+      "agency": "Social Security Administration (SSA)",
+      "authority": [
+        {
+          "cite": "Title II of the Social Security Act, 42 U.S.C. 401 et seq.",
+          "statedOnPage": false
+        }
+      ],
+      "runBy": "federal",
+      "runByNote": "Social Security takes applications and pays benefits.",
+      "whoItsFor": "Workers who have paid Social Security taxes, and certain family members, who want a monthly retirement benefit.",
+      "eligibility": {
+        "incomeTest": "work-credits",
+        "assetTest": "no",
+        "age": "Apply from 61 years and 9 months, and ask for benefits to start within 4 months.",
+        "disability": null,
+        "citizenship": "Not stated on the page we read.",
+        "other": [
+          "Benefits are based on your work record."
+        ]
+      },
+      "whatYouGet": "A monthly payment. When you are nearly 65 the application also covers Medicare.",
+      "howToApply": [
+        {
+          "method": "online",
+          "url": "https://www-origin.ssa.gov/benefits/forms/",
+          "note": "Apply online for retirement or spouse's benefits, or continue an application."
+        },
+        {
+          "method": "phone",
+          "url": "https://www-origin.ssa.gov/benefits/forms/",
+          "note": "Call Social Security if you cannot apply online."
+        }
+      ],
+      "documents": [
+        "The page points to an information list that did not load for us."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "Not on the page we read. The notice explains how to appeal.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "yes",
+        "how": "A person can be appointed to help. Not stated on the page we read."
+      },
+      "officialUrl": "https://www-origin.ssa.gov/benefits/forms/",
+      "sources": [
+        {
+          "url": "https://www-origin.ssa.gov/benefits/forms/",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "How to apply for retirement and survivors benefits (read on the origin host).",
+          "id": "e1"
+        }
+      ],
+      "unread": [
+        "authority",
+        "documents",
+        "timeToDecide",
+        "appeal",
+        "representative"
+      ],
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-ss-survivors",
+      "name": "Social Security survivors benefits",
+      "category": "income",
+      "status": "active",
+      "agency": "Social Security Administration (SSA)",
+      "authority": [
+        {
+          "cite": "Title II of the Social Security Act, 42 U.S.C. 401 et seq.",
+          "statedOnPage": false
+        }
+      ],
+      "runBy": "federal",
+      "runByNote": "Social Security takes applications by phone or in person.",
+      "whoItsFor": "A surviving spouse, a surviving divorced spouse, an unmarried child or a dependent parent of a worker who has died.",
+      "eligibility": {
+        "incomeTest": "work-record",
+        "assetTest": "no",
+        "age": null,
+        "disability": null,
+        "citizenship": "Not stated on the page we read.",
+        "other": [
+          "Benefits are based on the earnings of the worker who died.",
+          "A one-time lump-sum death payment may go to a qualifying spouse or child; it must be claimed within 2 years."
+        ]
+      },
+      "whatYouGet": "Monthly survivor benefits, and in some cases a one-time payment.",
+      "howToApply": [
+        {
+          "method": "phone",
+          "url": "https://www.ssa.gov/faqs/en/questions/KA-02083.html",
+          "note": "You cannot apply online. Call Social Security. The same line reports a death."
+        },
+        {
+          "method": "in-person",
+          "url": "https://www.ssa.gov/faqs/en/questions/KA-02083.html",
+          "note": "Visit a local Social Security office."
+        }
+      ],
+      "documents": [
+        "The page does not list documents."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "Not on the pages we read.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "unclear",
+        "how": "The pages we read do not say who may file for a survivor."
+      },
+      "officialUrl": "https://www.ssa.gov/faqs/en/questions/KA-02083.html",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/faqs/en/questions/KA-02083.html",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Who is eligible and how to apply.",
+          "id": "e1"
+        },
+        {
+          "url": "https://www-origin.ssa.gov/benefits/forms/",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Apply by phone or in person; funeral home usually reports the death.",
+          "id": "e2"
+        }
+      ],
+      "unread": [
+        "authority",
+        "timeToDecide",
+        "appeal"
+      ],
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-ssdi",
+      "name": "Social Security Disability Insurance (SSDI)",
+      "category": "income",
+      "status": "active",
+      "agency": "Social Security Administration (SSA)",
+      "authority": [
+        {
+          "cite": "Title II of the Social Security Act, 42 U.S.C. 401 et seq.; disability defined in 42 U.S.C. 423(d)",
+          "statedOnPage": false
+        }
+      ],
+      "runBy": "federal",
+      "runByNote": "Social Security takes applications; state agencies make the medical decision.",
+      "whoItsFor": "Workers who have paid Social Security taxes long enough and have a total disability that is expected to last at least a year or end in death.",
+      "eligibility": {
+        "incomeTest": "work-credits",
+        "assetTest": "no",
+        "age": null,
+        "disability": "A medical condition that stops you from substantial work, from doing your past work and from adjusting to other work, for at least 12 months or until death.",
+        "citizenship": "Not stated on the page we read.",
+        "other": [
+          "You need enough work credits. Generally 40, with 20 earned in the last 10 years before the disability starts. Younger workers may need fewer.",
+          "Benefits begin after a five-month waiting period.",
+          "Partial and short-term disability are not covered."
+        ]
+      },
+      "whatYouGet": "A monthly cash payment. After 24 months of benefits you are generally in Medicare.",
+      "howToApply": [
+        {
+          "method": "phone",
+          "url": "https://www.ssa.gov/benefits/disability/qualify.html",
+          "note": "Call Social Security. Survivors and adult disabled children cannot apply online."
+        },
+        {
+          "method": "online",
+          "url": "https://www.ssa.gov/applyfordisability/index.htm",
+          "note": "Most adults can apply online."
+        }
+      ],
+      "documents": [
+        "The page suggests an Adult Disability Report (Form SSA-3368) ready for your appointment. Medical records and work history help."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "Not on the page we read. Social Security's notice explains how to ask for reconsideration.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "yes",
+        "how": "A person can be appointed to represent you. Not stated on the page we read."
+      },
+      "officialUrl": "https://www.ssa.gov/benefits/disability/qualify.html",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/benefits/disability/qualify.html",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Work credits, disability test, waiting period.",
+          "id": "e1"
+        },
+        {
+          "url": "https://www.ssa.gov/applyfordisability/index.htm",
+          "method": "found",
+          "read": "2026-12-05",
+          "note": "Online application page.",
+          "id": "e2"
+        }
+      ],
+      "unread": [
+        "authority",
+        "timeToDecide",
+        "appeal",
+        "representative"
+      ],
+      "checked": "2026-12-05",
+      "note": "Compassionate Allowances and Quick Disability Determinations can speed some claims."
+    },
+    {
+      "id": "us-ssi",
+      "name": "Supplemental Security Income (SSI)",
+      "category": "income",
+      "status": "active",
+      "agency": "Social Security Administration (SSA)",
+      "authority": [
+        {
+          "cite": "Title XVI of the Social Security Act, 42 U.S.C. 1381 et seq.",
+          "statedOnPage": false
+        }
+      ],
+      "runBy": "federal",
+      "runByNote": "Social Security takes applications and pays benefits. Some states add a payment on top.",
+      "whoItsFor": "Adults and children with little or no income and few resources who are 65 or older, blind or disabled.",
+      "eligibility": {
+        "incomeTest": "means-tested",
+        "assetTest": "yes",
+        "age": "65 or older, or a disability or blindness.",
+        "disability": "For under 65: a disability that prevents work for a year or more or is expected to cause death. Children need a condition that severely limits daily activity.",
+        "citizenship": "Non-citizens must meet extra rules, which are on a separate SSA page.",
+        "other": [
+          "Countable income, including earnings, benefits and pensions, must be under the limit.",
+          "Resources, such as bank money and vehicles, must be under a limit. The limit is higher for couples.",
+          "For a disability applicant, work earnings in the month of application must be under a set amount."
+        ]
+      },
+      "whatYouGet": "A monthly cash payment.",
+      "howToApply": [
+        {
+          "method": "online",
+          "url": "https://www.ssa.gov/ssi/eligibility",
+          "note": "The page links to the application. Adult disability claims can be started online or by phone."
+        },
+        {
+          "method": "phone",
+          "url": "https://www.ssa.gov/ssi/eligibility",
+          "note": "Call Social Security to set an appointment, or visit a local office."
+        }
+      ],
+      "documents": [
+        "Not on the page we read. Social Security usually asks for proof of age, identity, income, resources, and for disability, medical records."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "Not on the page we read.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "yes",
+        "how": "A family member or friend can help, and a person can be appointed as a representative. A parent applies for a child. Not stated on the page we read."
+      },
+      "officialUrl": "https://www.ssa.gov/ssi/eligibility",
+      "sources": [
+        {
+          "url": "https://www.ssa.gov/ssi/eligibility",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Who can get SSI.",
+          "id": "e1"
+        }
+      ],
+      "unread": [
+        "authority",
+        "documents",
+        "timeToDecide",
+        "appeal",
+        "representative"
+      ],
+      "checked": "2026-12-05",
+      "note": "Dollar limits change; the record names the tests."
+    },
+    {
+      "id": "us-tanf",
+      "name": "Temporary Assistance for Needy Families (TANF)",
+      "category": "income",
+      "status": "active",
+      "agency": "Administration for Children and Families (ACF), HHS",
+      "authority": [
+        {
+          "cite": "Title IV-A of the Social Security Act, 42 U.S.C. 601 et seq.",
+          "statedOnPage": false
+        }
+      ],
+      "runBy": "state",
+      "runByNote": "ACF gives states block grants. States and territories design and run their own programs. Some tribes run theirs. Many states use county offices.",
+      "whoItsFor": "Families with children and low income. The rules, the name and the amount differ by state.",
+      "eligibility": {
+        "incomeTest": "varies-by-state",
+        "assetTest": "varies",
+        "age": null,
+        "disability": null,
+        "citizenship": "Varies by state.",
+        "other": [
+          "States set income and asset rules and work or activity requirements.",
+          "There is a federal time limit on cash help paid with federal money, with state exceptions."
+        ]
+      },
+      "whatYouGet": "Cash help and other services for families. The amount and the services depend on the state.",
+      "howToApply": [
+        {
+          "method": "online",
+          "url": "https://acf.gov/ofa/help",
+          "note": "The ACF page says to pick your state or territory from its list to find where to apply. The list did not load for us."
+        }
+      ],
+      "documents": [
+        "Set by the state."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "Set by the state. A fair hearing is generally offered.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "varies",
+        "how": "Set by the state."
+      },
+      "officialUrl": "https://acf.gov/ofa/help",
+      "sources": [
+        {
+          "url": "https://acf.gov/ofa/help",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "TANF is block-granted; states design and run it.",
+          "id": "e1"
+        },
+        {
+          "url": "https://acf.gov/ofa/map/help-families",
+          "method": "found",
+          "read": "2026-12-05",
+          "note": "State list of where to apply (found, not opened).",
+          "id": "e2"
+        }
+      ],
+      "unread": [
+        "authority",
+        "documents",
+        "timeToDecide",
+        "appeal",
+        "representative",
+        "eligibility"
+      ],
+      "checked": "2026-12-05",
+      "note": "Most fields come from general knowledge. The ACF per-state page would not load; read it to fill state links."
+    },
+    {
+      "id": "us-tefap",
+      "name": "The Emergency Food Assistance Program (TEFAP)",
+      "category": "food",
+      "status": "active",
+      "agency": "USDA Food and Nutrition Administration (FNA; pages moved from fns.usda.gov to fna.usda.gov)",
+      "authority": [
+        {
+          "cite": "Emergency Food Assistance Act of 1983, 7 U.S.C. 7501 et seq.; 7 CFR parts 250 and 251",
+          "statedOnPage": true
+        }
+      ],
+      "runBy": "state",
+      "runByNote": "USDA buys food and gives it to state agencies. States pick local partners, usually food banks, which supply pantries and soup kitchens.",
+      "whoItsFor": "People who need food. Take-home food depends on household income under your state's rules. Group meals have no income test.",
+      "eligibility": {
+        "incomeTest": "varies-by-state",
+        "assetTest": "not-stated",
+        "age": null,
+        "disability": null,
+        "citizenship": "Not stated on the page we read.",
+        "other": [
+          "Each state sets the income standard for take-home food. Some states count other benefits you get.",
+          "People who eat a prepared meal at a soup kitchen do not need to meet an income test."
+        ]
+      },
+      "whatYouGet": "Groceries from a food pantry, or a meal at a soup kitchen.",
+      "howToApply": [
+        {
+          "method": "in-person",
+          "url": "https://www.fna.usda.gov/tefap/applicant-recipient",
+          "note": "No federal application. Contact your state distributing agency or a local food pantry. The USDA page links to the state contacts list."
+        }
+      ],
+      "documents": [
+        "Set by each state and pantry."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "Not on the pages we read. Ask the state distributing agency.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "varies",
+        "how": "Set by the state and the pantry. Some pantries allow a proxy to collect food."
+      },
+      "officialUrl": "https://www.fna.usda.gov/tefap/factsheet",
+      "sources": [
+        {
+          "url": "https://www.fna.usda.gov/tefap/factsheet",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Fact sheet: roles, who gets food, law.",
+          "id": "e1"
+        },
+        {
+          "url": "https://www.fna.usda.gov/tefap/applicant-recipient",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "How people get food.",
+          "id": "e2"
+        }
+      ],
+      "unread": [
+        "representative"
+      ],
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-ui",
+      "name": "Unemployment Insurance (UI)",
+      "category": "income",
+      "status": "active",
+      "agency": "Department of Labor (DOL)",
+      "authority": [
+        {
+          "cite": "Social Security Act titles III and IX and the Federal Unemployment Tax Act, 42 U.S.C. 501 et seq. and 26 U.S.C. 3301 et seq.",
+          "statedOnPage": false
+        }
+      ],
+      "runBy": "state",
+      "runByNote": "A joint federal and state program. Each state runs its own claims and sets its own rules within federal law.",
+      "whoItsFor": "Workers who lost a job through no fault of their own and who meet their state's work and wage rules.",
+      "eligibility": {
+        "incomeTest": "wage-history",
+        "assetTest": "no",
+        "age": null,
+        "disability": null,
+        "citizenship": "Varies by state.",
+        "other": [
+          "You generally need to have lost work through no fault of your own, such as a layoff.",
+          "You need enough wages in a past period called the base period. In most states it is about the first four of the last five completed quarters.",
+          "You must meet other state rules, such as being able and available for work."
+        ]
+      },
+      "whatYouGet": "Temporary weekly payments. The amount and length depend on the state.",
+      "howToApply": [
+        {
+          "method": "online",
+          "url": "https://www.dol.gov/node/135721",
+          "note": "File with the state where you worked. Depending on the state you can file online, by phone or in person. CareerOneStop lists each state's office."
+        }
+      ],
+      "documents": [
+        "Addresses and dates for your past employers."
+      ],
+      "timeToDecide": {
+        "text": "Expect about two to three weeks after filing before the first payment.",
+        "basis": "published"
+      },
+      "appeal": {
+        "text": "Not on the page we read. Your state's program explains how to appeal.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "varies",
+        "how": "Set by the state. Many states require the claimant to file for themselves."
+      },
+      "officialUrl": "https://www.dol.gov/node/135721",
+      "sources": [
+        {
+          "url": "https://www.dol.gov/node/135721",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "How to file, who runs it, base period, timing.",
+          "id": "e1"
+        }
+      ],
+      "unread": [
+        "authority",
+        "representative",
+        "appeal"
+      ],
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-va-aid-attendance",
+      "name": "VA Aid and Attendance and Housebound benefits",
+      "category": "income",
+      "status": "active",
+      "agency": "Department of Veterans Affairs (VA)",
+      "authority": [
+        {
+          "cite": "38 U.S.C. 1521 and 38 CFR 3.351",
+          "statedOnPage": false
+        }
+      ],
+      "runBy": "federal",
+      "runByNote": "VA. These are add-ons to Veterans Pension, or to survivors pension.",
+      "whoItsFor": "Veterans (and some survivors) who already qualify for VA pension and need help with daily activities, or are mostly confined to the home.",
+      "eligibility": {
+        "incomeTest": "means-tested-and-net-worth",
+        "assetTest": "net-worth-limit",
+        "age": null,
+        "disability": "Needs help with daily activities or is housebound.",
+        "citizenship": "Not stated on the page we read.",
+        "other": [
+          "You must meet the Veterans Pension rules first."
+        ]
+      },
+      "whatYouGet": "A higher monthly pension amount.",
+      "howToApply": [
+        {
+          "method": "mail",
+          "url": "https://www.va.gov/files/2025-05/veterans-pension-faqs.pdf",
+          "note": "File VA Form 21-2680 (a doctor can partly complete it) with the Pension Intake Center or at a regional office. Nursing home residents also file VA Form 21-0779."
+        }
+      ],
+      "documents": [
+        "VA Form 21-2680; VA Form 21-0779 for a nursing home."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "Not described on the page we read.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "yes",
+        "how": "A trained professional can help you file."
+      },
+      "officialUrl": "https://www.va.gov/files/2025-05/veterans-pension-faqs.pdf",
+      "sources": [
+        {
+          "url": "https://www.va.gov/files/2025-05/veterans-pension-faqs.pdf",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Pension FAQ names the forms for Aid and Attendance and Housebound.",
+          "id": "e1"
+        }
+      ],
+      "unread": [
+        "authority",
+        "timeToDecide",
+        "appeal"
+      ],
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-va-disability",
+      "name": "VA disability compensation",
+      "category": "income",
+      "status": "active",
+      "agency": "Department of Veterans Affairs (VA)",
+      "authority": [
+        {
+          "cite": "38 U.S.C. chapter 11 (38 U.S.C. 1110 et seq.); PACT Act of 2022",
+          "statedOnPage": false
+        }
+      ],
+      "runBy": "federal",
+      "runByNote": "VA decides claims at regional offices. Accredited representatives can help file.",
+      "whoItsFor": "Veterans with a current illness or injury connected to their active duty, active duty for training or inactive duty training.",
+      "eligibility": {
+        "incomeTest": "none",
+        "assetTest": "no",
+        "age": null,
+        "disability": "A current condition that began in service, was made worse by service, or appeared later and is related to service. Some conditions are presumed to be service-related.",
+        "citizenship": "Not applicable. Discharge type matters: an other-than-honorable, bad conduct or dishonorable discharge may not qualify, with discharge review available.",
+        "other": [
+          "No income test.",
+          "The PACT Act expanded coverage for toxic exposures."
+        ]
+      },
+      "whatYouGet": "A tax-free monthly payment. A higher amount may be paid with a rating of 30 percent or more and a qualifying dependent.",
+      "howToApply": [
+        {
+          "method": "online",
+          "url": "https://www.va.gov/disability/eligibility/",
+          "note": "File online."
+        },
+        {
+          "method": "mail",
+          "url": "https://www.va.gov/disability/eligibility/",
+          "note": "File by mail or in person, or with help from a trained professional."
+        }
+      ],
+      "documents": [
+        "Not on the page we read. Service records and medical evidence help."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "The page links to decision review options but does not describe them.",
+        "url": "https://www.va.gov/disability/eligibility/"
+      },
+      "representative": {
+        "allowed": "yes",
+        "how": "A trained professional or an accredited representative can help you file."
+      },
+      "officialUrl": "https://www.va.gov/disability/eligibility/",
+      "sources": [
+        {
+          "url": "https://www.va.gov/disability/eligibility/",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Eligibility, benefits, how to file.",
+          "id": "e1"
+        }
+      ],
+      "unread": [
+        "authority",
+        "documents",
+        "timeToDecide"
+      ],
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-va-pension",
+      "name": "VA Veterans Pension",
+      "category": "income",
+      "status": "active",
+      "agency": "Department of Veterans Affairs (VA)",
+      "authority": [
+        {
+          "cite": "38 U.S.C. chapter 15 (38 U.S.C. 1501 et seq.)",
+          "statedOnPage": false
+        }
+      ],
+      "runBy": "federal",
+      "runByNote": "VA decides claims. Pension claims go to the Pension Intake Center or a VA regional office.",
+      "whoItsFor": "Wartime Veterans with limited income and net worth who are 65 or older, or have a permanent and total disability, or are in a nursing home, or get SSDI or SSI.",
+      "eligibility": {
+        "incomeTest": "means-tested-and-net-worth",
+        "assetTest": "net-worth-limit",
+        "age": "65 or older, or a disability, or in a nursing home for long-term care.",
+        "disability": "Permanent and total disability, if you are under 65.",
+        "citizenship": "Not stated on the page we read.",
+        "other": [
+          "You must have served during a recognized wartime period for the required length, with no dishonorable discharge.",
+          "Family income and net worth must be under limits set by Congress. Your home, car and most furnishings do not count.",
+          "Giving assets away for less than fair value in the 3 years before you file can cause a penalty period."
+        ]
+      },
+      "whatYouGet": "A monthly payment that tops up income to a set level. Aid and Attendance and Housebound can raise it.",
+      "howToApply": [
+        {
+          "method": "online",
+          "url": "https://www.va.gov/files/2025-05/veterans-pension-faqs.pdf",
+          "note": "File VA Form 21P-527EZ online, by mail, in person, or with a trained professional."
+        }
+      ],
+      "documents": [
+        "VA Form 21P-527EZ. For Aid and Attendance or Housebound, VA Form 21-2680 (a doctor can complete part), and VA Form 21-0779 for nursing home residents."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "Not described on the page we read.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "yes",
+        "how": "A trained professional can help you file."
+      },
+      "officialUrl": "https://www.va.gov/files/2025-05/veterans-pension-faqs.pdf",
+      "sources": [
+        {
+          "url": "https://www.va.gov/files/2025-05/veterans-pension-faqs.pdf",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Veterans Pension FAQ (April 2025).",
+          "id": "e1"
+        }
+      ],
+      "unread": [
+        "authority",
+        "timeToDecide",
+        "appeal"
+      ],
+      "checked": "2026-12-05",
+      "note": "Pension rates and the net worth limit reset each year. The record does not repeat them."
+    },
+    {
+      "id": "us-vita-tce",
+      "name": "Free tax help: VITA and TCE",
+      "category": "legal-tax",
+      "status": "active",
+      "agency": "Internal Revenue Service (IRS), Treasury",
+      "authority": [],
+      "runBy": "local",
+      "runByNote": "IRS-certified volunteers at community sites. Most TCE sites are run by AARP Tax-Aide.",
+      "whoItsFor": "Volunteer Income Tax Assistance (VITA) is mainly for people who qualify for the EITC income level, people with disabilities and people with limited English. Tax Counseling for the Elderly (TCE) is for people 60 and older.",
+      "eligibility": {
+        "incomeTest": "irs-guideline",
+        "assetTest": "no",
+        "age": "TCE: 60 or older.",
+        "disability": null,
+        "citizenship": "Not stated on the page we read.",
+        "other": [
+          "The IRS sets no program-wide income limit. Sites can set their own. The page names a guideline of about $70,000 for VITA.",
+          "Services vary by site depending on the volunteers' certifications."
+        ]
+      },
+      "whatYouGet": "Free tax return preparation. Some sites let you prepare your own return with volunteer help.",
+      "howToApply": [
+        {
+          "method": "online",
+          "url": "https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers",
+          "note": "Use the VITA/TCE Locator Tool, or the AARP Tax-Aide locator from January to April. Both tools have phone numbers on the page."
+        }
+      ],
+      "documents": [
+        "The page links to a checklist of what to bring."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "Not applicable.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "unclear",
+        "how": "Not stated on the page we read."
+      },
+      "officialUrl": "https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers",
+      "sources": [
+        {
+          "url": "https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Who is served, cost, locators.",
+          "id": "e1"
+        }
+      ],
+      "unread": [],
+      "checked": "2026-12-05",
+      "note": "No statute is named on the page we read."
+    },
+    {
+      "id": "us-wap",
+      "name": "Weatherization Assistance Program (WAP)",
+      "category": "housing-energy",
+      "status": "active",
+      "agency": "Department of Energy (DOE)",
+      "authority": [
+        {
+          "cite": "Energy Conservation and Production Act, 42 U.S.C. 6861 et seq.; 10 CFR part 440",
+          "statedOnPage": false
+        }
+      ],
+      "runBy": "state",
+      "runByNote": "DOE funds states, tribes and territories. Local agencies, such as community action agencies, do the work.",
+      "whoItsFor": "Households with low income, with priority for older adults, people with disabilities and families with children. Renters with a landlord's permission can qualify.",
+      "eligibility": {
+        "incomeTest": "poverty-percent",
+        "assetTest": "no",
+        "age": "Priority for households with someone over 60.",
+        "disability": "Priority for people with disabilities.",
+        "citizenship": "Not stated on the page we read.",
+        "other": [
+          "Income up to about 200 percent of poverty, or the state's LIHEAP limit. The fact sheet's table is from 2009, so check current limits.",
+          "People who get SSI or TANF qualify automatically.",
+          "Single-family homes, multifamily buildings and mobile homes are covered."
+        ]
+      },
+      "whatYouGet": "Free home energy services: an energy audit, insulation, air sealing, heating system tune-up or repair and health and safety checks.",
+      "howToApply": [
+        {
+          "method": "in-person",
+          "url": "https://www.energy.gov/cmei/scep/wap/how-apply-weatherization-assistance",
+          "note": "Find your state weatherization office or local provider and complete an application. There may be a waiting list."
+        }
+      ],
+      "documents": [
+        "Proof of income may be asked."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "Not stated on the pages we read.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "varies",
+        "how": "Set by the local provider."
+      },
+      "officialUrl": "https://www1.eere.energy.gov/wip/pdfs/wap_eligibility_fact_sheet.pdf",
+      "sources": [
+        {
+          "url": "https://www1.eere.energy.gov/wip/pdfs/wap_eligibility_fact_sheet.pdf",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Eligibility fact sheet.",
+          "id": "e1"
+        },
+        {
+          "url": "https://www.energy.gov/cmei/scep/wap/how-apply-weatherization-assistance",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "How to apply.",
+          "id": "e2"
+        }
+      ],
+      "unread": [
+        "authority",
+        "documents",
+        "timeToDecide",
+        "appeal",
+        "representative"
+      ],
+      "checked": "2026-12-05",
+      "note": null
+    },
+    {
+      "id": "us-wic",
+      "name": "Special Supplemental Nutrition Program for Women, Infants, and Children (WIC)",
+      "category": "food",
+      "status": "active",
+      "agency": "USDA Food and Nutrition Administration (FNA; pages moved from fns.usda.gov to fna.usda.gov)",
+      "authority": [
+        {
+          "cite": "Child Nutrition Act of 1966, section 17, 42 U.S.C. 1786",
+          "statedOnPage": false
+        }
+      ],
+      "runBy": "state",
+      "runByNote": "State agencies and tribal organizations run it through local WIC agencies and clinics. USDA funds it.",
+      "whoItsFor": "Pregnant, postpartum and breastfeeding women, infants, and children up to age 5, who have low income and a nutrition need.",
+      "eligibility": {
+        "incomeTest": "poverty-percent-or-adjunctive",
+        "assetTest": "no",
+        "age": "Children up to their fifth birthday; infants; women during pregnancy, up to 6 months after it ends, or while breastfeeding up to the baby's first birthday.",
+        "disability": null,
+        "citizenship": "Not stated on the page we read.",
+        "other": [
+          "Household income at or below the WIC limit for the household size. People who get Medicaid, SNAP or TANF may already meet the income rule.",
+          "You apply in the area where you live.",
+          "A free health and nutrition check by WIC staff is part of enrolling."
+        ]
+      },
+      "whatYouGet": "Healthy foods, nutrition education, breastfeeding support and referrals to other services.",
+      "howToApply": [
+        {
+          "method": "online",
+          "url": "https://www.fna.usda.gov/wic/eligibility",
+          "note": "Apply through a local WIC agency. Some agencies take online applications. The page offers a tool to check eligibility and find an office."
+        }
+      ],
+      "documents": [
+        "Not on the page we read. Agencies usually ask for proof of identity, where you live and income."
+      ],
+      "timeToDecide": {
+        "text": null,
+        "basis": "not-published"
+      },
+      "appeal": {
+        "text": "Not on the page we read. State agencies must offer a fair hearing; ask the WIC agency.",
+        "url": null
+      },
+      "representative": {
+        "allowed": "varies",
+        "how": "A parent, guardian or caregiver can usually apply for a child or infant. The rules vary by WIC agency."
+      },
+      "officialUrl": "https://www.fna.usda.gov/wic/eligibility",
+      "sources": [
+        {
+          "url": "https://www.fna.usda.gov/wic/eligibility",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "Who WIC is for, the four eligibility factors, how to apply.",
+          "id": "e1"
+        }
+      ],
+      "unread": [
+        "authority",
+        "documents",
+        "appeal",
+        "representative"
+      ],
+      "checked": "2026-12-05",
+      "note": null
+    }
+  ]
+}
