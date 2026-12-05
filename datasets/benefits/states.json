@@ -17,14 +17,14 @@
   "coverage": {
     "snap": 51,
     "medicaid": 51,
-    "tanf": 38,
+    "tanf": 49,
     "liheap": 45,
-    "wic": 9,
+    "wic": 33,
     "ui": 51,
     "sua": 51,
     "ship": 51,
     "aps": 51,
-    "211": 0
+    "211": 2
   },
   "national": [
     {
@@ -116,6 +116,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
+        },
+        {
+          "program": "wic",
+          "name": "Alabama WIC",
+          "agency": "Alabama Department of Public Health",
+          "url": "https://www.alabamapublichealth.gov/wic/",
+          "infoUrl": null,
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.fna.usda.gov/contacts?f%5B0%5D=program%3A32",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "USDA FNS contacts page for WIC state agencies, read on 2026-12-05."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "USDA lists this as the state WIC agency website. We did not open the state page. The link may be old."
         },
         {
           "program": "ui",
@@ -262,6 +279,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page. The ACF list gives an http link."
         },
         {
+          "program": "wic",
+          "name": "Alaska WIC",
+          "agency": "Alaska Department of Health",
+          "url": "https://health.alaska.gov/dpa/Pages/nutri/wic/default.aspx",
+          "infoUrl": null,
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.fna.usda.gov/contacts?f%5B0%5D=program%3A32",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "USDA FNS contacts page for WIC state agencies, read on 2026-12-05."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "USDA lists this as the state WIC agency website. We did not open the state page. The link may be old."
+        },
+        {
           "program": "ui",
           "name": "Alaska unemployment insurance",
           "agency": "Alaska Department of Labor and Workforce Development",
@@ -404,6 +438,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
+        },
+        {
+          "program": "wic",
+          "name": "Arizona WIC",
+          "agency": "Arizona Department of Health Services",
+          "url": "https://www.azdhs.gov/prevention/azwic/",
+          "infoUrl": null,
+          "via": "federal-directory",
+          "source": {
+            "url": "https://www.fna.usda.gov/contacts?f%5B0%5D=program%3A32",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "USDA FNS contacts page for WIC state agencies, read on 2026-12-05."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "USDA lists this as the state WIC agency website. We did not open the state page. The link may be old."
         },
         {
           "program": "ui",
@@ -658,6 +709,23 @@
           "verified": true,
           "checked": "2026-12-05",
           "note": "Opened. A ca.gov service page that names DHCS. It gives no apply steps and points to the DHCS Medi-Cal page."
+        },
+        {
+          "program": "tanf",
+          "name": "California CalWORKs (cash aid)",
+          "agency": "California Department of Social Services",
+          "url": "https://www.cdss.ca.gov/calworks",
+          "infoUrl": "https://benefitscal.com/ApplyForBenefits/begin/ABOVR?lang=en",
+          "via": "state-page",
+          "source": {
+            "url": "https://www.cdss.ca.gov/calworks",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result on the state site. Not opened. Apply through BenefitsCal or your county."
         },
         {
           "program": "liheap",
@@ -982,6 +1050,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page. The ACF list shows the address without https://; we added it."
         },
         {
+          "program": "wic",
+          "name": "Connecticut WIC",
+          "agency": "Connecticut Department of Public Health",
+          "url": "https://portal.ct.gov/dph/wic/how-to-apply",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://portal.ct.gov/dph/wic/how-to-apply",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result on the state site. Not opened."
+        },
+        {
           "program": "ui",
           "name": "Connecticut unemployment insurance",
           "agency": "Connecticut Department of Labor",
@@ -1090,6 +1175,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": null
+        },
+        {
+          "program": "tanf",
+          "name": "Delaware TANF",
+          "agency": "Delaware Health and Social Services, Division of Social Services",
+          "url": "https://dhss.delaware.gov/dss/division-of-social-services/temporary-assistance-for-needy-families-tanf/",
+          "infoUrl": "https://assist.dhss.delaware.gov/",
+          "via": "state-page",
+          "source": {
+            "url": "https://dhss.delaware.gov/dss/division-of-social-services/temporary-assistance-for-needy-families-tanf/",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result on the state site. Not opened. "
         },
         {
           "program": "liheap",
@@ -1524,6 +1626,23 @@
           "note": "Opened. You apply online through Georgia Gateway or with a paper form."
         },
         {
+          "program": "tanf",
+          "name": "Georgia TANF",
+          "agency": "Georgia Department of Human Services, Division of Family and Children Services",
+          "url": "https://dfcs.georgia.gov/services/temporary-assistance-needy-families",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://dfcs.georgia.gov/services/temporary-assistance-needy-families",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result on the state site. Not opened. "
+        },
+        {
           "program": "wic",
           "name": "Georgia WIC",
           "agency": "Georgia Department of Public Health",
@@ -1795,6 +1914,23 @@
           "note": null
         },
         {
+          "program": "tanf",
+          "name": "Idaho TAFI (Temporary Assistance for Families in Idaho)",
+          "agency": "Idaho Department of Health and Welfare",
+          "url": "https://healthandwelfare.idaho.gov/services-programs/financial-assistance/apply-tafi",
+          "infoUrl": "https://idalink.idaho.gov/",
+          "via": "state-page",
+          "source": {
+            "url": "https://healthandwelfare.idaho.gov/services-programs/financial-assistance/apply-tafi",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result on the state site. Not opened. "
+        },
+        {
           "program": "ui",
           "name": "Idaho unemployment insurance",
           "agency": "Idaho Department of Labor",
@@ -1861,6 +1997,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "Idaho 211 (Idaho CareLine)",
+          "agency": "Idaho Department of Health and Welfare",
+          "url": "https://healthandwelfare.idaho.gov/services-programs/211",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://healthandwelfare.idaho.gov/services-programs/211",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result on the state site. Not opened. The state agency page is titled Welcome to 211."
         }
       ]
     },
@@ -2100,6 +2253,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page. The ACF list shows the address without https://; we added it."
         },
         {
+          "program": "wic",
+          "name": "Indiana WIC",
+          "agency": "Indiana Department of Health",
+          "url": "https://www.in.gov/health/wic/how-do-i-apply-for-wic",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.in.gov/health/wic/how-do-i-apply-for-wic",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result on the state site. Not opened."
+        },
+        {
           "program": "ui",
           "name": "Indiana unemployment insurance",
           "agency": "Indiana Department of Workforce Development",
@@ -2225,6 +2395,23 @@
           "verified": true,
           "checked": "2026-12-05",
           "note": "Read as a search excerpt. FIP is cash assistance for needy families. The portal link is from the state apply page."
+        },
+        {
+          "program": "wic",
+          "name": "Iowa WIC",
+          "agency": "Iowa Department of Health and Human Services",
+          "url": "https://hhs.iowa.gov/assistance-programs/food-assistance/wic-Iowa",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://hhs.iowa.gov/assistance-programs/food-assistance/wic-Iowa",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result on the state site. Not opened."
         },
         {
           "program": "ui",
@@ -2371,6 +2558,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page. The ACF list gives an http link."
         },
         {
+          "program": "wic",
+          "name": "Kansas WIC",
+          "agency": "Kansas Department of Health and Environment",
+          "url": "https://www.kdhe.ks.gov/1000/Nutrition-WIC-Services",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.kdhe.ks.gov/1000/Nutrition-WIC-Services",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result on the state site. Not opened."
+        },
+        {
           "program": "ui",
           "name": "Kansas unemployment insurance",
           "agency": "Kansas Department of Labor",
@@ -2515,6 +2719,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
         },
         {
+          "program": "wic",
+          "name": "Kentucky WIC",
+          "agency": "Kentucky Cabinet for Health and Family Services, Department for Public Health",
+          "url": "https://www.chfs.ky.gov/agencies/dph/dmch/nsb/Pages/wic.aspx",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.chfs.ky.gov/agencies/dph/dmch/nsb/Pages/wic.aspx",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result on the state site. Not opened."
+        },
+        {
           "program": "ui",
           "name": "Kentucky unemployment insurance",
           "agency": "Kentucky Office of Unemployment Insurance",
@@ -2657,6 +2878,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page. The ACF list shows the address without https://; we added it."
+        },
+        {
+          "program": "wic",
+          "name": "Louisiana WIC",
+          "agency": "Louisiana Department of Health",
+          "url": "https://ldh.la.gov/page/942",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://ldh.la.gov/page/942",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result on the state site. Not opened."
         },
         {
           "program": "ui",
@@ -2947,6 +3185,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page. The ACF list gives an http link."
         },
         {
+          "program": "wic",
+          "name": "Maryland WIC",
+          "agency": "Maryland Department of Health",
+          "url": "https://health.maryland.gov/phpa/wic/pages/wic-apply.aspx",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://health.maryland.gov/phpa/wic/pages/wic-apply.aspx",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result on the state site. Not opened."
+        },
+        {
           "program": "ui",
           "name": "Maryland unemployment insurance",
           "agency": "Maryland Department of Labor",
@@ -3091,6 +3346,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page. The ACF list shows the address without https://; we added it."
         },
         {
+          "program": "wic",
+          "name": "Massachusetts WIC",
+          "agency": "Massachusetts Department of Public Health",
+          "url": "https://www.mass.gov/how-to/apply-for-the-women-infants-children-wic-nutrition-program",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.mass.gov/how-to/apply-for-the-women-infants-children-wic-nutrition-program",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result on the state site. Not opened."
+        },
+        {
           "program": "ui",
           "name": "Massachusetts unemployment insurance",
           "agency": "Massachusetts Department of Unemployment Assistance",
@@ -3199,6 +3471,23 @@
           "verified": true,
           "checked": "2026-12-05",
           "note": "Opened. We read the first part of the page only. We did not see the apply steps or a link, so check them."
+        },
+        {
+          "program": "tanf",
+          "name": "Michigan Family Independence Program (FIP)",
+          "agency": "Michigan Department of Health and Human Services",
+          "url": "https://www.michigan.gov/mdhhs/assistance-programs/cash/fip",
+          "infoUrl": "https://www.michigan.gov/mdhhs/assistance-programs/cash/cust-app/overview/mibridges",
+          "via": "state-page",
+          "source": {
+            "url": "https://www.michigan.gov/mdhhs/assistance-programs/cash/fip",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result on the state site. Not opened. The apply route is MI Bridges."
         },
         {
           "program": "liheap",
@@ -3360,6 +3649,23 @@
           "verified": true,
           "checked": "2026-12-05",
           "note": "Read as a search excerpt of the MNbenefits FAQ. It lists cash programs such as MFIP. The agency name comes from the DCYF program page, which lists MFIP."
+        },
+        {
+          "program": "wic",
+          "name": "Minnesota WIC",
+          "agency": "Minnesota Department of Health",
+          "url": "https://www.health.state.mn.us/people/wic/index.html",
+          "infoUrl": "https://www.health.state.mn.us/people/wic/localagency/onlineapp.html",
+          "via": "state-page",
+          "source": {
+            "url": "https://www.health.state.mn.us/people/wic/index.html",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result on the state site. Not opened."
         },
         {
           "program": "ui",
@@ -3650,6 +3956,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
         },
         {
+          "program": "wic",
+          "name": "Missouri WIC",
+          "agency": "Missouri Department of Health and Senior Services",
+          "url": "https://health.mo.gov/living/families/wic/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://health.mo.gov/living/families/wic/",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result on the state site. Not opened."
+        },
+        {
           "program": "ui",
           "name": "Missouri unemployment insurance",
           "agency": "Missouri Department of Labor and Industrial Relations",
@@ -3904,6 +4227,23 @@
           "note": null
         },
         {
+          "program": "tanf",
+          "name": "Nebraska TANF (Aid to Dependent Children)",
+          "agency": "Nebraska Department of Health and Human Services",
+          "url": "https://dhhs.ne.gov/Pages/TANF.aspx",
+          "infoUrl": "https://accessnebraska.ne.gov/",
+          "via": "state-page",
+          "source": {
+            "url": "https://dhhs.ne.gov/Pages/TANF.aspx",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result on the state site. Not opened. The page title says TANF. The program name Aid to Dependent Children is from the manual titles."
+        },
+        {
           "program": "liheap",
           "name": "Nebraska LIHEAP (home energy help)",
           "agency": "Department of Health and Human Services",
@@ -4063,6 +4403,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
+        },
+        {
+          "program": "wic",
+          "name": "Nevada WIC",
+          "agency": "Nevada Division of Public and Behavioral Health",
+          "url": "https://www.dpbh.nv.gov/programs/women-infants-and-children/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.dpbh.nv.gov/programs/women-infants-and-children/",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result on the state site. Not opened."
         },
         {
           "program": "ui",
@@ -4336,6 +4693,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
         },
         {
+          "program": "wic",
+          "name": "New Jersey WIC",
+          "agency": "New Jersey Department of Health",
+          "url": "https://www.nj.gov/health/fhs/wic/participants/apply-wic/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.nj.gov/health/fhs/wic/participants/apply-wic/",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result on the state site. Not opened."
+        },
+        {
           "program": "ui",
           "name": "New Jersey unemployment insurance",
           "agency": "New Jersey Department of Labor and Workforce Development",
@@ -4402,6 +4776,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The directory entry may be an older link. Open it and confirm."
+        },
+        {
+          "program": "211",
+          "name": "NJ 211 Partnership",
+          "agency": "NJ 211 Partnership",
+          "url": "https://www.nj211.org/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.nj211.org/sites/default/files/documents/2023-05/United_Way_s_211_Report_2023.pdf",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The provider name is from a United Way list of statewide 211 services. The address is the host of a 2023 report seen in a search result. Not opened."
         }
       ]
     },
@@ -4734,6 +5125,23 @@
           "note": "Opened. You apply online in ePASS, in person or by phone or mail at the county social services office, or through HealthCare.gov."
         },
         {
+          "program": "tanf",
+          "name": "North Carolina Work First cash assistance",
+          "agency": "North Carolina Department of Health and Human Services, Division of Social Services",
+          "url": "https://www.ncdhhs.gov/divisions/social-services/work-first-family-assistance",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.ncdhhs.gov/divisions/social-services/work-first-family-assistance",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result on the state site. Not opened. "
+        },
+        {
           "program": "liheap",
           "name": "North Carolina LIHEAP (home energy help)",
           "agency": "N.C. Department of Health and Human Services",
@@ -5022,6 +5430,23 @@
           "note": null
         },
         {
+          "program": "tanf",
+          "name": "Ohio Works First (OWF)",
+          "agency": "Ohio Department of Job and Family Services",
+          "url": "https://jfs.ohio.gov/public-assistance/cash-assistance/how-to-apply-for-cash-assistance",
+          "infoUrl": "https://jfs.ohio.gov/public-assistance/cash-assistance/cash-programs/ohio-works-first-owf",
+          "via": "state-page",
+          "source": {
+            "url": "https://jfs.ohio.gov/public-assistance/cash-assistance/how-to-apply-for-cash-assistance",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result on the state site. Not opened. The Ohio Works First page is a second result."
+        },
+        {
           "program": "liheap",
           "name": "Ohio LIHEAP (home energy help)",
           "agency": "Ohio Department of Development",
@@ -5037,6 +5462,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page. The ACF list gives an http link."
+        },
+        {
+          "program": "wic",
+          "name": "Ohio WIC",
+          "agency": "Ohio Department of Health",
+          "url": "https://odh.ohio.gov/know-our-programs/women-infants-children/resources/women-infants-children-description",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://odh.ohio.gov/know-our-programs/women-infants-children/resources/women-infants-children-description",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result on the state site. Not opened."
         },
         {
           "program": "ui",
@@ -5183,6 +5625,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
         },
         {
+          "program": "wic",
+          "name": "Oklahoma WIC",
+          "agency": "Oklahoma State Department of Health",
+          "url": "https://oklahoma.gov/health/services/children-family-health/wic.html",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://oklahoma.gov/health/services/children-family-health/wic.html",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result on the state site. Not opened."
+        },
+        {
           "program": "ui",
           "name": "Oklahoma unemployment insurance",
           "agency": "Oklahoma Employment Security Commission",
@@ -5325,6 +5784,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page. The ACF list shows the address without https://; we added it."
+        },
+        {
+          "program": "wic",
+          "name": "Oregon WIC",
+          "agency": "Oregon Health Authority",
+          "url": "https://www.oregon.gov/oha/ph/healthypeoplefamilies/wic/pages/index.aspx",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.oregon.gov/oha/ph/healthypeoplefamilies/wic/pages/index.aspx",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result on the state site. Not opened."
         },
         {
           "program": "ui",
@@ -5776,6 +6252,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
         },
         {
+          "program": "wic",
+          "name": "South Carolina WIC",
+          "agency": "South Carolina Department of Public Health",
+          "url": "https://dph.sc.gov/health-wellness/family-planning/women-infants-and-children-wic-nutrition-program",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://dph.sc.gov/health-wellness/family-planning/women-infants-and-children-wic-nutrition-program",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result on the state site. Not opened."
+        },
+        {
           "program": "ui",
           "name": "South Carolina unemployment insurance",
           "agency": "South Carolina Department of Employment and Workforce",
@@ -6064,6 +6557,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
         },
         {
+          "program": "wic",
+          "name": "Tennessee WIC",
+          "agency": "Tennessee Department of Health",
+          "url": "https://www.tn.gov/health/wic.html",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.tn.gov/health/wic.html",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result on the state site. Not opened."
+        },
+        {
           "program": "ui",
           "name": "Tennessee unemployment insurance",
           "agency": "Tennessee Department of Labor and Workforce Development",
@@ -6318,6 +6828,23 @@
           "note": null
         },
         {
+          "program": "tanf",
+          "name": "Utah Family Employment Program (FEP)",
+          "agency": "Utah Department of Workforce Services",
+          "url": "https://jobs.utah.gov/customereducation/services/financialhelp/family/program.html",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://jobs.utah.gov/customereducation/services/financialhelp/family/program.html",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result on the state site. Not opened. "
+        },
+        {
           "program": "liheap",
           "name": "Utah LIHEAP (home energy help)",
           "agency": "Division of Housing & Community Development",
@@ -6333,6 +6860,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
+        },
+        {
+          "program": "wic",
+          "name": "Utah WIC",
+          "agency": "Utah Department of Health and Human Services",
+          "url": "https://wic.utah.gov/about/apply/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://wic.utah.gov/about/apply/",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result on the state site. Not opened."
         },
         {
           "program": "ui",
@@ -6589,6 +7133,23 @@
           "note": null
         },
         {
+          "program": "tanf",
+          "name": "Virginia TANF",
+          "agency": "Virginia Department of Social Services",
+          "url": "https://www.dss.virginia.gov/relief/tanf/apply/",
+          "infoUrl": "https://commonhelp.virginia.gov/",
+          "via": "state-page",
+          "source": {
+            "url": "https://www.dss.virginia.gov/relief/tanf/apply/",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result on the state site. Not opened. You can apply on CommonHelp."
+        },
+        {
           "program": "liheap",
           "name": "Virginia LIHEAP (home energy help)",
           "agency": "Virginia Department of Social Services",
@@ -6604,6 +7165,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page. The ACF list gives an http link."
+        },
+        {
+          "program": "wic",
+          "name": "Virginia WIC",
+          "agency": "Virginia Department of Health",
+          "url": "https://www.vdh.virginia.gov/wic-participants/apply-for-wic/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.vdh.virginia.gov/wic-participants/apply-for-wic/",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result on the state site. Not opened."
         },
         {
           "program": "ui",
@@ -6733,6 +7311,23 @@
           "note": "Read as a search excerpt. You can apply in person at a Community Services Office, online, by fax or by mail."
         },
         {
+          "program": "wic",
+          "name": "Washington WIC",
+          "agency": "Washington State Department of Health",
+          "url": "https://doh.wa.gov/you-and-your-family/wic/apply-wic",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://doh.wa.gov/you-and-your-family/wic/apply-wic",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result on the state site. Not opened."
+        },
+        {
           "program": "ui",
           "name": "Washington unemployment insurance",
           "agency": "Washington Employment Security Department",
@@ -6841,6 +7436,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": null
+        },
+        {
+          "program": "tanf",
+          "name": "West Virginia WORKS (TANF)",
+          "agency": "West Virginia Department of Human Services",
+          "url": "https://dhhr.wv.gov/bcf/Services/familyassistance/Pages/default.aspx",
+          "infoUrl": "https://www.wvpath.wv.gov/application",
+          "via": "state-page",
+          "source": {
+            "url": "https://dhhr.wv.gov/bcf/Services/familyassistance/Pages/default.aspx",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result on the state site. Not opened. This is the Family Assistance page on the older DHHR address. The agency name comes from the WV PATH page. WV PATH did not list TANF."
         },
         {
           "program": "liheap",
@@ -7002,6 +7614,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
+        },
+        {
+          "program": "wic",
+          "name": "Wisconsin WIC",
+          "agency": "Wisconsin Department of Health Services",
+          "url": "https://www.dhs.wisconsin.gov/wic/apply.htm",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.dhs.wisconsin.gov/wic/apply.htm",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result on the state site. Not opened."
         },
         {
           "program": "ui",
