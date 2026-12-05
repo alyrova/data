@@ -1,7 +1,7 @@
 {
   "version": "2026.12.05-3",
   "checked": "2026-12-05",
-  "about": "The official place to apply, or the state program page, for 10 services in the 50 states and DC. Partial: see coverage. Entries with verified true were opened on the state's own page. All others came from a federal, national or third-party directory and were not confirmed on the state's page.",
+  "about": "The official place to apply, or the state program page, for 10 services in the 50 states and DC. Partial: see coverage. Entries with verified true were opened on the state's own page, or read as a search excerpt of that page (the entry note says which). All others came from a federal, national or third-party directory and were not confirmed on the state's page.",
   "programs": [
     "snap",
     "medicaid",
@@ -15,12 +15,12 @@
     "211"
   ],
   "coverage": {
-    "snap": 38,
+    "snap": 51,
     "medicaid": 51,
-    "tanf": 27,
+    "tanf": 38,
     "liheap": 45,
     "wic": 9,
-    "ui": 34,
+    "ui": 51,
     "sua": 51,
     "ship": 51,
     "aps": 51,
@@ -120,7 +120,7 @@
         {
           "program": "ui",
           "name": "Alabama unemployment insurance",
-          "agency": null,
+          "agency": "Alabama Department of Labor",
           "url": "https://labor.alabama.gov/unemployment.aspx",
           "infoUrl": null,
           "via": "third-party-directory",
@@ -132,7 +132,7 @@
           },
           "verified": false,
           "checked": "2026-12-05",
-          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet."
+          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet. Agency name from general knowledge and the web address. The page was not opened."
         },
         {
           "program": "sua",
@@ -194,6 +194,23 @@
       "placeId": "US-AK",
       "entries": [
         {
+          "program": "snap",
+          "name": "Alaska SNAP",
+          "agency": "Alaska Department of Health, Division of Public Assistance",
+          "url": "https://health.alaska.gov/en/services/division-of-public-assistance-dpa-services/snap-nutrition-assistance/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://health.alaska.gov/en/services/division-of-public-assistance-dpa-services/snap-nutrition-assistance/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. The page says to apply online. The excerpt cut off before the portal name."
+        },
+        {
           "program": "medicaid",
           "name": "Alaska Medicaid",
           "agency": "Alaska Medicaid",
@@ -209,6 +226,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": null
+        },
+        {
+          "program": "tanf",
+          "name": "Alaska Temporary Assistance Program (ATAP)",
+          "agency": "Alaska Department of Health, Division of Public Assistance",
+          "url": "https://health.alaska.gov/en/services/alaska-temporary-assistance/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://health.alaska.gov/en/services/alaska-temporary-assistance/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. ATAP gives cash and work services to families with children."
         },
         {
           "program": "liheap",
@@ -230,7 +264,7 @@
         {
           "program": "ui",
           "name": "Alaska unemployment insurance",
-          "agency": null,
+          "agency": "Alaska Department of Labor and Workforce Development",
           "url": "https://labor.alaska.gov/unemployment/",
           "infoUrl": null,
           "via": "third-party-directory",
@@ -242,7 +276,7 @@
           },
           "verified": false,
           "checked": "2026-12-05",
-          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet."
+          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet. Agency name from general knowledge and the web address. The page was not opened."
         },
         {
           "program": "sua",
@@ -372,6 +406,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
         },
         {
+          "program": "ui",
+          "name": "Arizona unemployment insurance",
+          "agency": "Arizona Department of Economic Security",
+          "url": "https://des.az.gov/services/employment/unemployment-individual/apply-ui-benefits",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://des.az.gov/services/employment/unemployment-individual/apply-ui-benefits",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened. The page covers how to apply. It does not name a claim system."
+        },
+        {
           "program": "sua",
           "name": "Arizona Division of Aging and Adult Services",
           "agency": "Arizona Division of Aging and Adult Services",
@@ -497,6 +548,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
+        },
+        {
+          "program": "ui",
+          "name": "Arkansas unemployment insurance",
+          "agency": "Arkansas Division of Workforce Services",
+          "url": "https://dws.arkansas.gov/workforce-services/unemployment/how-to-file-a-ui-claim/arknet/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://dws.arkansas.gov/workforce-services/unemployment/how-to-file-a-ui-claim/arknet/",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result. Not opened. The page is titled ArkNet."
         },
         {
           "program": "sua",
@@ -628,7 +696,7 @@
         {
           "program": "ui",
           "name": "California unemployment insurance",
-          "agency": null,
+          "agency": "California Employment Development Department",
           "url": "https://www.edd.ca.gov/unemployment/",
           "infoUrl": null,
           "via": "third-party-directory",
@@ -640,7 +708,7 @@
           },
           "verified": false,
           "checked": "2026-12-05",
-          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet."
+          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet. Agency name from general knowledge and the web address. The page was not opened."
         },
         {
           "program": "sua",
@@ -772,7 +840,7 @@
         {
           "program": "ui",
           "name": "Colorado unemployment insurance",
-          "agency": null,
+          "agency": "Colorado Department of Labor and Employment",
           "url": "https://www.colorado.gov/pacific/cdle/file-claim",
           "infoUrl": null,
           "via": "third-party-directory",
@@ -784,7 +852,7 @@
           },
           "verified": false,
           "checked": "2026-12-05",
-          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet."
+          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet. Agency name from general knowledge and the web address. The page was not opened."
         },
         {
           "program": "sua",
@@ -916,7 +984,7 @@
         {
           "program": "ui",
           "name": "Connecticut unemployment insurance",
-          "agency": null,
+          "agency": "Connecticut Department of Labor",
           "url": "https://portal.ct.gov/dol/unemployment-benefits?language=en_US",
           "infoUrl": null,
           "via": "third-party-directory",
@@ -928,7 +996,7 @@
           },
           "verified": false,
           "checked": "2026-12-05",
-          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet."
+          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet. Agency name from general knowledge and the web address. The page was not opened."
         },
         {
           "program": "sua",
@@ -990,6 +1058,23 @@
       "placeId": "US-DE",
       "entries": [
         {
+          "program": "snap",
+          "name": "Delaware SNAP (ASSIST)",
+          "agency": "Delaware Department of Health and Social Services, Division of Social Services",
+          "url": "https://dhss.delaware.gov/dss/division-of-social-services/snap/",
+          "infoUrl": "https://assist.dhss.delaware.gov/",
+          "via": "state-page",
+          "source": {
+            "url": "https://dhss.delaware.gov/dss/division-of-social-services/snap/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. You apply online on ASSIST or at a State Service Center. Delaware TANF was not found in this pass."
+        },
+        {
           "program": "medicaid",
           "name": "Delaware Medicaid & Medical Assistance",
           "agency": "Delaware Medicaid & Medical Assistance",
@@ -1026,7 +1111,7 @@
         {
           "program": "ui",
           "name": "Delaware unemployment insurance",
-          "agency": null,
+          "agency": "Delaware Department of Labor",
           "url": "https://ui.delawareworks.com/",
           "infoUrl": null,
           "via": "third-party-directory",
@@ -1038,7 +1123,7 @@
           },
           "verified": false,
           "checked": "2026-12-05",
-          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet."
+          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet. Agency name from general knowledge and the web address. The page was not opened."
         },
         {
           "program": "sua",
@@ -1100,6 +1185,23 @@
       "placeId": "US-DC",
       "entries": [
         {
+          "program": "snap",
+          "name": "DC SNAP",
+          "agency": "District of Columbia Department of Human Services",
+          "url": "https://dhs.dc.gov/service/supplemental-nutrition-assistance-program-snap",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://dhs.dc.gov/service/supplemental-nutrition-assistance-program-snap",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. The page has an apply link."
+        },
+        {
           "program": "medicaid",
           "name": "DC Medicaid",
           "agency": "DC Medicaid",
@@ -1117,6 +1219,23 @@
           "note": null
         },
         {
+          "program": "tanf",
+          "name": "DC TANF (Temporary Cash Assistance for Needy Families)",
+          "agency": "District of Columbia Department of Human Services",
+          "url": "https://dhs.dc.gov/service/temporary-cash-assistance-needy-families-tanf",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://dhs.dc.gov/service/temporary-cash-assistance-needy-families-tanf",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. The page has an apply link."
+        },
+        {
           "program": "liheap",
           "name": "District of Columbia LIHEAP (home energy help)",
           "agency": "Department of Energy & Environment",
@@ -1132,6 +1251,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page. The ACF list shows the address without https://; we added it."
+        },
+        {
+          "program": "ui",
+          "name": "District of Columbia unemployment insurance",
+          "agency": "District of Columbia Department of Employment Services",
+          "url": "https://does.dc.gov/service/start-your-unemployment-compensation-process",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://does.dc.gov/service/start-your-unemployment-compensation-process",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result. Not opened."
         },
         {
           "program": "sua",
@@ -1278,6 +1414,23 @@
           "note": "Opened. You contact your county health department for a certification visit. The page has no online application link."
         },
         {
+          "program": "ui",
+          "name": "Florida unemployment insurance",
+          "agency": "Florida Department of Commerce (FloridaCommerce)",
+          "url": "https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/apply-for-benefits",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/apply-for-benefits",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result. We could not open the page: the fetch failed. Florida calls unemployment Reemployment Assistance."
+        },
+        {
           "program": "sua",
           "name": "Florida Department of Elder Affairs",
           "agency": "Florida Department of Elder Affairs",
@@ -1390,7 +1543,7 @@
         {
           "program": "ui",
           "name": "Georgia unemployment insurance",
-          "agency": null,
+          "agency": "Georgia Department of Labor",
           "url": "https://www.dol.state.ga.us/fileaclaim/",
           "infoUrl": null,
           "via": "third-party-directory",
@@ -1402,7 +1555,7 @@
           },
           "verified": false,
           "checked": "2026-12-05",
-          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet."
+          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet. Agency name from general knowledge and the web address. The page was not opened."
         },
         {
           "program": "sua",
@@ -1464,6 +1617,23 @@
       "placeId": "US-HI",
       "entries": [
         {
+          "program": "snap",
+          "name": "Hawaii SNAP (PAIS application portal)",
+          "agency": "Hawaii Department of Human Services",
+          "url": "https://pais.dhs.hawaii.gov/",
+          "infoUrl": "https://pais-benefits.dhs.hawaii.gov/",
+          "via": "state-page",
+          "source": {
+            "url": "https://pais.dhs.hawaii.gov/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. The page says you can apply online for SNAP and financial benefits."
+        },
+        {
           "program": "medicaid",
           "name": "Hawaii Med-QUEST Division",
           "agency": "Hawaii Med-QUEST Division",
@@ -1479,6 +1649,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": null
+        },
+        {
+          "program": "tanf",
+          "name": "Hawaii TANF and First-To-Work",
+          "agency": "Hawaii Department of Human Services",
+          "url": "https://humanservices.hawaii.gov/bessd/tanf/",
+          "infoUrl": "https://pais-benefits.dhs.hawaii.gov/",
+          "via": "state-page",
+          "source": {
+            "url": "https://humanservices.hawaii.gov/bessd/tanf/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt of the state TANF page. It links the SNAP and financial assistance application."
         },
         {
           "program": "liheap",
@@ -1500,7 +1687,7 @@
         {
           "program": "ui",
           "name": "Hawaii unemployment insurance",
-          "agency": null,
+          "agency": "Hawaii Department of Labor and Industrial Relations",
           "url": "https://huiclaims.hawaii.gov/#/",
           "infoUrl": null,
           "via": "third-party-directory",
@@ -1512,7 +1699,7 @@
           },
           "verified": false,
           "checked": "2026-12-05",
-          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet."
+          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet. Agency name from general knowledge and the web address. The page was not opened."
         },
         {
           "program": "sua",
@@ -1610,7 +1797,7 @@
         {
           "program": "ui",
           "name": "Idaho unemployment insurance",
-          "agency": null,
+          "agency": "Idaho Department of Labor",
           "url": "https://www2.labor.idaho.gov/ClaimantPortal/Login",
           "infoUrl": null,
           "via": "third-party-directory",
@@ -1622,7 +1809,7 @@
           },
           "verified": false,
           "checked": "2026-12-05",
-          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet."
+          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet. Agency name from general knowledge and the web address. The page was not opened."
         },
         {
           "program": "sua",
@@ -1769,6 +1956,23 @@
           "note": "Opened. The page is about the Illinois DHS WIC program. You find a local office and book an appointment. It has no apply link."
         },
         {
+          "program": "ui",
+          "name": "Illinois unemployment insurance",
+          "agency": "Illinois Department of Employment Security",
+          "url": "https://ides.illinois.gov/unemployment.html",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://ides.illinois.gov/unemployment.html",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened. The page sends you to a File a Claim page to apply online. It does not name the filing system."
+        },
+        {
           "program": "sua",
           "name": "Illinois Division of Aging",
           "agency": "Illinois Division of Aging",
@@ -1898,7 +2102,7 @@
         {
           "program": "ui",
           "name": "Indiana unemployment insurance",
-          "agency": null,
+          "agency": "Indiana Department of Workforce Development",
           "url": "https://www.in.gov/dwd/2362.htm",
           "infoUrl": null,
           "via": "third-party-directory",
@@ -1910,7 +2114,7 @@
           },
           "verified": false,
           "checked": "2026-12-05",
-          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet."
+          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet. Agency name from general knowledge and the web address. The page was not opened."
         },
         {
           "program": "sua",
@@ -2021,6 +2225,23 @@
           "verified": true,
           "checked": "2026-12-05",
           "note": "Read as a search excerpt. FIP is cash assistance for needy families. The portal link is from the state apply page."
+        },
+        {
+          "program": "ui",
+          "name": "Iowa unemployment insurance",
+          "agency": "Iowa Workforce Development",
+          "url": "https://workforce.iowa.gov/unemployment/initial-claim",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://workforce.iowa.gov/unemployment/initial-claim",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result. Not opened."
         },
         {
           "program": "sua",
@@ -2152,7 +2373,7 @@
         {
           "program": "ui",
           "name": "Kansas unemployment insurance",
-          "agency": null,
+          "agency": "Kansas Department of Labor",
           "url": "https://www.getkansasbenefits.gov/BenefitsStartMenu.aspx",
           "infoUrl": null,
           "via": "third-party-directory",
@@ -2164,7 +2385,7 @@
           },
           "verified": false,
           "checked": "2026-12-05",
-          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet."
+          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet. Agency name from general knowledge and the web address. The page was not opened."
         },
         {
           "program": "sua",
@@ -2296,7 +2517,7 @@
         {
           "program": "ui",
           "name": "Kentucky unemployment insurance",
-          "agency": null,
+          "agency": "Kentucky Office of Unemployment Insurance",
           "url": "https://uiclaims.des.ky.gov/ebenefit/eben.htm",
           "infoUrl": null,
           "via": "third-party-directory",
@@ -2308,7 +2529,7 @@
           },
           "verified": false,
           "checked": "2026-12-05",
-          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet."
+          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet. Agency name from general knowledge and the web address. The page was not opened."
         },
         {
           "program": "sua",
@@ -2438,6 +2659,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page. The ACF list shows the address without https://; we added it."
         },
         {
+          "program": "ui",
+          "name": "Louisiana unemployment insurance",
+          "agency": "Louisiana Workforce Commission",
+          "url": "https://www.laworks.net/unemploymentinsurance/ui_claimants.asp",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.laworks.net/unemploymentinsurance/ui_claimants.asp",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result. Not opened."
+        },
+        {
           "program": "sua",
           "name": "Louisiana Aging and Adult Services",
           "agency": "Louisiana Aging and Adult Services",
@@ -2497,6 +2735,23 @@
       "placeId": "US-ME",
       "entries": [
         {
+          "program": "snap",
+          "name": "Maine SNAP (Food Supplement)",
+          "agency": "Maine Department of Health and Human Services, Office for Family Independence",
+          "url": "https://www.maine.gov/dhhs/ofi/programs-services/food-supplement",
+          "infoUrl": "https://www.mymaineconnection.gov/benefits/s/?language=en_US",
+          "via": "state-page",
+          "source": {
+            "url": "https://www.maine.gov/dhhs/ofi/programs-services/food-supplement",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. You apply and manage a case on My Maine Connection."
+        },
+        {
           "program": "medicaid",
           "name": "Maine Department of Health and Human Services",
           "agency": "Maine Department of Health and Human Services",
@@ -2512,6 +2767,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": null
+        },
+        {
+          "program": "tanf",
+          "name": "Maine TANF",
+          "agency": "Maine Department of Health and Human Services, Office for Family Independence",
+          "url": "https://www.maine.gov/dhhs/ofi/applications-forms",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.maine.gov/dhhs/ofi/applications-forms",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. The page lists a combined SNAP, TANF or MaineCare application and TANF forms."
         },
         {
           "program": "liheap",
@@ -2533,7 +2805,7 @@
         {
           "program": "ui",
           "name": "Maine unemployment insurance",
-          "agency": null,
+          "agency": "Maine Department of Labor",
           "url": "https://reemployme.maine.gov/accessme/faces/login/login.xhtml",
           "infoUrl": null,
           "via": "third-party-directory",
@@ -2545,7 +2817,7 @@
           },
           "verified": false,
           "checked": "2026-12-05",
-          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet."
+          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet. Agency name from general knowledge and the web address. The page was not opened."
         },
         {
           "program": "sua",
@@ -2677,7 +2949,7 @@
         {
           "program": "ui",
           "name": "Maryland unemployment insurance",
-          "agency": null,
+          "agency": "Maryland Department of Labor",
           "url": "https://labor.maryland.gov/unemployment-insurance/",
           "infoUrl": null,
           "via": "third-party-directory",
@@ -2689,7 +2961,7 @@
           },
           "verified": false,
           "checked": "2026-12-05",
-          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet."
+          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet. Agency name from general knowledge and the web address. The page was not opened."
         },
         {
           "program": "sua",
@@ -2819,6 +3091,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page. The ACF list shows the address without https://; we added it."
         },
         {
+          "program": "ui",
+          "name": "Massachusetts unemployment insurance",
+          "agency": "Massachusetts Department of Unemployment Assistance",
+          "url": "https://www.mass.gov/how-to/apply-for-unemployment-insurance-benefits",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.mass.gov/how-to/apply-for-unemployment-insurance-benefits",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened. You apply online in the Unemployment Services for Workers portal, or by phone."
+        },
+        {
           "program": "sua",
           "name": "Massachusetts Executive Office of Elder Affairs",
           "agency": "Massachusetts Executive Office of Elder Affairs",
@@ -2946,6 +3235,23 @@
           "note": "Opened. We read the first part of the page only. We did not see the apply steps or a link, so check them."
         },
         {
+          "program": "ui",
+          "name": "Michigan unemployment insurance",
+          "agency": "Michigan Unemployment Insurance Agency, Department of Labor and Economic Opportunity",
+          "url": "https://www.michigan.gov/leo/bureaus-agencies/uia/covid-info-employees/employee-faq/before-filing/how-do-i-apply-for-unemployment-insurance-benefits",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.michigan.gov/leo/bureaus-agencies/uia/covid-info-employees/employee-faq/before-filing/how-do-i-apply-for-unemployment-insurance-benefits",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result. Not opened. The address has a covid-info path and may be old. Another result says to file online with MiWAM."
+        },
+        {
           "program": "sua",
           "name": "Michigan Behavioral and Physical Health and Aging Services Administration",
           "agency": "Michigan Behavioral and Physical Health and Aging Services Administration",
@@ -3058,7 +3364,7 @@
         {
           "program": "ui",
           "name": "Minnesota unemployment insurance",
-          "agency": null,
+          "agency": "Minnesota Department of Employment and Economic Development",
           "url": "https://www.uimn.org/applicants/index.jsp",
           "infoUrl": null,
           "via": "third-party-directory",
@@ -3070,7 +3376,7 @@
           },
           "verified": false,
           "checked": "2026-12-05",
-          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet."
+          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet. Agency name from general knowledge and the web address. The page was not opened."
         },
         {
           "program": "sua",
@@ -3202,7 +3508,7 @@
         {
           "program": "ui",
           "name": "Mississippi unemployment insurance",
-          "agency": null,
+          "agency": "Mississippi Department of Employment Security",
           "url": "https://accessms.mdes.ms.gov/accessms/faces/login/login.xhtml",
           "infoUrl": null,
           "via": "third-party-directory",
@@ -3214,7 +3520,7 @@
           },
           "verified": false,
           "checked": "2026-12-05",
-          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet."
+          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet. Agency name from general knowledge and the web address. The page was not opened."
         },
         {
           "program": "sua",
@@ -3346,7 +3652,7 @@
         {
           "program": "ui",
           "name": "Missouri unemployment insurance",
-          "agency": null,
+          "agency": "Missouri Department of Labor and Industrial Relations",
           "url": "https://uinteract.labor.mo.gov/benefits/home.do",
           "infoUrl": null,
           "via": "third-party-directory",
@@ -3358,7 +3664,7 @@
           },
           "verified": false,
           "checked": "2026-12-05",
-          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet."
+          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet. Agency name from general knowledge and the web address. The page was not opened."
         },
         {
           "program": "sua",
@@ -3420,6 +3726,23 @@
       "placeId": "US-MT",
       "entries": [
         {
+          "program": "snap",
+          "name": "Montana SNAP (Apply Montana)",
+          "agency": "Montana Department of Public Health and Human Services",
+          "url": "https://apply.mt.gov/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://apply.mt.gov/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. You can apply for food, heating, medical or cash help online."
+        },
+        {
           "program": "medicaid",
           "name": "Montana Department of Public Health and Human Services",
           "agency": "Montana Department of Public Health and Human Services",
@@ -3435,6 +3758,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": null
+        },
+        {
+          "program": "tanf",
+          "name": "Montana TANF (Apply Montana)",
+          "agency": "Montana Department of Public Health and Human Services",
+          "url": "https://apply.mt.gov/",
+          "infoUrl": "https://dphhs.mt.gov/HCSD/tanf",
+          "via": "state-page",
+          "source": {
+            "url": "https://apply.mt.gov/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. The page lists TANF cash assistance. The DPHHS TANF page excerpt was about paying overpayment claims, so it is only an info link."
         },
         {
           "program": "liheap",
@@ -3456,7 +3796,7 @@
         {
           "program": "ui",
           "name": "Montana unemployment insurance",
-          "agency": null,
+          "agency": "Montana Department of Labor and Industry",
           "url": "https://montanaworks.gov/Job-Seeker-UI-Claimant",
           "infoUrl": null,
           "via": "third-party-directory",
@@ -3468,7 +3808,7 @@
           },
           "verified": false,
           "checked": "2026-12-05",
-          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet."
+          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet. Agency name from general knowledge and the web address. The page was not opened."
         },
         {
           "program": "sua",
@@ -3583,7 +3923,7 @@
         {
           "program": "ui",
           "name": "Nebraska unemployment insurance",
-          "agency": null,
+          "agency": "Nebraska Department of Labor",
           "url": "https://neworks.nebraska.gov/vosnet/unemployment.aspx?pu=1&plang=E",
           "infoUrl": null,
           "via": "third-party-directory",
@@ -3595,7 +3935,7 @@
           },
           "verified": false,
           "checked": "2026-12-05",
-          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet."
+          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet. Agency name from general knowledge and the web address. The page was not opened."
         },
         {
           "program": "sua",
@@ -3725,6 +4065,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
         },
         {
+          "program": "ui",
+          "name": "Nevada unemployment insurance",
+          "agency": "Nevada Department of Employment, Training and Rehabilitation",
+          "url": "https://detr.nv.gov/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://detr.nv.gov/",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result. This is the agency home page. Not opened. Find the claim page before relying on it."
+        },
+        {
           "program": "sua",
           "name": "Nevada Aging and Disability Services",
           "agency": "Nevada Aging and Disability Services",
@@ -3784,6 +4141,23 @@
       "placeId": "US-NH",
       "entries": [
         {
+          "program": "snap",
+          "name": "New Hampshire SNAP (NH EASY)",
+          "agency": "New Hampshire Department of Health and Human Services",
+          "url": "https://www.dhhs.nh.gov/programs-services/food-meals-assistance/supplemental-nutrition-assistance-program-snap",
+          "infoUrl": "https://nheasy.nh.gov/",
+          "via": "state-page",
+          "source": {
+            "url": "https://www.dhhs.nh.gov/programs-services/food-meals-assistance/supplemental-nutrition-assistance-program-snap",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. You can apply online on NH EASY, or ask for a paper form."
+        },
+        {
           "program": "medicaid",
           "name": "New Hampshire Department of Health and Human Services",
           "agency": "New Hampshire Department of Health and Human Services",
@@ -3799,6 +4173,40 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": null
+        },
+        {
+          "program": "tanf",
+          "name": "New Hampshire cash assistance (NH EASY)",
+          "agency": "New Hampshire Department of Health and Human Services",
+          "url": "https://nheasy.nh.gov/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://nheasy.nh.gov/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. NH EASY says you can apply for cash assistance. The excerpt does not name TANF or the program name, so it is not confirmed."
+        },
+        {
+          "program": "ui",
+          "name": "New Hampshire unemployment insurance",
+          "agency": "New Hampshire Employment Security",
+          "url": "https://www.nhes.nh.gov/individuals/file-unemployment-benefits",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.nhes.nh.gov/individuals/file-unemployment-benefits",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result. Not opened."
         },
         {
           "program": "sua",
@@ -3930,7 +4338,7 @@
         {
           "program": "ui",
           "name": "New Jersey unemployment insurance",
-          "agency": null,
+          "agency": "New Jersey Department of Labor and Workforce Development",
           "url": "https://myunemployment.nj.gov/",
           "infoUrl": null,
           "via": "third-party-directory",
@@ -3942,7 +4350,7 @@
           },
           "verified": false,
           "checked": "2026-12-05",
-          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet."
+          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet. Agency name from general knowledge and the web address. The page was not opened."
         },
         {
           "program": "sua",
@@ -4057,7 +4465,7 @@
         {
           "program": "ui",
           "name": "New Mexico unemployment insurance",
-          "agency": null,
+          "agency": "New Mexico Department of Workforce Solutions",
           "url": "https://www.dws.state.nm.us/en-us/Unemployment",
           "infoUrl": null,
           "via": "third-party-directory",
@@ -4069,7 +4477,7 @@
           },
           "verified": false,
           "checked": "2026-12-05",
-          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet."
+          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet. Agency name from general knowledge and the web address. The page was not opened."
         },
         {
           "program": "sua",
@@ -4218,7 +4626,7 @@
         {
           "program": "ui",
           "name": "New York unemployment insurance",
-          "agency": null,
+          "agency": "New York State Department of Labor",
           "url": "https://applications.labor.ny.gov/IndividualReg/",
           "infoUrl": null,
           "via": "third-party-directory",
@@ -4230,7 +4638,7 @@
           },
           "verified": false,
           "checked": "2026-12-05",
-          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet."
+          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet. Agency name from general knowledge and the web address. The page was not opened."
         },
         {
           "program": "sua",
@@ -4360,6 +4768,23 @@
           "note": "Opened. You call a local WIC agency or send the state referral form."
         },
         {
+          "program": "ui",
+          "name": "North Carolina unemployment insurance",
+          "agency": "North Carolina Division of Employment Security",
+          "url": "https://www.des.nc.gov/individuals/apply-unemployment/filing-your-unemployment-application",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.des.nc.gov/individuals/apply-unemployment/filing-your-unemployment-application",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened. You file through the MyNCUIBenefits online system."
+        },
+        {
           "program": "sua",
           "name": "North Carolina Division of Aging and Adult Services",
           "agency": "North Carolina Division of Aging and Adult Services",
@@ -4419,6 +4844,23 @@
       "placeId": "US-ND",
       "entries": [
         {
+          "program": "snap",
+          "name": "North Dakota SNAP",
+          "agency": "North Dakota Health and Human Services",
+          "url": "https://www.hhs.nd.gov/applyforhelp/snap",
+          "infoUrl": "https://www.hhs.nd.gov/applyforhelp",
+          "via": "state-page",
+          "source": {
+            "url": "https://www.hhs.nd.gov/applyforhelp/snap",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. The Apply for Help page lists SNAP in the Self-Service Portal."
+        },
+        {
           "program": "medicaid",
           "name": "North Dakota Department of Human Services",
           "agency": "North Dakota Department of Human Services",
@@ -4436,6 +4878,23 @@
           "note": null
         },
         {
+          "program": "tanf",
+          "name": "North Dakota TANF",
+          "agency": "North Dakota Health and Human Services",
+          "url": "https://www.hhs.nd.gov/applyforhelp/tanf",
+          "infoUrl": "https://www.hhs.nd.gov/applyforhelp",
+          "via": "state-page",
+          "source": {
+            "url": "https://www.hhs.nd.gov/applyforhelp/tanf",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. You apply online in the Self-Service Portal, in person at a Human Service Zone office, or by mail."
+        },
+        {
           "program": "liheap",
           "name": "North Dakota LIHEAP (home energy help)",
           "agency": "North Dakota Department of Human Services",
@@ -4451,6 +4910,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page. The ACF list shows the address without https://; we added it."
+        },
+        {
+          "program": "ui",
+          "name": "North Dakota unemployment insurance",
+          "agency": "Job Service North Dakota",
+          "url": "https://www.jobsnd.com/unemployment-individuals/file-claim",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.jobsnd.com/unemployment-individuals/file-claim",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result. Not opened."
         },
         {
           "program": "sua",
@@ -4565,7 +5041,7 @@
         {
           "program": "ui",
           "name": "Ohio unemployment insurance",
-          "agency": null,
+          "agency": "Ohio Department of Job and Family Services",
           "url": "https://unemployment.cmt.ohio.gov/cmtview/",
           "infoUrl": null,
           "via": "third-party-directory",
@@ -4577,7 +5053,7 @@
           },
           "verified": false,
           "checked": "2026-12-05",
-          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet."
+          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet. Agency name from general knowledge and the web address. The page was not opened."
         },
         {
           "program": "sua",
@@ -4709,7 +5185,7 @@
         {
           "program": "ui",
           "name": "Oklahoma unemployment insurance",
-          "agency": null,
+          "agency": "Oklahoma Employment Security Commission",
           "url": "https://unemployment.state.ok.us/",
           "infoUrl": null,
           "via": "third-party-directory",
@@ -4721,7 +5197,7 @@
           },
           "verified": false,
           "checked": "2026-12-05",
-          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet."
+          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet. Agency name from general knowledge and the web address. The page was not opened."
         },
         {
           "program": "sua",
@@ -4849,6 +5325,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page. The ACF list shows the address without https://; we added it."
+        },
+        {
+          "program": "ui",
+          "name": "Oregon unemployment insurance",
+          "agency": "Oregon Employment Department",
+          "url": "https://unemployment.oregon.gov/file-a-claim",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://unemployment.oregon.gov/file-a-claim",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result. Not opened."
         },
         {
           "program": "sua",
@@ -4997,7 +5490,7 @@
         {
           "program": "ui",
           "name": "Pennsylvania unemployment insurance",
-          "agency": null,
+          "agency": "Pennsylvania Department of Labor and Industry",
           "url": "https://www.paclaims.pa.gov/UCEN/Welcome.asp",
           "infoUrl": null,
           "via": "third-party-directory",
@@ -5009,7 +5502,7 @@
           },
           "verified": false,
           "checked": "2026-12-05",
-          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet."
+          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet. Agency name from general knowledge and the web address. The page was not opened."
         },
         {
           "program": "sua",
@@ -5071,6 +5564,23 @@
       "placeId": "US-RI",
       "entries": [
         {
+          "program": "snap",
+          "name": "Rhode Island SNAP",
+          "agency": "Rhode Island Department of Human Services",
+          "url": "https://dhs.ri.gov/programs-and-services/supplemental-nutrition-assistance-program-snap/supplemental-nutrition-0",
+          "infoUrl": "https://dhs.ri.gov/apply-now",
+          "via": "state-page",
+          "source": {
+            "url": "https://dhs.ri.gov/programs-and-services/supplemental-nutrition-assistance-program-snap/supplemental-nutrition-0",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. You can apply online, on paper, by phone or in person."
+        },
+        {
           "program": "medicaid",
           "name": "Rhode Island Executive Office of Health and Human Services",
           "agency": "Rhode Island Executive Office of Health and Human Services",
@@ -5086,6 +5596,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": null
+        },
+        {
+          "program": "tanf",
+          "name": "Rhode Island cash assistance (RI Works)",
+          "agency": "Rhode Island Department of Human Services",
+          "url": "https://dhs.ri.gov/apply-now",
+          "infoUrl": "https://healthyrhode.ri.gov/",
+          "via": "state-page",
+          "source": {
+            "url": "https://healthyrhode.ri.gov/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. HealthyRhode says you can apply for cash assistance. The excerpt does not name TANF or RI Works, so the program name is not confirmed."
         },
         {
           "program": "liheap",
@@ -5107,7 +5634,7 @@
         {
           "program": "ui",
           "name": "Rhode Island unemployment insurance",
-          "agency": null,
+          "agency": "Rhode Island Department of Labor and Training",
           "url": "https://dlt.ri.gov/individuals/unemployment-insurance",
           "infoUrl": null,
           "via": "third-party-directory",
@@ -5119,7 +5646,7 @@
           },
           "verified": false,
           "checked": "2026-12-05",
-          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet."
+          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet. Agency name from general knowledge and the web address. The page was not opened."
         },
         {
           "program": "sua",
@@ -5249,6 +5776,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
         },
         {
+          "program": "ui",
+          "name": "South Carolina unemployment insurance",
+          "agency": "South Carolina Department of Employment and Workforce",
+          "url": "https://www.dew.sc.gov/individuals/applying-benefits",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.dew.sc.gov/individuals/applying-benefits",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result. Not opened."
+        },
+        {
           "program": "sua",
           "name": "South Carolina Department on Aging",
           "agency": "South Carolina Department on Aging",
@@ -5308,6 +5852,23 @@
       "placeId": "US-SD",
       "entries": [
         {
+          "program": "snap",
+          "name": "South Dakota SNAP",
+          "agency": "South Dakota Department of Social Services",
+          "url": "https://dss.sd.gov/economicassistance/snap.aspx",
+          "infoUrl": "https://dss.sd.gov/findyourlocaloffice/default.aspx",
+          "via": "state-page",
+          "source": {
+            "url": "https://dss.sd.gov/economicassistance/snap.aspx",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. You file at your local Social Services office or mail a form."
+        },
+        {
           "program": "medicaid",
           "name": "South Dakota Department of Social Services",
           "agency": "South Dakota Department of Social Services",
@@ -5325,6 +5886,23 @@
           "note": null
         },
         {
+          "program": "tanf",
+          "name": "South Dakota TANF",
+          "agency": "South Dakota Department of Social Services",
+          "url": "https://dss.sd.gov/economicassistance/tanf.aspx",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://dss.sd.gov/economicassistance/tanf.aspx",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt of the state TANF page."
+        },
+        {
           "program": "liheap",
           "name": "South Dakota LIHEAP (home energy help)",
           "agency": "Department of Social Services",
@@ -5340,6 +5918,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page. The ACF list gives an http link."
+        },
+        {
+          "program": "ui",
+          "name": "South Dakota unemployment insurance",
+          "agency": "South Dakota Department of Labor and Regulation, Division of Reemployment Assistance",
+          "url": "https://dlr.sd.gov/ra/individuals/file_claim.aspx",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://dlr.sd.gov/ra/individuals/file_claim.aspx",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result. Not opened. South Dakota calls unemployment Reemployment Assistance."
         },
         {
           "program": "sua",
@@ -5471,7 +6066,7 @@
         {
           "program": "ui",
           "name": "Tennessee unemployment insurance",
-          "agency": null,
+          "agency": "Tennessee Department of Labor and Workforce Development",
           "url": "https://www.jobs4tn.gov/vosnet/Default.aspx",
           "infoUrl": null,
           "via": "third-party-directory",
@@ -5483,7 +6078,7 @@
           },
           "verified": false,
           "checked": "2026-12-05",
-          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet."
+          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet. Agency name from general knowledge and the web address. The page was not opened."
         },
         {
           "program": "sua",
@@ -5613,6 +6208,23 @@
           "note": "Opened. The address is not a .gov one, but the page carries the Texas HHS logo and credits Texas HHS. It offers an online referral and a phone line."
         },
         {
+          "program": "ui",
+          "name": "Texas unemployment insurance",
+          "agency": "Texas Workforce Commission",
+          "url": "https://www.twc.texas.gov/services/apply-benefits",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.twc.texas.gov/services/apply-benefits",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened. You apply online in Unemployment Benefits Services, or by phone if you cannot apply online."
+        },
+        {
           "program": "sua",
           "name": "Texas Department of Health and Human Services – Aging Services",
           "agency": "Texas Department of Health and Human Services – Aging Services",
@@ -5725,7 +6337,7 @@
         {
           "program": "ui",
           "name": "Utah unemployment insurance",
-          "agency": null,
+          "agency": "Utah Department of Workforce Services",
           "url": "https://jobs.utah.gov/ui/home/initialclaims",
           "infoUrl": null,
           "via": "third-party-directory",
@@ -5737,7 +6349,7 @@
           },
           "verified": false,
           "checked": "2026-12-05",
-          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet."
+          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet. Agency name from general knowledge and the web address. The page was not opened."
         },
         {
           "program": "sua",
@@ -5799,6 +6411,23 @@
       "placeId": "US-VT",
       "entries": [
         {
+          "program": "snap",
+          "name": "Vermont 3SquaresVT (SNAP)",
+          "agency": "Vermont Department for Children and Families",
+          "url": "https://dcf.vermont.gov/benefits/3SquaresVT",
+          "infoUrl": "https://dcf.vermont.gov/esd/applicants/mybenefits",
+          "via": "state-page",
+          "source": {
+            "url": "https://dcf.vermont.gov/esd/applicants/mybenefits",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt of the MyBenefits page. It says to apply online for 3SquaresVT. The program page excerpt showed only links."
+        },
+        {
           "program": "medicaid",
           "name": "Vermont Health Connect",
           "agency": "Vermont Health Connect",
@@ -5814,6 +6443,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": null
+        },
+        {
+          "program": "tanf",
+          "name": "Vermont Reach Up",
+          "agency": "Vermont Department for Children and Families",
+          "url": "https://dcf.vermont.gov/benefits/reachup",
+          "infoUrl": "https://dcf.vermont.gov/esd/applicants/mybenefits",
+          "via": "state-page",
+          "source": {
+            "url": "https://dcf.vermont.gov/esd/applicants/mybenefits",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt of the MyBenefits page. It says to apply online for Reach Up."
         },
         {
           "program": "liheap",
@@ -5835,7 +6481,7 @@
         {
           "program": "ui",
           "name": "Vermont unemployment insurance",
-          "agency": null,
+          "agency": "Vermont Department of Labor",
           "url": "https://vermont.force.com/DOLClaim/s/",
           "infoUrl": null,
           "via": "third-party-directory",
@@ -5847,7 +6493,7 @@
           },
           "verified": false,
           "checked": "2026-12-05",
-          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet."
+          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet. Agency name from general knowledge and the web address. The page was not opened."
         },
         {
           "program": "sua",
@@ -5962,7 +6608,7 @@
         {
           "program": "ui",
           "name": "Virginia unemployment insurance",
-          "agency": null,
+          "agency": "Virginia Employment Commission",
           "url": "https://www.vec.virginia.gov/online-services",
           "infoUrl": null,
           "via": "third-party-directory",
@@ -5974,7 +6620,7 @@
           },
           "verified": false,
           "checked": "2026-12-05",
-          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet."
+          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet. Agency name from general knowledge and the web address. The page was not opened."
         },
         {
           "program": "sua",
@@ -6089,7 +6735,7 @@
         {
           "program": "ui",
           "name": "Washington unemployment insurance",
-          "agency": null,
+          "agency": "Washington Employment Security Department",
           "url": "https://secure.esd.wa.gov/home/",
           "infoUrl": null,
           "via": "third-party-directory",
@@ -6101,7 +6747,7 @@
           },
           "verified": false,
           "checked": "2026-12-05",
-          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet."
+          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet. Agency name from general knowledge and the web address. The page was not opened."
         },
         {
           "program": "sua",
@@ -6163,6 +6809,23 @@
       "placeId": "US-WV",
       "entries": [
         {
+          "program": "snap",
+          "name": "West Virginia SNAP (WV PATH)",
+          "agency": "West Virginia Department of Human Services",
+          "url": "https://www.wvpath.wv.gov/application",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.wvpath.wv.gov/application",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened. The WV PATH application lets you apply for SNAP and Medicaid. The page does not list TANF, so West Virginia TANF is still missing."
+        },
+        {
           "program": "medicaid",
           "name": "West Virginia Department of Health and Human Resources",
           "agency": "West Virginia Department of Health and Human Resources",
@@ -6199,7 +6862,7 @@
         {
           "program": "ui",
           "name": "West Virginia unemployment insurance",
-          "agency": null,
+          "agency": "WorkForce West Virginia",
           "url": "https://uc.workforcewv.org/consumer/?lang=en",
           "infoUrl": null,
           "via": "third-party-directory",
@@ -6211,7 +6874,7 @@
           },
           "verified": false,
           "checked": "2026-12-05",
-          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet."
+          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet. Agency name from general knowledge and the web address. The page was not opened."
         },
         {
           "program": "sua",
@@ -6343,7 +7006,7 @@
         {
           "program": "ui",
           "name": "Wisconsin unemployment insurance",
-          "agency": null,
+          "agency": "Wisconsin Department of Workforce Development",
           "url": "https://my.unemployment.wisconsin.gov/Claimant/Account/TermsAndConditions",
           "infoUrl": null,
           "via": "third-party-directory",
@@ -6355,7 +7018,7 @@
           },
           "verified": false,
           "checked": "2026-12-05",
-          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet."
+          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet. Agency name from general knowledge and the web address. The page was not opened."
         },
         {
           "program": "sua",
@@ -6417,6 +7080,23 @@
       "placeId": "US-WY",
       "entries": [
         {
+          "program": "snap",
+          "name": "Wyoming SNAP",
+          "agency": "Wyoming Department of Family Services",
+          "url": "https://dfs.wyo.gov/assistance-programs/food-assistance/supplemental-nutrition-assistance-program-snap/snap-how-to-apply-and-frequently-used-forms/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://dfs.wyo.gov/assistance-programs/food-assistance/supplemental-nutrition-assistance-program-snap/snap-how-to-apply-and-frequently-used-forms/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened. You download the application, then submit it to your local DFS office in person, by mail or by fax. The page names no online portal."
+        },
+        {
           "program": "medicaid",
           "name": "Wyoming Department of Health",
           "agency": "Wyoming Department of Health",
@@ -6432,6 +7112,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": null
+        },
+        {
+          "program": "tanf",
+          "name": "Wyoming POWER (TANF)",
+          "agency": "Wyoming Department of Family Services",
+          "url": "https://dfs.wyo.gov/assistance-programs/cash-assistance/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://dfs.wyo.gov/assistance-programs/cash-assistance/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened. Wyoming calls TANF POWER, with POWER Work and POWER Caretaker Relative. You download the application and set up an interview with your local DFS office."
         },
         {
           "program": "liheap",
@@ -6453,7 +7150,7 @@
         {
           "program": "ui",
           "name": "Wyoming unemployment insurance",
-          "agency": null,
+          "agency": "Wyoming Department of Workforce Services",
           "url": "https://wyui.wyo.gov/benefits/home.do",
           "infoUrl": null,
           "via": "third-party-directory",
@@ -6465,7 +7162,7 @@
           },
           "verified": false,
           "checked": "2026-12-05",
-          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet."
+          "note": "The link is a state site, but we got it from a third-party list and did not open it. It may be a sign-in page or an old address. The agency name is not recorded yet. Agency name from general knowledge and the web address. The page was not opened."
         },
         {
           "program": "sua",
