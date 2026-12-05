@@ -1,0 +1,163 @@
+{
+  "format": "alyrova-placeviews-facts/1",
+  "chain": "gb",
+  "facts": [
+    {
+      "id": "gb-eng/calendar/bank-holidays",
+      "place": "gb-eng",
+      "section": "calendar",
+      "topic": "bank-holidays",
+      "statement": "Bank holidays in England in 2026: New Year's Day (1 January), Good Friday (3 April), Easter Monday (6 April), Early May bank holiday (4 May), Spring bank holiday (25 May), Summer bank holiday (31 August), Christmas Day (25 December) and Boxing Day, moved to Monday 28 December. Dates move each year, so read the current list on GOV.UK.",
+      "authority": {
+        "name": "UK Government",
+        "kind": "government",
+        "org_ref": "gb-govuk",
+        "org_ref_status": "pending-directory"
+      },
+      "event_kind": "holiday",
+      "when": "Annual; dates move each year",
+      "sources": [
+        {
+          "url": "https://www.gov.uk/bank-holidays?layout=default",
+          "publisher": "UK Government (GOV.UK)",
+          "tier": "official",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "UK bank holidays"
+        },
+        {
+          "url": "https://businesswales.gov.wales/news-and-blog/uk-bank-holidays-2025-and-2026",
+          "publisher": "Business Wales",
+          "tier": "official",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "UK bank holidays 2025 and 2026"
+        }
+      ],
+      "single_source": false,
+      "last_read": "2026-12-05",
+      "researched_by": {
+        "role": "claude-code-session (place-researcher steps done by hand)",
+        "model_class": "standard"
+      },
+      "verification": "researched",
+      "verified_by": null
+    },
+    {
+      "id": "gb-lon/complaints/parking-penalty-charge-notice",
+      "place": "gb-lon",
+      "section": "complaints",
+      "topic": "parking-penalty-charge-notice",
+      "statement": "A parking penalty charge notice in London is first challenged with the authority that issued it, which is a borough or Transport for London. This is called a representation. If it is rejected you receive a notice of rejection, and you can appeal within 28 days to London Tribunals, which hears appeals on notices from London's 33 local authorities and Transport for London. Most hearings are online. If you win, the notice is cancelled.",
+      "authority": {
+        "name": "London Tribunals",
+        "kind": "government",
+        "org_ref": "gb-london-tribunals",
+        "org_ref_status": "pending-directory"
+      },
+      "issue": "ticket",
+      "rung": 2,
+      "resolve": "Challenge with the issuing authority first; appeal to London Tribunals within 28 days of a rejection.",
+      "sources": [
+        {
+          "url": "https://www.gov.uk/appeal-against-a-penalty-charge-notice",
+          "publisher": "UK Government (GOV.UK)",
+          "tier": "official",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "Appeal against a penalty charge notice"
+        },
+        {
+          "url": "https://www.londontribunals.gov.uk/about",
+          "publisher": "London Tribunals",
+          "tier": "official",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "About London Tribunals"
+        }
+      ],
+      "single_source": false,
+      "last_read": "2026-12-05",
+      "researched_by": {
+        "role": "claude-code-session (place-researcher steps done by hand)",
+        "model_class": "standard"
+      },
+      "verification": "researched",
+      "verified_by": null
+    },
+    {
+      "id": "gb-lon-rbkc/civic/elections",
+      "place": "gb-lon-rbkc",
+      "section": "civic",
+      "topic": "elections",
+      "statement": "The Royal Borough's Electoral Services team handles voter registration and elections. The quickest way to register is online at GOV.UK. If you cannot, you can use a library computer or the Town Hall customer service centre, or ask for a paper form. A voter ID section exists on the council page, but the rules are not summarised there.",
+      "authority": {
+        "name": "Royal Borough of Kensington and Chelsea, Electoral Services",
+        "kind": "government",
+        "org_ref": "gb-rbkc-electoral-services",
+        "org_ref_status": "pending-directory"
+      },
+      "sources": [
+        {
+          "url": "https://www.rbkc.gov.uk/council-councillors-and-democracy/local-democracy-and-elections/registering-vote",
+          "publisher": "Royal Borough of Kensington and Chelsea",
+          "tier": "official",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "Register to vote"
+        }
+      ],
+      "single_source": true,
+      "single_source_reason": "Only the council page was read. The GOV.UK registration page and the Electoral Commission were not read.",
+      "last_read": "2026-12-05",
+      "researched_by": {
+        "role": "claude-code-session (place-researcher steps done by hand)",
+        "model_class": "standard"
+      },
+      "verification": "researched",
+      "verified_by": null
+    },
+    {
+      "id": "gb-lon-rbkc/calendar/notting-hill-carnival",
+      "place": "gb-lon-rbkc",
+      "section": "calendar",
+      "topic": "notting-hill-carnival",
+      "statement": "Notting Hill Carnival is held over the August bank holiday weekend, on the Sunday and Monday, with free parades starting at 10am. The council says it grew out of the Windrush generation's experience in post-war Britain. The council manages road closures and the clean-up, and works with the organisers and police. The council's page reads 'We'll see you in 2027'.",
+      "authority": {
+        "name": "Royal Borough of Kensington and Chelsea",
+        "kind": "government",
+        "org_ref": "gb-rbkc",
+        "org_ref_status": "pending-directory"
+      },
+      "event_kind": "parade",
+      "when": "August bank holiday weekend (Sunday and Monday)",
+      "sources": [
+        {
+          "url": "https://www.rbkc.gov.uk/newsroom/notting-hill-carnival-celebration-culture",
+          "publisher": "Royal Borough of Kensington and Chelsea",
+          "tier": "official",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "Notting Hill Carnival: a celebration of culture"
+        },
+        {
+          "url": "https://www.rbkc.gov.uk/parks-leisure-and-culture/filming-and-special-events/notting-hill-carnival",
+          "publisher": "Royal Borough of Kensington and Chelsea",
+          "tier": "official",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "Notting Hill Carnival"
+        }
+      ],
+      "single_source": true,
+      "single_source_reason": "Both pages are the council's own, so they are not independent. No other page was read.",
+      "last_read": "2026-12-05",
+      "researched_by": {
+        "role": "claude-code-session (place-researcher steps done by hand)",
+        "model_class": "standard"
+      },
+      "verification": "researched",
+      "verified_by": null
+    }
+  ]
+}

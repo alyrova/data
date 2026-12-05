@@ -1,0 +1,353 @@
+{
+  "format": "alyrova-placeviews-facts/1",
+  "chain": "us-fl",
+  "facts": [
+    {
+      "id": "us-fl/complaints/traffic-citation",
+      "place": "us-fl",
+      "section": "complaints",
+      "topic": "traffic-citation",
+      "statement": "Within 30 days of a Florida traffic citation you have three choices. Pay the civil penalty to the Clerk of Court in the county where it happened; paying counts as a conviction and points can apply. Contest it through that Clerk. Or elect a driver improvement course, which can cut the fee by 18 percent and may keep points off; this is limited to five times in a lifetime. Failing to elect within 30 days can add fines and suspend your licence.",
+      "authority": {
+        "name": "Florida Department of Highway Safety and Motor Vehicles",
+        "kind": "government",
+        "org_ref": "us-fl-dhsmv",
+        "org_ref_status": "pending-directory"
+      },
+      "issue": "ticket",
+      "rung": 1,
+      "resolve": "Pay, contest, or elect a driver improvement course within 30 days, through the county Clerk of Court.",
+      "sources": [
+        {
+          "url": "https://www.flhsmv.gov/traffic",
+          "publisher": "Florida Department of Highway Safety and Motor Vehicles",
+          "tier": "official",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "Traffic citations"
+        }
+      ],
+      "single_source": true,
+      "single_source_reason": "Only the state agency page was read for this statewide rule.",
+      "last_read": "2026-12-05",
+      "researched_by": {
+        "role": "claude-code-session (place-researcher steps done by hand)",
+        "model_class": "standard"
+      },
+      "verification": "researched",
+      "verified_by": null
+    },
+    {
+      "id": "us-fl-indian-river/civic/elections",
+      "place": "us-fl-indian-river",
+      "section": "civic",
+      "topic": "elections",
+      "statement": "The Indian River County Supervisor of Elections receives voter registration forms and answers registration questions for residents of the whole county, including the cities in it. You can register or update your record online through the state system, or on paper. To register you must be a US citizen, a Florida resident and 18 (16 can pre-register).",
+      "authority": {
+        "name": "Indian River County Supervisor of Elections",
+        "kind": "government",
+        "org_ref": "us-fl-indian-river-soe",
+        "org_ref_status": "pending-directory"
+      },
+      "sources": [
+        {
+          "url": "https://voteindianriver.gov/REGISTER-TO-VOTE/Update-Your-Information",
+          "publisher": "Indian River County Supervisor of Elections",
+          "tier": "official",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "Update your information"
+        },
+        {
+          "url": "https://dos.elections.myflorida.com/supervisors/countyInfo.asp?county=IND",
+          "publisher": "Florida Division of Elections",
+          "tier": "official",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "Contact your supervisor: Indian River"
+        }
+      ],
+      "single_source": false,
+      "last_read": "2026-12-05",
+      "researched_by": {
+        "role": "claude-code-session (place-researcher steps done by hand)",
+        "model_class": "standard"
+      },
+      "verification": "researched",
+      "verified_by": null
+    },
+    {
+      "id": "us-fl-indian-river/complaints/traffic-ticket",
+      "place": "us-fl-indian-river",
+      "section": "complaints",
+      "topic": "traffic-ticket",
+      "statement": "The Clerk of Court's traffic department takes payments, plea forms and requests for hearings, sets court dates and sends notices. To contest, file a Plea of Not Guilty and Request for Hearing within 30 calendar days of receiving the citation, through the state e-portal, by mail or in person. Payment plans are offered on most cases, and a basic driver improvement course may be allowed. State rules say you contact the Clerk of the county where the ticket was written.",
+      "authority": {
+        "name": "Indian River County Clerk of Court",
+        "kind": "government",
+        "org_ref": "us-fl-indian-river-clerk",
+        "org_ref_status": "pending-directory"
+      },
+      "issue": "ticket",
+      "rung": 2,
+      "resolve": "Pay, request a hearing within 30 days, or ask for a payment plan, through the Clerk.",
+      "sources": [
+        {
+          "url": "https://www.indianriverclerk.com/237/Traffic",
+          "publisher": "Indian River County Clerk of Court",
+          "tier": "official",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "Traffic"
+        },
+        {
+          "url": "https://www.flhsmv.gov/traffic",
+          "publisher": "Florida Department of Highway Safety and Motor Vehicles",
+          "tier": "official",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "Traffic citations"
+        }
+      ],
+      "single_source": false,
+      "last_read": "2026-12-05",
+      "researched_by": {
+        "role": "claude-code-session (place-researcher steps done by hand)",
+        "model_class": "standard"
+      },
+      "verification": "researched",
+      "verified_by": null
+    },
+    {
+      "id": "us-fl-indian-river/civic/driver-licence-and-tags",
+      "place": "us-fl-indian-river",
+      "section": "civic",
+      "topic": "driver-licence-and-tags",
+      "statement": "Driver licence exams, renewals and replacements, and vehicle tags and titles are handled by the Indian River County Tax Collector, with offices in central Vero Beach, west Vero Beach and Sebastian. This comes from a local directory page. The Tax Collector's own page returned no text.",
+      "authority": {
+        "name": "Indian River County Tax Collector",
+        "kind": "government",
+        "org_ref": "us-fl-indian-river-tax-collector",
+        "org_ref_status": "pending-directory"
+      },
+      "sources": [
+        {
+          "url": "https://verobeach.com/vero-beach-community/auto-and-driver-information",
+          "publisher": "VeroBeach.com directory",
+          "tier": "secondary",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "Auto and driver information"
+        }
+      ],
+      "single_source": true,
+      "single_source_reason": "Only a secondary directory page was read. The Tax Collector's page returned no text.",
+      "last_read": "2026-12-05",
+      "researched_by": {
+        "role": "claude-code-session (place-researcher steps done by hand)",
+        "model_class": "standard"
+      },
+      "verification": "researched",
+      "verified_by": null
+    },
+    {
+      "id": "us-fl-indian-river/services/evacuation-zones-shelters",
+      "place": "us-fl-indian-river",
+      "section": "services",
+      "topic": "evacuation-zones-shelters",
+      "statement": "A local directory page lists the county's hurricane evacuation zones: the barrier island and mobile or manufactured homes (Zone A), areas east of US 1 (Zone B), and areas known to flood. A special needs shelter needs pre-registration, and a pet-friendly shelter is first come and a last resort. The county's Aware and Prepare app carries live shelter and evacuation news. The county's own page was not read, so check Emergency Management before acting.",
+      "authority": {
+        "name": "Indian River County Emergency Management",
+        "kind": "government",
+        "org_ref": "us-fl-indian-river-em",
+        "org_ref_status": "pending-directory"
+      },
+      "sources": [
+        {
+          "url": "https://verobeach.com/vero-beach-community/indian-river-county-emergency-management-division",
+          "publisher": "VeroBeach.com directory",
+          "tier": "secondary",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "Indian River County Emergency Management Division"
+        }
+      ],
+      "single_source": true,
+      "single_source_reason": "Only a secondary directory page was read. No county page was returned by search.",
+      "last_read": "2026-12-05",
+      "researched_by": {
+        "role": "claude-code-session (place-researcher steps done by hand)",
+        "model_class": "standard"
+      },
+      "verification": "researched",
+      "verified_by": null
+    },
+    {
+      "id": "us-fl-indian-river/customs/pelican-island-nwr",
+      "place": "us-fl-indian-river",
+      "section": "customs",
+      "topic": "pelican-island-nwr",
+      "statement": "Pelican Island National Wildlife Refuge, in the Indian River Lagoon, is run by the US Fish and Wildlife Service, not the National Park Service. It was set up on March 14, 1903 as the first refuge in the system. Per the 2020 visitor brochure it is open sunrise to sunset with no day-use fee. Stay on trails. Pets, bicycles, drones and horses are not allowed. Do not feed or harass wildlife. State fishing rules apply.",
+      "authority": {
+        "name": "US Fish and Wildlife Service, Pelican Island National Wildlife Refuge",
+        "kind": "government",
+        "org_ref": "us-fws-pelican-island",
+        "org_ref_status": "pending-directory"
+      },
+      "sources": [
+        {
+          "url": "https://www.fws.gov/refuge/pelican-island/about-us",
+          "publisher": "US Fish and Wildlife Service",
+          "tier": "official",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "About Pelican Island NWR"
+        },
+        {
+          "url": "https://legacy.fws.gov/sites/default/files/documents/PelicanIslandTrifold2020-508.pdf",
+          "publisher": "US Fish and Wildlife Service",
+          "tier": "official",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "Pelican Island visitor brochure (2020)"
+        }
+      ],
+      "single_source": true,
+      "single_source_reason": "Both pages are US Fish and Wildlife Service pages, so they are not independent.",
+      "last_read": "2026-12-05",
+      "researched_by": {
+        "role": "claude-code-session (place-researcher steps done by hand)",
+        "model_class": "standard"
+      },
+      "verification": "researched",
+      "verified_by": null
+    },
+    {
+      "id": "us-fl-vero-beach/providers/electric",
+      "place": "us-fl-vero-beach",
+      "section": "providers",
+      "topic": "electric",
+      "statement": "Florida Power & Light provides electricity in the City of Vero Beach. The city sold its electric system to FPL. The Florida Public Service Commission approved the sale in June 2018, and FPL completed the purchase on December 17, 2018, adding about 35,000 customers.",
+      "authority": {
+        "name": "Florida Power & Light",
+        "kind": "utility",
+        "org_ref": "co-fpl",
+        "org_ref_status": "pending-directory"
+      },
+      "sources": [
+        {
+          "url": "https://newsroom.fpl.com/2018-06-05-FPL-receives-final-approval-to-purchase-the-City-of-Vero-Beach-electric-system-and-welcome-35-000-new-customers-this-fall",
+          "publisher": "Florida Power & Light",
+          "tier": "official",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "FPL receives final approval to purchase the Vero Beach electric system"
+        },
+        {
+          "url": "https://www.investor.nexteraenergy.com/news-and-events/news-releases/2018/12-17-2018-161654643",
+          "publisher": "NextEra Energy",
+          "tier": "official",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "FPL completes purchase of Vero Beach electric utility"
+        },
+        {
+          "url": "https://verobeach.com/vero-beach-community/city-of-vero-beach-utilities",
+          "publisher": "VeroBeach.com directory",
+          "tier": "secondary",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "City of Vero Beach Utilities and FPL"
+        }
+      ],
+      "single_source": false,
+      "last_read": "2026-12-05",
+      "researched_by": {
+        "role": "claude-code-session (place-researcher steps done by hand)",
+        "model_class": "standard"
+      },
+      "verification": "researched",
+      "verified_by": null
+    },
+    {
+      "id": "us-fl-vero-beach/providers/water-sewer",
+      "place": "us-fl-vero-beach",
+      "section": "providers",
+      "topic": "water-sewer",
+      "statement": "The City of Vero Beach Utilities department provides water and sewer service in a set area inside Indian River County, and also reclaimed water. The city's Utility Commission and City Council both approved a rate plan in August 2026. Gas service is not recorded yet.",
+      "authority": {
+        "name": "City of Vero Beach Utilities",
+        "kind": "utility",
+        "org_ref": "us-fl-vero-beach-utilities",
+        "org_ref_status": "pending-directory"
+      },
+      "sources": [
+        {
+          "url": "https://verobeach.com/vero-beach-community/city-of-vero-beach-utilities",
+          "publisher": "VeroBeach.com directory",
+          "tier": "secondary",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "City of Vero Beach Utilities and FPL"
+        },
+        {
+          "url": "https://www.wptv.com/news/local-news/our-community/vero-beach/indian-river-county/vero-beach-utility-bills-to-rise-nearly-47-over-four-years-as-city-approves-major-rate-increases",
+          "publisher": "WPTV",
+          "tier": "secondary",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "Vero Beach utility bills to rise"
+        }
+      ],
+      "single_source": true,
+      "single_source_reason": "No city page was read. Two secondary pages agree.",
+      "last_read": "2026-12-05",
+      "researched_by": {
+        "role": "claude-code-session (place-researcher steps done by hand)",
+        "model_class": "standard"
+      },
+      "verification": "researched",
+      "verified_by": null
+    },
+    {
+      "id": "us-fl-vero-beach-barrier-island/customs/sea-turtle-lighting",
+      "place": "us-fl-vero-beach-barrier-island",
+      "section": "customs",
+      "topic": "sea-turtle-lighting",
+      "statement": "The Florida Fish and Wildlife Conservation Commission asks beachfront properties to protect nesting sea turtles. Nesting season ends October 31. Do not turn on decorative lights before then. Keep needed lights low and fully shielded, with amber, orange or red bulbs, so they cannot be seen from the beach. The Commission links a map of local lighting rules by county and city, so check the local rule. A local notice that gives March 1 as the start was found but not read.",
+      "authority": {
+        "name": "Florida Fish and Wildlife Conservation Commission",
+        "kind": "government",
+        "org_ref": "us-fl-fwc",
+        "org_ref_status": "pending-directory"
+      },
+      "sources": [
+        {
+          "url": "https://myfwc.com/wildlifehabitats/managed/sea-turtles/lighting",
+          "publisher": "Florida Fish and Wildlife Conservation Commission",
+          "tier": "official",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "Sea turtle lighting"
+        },
+        {
+          "url": "https://irshores.com/assets/images/Sea%20Turtle%20Nesting%20Season%20Notice%20-%20March%201,%202025%20-%20October%2031,%202025.pdf",
+          "publisher": "Town of Indian River Shores",
+          "tier": "official",
+          "status": "found",
+          "read_on": null,
+          "title": "Sea turtle nesting season notice"
+        }
+      ],
+      "single_source": true,
+      "single_source_reason": "Only the FWC page was read. The local notice failed to load.",
+      "last_read": "2026-12-05",
+      "researched_by": {
+        "role": "claude-code-session (place-researcher steps done by hand)",
+        "model_class": "standard"
+      },
+      "verification": "researched",
+      "verified_by": null
+    }
+  ]
+}

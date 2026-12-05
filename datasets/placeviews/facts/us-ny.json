@@ -1,0 +1,157 @@
+{
+  "format": "alyrova-placeviews-facts/1",
+  "chain": "us-ny",
+  "facts": [
+    {
+      "id": "us-ny/civic/election-boards",
+      "place": "us-ny",
+      "section": "civic",
+      "topic": "election-boards",
+      "statement": "In New York the State Board of Elections handles ballot access for federal, statewide and multi-county offices. County boards handle local offices and state offices inside one county, and keep voter registration records that feed the statewide voter file. You can register online, in person or by mail, up to ten days before an election. Name and address changes must reach the county board 15 days before.",
+      "authority": {
+        "name": "New York State Board of Elections",
+        "kind": "government",
+        "org_ref": "us-ny-boe",
+        "org_ref_status": "pending-directory"
+      },
+      "sources": [
+        {
+          "url": "https://elections.ny.gov/frequently-asked-questions",
+          "publisher": "New York State Board of Elections",
+          "tier": "official",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "Frequently asked questions"
+        }
+      ],
+      "single_source": true,
+      "single_source_reason": "Only the State Board page was read.",
+      "last_read": "2026-12-05",
+      "researched_by": {
+        "role": "claude-code-session (place-researcher steps done by hand)",
+        "model_class": "standard"
+      },
+      "verification": "researched",
+      "verified_by": null
+    },
+    {
+      "id": "us-ny-nyc/civic/elections",
+      "place": "us-ny-nyc",
+      "section": "civic",
+      "topic": "elections",
+      "statement": "The NYC Board of Elections runs voter registration and elections in New York City. Register online, in person at a borough office, or by mail. A mailed form must arrive at least 10 days before the election. State law requires you to tell the Board within 15 days of moving. State rules have county boards keep the registration records.",
+      "authority": {
+        "name": "New York City Board of Elections",
+        "kind": "government",
+        "org_ref": "us-ny-nyc-boe",
+        "org_ref_status": "pending-directory"
+      },
+      "sources": [
+        {
+          "url": "https://vote.nyc/page/register-vote",
+          "publisher": "New York City Board of Elections",
+          "tier": "official",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "Register to vote"
+        },
+        {
+          "url": "https://elections.ny.gov/frequently-asked-questions",
+          "publisher": "New York State Board of Elections",
+          "tier": "official",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "Frequently asked questions"
+        }
+      ],
+      "single_source": false,
+      "last_read": "2026-12-05",
+      "researched_by": {
+        "role": "claude-code-session (place-researcher steps done by hand)",
+        "model_class": "standard"
+      },
+      "verification": "researched",
+      "verified_by": null
+    },
+    {
+      "id": "us-ny-nyc/complaints/parking-ticket",
+      "place": "us-ny-nyc",
+      "section": "complaints",
+      "topic": "parking-ticket",
+      "statement": "The Department of Finance handles parking and camera tickets. Pay or ask for a hearing within 30 days of the ticket to avoid penalties. Paying counts as an admission, so do not pay if you want a hearing. You can dispute online, by mail, in the app or in person. An administrative law judge decides, and you can appeal through the Department's appeal page. A ticket with no response goes into judgment after about 100 days. Moving violations written by police go through the state DMV instead.",
+      "authority": {
+        "name": "New York City Department of Finance",
+        "kind": "government",
+        "org_ref": "us-ny-nyc-dof",
+        "org_ref_status": "pending-directory"
+      },
+      "issue": "ticket",
+      "rung": 1,
+      "resolve": "Pay, or request a hearing within 30 days; appeal a decision through the Department.",
+      "sources": [
+        {
+          "url": "https://www.nyc.gov/site/finance/vehicles/dispute-a-ticket.page",
+          "publisher": "New York City Department of Finance",
+          "tier": "official",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "Dispute a ticket"
+        },
+        {
+          "url": "https://portal.311.nyc.gov/article/?kanumber=KA-02348",
+          "publisher": "NYC 311",
+          "tier": "official",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "Parking ticket: pay or dispute"
+        }
+      ],
+      "single_source": true,
+      "single_source_reason": "Both pages are City of New York pages, so they are not independent.",
+      "last_read": "2026-12-05",
+      "researched_by": {
+        "role": "claude-code-session (place-researcher steps done by hand)",
+        "model_class": "standard"
+      },
+      "verification": "researched",
+      "verified_by": null
+    },
+    {
+      "id": "us-ny-nyc-greenwich-village/calendar/village-halloween-parade",
+      "place": "us-ny-nyc-greenwich-village",
+      "section": "calendar",
+      "topic": "village-halloween-parade",
+      "statement": "The Village Halloween Parade is held every year on October 31 on Sixth Avenue in Greenwich Village, starting at Spring Street. It began in the early 1970s as a small neighbourhood walk started by a local mask and puppet maker. The route end and the first year are not stated here because the sources differ.",
+      "conflict_note": "One page says the parade started in 1974 and ends at 16th Street; the other says 1973 and 23rd Street. Check the organiser's current route notice before relying on either.",
+      "event_kind": "parade",
+      "when": "Every October 31",
+      "sources": [
+        {
+          "url": "https://www.6sqft.com/a-history-of-the-village-halloween-parade-puppets-performers-and-nyc-pride/",
+          "publisher": "6sqft",
+          "tier": "secondary",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "A history of the Village Halloween Parade"
+        },
+        {
+          "url": "https://www.baruch.cuny.edu/nycdata/uniquely_nyc/halloween.htm",
+          "publisher": "Baruch College, CUNY",
+          "tier": "secondary",
+          "status": "read",
+          "read_on": "2026-12-05",
+          "title": "Uniquely NYC: Halloween"
+        }
+      ],
+      "single_source": true,
+      "single_source_reason": "No official page was read. Two secondary pages agree on the date and the start but differ on the route end and the first year.",
+      "last_read": "2026-12-05",
+      "researched_by": {
+        "role": "claude-code-session (place-researcher steps done by hand)",
+        "model_class": "standard"
+      },
+      "verification": "disputed",
+      "verified_by": null
+    }
+  ]
+}
