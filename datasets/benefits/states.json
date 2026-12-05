@@ -15,9 +15,9 @@
     "211"
   ],
   "coverage": {
-    "snap": 9,
+    "snap": 38,
     "medicaid": 51,
-    "tanf": 4,
+    "tanf": 27,
     "liheap": 45,
     "wic": 9,
     "ui": 34,
@@ -50,6 +50,23 @@
       "placeId": "US-AL",
       "entries": [
         {
+          "program": "snap",
+          "name": "Alabama SNAP (ACES)",
+          "agency": "Alabama Department of Human Resources",
+          "url": "https://dhr.alabama.gov/aces/",
+          "infoUrl": "https://dhr.alabama.gov/food-assistance/",
+          "via": "state-page",
+          "source": {
+            "url": "https://dhr.alabama.gov/aces/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. The page says ACES is where you apply for SNAP and TANF."
+        },
+        {
           "program": "medicaid",
           "name": "Alabama Medicaid",
           "agency": "Alabama Medicaid",
@@ -65,6 +82,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": null
+        },
+        {
+          "program": "tanf",
+          "name": "Alabama Family Assistance (TANF)",
+          "agency": "Alabama Department of Human Resources",
+          "url": "https://dhr.alabama.gov/aces/",
+          "infoUrl": "https://dhr.alabama.gov/family-assistance/",
+          "via": "state-page",
+          "source": {
+            "url": "https://dhr.alabama.gov/aces/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. The page says ACES is where you apply for SNAP and TANF. The Family Assistance page says it runs the TANF block grant programs."
         },
         {
           "program": "liheap",
@@ -270,6 +304,23 @@
       "placeId": "US-AZ",
       "entries": [
         {
+          "program": "snap",
+          "name": "Arizona Nutrition Assistance (SNAP)",
+          "agency": "Arizona Department of Economic Security",
+          "url": "https://des.az.gov/services/basic-needs/food-assistance/nutrition-assistance/health-e-arizona-plus-application",
+          "infoUrl": "https://www.healthearizonaplus.gov/",
+          "via": "state-page",
+          "source": {
+            "url": "https://des.az.gov/services/basic-needs/food-assistance/nutrition-assistance/health-e-arizona-plus-application",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. You apply through Health-e-Arizona Plus."
+        },
+        {
           "program": "medicaid",
           "name": "AHCCCS",
           "agency": "AHCCCS",
@@ -285,6 +336,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": null
+        },
+        {
+          "program": "tanf",
+          "name": "Arizona Cash Assistance (TANF)",
+          "agency": "Arizona Department of Economic Security",
+          "url": "https://des.az.gov/ca",
+          "infoUrl": "https://www.healthearizonaplus.gov/",
+          "via": "state-page",
+          "source": {
+            "url": "https://des.az.gov/ca",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. The easiest way to apply is online through Health-e-Arizona Plus. You can also apply by mail, fax or in person."
         },
         {
           "program": "liheap",
@@ -363,6 +431,23 @@
       "placeId": "US-AR",
       "entries": [
         {
+          "program": "snap",
+          "name": "Arkansas SNAP (Access Arkansas)",
+          "agency": "Arkansas Department of Human Services",
+          "url": "https://humanservices.arkansas.gov/apply-for-services/",
+          "infoUrl": "https://access.arkansas.gov/",
+          "via": "state-page",
+          "source": {
+            "url": "https://humanservices.arkansas.gov/apply-for-services/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. The page says to apply for SNAP at Access Arkansas."
+        },
+        {
           "program": "medicaid",
           "name": "Arkansas Medicaid",
           "agency": "Arkansas Medicaid",
@@ -378,6 +463,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": null
+        },
+        {
+          "program": "tanf",
+          "name": "Arkansas Transitional Employment Assistance (TEA)",
+          "agency": "Arkansas Department of Human Services",
+          "url": "https://humanservices.arkansas.gov/apply-for-services/",
+          "infoUrl": "https://access.arkansas.gov/",
+          "via": "state-page",
+          "source": {
+            "url": "https://humanservices.arkansas.gov/apply-for-services/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. The page says to apply for TEA cash help at Access Arkansas."
         },
         {
           "program": "liheap",
@@ -600,6 +702,23 @@
       "placeId": "US-CO",
       "entries": [
         {
+          "program": "snap",
+          "name": "Colorado SNAP (Colorado PEAK)",
+          "agency": "Colorado Department of Human Services",
+          "url": "https://colorado.gov/PEAK",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://colorado.gov/PEAK",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. PEAK is the place to apply online for medical, SNAP, cash and other benefits. The agency name comes from general knowledge."
+        },
+        {
           "program": "medicaid",
           "name": "Health First Colorado",
           "agency": "Health First Colorado",
@@ -615,6 +734,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": null
+        },
+        {
+          "program": "tanf",
+          "name": "Colorado Works (TANF)",
+          "agency": "Colorado Department of Human Services",
+          "url": "https://cdhs.colorado.gov/colorado-works",
+          "infoUrl": "https://colorado.gov/PEAK",
+          "via": "state-page",
+          "source": {
+            "url": "https://cdhs.colorado.gov/colorado-works",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. Colorado Works is the state TANF program. Apply on PEAK or at the county office."
         },
         {
           "program": "liheap",
@@ -710,6 +846,23 @@
       "placeId": "US-CT",
       "entries": [
         {
+          "program": "snap",
+          "name": "Connecticut SNAP (ConneCT)",
+          "agency": "Connecticut Department of Social Services",
+          "url": "https://portal.ct.gov/dss/snap/supplemental-nutrition-assistance-program---snap/apply",
+          "infoUrl": "https://www.connect.ct.gov/",
+          "via": "state-page",
+          "source": {
+            "url": "https://portal.ct.gov/dss/snap/supplemental-nutrition-assistance-program---snap/apply",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. You can apply online, by mail or in person."
+        },
+        {
           "program": "medicaid",
           "name": "Connecticut Medicaid (HUSKY)",
           "agency": "Connecticut Medicaid (HUSKY)",
@@ -725,6 +878,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": null
+        },
+        {
+          "program": "tanf",
+          "name": "Connecticut cash assistance (Temporary Family Assistance)",
+          "agency": "Connecticut Department of Social Services",
+          "url": "https://portal.ct.gov/dss",
+          "infoUrl": "https://www.connect.ct.gov/",
+          "via": "state-page",
+          "source": {
+            "url": "https://portal.ct.gov/dss",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. The page says you can apply for cash assistance on ConneCT. It does not name TANF or Temporary Family Assistance, so the program name is not confirmed."
         },
         {
           "program": "liheap",
@@ -1404,6 +1574,23 @@
       "placeId": "US-ID",
       "entries": [
         {
+          "program": "snap",
+          "name": "Idaho SNAP",
+          "agency": "Idaho Department of Health and Welfare",
+          "url": "https://healthandwelfare.idaho.gov/services-programs/food-assistance/apply-snap",
+          "infoUrl": "https://idalink.idaho.gov/",
+          "via": "state-page",
+          "source": {
+            "url": "https://healthandwelfare.idaho.gov/services-programs/food-assistance/apply-snap",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. You can apply by phone, in person, by mail, email or fax. The idalink portal is the online route. Idaho TANF was not found in this pass."
+        },
+        {
           "program": "medicaid",
           "name": "Idaho Department of Health & Welfare",
           "agency": "Idaho Department of Health & Welfare",
@@ -1641,6 +1828,23 @@
       "placeId": "US-IN",
       "entries": [
         {
+          "program": "snap",
+          "name": "Indiana SNAP (food assistance)",
+          "agency": "Indiana Family and Social Services Administration, Division of Family Resources",
+          "url": "https://www.in.gov/fssa/dfr/snap-food-assistance/",
+          "infoUrl": "https://fssabenefits.in.gov/bp/",
+          "via": "state-page",
+          "source": {
+            "url": "https://www.in.gov/fssa/dfr/snap-food-assistance/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. You apply online through the FSSA Benefits Portal, or by other ways for people without internet."
+        },
+        {
           "program": "medicaid",
           "name": "Indiana Family and Social Services Administration",
           "agency": "Indiana Family and Social Services Administration",
@@ -1656,6 +1860,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": null
+        },
+        {
+          "program": "tanf",
+          "name": "Indiana TANF (cash assistance)",
+          "agency": "Indiana Family and Social Services Administration, Division of Family Resources",
+          "url": "https://www.in.gov/fssa/dfr/tanf-cash-assistance/",
+          "infoUrl": "https://fssabenefits.in.gov/bp/",
+          "via": "state-page",
+          "source": {
+            "url": "https://www.in.gov/fssa/dfr/tanf-cash-assistance/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt of the state page."
         },
         {
           "program": "liheap",
@@ -1751,6 +1972,23 @@
       "placeId": "US-IA",
       "entries": [
         {
+          "program": "snap",
+          "name": "Iowa SNAP",
+          "agency": "Iowa Department of Health and Human Services",
+          "url": "https://hhs.iowa.gov/assistance-programs/apply",
+          "infoUrl": "https://hhsservices.iowa.gov/apspssp/ssp.portal",
+          "via": "state-page",
+          "source": {
+            "url": "https://hhs.iowa.gov/assistance-programs/apply",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. The page recommends applying online on the Iowa self-service portal."
+        },
+        {
           "program": "medicaid",
           "name": "Iowa Department of Human Services",
           "agency": "Iowa Department of Human Services",
@@ -1766,6 +2004,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": null
+        },
+        {
+          "program": "tanf",
+          "name": "Iowa Family Investment Program (FIP)",
+          "agency": "Iowa Department of Health and Human Services",
+          "url": "https://hhs.iowa.gov/assistance-programs/cash-assistance/fip-tanf",
+          "infoUrl": "https://hhsservices.iowa.gov/apspssp/ssp.portal",
+          "via": "state-page",
+          "source": {
+            "url": "https://hhs.iowa.gov/assistance-programs/cash-assistance/fip-tanf",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. FIP is cash assistance for needy families. The portal link is from the state apply page."
         },
         {
           "program": "sua",
@@ -1827,6 +2082,23 @@
       "placeId": "US-KS",
       "entries": [
         {
+          "program": "snap",
+          "name": "Kansas Food Assistance (SNAP)",
+          "agency": "Kansas Department for Children and Families",
+          "url": "https://www.dcf.ks.gov/services/ees/pages/food/foodassistance.aspx",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.dcf.ks.gov/services/ees/pages/food/foodassistance.aspx",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. The page says Kansas calls SNAP the Food Assistance program. The excerpt did not show the apply steps."
+        },
+        {
           "program": "medicaid",
           "name": "KanCare",
           "agency": "KanCare",
@@ -1842,6 +2114,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": null
+        },
+        {
+          "program": "tanf",
+          "name": "Kansas Successful Families Program (TANF)",
+          "agency": "Kansas Department for Children and Families",
+          "url": "https://www.dcf.ks.gov/services/ees/pages/cash/tanf.aspx",
+          "infoUrl": "https://www.dcf.ks.gov/services/ees/pages/cash/cashassistance.aspx",
+          "via": "state-page",
+          "source": {
+            "url": "https://www.dcf.ks.gov/services/ees/pages/cash/tanf.aspx",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. The page covers cash help while you look for work. The excerpt did not show the apply steps."
         },
         {
           "program": "liheap",
@@ -1937,6 +2226,23 @@
       "placeId": "US-KY",
       "entries": [
         {
+          "program": "snap",
+          "name": "Kentucky SNAP",
+          "agency": "Kentucky Cabinet for Health and Family Services, Department for Community Based Services",
+          "url": "https://www.chfs.ky.gov/agencies/dcbs/dfs/nab/Pages/snap.aspx",
+          "infoUrl": "https://benefind.ky.gov/",
+          "via": "state-page",
+          "source": {
+            "url": "https://www.chfs.ky.gov/agencies/dcbs/dfs/nab/Pages/snap.aspx",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. You can apply online, by phone, by mail or in person at a Family Support office."
+        },
+        {
           "program": "medicaid",
           "name": "Kentucky Cabinet for Health and Family Services",
           "agency": "Kentucky Cabinet for Health and Family Services",
@@ -1952,6 +2258,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": null
+        },
+        {
+          "program": "tanf",
+          "name": "Kentucky Transitional Assistance Program (K-TAP)",
+          "agency": "Kentucky Cabinet for Health and Family Services, Department for Community Based Services",
+          "url": "https://www.chfs.ky.gov/agencies/dcbs/dfs/fssb/Pages/ktap.aspx",
+          "infoUrl": "https://benefind.ky.gov/",
+          "via": "state-page",
+          "source": {
+            "url": "https://www.chfs.ky.gov/agencies/dcbs/dfs/fssb/Pages/ktap.aspx",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "The search excerpt held only the page title and an Apply heading. Not confirmed. The Benefind link is from the SNAP page."
         },
         {
           "program": "liheap",
@@ -2047,6 +2370,23 @@
       "placeId": "US-LA",
       "entries": [
         {
+          "program": "snap",
+          "name": "Louisiana SNAP",
+          "agency": "Louisiana Department of Health",
+          "url": "https://dcfs.louisiana.gov/page/snap-how-to-apply",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://dcfs.louisiana.gov/page/snap-how-to-apply",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. The page sits on the dcfs.louisiana.gov site but its title names the Louisiana Department of Health. You can apply by phone or online."
+        },
+        {
           "program": "medicaid",
           "name": "Healthy Louisiana",
           "agency": "Healthy Louisiana",
@@ -2062,6 +2402,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": null
+        },
+        {
+          "program": "tanf",
+          "name": "Louisiana FITAP (cash assistance)",
+          "agency": "Louisiana Department of Health",
+          "url": "https://dcfs.louisiana.gov/fitap",
+          "infoUrl": "https://dcfs.louisiana.gov/page/snap-how-to-apply",
+          "via": "state-page",
+          "source": {
+            "url": "https://dcfs.louisiana.gov/fitap",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt (the search result gave an http address; we use https). A qualified relative can apply online through the Louisiana CAFE portal. The agency name is taken from the SNAP page title; the FITAP page does not name it."
         },
         {
           "program": "liheap",
@@ -2250,6 +2607,23 @@
       "placeId": "US-MD",
       "entries": [
         {
+          "program": "snap",
+          "name": "Maryland SNAP (Food Supplement Program)",
+          "agency": "Maryland Department of Human Services",
+          "url": "https://benefits.maryland.gov/home/",
+          "infoUrl": "https://mydhr.benefits.maryland.gov/dashboardClient/index.html",
+          "via": "state-page",
+          "source": {
+            "url": "https://benefits.maryland.gov/home/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. The portal page says you can apply for help with food. The excerpt does not use the word SNAP, so this is not confirmed."
+        },
+        {
           "program": "medicaid",
           "name": "Maryland Department of Health",
           "agency": "Maryland Department of Health",
@@ -2265,6 +2639,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": null
+        },
+        {
+          "program": "tanf",
+          "name": "Maryland Temporary Cash Assistance (TCA)",
+          "agency": "Maryland Department of Human Services",
+          "url": "https://dhs.maryland.gov/weathering-tough-times/temporary-cash-assistance/",
+          "infoUrl": "https://benefits.maryland.gov/home/",
+          "via": "state-page",
+          "source": {
+            "url": "https://dhs.maryland.gov/weathering-tough-times/temporary-cash-assistance/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. The page says to apply online on the Maryland Benefits site."
         },
         {
           "program": "liheap",
@@ -2360,6 +2751,23 @@
       "placeId": "US-MA",
       "entries": [
         {
+          "program": "snap",
+          "name": "Massachusetts SNAP (DTA Connect)",
+          "agency": "Massachusetts Department of Transitional Assistance",
+          "url": "https://dtaconnect.eohhs.mass.gov/apply",
+          "infoUrl": "https://dtaconnect.eohhs.mass.gov/",
+          "via": "state-page",
+          "source": {
+            "url": "https://dtaconnect.eohhs.mass.gov/apply",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. You apply online on DTA Connect."
+        },
+        {
           "program": "medicaid",
           "name": "MassHealth",
           "agency": "MassHealth",
@@ -2375,6 +2783,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": null
+        },
+        {
+          "program": "tanf",
+          "name": "Massachusetts TAFDC (cash assistance)",
+          "agency": "Massachusetts Department of Transitional Assistance",
+          "url": "https://www.mass.gov/how-to/transitional-aid-to-families-with-dependent-children-tafdc",
+          "infoUrl": "https://dtaconnect.eohhs.mass.gov/",
+          "via": "state-page",
+          "source": {
+            "url": "https://www.mass.gov/how-to/transitional-aid-to-families-with-dependent-children-tafdc",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. You can apply online, by phone with your local office, or in person."
         },
         {
           "program": "liheap",
@@ -2580,6 +3005,23 @@
       "placeId": "US-MN",
       "entries": [
         {
+          "program": "snap",
+          "name": "Minnesota SNAP (food support)",
+          "agency": "Minnesota Department of Children, Youth, and Families",
+          "url": "https://dcyf.mn.gov/snap",
+          "infoUrl": "https://mnbenefits.mn.gov/",
+          "via": "state-page",
+          "source": {
+            "url": "https://dcyf.mn.gov/snap",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. The page links Apply now to MNbenefits."
+        },
+        {
           "program": "medicaid",
           "name": "Minnesota Department of Human Services",
           "agency": "Minnesota Department of Human Services",
@@ -2595,6 +3037,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": null
+        },
+        {
+          "program": "tanf",
+          "name": "Minnesota Family Investment Program (MFIP)",
+          "agency": "Minnesota Department of Children, Youth, and Families",
+          "url": "https://mnbenefits.mn.gov/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://mnbenefits.mn.gov/faq",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt of the MNbenefits FAQ. It lists cash programs such as MFIP. The agency name comes from the DCYF program page, which lists MFIP."
         },
         {
           "program": "ui",
@@ -2673,6 +3132,23 @@
       "placeId": "US-MS",
       "entries": [
         {
+          "program": "snap",
+          "name": "Mississippi SNAP",
+          "agency": "Mississippi Department of Human Services",
+          "url": "https://www.mdhs.ms.gov/help/snap/apply/",
+          "infoUrl": "https://www.access.ms.gov/consumer/home",
+          "via": "state-page",
+          "source": {
+            "url": "https://www.mdhs.ms.gov/help/snap/apply/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. You apply online or at a local MDHS office."
+        },
+        {
           "program": "medicaid",
           "name": "Mississippi Division of Medicaid",
           "agency": "Mississippi Division of Medicaid",
@@ -2688,6 +3164,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": null
+        },
+        {
+          "program": "tanf",
+          "name": "Mississippi TANF",
+          "agency": "Mississippi Department of Human Services",
+          "url": "https://www.mdhs.ms.gov/help/tanf/applying-for-tanf/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.mdhs.ms.gov/help/tanf/applying-for-tanf/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. You apply at a local MDHS office."
         },
         {
           "program": "liheap",
@@ -2783,6 +3276,23 @@
       "placeId": "US-MO",
       "entries": [
         {
+          "program": "snap",
+          "name": "Missouri SNAP (food assistance)",
+          "agency": "Missouri Department of Social Services, Family Support Division",
+          "url": "https://dss.mo.gov/food-assistance/apply-for-snap",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://dss.mo.gov/food-assistance/apply-for-snap",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. You apply online or on a paper form that you mail."
+        },
+        {
           "program": "medicaid",
           "name": "Missouri Department of Social Services",
           "agency": "Missouri Department of Social Services",
@@ -2798,6 +3308,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "The federal list gives a renewal page as the enrollment link. Confirm the apply page on the state site."
+        },
+        {
+          "program": "tanf",
+          "name": "Missouri Temporary Assistance (TANF)",
+          "agency": "Missouri Department of Social Services, Family Support Division",
+          "url": "https://dss.mo.gov/temporary-assistance/apply",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://dss.mo.gov/temporary-assistance/apply",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. You apply online or on a paper form that you mail."
         },
         {
           "program": "liheap",
@@ -3003,6 +3530,23 @@
       "placeId": "US-NE",
       "entries": [
         {
+          "program": "snap",
+          "name": "Nebraska SNAP (ACCESSNebraska)",
+          "agency": "Nebraska Department of Health and Human Services",
+          "url": "https://dhhs.ne.gov/pages/snap.aspx",
+          "infoUrl": "https://accessnebraska.ne.gov/",
+          "via": "state-page",
+          "source": {
+            "url": "https://dhhs.ne.gov/pages/snap.aspx",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. ACCESSNebraska is the place to apply. Nebraska TANF (Aid to Dependent Children) was not found in this pass."
+        },
+        {
           "program": "medicaid",
           "name": "Nebraska Department of Health and Human Services",
           "agency": "Nebraska Department of Health and Human Services",
@@ -3113,6 +3657,23 @@
       "placeId": "US-NV",
       "entries": [
         {
+          "program": "snap",
+          "name": "Nevada SNAP (Access Nevada)",
+          "agency": "Nevada Division of Welfare and Supportive Services",
+          "url": "https://dwss.nv.gov/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://idcnv.dwss.nv.gov/",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in search results on the state site. The excerpts did not name SNAP, so this is the agency home page only. Find the SNAP page before relying on it."
+        },
+        {
           "program": "medicaid",
           "name": "Nevada Department of Health and Human Services",
           "agency": "Nevada Department of Health and Human Services",
@@ -3128,6 +3689,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": null
+        },
+        {
+          "program": "tanf",
+          "name": "Nevada TANF",
+          "agency": "Nevada Division of Welfare and Supportive Services",
+          "url": "https://dwss.nv.gov/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://dwss.nv.gov/uploadedFiles/dwssnvgov/content/TANF/TANF_State_Plan_FINAL%20_Effective_12.31.20.pdf",
+            "method": "found",
+            "read": "2026-12-05",
+            "note": "Seen in a search result on the state's own site. Not opened."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "Seen in a search result: the state TANF plan on the DWSS site. This is the agency home page only. Find the TANF page before relying on it."
         },
         {
           "program": "liheap",
@@ -3282,6 +3860,23 @@
       "placeId": "US-NJ",
       "entries": [
         {
+          "program": "snap",
+          "name": "New Jersey SNAP",
+          "agency": "New Jersey Department of Human Services",
+          "url": "https://www.nj.gov/humanservices/njsnap/apply/ways/",
+          "infoUrl": "https://www.mynjhelps.gov/",
+          "via": "state-page",
+          "source": {
+            "url": "https://www.nj.gov/humanservices/njsnap/apply/ways/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. Apply online at MyNJHelps, or in person or by mail at the county social service agency."
+        },
+        {
           "program": "medicaid",
           "name": "New Jersey Department of Human Services",
           "agency": "New Jersey Department of Human Services",
@@ -3297,6 +3892,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": null
+        },
+        {
+          "program": "tanf",
+          "name": "Work First New Jersey (WFNJ) cash assistance",
+          "agency": "New Jersey Department of Human Services",
+          "url": "https://www.mynjhelps.gov/",
+          "infoUrl": "https://www.nj.gov/humanservices/njsnap/apply/ways/",
+          "via": "state-page",
+          "source": {
+            "url": "https://www.nj.gov/humanservices/njsnap/apply/ways/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The NJ SNAP page names WFNJ and MyNJHelps. Read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt of the NJ SNAP page. It says to start a SNAP or WFNJ application at MyNJHelps. We did not open a WFNJ page."
         },
         {
           "program": "liheap",
@@ -3391,6 +4003,23 @@
       "region": "US-NM",
       "placeId": "US-NM",
       "entries": [
+        {
+          "program": "snap",
+          "name": "New Mexico SNAP (YES New Mexico)",
+          "agency": "New Mexico Health Care Authority",
+          "url": "https://www.hca.nm.gov/keep-your-benefits",
+          "infoUrl": "https://www.yes.nm.gov/",
+          "via": "state-page",
+          "source": {
+            "url": "https://www.hca.nm.gov/keep-your-benefits",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. The page says to apply or renew Medicaid or SNAP online at YES.NM.GOV. New Mexico TANF (NM Works) was not found in this pass."
+        },
         {
           "program": "medicaid",
           "name": "New Mexico Human Services Department",
@@ -3883,6 +4512,23 @@
       "placeId": "US-OH",
       "entries": [
         {
+          "program": "snap",
+          "name": "Ohio SNAP (food assistance)",
+          "agency": "Ohio Department of Job and Family Services",
+          "url": "https://jfs.ohio.gov/public-assistance/food-assistance/how-to-apply-for-food-assistance",
+          "infoUrl": "https://benefits.ohio.gov/SNAP",
+          "via": "state-page",
+          "source": {
+            "url": "https://jfs.ohio.gov/public-assistance/food-assistance/how-to-apply-for-food-assistance",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. You apply online on the Ohio Benefits portal, or send a paper form to your county office."
+        },
+        {
           "program": "medicaid",
           "name": "Ohio Department of Medicaid",
           "agency": "Ohio Department of Medicaid",
@@ -3993,6 +4639,23 @@
       "placeId": "US-OK",
       "entries": [
         {
+          "program": "snap",
+          "name": "Oklahoma SNAP",
+          "agency": "Oklahoma Human Services",
+          "url": "https://oklahoma.gov/okdhs/services/snap.html",
+          "infoUrl": "https://www.okdhslive.org/",
+          "via": "state-page",
+          "source": {
+            "url": "https://oklahoma.gov/okdhs/services/snap.html",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. You apply online at OKDHSLive."
+        },
+        {
           "program": "medicaid",
           "name": "Oklahoma Health Care Authority",
           "agency": "Oklahoma Health Care Authority",
@@ -4008,6 +4671,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": null
+        },
+        {
+          "program": "tanf",
+          "name": "Oklahoma TANF (OKDHSLive)",
+          "agency": "Oklahoma Human Services",
+          "url": "https://oklahoma.gov/okdhs/applyforservices/okdhslive.html",
+          "infoUrl": "https://www.okdhslive.org/",
+          "via": "state-page",
+          "source": {
+            "url": "https://oklahoma.gov/okdhs/applyforservices/okdhslive.html",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. The page says you can use OKDHSLive to apply for SNAP and TANF."
         },
         {
           "program": "liheap",
@@ -4103,6 +4783,23 @@
       "placeId": "US-OR",
       "entries": [
         {
+          "program": "snap",
+          "name": "Oregon SNAP (ONE)",
+          "agency": "Oregon Department of Human Services",
+          "url": "https://www.oregon.gov/odhs/benefits/pages/default.aspx",
+          "infoUrl": "https://one.oregon.gov/",
+          "via": "state-page",
+          "source": {
+            "url": "https://www.oregon.gov/odhs/benefits/pages/default.aspx",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. The page covers how to apply for medical, food, cash and child care benefits through ONE."
+        },
+        {
           "program": "medicaid",
           "name": "OregONEligibility",
           "agency": "OregONEligibility",
@@ -4118,6 +4815,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": null
+        },
+        {
+          "program": "tanf",
+          "name": "Oregon TANF cash benefits",
+          "agency": "Oregon Department of Human Services",
+          "url": "https://www.oregon.gov/odhs/cash/pages/tanf.aspx",
+          "infoUrl": "https://one.oregon.gov/",
+          "via": "state-page",
+          "source": {
+            "url": "https://www.oregon.gov/odhs/benefits/pages/default.aspx",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state benefits page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as search excerpts. The benefits page links to the TANF page and says one paper form covers SNAP, TANF or child care."
         },
         {
           "program": "liheap",
@@ -4467,6 +5181,23 @@
       "placeId": "US-SC",
       "entries": [
         {
+          "program": "snap",
+          "name": "South Carolina SNAP (DSS Benefits Portal)",
+          "agency": "South Carolina Department of Social Services",
+          "url": "https://benefitsportal.dss.sc.gov/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://benefitsportal.dss.sc.gov/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. The portal says you can apply now for food and cash programs."
+        },
+        {
           "program": "medicaid",
           "name": "South Carolina Health Connections Medicaid",
           "agency": "South Carolina Health Connections Medicaid",
@@ -4482,6 +5213,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": null
+        },
+        {
+          "program": "tanf",
+          "name": "South Carolina TANF (DSS Benefits Portal)",
+          "agency": "South Carolina Department of Social Services",
+          "url": "https://benefitsportal.dss.sc.gov/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://benefitsportal.dss.sc.gov/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. The portal describes TANF and lets you apply."
         },
         {
           "program": "liheap",
@@ -4653,6 +5401,23 @@
       "placeId": "US-TN",
       "entries": [
         {
+          "program": "snap",
+          "name": "Tennessee SNAP",
+          "agency": "Tennessee Department of Human Services",
+          "url": "https://www.tn.gov/humanservices/for-families/supplemental-nutrition-assistance-program-snap.html",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.tn.gov/humanservices/for-families/families-first-tanf/applying-for-services.html",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as search excerpts. The Families First page says you can apply for SNAP on the One DHS Customer Portal. The SNAP page is the program page."
+        },
+        {
           "program": "medicaid",
           "name": "Tennessee Department of Health (TennCare)",
           "agency": "Tennessee Department of Health (TennCare)",
@@ -4668,6 +5433,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": null
+        },
+        {
+          "program": "tanf",
+          "name": "Tennessee Families First (TANF)",
+          "agency": "Tennessee Department of Human Services",
+          "url": "https://www.tn.gov/humanservices/for-families/families-first-tanf/applying-for-services.html",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.tn.gov/humanservices/for-families/families-first-tanf/applying-for-services.html",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. You apply on the One DHS Customer Portal, and the interview covers SNAP too if you applied for both."
         },
         {
           "program": "liheap",
@@ -4890,6 +5672,23 @@
       "placeId": "US-UT",
       "entries": [
         {
+          "program": "snap",
+          "name": "Utah SNAP (food stamps)",
+          "agency": "Utah Department of Workforce Services",
+          "url": "https://jobs.utah.gov/customereducation/services/foodstamps/",
+          "infoUrl": "https://jobs.utah.gov/mycase",
+          "via": "state-page",
+          "source": {
+            "url": "https://jobs.utah.gov/customereducation/services/foodstamps/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. The page says the easiest way to apply is online. Utah TANF was not found in this pass."
+        },
+        {
           "program": "medicaid",
           "name": "Utah Department of Health Medicaid",
           "agency": "Utah Department of Health Medicaid",
@@ -5110,6 +5909,23 @@
       "placeId": "US-VA",
       "entries": [
         {
+          "program": "snap",
+          "name": "Virginia SNAP",
+          "agency": "Virginia Department of Social Services",
+          "url": "https://www.dss.virginia.gov/relief/food-assistance/snap/",
+          "infoUrl": "https://commonhelp.virginia.gov/",
+          "via": "state-page",
+          "source": {
+            "url": "https://www.dss.virginia.gov/relief/food-assistance/snap/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. The page says to apply online through CommonHelp."
+        },
+        {
           "program": "medicaid",
           "name": "Virginia Department of Medical Assistance Services",
           "agency": "Virginia Department of Medical Assistance Services",
@@ -5220,6 +6036,23 @@
       "placeId": "US-WA",
       "entries": [
         {
+          "program": "snap",
+          "name": "Washington Basic Food (SNAP)",
+          "agency": "Washington Department of Social and Health Services",
+          "url": "https://www.dshs.wa.gov/family-food-and-housing-services/community-services-offices/how-apply-services",
+          "infoUrl": "https://www.washingtonconnection.org/home/",
+          "via": "state-page",
+          "source": {
+            "url": "https://www.dshs.wa.gov/family-food-and-housing-services/community-services-offices/how-apply-services",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. The page covers how to apply for food, cash and medical help online, in person or by phone. Washington calls SNAP Basic Food."
+        },
+        {
           "program": "medicaid",
           "name": "Washington State Health Care Authority",
           "agency": "Washington State Health Care Authority",
@@ -5235,6 +6068,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": null
+        },
+        {
+          "program": "tanf",
+          "name": "Washington TANF, State Family Assistance and WorkFirst",
+          "agency": "Washington Department of Social and Health Services",
+          "url": "https://www.dshs.wa.gov/family-food-and-housing-services/cash-assistance/temporary-assistance-needy-families-state-family-assistance-and-workfirst",
+          "infoUrl": "https://www.washingtonconnection.org/home/",
+          "via": "state-page",
+          "source": {
+            "url": "https://www.dshs.wa.gov/family-food-and-housing-services/cash-assistance/temporary-assistance-needy-families-state-family-assistance-and-workfirst",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. You can apply in person at a Community Services Office, online, by fax or by mail."
         },
         {
           "program": "ui",
@@ -5423,6 +6273,23 @@
       "placeId": "US-WI",
       "entries": [
         {
+          "program": "snap",
+          "name": "Wisconsin FoodShare",
+          "agency": "Wisconsin Department of Health Services",
+          "url": "https://access.wisconsin.gov/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://access.wisconsin.gov/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. ACCESS is the state site to apply for FoodShare. The agency name comes from general knowledge, not the excerpt."
+        },
+        {
           "program": "medicaid",
           "name": "Wisconsin Department of Health Services",
           "agency": "Wisconsin Department of Health Services",
@@ -5438,6 +6305,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": null
+        },
+        {
+          "program": "tanf",
+          "name": "Wisconsin Works (W-2)",
+          "agency": "Wisconsin Department of Children and Families",
+          "url": "https://dcf.wisconsin.gov/w2/parents/w2",
+          "infoUrl": "https://access.wisconsin.gov/",
+          "via": "state-page",
+          "source": {
+            "url": "https://dcf.wisconsin.gov/w2/parents/w2",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state's own page, read as a search excerpt on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Read as a search excerpt. You can apply online through ACCESS."
         },
         {
           "program": "liheap",
