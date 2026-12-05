@@ -1,0 +1,438 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://alyrova.com/open/data/schemas/local-help.json",
+  "title": "Alyrova data: Local help",
+  "description": "Where to find local help, by county, one state at a time. Florida first. Organisations only, never a private person. If someone is in danger now, call 911.",
+  "x-licence": "CC-BY-4.0",
+  "x-upstream": [
+    "us-government-works",
+    "florida-agency-pages",
+    "local-help-operators",
+    "publishers-link-only"
+  ],
+  "x-files": [
+    {
+      "path": "fl.json",
+      "def": "StateHelp",
+      "unique": [
+        {
+          "at": "organizations",
+          "key": "id"
+        },
+        {
+          "at": "counties",
+          "key": "id"
+        }
+      ]
+    }
+  ],
+  "$defs": {
+    "StateHelp": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "version",
+        "checked",
+        "about",
+        "state",
+        "statewide",
+        "organizations",
+        "counties"
+      ],
+      "properties": {
+        "version": {
+          "type": "string",
+          "pattern": "^\\d{4}\\.\\d{2}\\.\\d{2}-\\d+$"
+        },
+        "checked": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "about": {
+          "type": "string"
+        },
+        "state": {
+          "const": "fl"
+        },
+        "statewide": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "elderHelpline",
+            "access",
+            "dvHotline"
+          ],
+          "properties": {
+            "elderHelpline": {
+              "type": "string",
+              "pattern": "^fl-[a-z0-9-]+$"
+            },
+            "access": {
+              "type": "string",
+              "pattern": "^fl-[a-z0-9-]+$"
+            },
+            "dvHotline": {
+              "type": "string",
+              "pattern": "^fl-[a-z0-9-]+$"
+            }
+          }
+        },
+        "organizations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Org"
+          }
+        },
+        "counties": {
+          "type": "array",
+          "minItems": 67,
+          "maxItems": 67,
+          "items": {
+            "$ref": "#/$defs/County"
+          }
+        }
+      }
+    },
+    "Org": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "roles",
+        "name",
+        "url",
+        "officialHosts",
+        "phones",
+        "source",
+        "coverageSource",
+        "method",
+        "checked",
+        "verified",
+        "note"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "verified": {
+                "const": true
+              }
+            },
+            "required": [
+              "verified"
+            ]
+          },
+          "then": {
+            "properties": {
+              "source": {
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "operator",
+                      "government"
+                    ]
+                  }
+                }
+              },
+              "coverageSource": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "kind": {
+                        "enum": [
+                          "operator",
+                          "government"
+                        ]
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^fl-[a-z0-9-]+$",
+          "description": "Stable. Never reused or renamed."
+        },
+        "roles": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "aaa",
+              "adrc",
+              "food-bank",
+              "legal-aid",
+              "two-one-one",
+              "access",
+              "dv-center",
+              "dv-hotline",
+              "coc",
+              "emergency-management",
+              "red-cross",
+              "elder-helpline"
+            ]
+          }
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri",
+          "pattern": "^https?://",
+          "description": "The organisation's page or the link a source gives for it. Null when the source gives none."
+        },
+        "officialHosts": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9.-]+$"
+          },
+          "description": "Domains the organisation uses. The link sits on one of them."
+        },
+        "phones": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "value",
+              "label",
+              "note"
+            ],
+            "properties": {
+              "value": {
+                "type": "string",
+                "minLength": 3,
+                "description": "Must be on the published list for this record (scripts/lib/local-help-contacts.ts)."
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "note": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        },
+        "source": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "kind",
+            "read"
+          ],
+          "properties": {
+            "url": {
+              "type": "string",
+              "format": "uri",
+              "pattern": "^https://",
+              "description": "The page we opened and read."
+            },
+            "kind": {
+              "enum": [
+                "operator",
+                "government",
+                "secondary"
+              ],
+              "description": "operator: the organisation's own site (or a statewide body for its own line). government: a Florida or federal government site. secondary: anyone else, such as a state association or a funder."
+            },
+            "read": {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+              "description": "The day we read the page."
+            }
+          },
+          "description": "The page we read for this organisation."
+        },
+        "coverageSource": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "url",
+                "kind",
+                "read"
+              ],
+              "properties": {
+                "url": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://",
+                  "description": "The page we opened and read."
+                },
+                "kind": {
+                  "enum": [
+                    "operator",
+                    "government",
+                    "secondary"
+                  ],
+                  "description": "operator: the organisation's own site (or a statewide body for its own line). government: a Florida or federal government site. secondary: anyone else, such as a state association or a funder."
+                },
+                "read": {
+                  "type": "string",
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+                  "description": "The day we read the page."
+                }
+              }
+            }
+          ],
+          "description": "The page we read for the counties it serves. Null for a statewide organisation that no county links to."
+        },
+        "method": {
+          "const": "read"
+        },
+        "checked": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "verified": {
+          "type": "boolean",
+          "description": "True only when the source and the coverage source are both the organisation's own page or a government page."
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "County": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "fips",
+        "aaa",
+        "adrc",
+        "foodBank",
+        "legalAid",
+        "twoOneOne",
+        "dvCenter",
+        "coc",
+        "emergencyManagement",
+        "redCross"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^fl-[a-z0-9-]+$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fips": {
+          "type": "string",
+          "pattern": "^12\\d{3}$"
+        },
+        "aaa": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^fl-[a-z0-9-]+$"
+          },
+          "description": "Area Agency on Aging. Empty when we could not verify one."
+        },
+        "adrc": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^fl-[a-z0-9-]+$"
+          },
+          "description": "Aging and Disability Resource Center (Elder Helpline)."
+        },
+        "foodBank": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^fl-[a-z0-9-]+$"
+          },
+          "description": "Food bank in the Feeding America network that serves the county."
+        },
+        "legalAid": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^fl-[a-z0-9-]+$"
+          },
+          "description": "Legal aid program funded by the Legal Services Corporation."
+        },
+        "twoOneOne": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^fl-[a-z0-9-]+$"
+          },
+          "description": "The county's 211 provider."
+        },
+        "dvCenter": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^fl-[a-z0-9-]+$"
+          },
+          "description": "Certified domestic violence center. No address is kept."
+        },
+        "coc": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^fl-[a-z0-9-]+$"
+          },
+          "description": "Continuum of Care lead agency."
+        },
+        "emergencyManagement": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^fl-[a-z0-9-]+$"
+          },
+          "description": "County emergency management office, for disasters."
+        },
+        "redCross": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^fl-[a-z0-9-]+$"
+          },
+          "description": "American Red Cross chapter."
+        }
+      }
+    }
+  }
+}

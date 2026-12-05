@@ -17,6 +17,7 @@ import { validateDirectory } from "./lib/directory.ts";
 import { validateHelpLines } from "./lib/help-lines.ts";
 import { currentBlock, dataFiles, hostsBlock } from "./lib/hosts.ts";
 import { findDuplicateKeys } from "./lib/json-scan.ts";
+import { validateLocalHelp } from "./lib/local-help.ts";
 import { checkPlaceViews } from "./lib/placeviews.ts";
 
 /** Node and Vite load these two CommonJS packages in different shapes: the class itself, or `{ default }`. */
@@ -281,6 +282,20 @@ export function validateRepo(root: string, options: { now?: Date } = {}): Report
     try {
       const spec = JSON.parse(readText(path.join(datasetsDir, "help-lines", "schema.json"))) as DatasetSchema;
       for (const e of validateHelpLines(
+        root,
+        (spec["x-files"] ?? []).map((f) => f.path),
+      ))
+        err(e);
+    } catch {
+      // the schema problem is already reported above
+    }
+  }
+
+  // The local-help dataset has rules a schema cannot hold: the 67 counties, links to real records, published numbers and sources.
+  if (names.includes("local-help")) {
+    try {
+      const spec = JSON.parse(readText(path.join(datasetsDir, "local-help", "schema.json"))) as DatasetSchema;
+      for (const e of validateLocalHelp(
         root,
         (spec["x-files"] ?? []).map((f) => f.path),
       ))
