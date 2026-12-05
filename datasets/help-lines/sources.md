@@ -46,8 +46,10 @@ Terms for each upstream source are in [LICENSES/](../../LICENSES/README.md). The
 | 911.gov | 1 |
 | 988.ca | 1 |
 | 988lifeline.org | 1 |
+| airtel.lk | 1 |
 | chat.988lifeline.org | 1 |
 | childline.ie | 1 |
+| civildefence.gov.my | 1 |
 | conass.org.br | 1 |
 | connect.crisistextline.org | 1 |
 | crisistextline.org | 1 |
@@ -68,12 +70,17 @@ Terms for each upstream source are in [LICENSES/](../../LICENSES/README.md). The
 | kaanpeteroi.org | 1 |
 | kemkes.go.id | 1 |
 | kesprimkom.kemkes.go.id | 1 |
+| korea.kr | 1 |
+| lifelineukraine.com | 1 |
+| m.korea.kr | 1 |
+| malaysia.gov.my | 1 |
 | mfa.gov.tr | 1 |
 | mindline.sg | 1 |
 | minsalud.gov.co | 1 |
 | missingkids.org | 1 |
 | moh.gov.sa | 1 |
 | moj.go.jp | 1 |
+| mvs.gov.ua | 1 |
 | ncc.gov.ng | 1 |
 | nfz.gov.pl | 1 |
 | parentsanonymous.org | 1 |
@@ -93,5 +100,6 @@ Terms for each upstream source are in [LICENSES/](../../LICENSES/README.md). The
 | thailand.go.th | 1 |
 | translifeline.org | 1 |
 | u.ae | 1 |
+| unicef.org | 1 |
 
 <!-- hosts:end -->

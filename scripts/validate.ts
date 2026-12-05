@@ -18,6 +18,7 @@ import { validateHelpLines } from "./lib/help-lines.ts";
 import { currentBlock, dataFiles, hostsBlock } from "./lib/hosts.ts";
 import { findDuplicateKeys } from "./lib/json-scan.ts";
 import { validateLocalHelp } from "./lib/local-help.ts";
+import { checkPlaceViews } from "./lib/placeviews.ts";
 
 /** Node and Vite load these two CommonJS packages in different shapes: the class itself, or `{ default }`. */
 const unwrap = <T>(m: T): T => ((m as unknown as { default?: T }).default ?? m) as T;
@@ -25,7 +26,14 @@ const Ajv = unwrap(_Ajv);
 const addFormats = unwrap(_addFormats);
 
 type Unique = { at: string; key: string | string[] };
-type FileSpec = { path: string; def: string; format?: "json" | "jsonl"; unique?: Unique[] };
+type FileSpec = {
+  path: string;
+  def: string;
+  format?: "json" | "jsonl";
+  unique?: Unique[];
+  /** A file under another licence than the dataset's. Only "ODbL-1.0" is allowed, and the file must end in `.odbl.json`. */
+  licence?: string;
+};
 type DatasetSchema = {
   $id?: string;
   "x-licence"?: string;
@@ -52,7 +60,7 @@ const secretPatterns: [string, RegExp][] = [
   ["a US social security number", /\b\d{3}-\d{2}-\d{4}\b/],
 ];
 
-export type Report = { errors: string[]; datasets: number; files: number };
+export type Report = { errors: string[]; warnings: string[]; datasets: number; files: number };
 
 const readText = (p: string) => readFileSync(p, "utf8");
 
@@ -77,8 +85,10 @@ function keyOf(record: unknown, key: string | string[]): string {
   return (Array.isArray(key) ? key.map((k) => String(r[k])) : [String(r[key])]).join("\u0000");
 }
 
-export function validateRepo(root: string): Report {
+export function validateRepo(root: string, options: { now?: Date } = {}): Report {
+  const now = options.now ?? new Date();
   const errors: string[] = [];
+  const warnings: string[] = [];
   const err = (m: string) => errors.push(m);
   let fileCount = 0;
 
@@ -145,6 +155,20 @@ export function validateRepo(root: string): Report {
     if (declared.size === 0) err(where("schema.json x-files lists no file"));
     for (const rel of dataFiles(dir))
       if (!declared.has(rel)) err(where(`${rel} is a data file with no entry in schema.json x-files`));
+
+    // Files under another licence (OpenStreetMap, ODbL) stay in files of their own.
+    const odblFiles = [...declared.values()].filter((f) => f.licence !== undefined);
+    for (const f of declared.values()) {
+      if (f.licence !== undefined && f.licence !== "ODbL-1.0")
+        err(where(`${f.path}: licence "${f.licence}" is not allowed; only ODbL-1.0`));
+      if ((f.licence === "ODbL-1.0") !== f.path.endsWith(".odbl.json"))
+        err(where(`${f.path}: a file under ODbL-1.0 must end in .odbl.json, and only those files may`));
+    }
+    if (odblFiles.length) {
+      if (!upstream.includes("openstreetmap"))
+        err(where('files under ODbL-1.0 need "openstreetmap" in x-upstream'));
+      if (!/^##\s+ODbL files\b/m.test(readme)) err(where('README.md needs a "## ODbL files" section'));
+    }
 
     for (const spec of declared.values()) {
       const abs = path.join(dir, spec.path);
@@ -226,6 +250,9 @@ export function validateRepo(root: string): Report {
       for (const [label, re] of secretPatterns) if (re.test(text)) err(fileWhere(`looks like ${label}`));
     }
 
+    // Place views: sources, last-read dates and who verified.
+    if (name === "placeviews") checkPlaceViews(dir, now, err, (m) => warnings.push(`datasets/${name}: ${m}`));
+
     // sources.md has a current table of hosts.
     const sourcesPath = path.join(dir, "sources.md");
     if (existsSync(sourcesPath)) {
@@ -294,7 +321,7 @@ export function validateRepo(root: string): Report {
         err(`LICENSES/${f} is not used by any dataset`);
   }
 
-  return { errors, datasets: names.length, files: fileCount };
+  return { errors, warnings, datasets: names.length, files: fileCount };
 }
 
 function main() {
@@ -305,6 +332,7 @@ function main() {
     console.error(`\n${report.errors.length} problem(s) in ${report.datasets} dataset(s).`);
     process.exit(1);
   }
+  for (const w of report.warnings) console.warn(`warning: ${w}`);
   console.log(`ok: ${report.datasets} datasets, ${report.files} data files`);
 }
 

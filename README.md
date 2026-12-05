@@ -15,13 +15,15 @@ Sizes are for version 2026.12.1. Each folder has `README.md` (what it is, fields
 | Dataset | What it holds | Size | Licence notes |
 | ------- | ------------- | ---: | ------------- |
 | [atlas](datasets/atlas/) | Registries, regulators and agencies by country, region and city; recognised bodies; help lines; every country and region | 1.6 MB | Unicode CLDR for `places.json` |
+| [benefits](datasets/benefits/) | US public benefits: 44 federal programs and where to apply in each state (partial) | 260 KB | US federal facts; link only |
 | [companies](datasets/companies/) | Rewards programs and their terms, facts only | 36 KB | Link only |
 | [costs](datasets/costs/) | What life stages cost by place; what cloud services cost | 181 KB | Five foreign statistics offices, with credit lines |
 | [directory](datasets/directory/) | Organisations and the channels to reach them: phone, post, web, representatives, automated access | 230 KB | US federal facts; link only |
 | [documents](datasets/documents/) | Government document types, issuers and checks, by country | 440 KB | US federal facts; link only |
-| [help-lines](datasets/help-lines/) | Crisis and help lines: 24 national lines in the United States, and the emergency number and crisis line of 35 countries | 118 KB | US federal facts; link only |
+| [help-lines](datasets/help-lines/) | Crisis and help lines: 24 national lines in the United States, and the emergency number and crisis line of 40 countries | 126 KB | US federal facts; link only |
 | [insurers](datasets/insurers/) | Insurers, claim channels, regulators, public programs | 228 KB | Link only |
 | [places](datasets/places/) | US states and metros compared on tax, law, cost, risk and travel, with map outlines | 1.7 MB | Census outlines; US government facts |
+| [placeviews](datasets/placeviews/) | Canonical views of places from country to neighbourhood: civic, providers, calendar, and who to contact about a ticket or complaint, each fact with sources and a last-read date | 0.1 MB | US government and local pages (link only); OpenStreetMap kept apart |
 | [platforms](datasets/platforms/) | Platforms a person, company or family office might connect | 952 KB | Link only |
 | [processes](datasets/processes/) | How things are done with an authority | 166 KB | US federal facts; link only |
 | [sources](datasets/sources/) | World Factbook, Natural Earth and Wikidata snapshots and the cross-check | 2.8 MB | Public domain; public domain; CC0 |
