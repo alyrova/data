@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.05-1",
+  "version": "2026.12.05-2",
   "checked": "2026-12-05",
   "about": "Emergency numbers and national suicide or crisis lines by country. Only entries read on an official page are marked verified. If someone is in danger now, call your local emergency number.",
   "countries": [
@@ -2500,6 +2500,277 @@
       "crisisLines": [],
       "seeAlso": null,
       "note": "The u.ae page lists no national crisis line."
+    },
+    {
+      "country": "kr",
+      "name": "South Korea",
+      "emergency": null,
+      "crisisLines": [
+        {
+          "id": "kr-109",
+          "name": "Suicide prevention counselling line 109",
+          "operator": null,
+          "authority": "Ministry of Health and Welfare",
+          "situations": [
+            "suicide",
+            "mental-health"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "109",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            }
+          ],
+          "hours": null,
+          "languages": [],
+          "languagesNote": null,
+          "cost": null,
+          "confidentiality": null,
+          "serves": "People in Korea who are thinking about suicide. The page says 109 can be reached as an emergency number even when a phone bill is unpaid.",
+          "url": "https://m.korea.kr/briefing/actuallyView.do?newsId=148975768",
+          "alsoRead": [
+            "https://www.korea.kr/news/policyNewsView.do?newsId=148921684"
+          ],
+          "officialHosts": [
+            "korea.kr",
+            "m.korea.kr"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": true,
+          "sourceKind": "government",
+          "note": "Read on the Korean government's policy briefing site, a Ministry of Health and Welfare explainer dated 2026-11-16. A 2023 release says 109 replaced the older suicide prevention numbers from January 2024. Hours and cost are not stated on the pages read."
+        }
+      ],
+      "seeAlso": null,
+      "note": "No emergency number recorded yet: we did not read an official page for it in this pass."
+    },
+    {
+      "country": "my",
+      "name": "Malaysia",
+      "emergency": {
+        "id": "my-emergency",
+        "numbers": [
+          {
+            "value": "999",
+            "label": "Emergency (police, ambulance, fire and rescue, civil defence)",
+            "note": "Calls are free. The page says 999 replaced the older numbers 991 and 994 in 2007."
+          }
+        ],
+        "url": "https://www.civildefence.gov.my/999-emergency-services/?lang=en",
+        "alsoRead": [],
+        "officialHosts": [
+          "civildefence.gov.my"
+        ],
+        "method": "read",
+        "checked": "2026-12-05",
+        "verified": true,
+        "sourceKind": "government",
+        "note": "Read on the Malaysian Civil Defence Force portal. It does not mention 112."
+      },
+      "crisisLines": [
+        {
+          "id": "my-talian-kasih",
+          "name": "Talian Kasih 15999",
+          "operator": "Jabatan Kebajikan Masyarakat (Department of Social Welfare)",
+          "authority": "Ministry of Women, Family and Community Development (KPWKM)",
+          "situations": [
+            "domestic-violence",
+            "child-abuse",
+            "elder-abuse",
+            "general"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "15999",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            },
+            {
+              "type": "text",
+              "value": "019-261 5999",
+              "label": "WhatsApp",
+              "keyword": null,
+              "note": "WhatsApp."
+            }
+          ],
+          "hours": "24/7.",
+          "languages": [],
+          "languagesNote": null,
+          "cost": null,
+          "confidentiality": null,
+          "serves": "Women, children, older people, people with disabilities and other vulnerable groups facing abuse, social problems or family crises.",
+          "url": "https://www.malaysia.gov.my/en/topics/talian-kasih-15999",
+          "alsoRead": [],
+          "officialHosts": [
+            "malaysia.gov.my"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": true,
+          "sourceKind": "government",
+          "note": "Read on the Malaysian government portal. It is not a suicide line."
+        }
+      ],
+      "seeAlso": null,
+      "note": null
+    },
+    {
+      "country": "ua",
+      "name": "Ukraine",
+      "emergency": {
+        "id": "ua-emergency",
+        "numbers": [
+          {
+            "value": "112",
+            "label": "Single emergency number",
+            "note": "The page describes 112 being rolled out region by region."
+          }
+        ],
+        "url": "https://mvs.gov.ua/en/news/112",
+        "alsoRead": [],
+        "officialHosts": [
+          "mvs.gov.ua"
+        ],
+        "method": "read",
+        "checked": "2026-12-05",
+        "verified": false,
+        "sourceKind": "government",
+        "note": "Ministry of Internal Affairs page, undated, describing a roll-out planned to finish by the end of 2024. It does not say whether the older service numbers still work, so it is not counted as verified."
+      },
+      "crisisLines": [
+        {
+          "id": "ua-lifeline-ukraine",
+          "name": "Lifeline Ukraine",
+          "operator": "Lifeline Ukraine",
+          "authority": null,
+          "situations": [
+            "suicide",
+            "mental-health",
+            "veterans"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "7333",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            }
+          ],
+          "hours": "24/7.",
+          "languages": [],
+          "languagesNote": null,
+          "cost": null,
+          "confidentiality": null,
+          "serves": "Anyone in Ukraine with suicidal thoughts or in emotional crisis. It began as a line for veterans and their families.",
+          "url": "https://www.lifelineukraine.com/en/about",
+          "alsoRead": [],
+          "officialHosts": [
+            "lifelineukraine.com",
+            "www.lifelineukraine.com"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": true,
+          "sourceKind": "operator",
+          "note": "Read on the operator's own page, which calls it a national suicide prevention and mental health support hotline."
+        }
+      ],
+      "seeAlso": null,
+      "note": null
+    },
+    {
+      "country": "ug",
+      "name": "Uganda",
+      "emergency": null,
+      "crisisLines": [
+        {
+          "id": "ug-sauti-116",
+          "name": "Sauti 116",
+          "operator": "Ministry of Gender, Labour and Social Development",
+          "authority": null,
+          "situations": [
+            "child-abuse",
+            "domestic-violence"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "116",
+              "label": "Call (toll-free)",
+              "keyword": null,
+              "note": null
+            }
+          ],
+          "hours": "24/7.",
+          "languages": [],
+          "languagesNote": null,
+          "cost": "Free.",
+          "confidentiality": null,
+          "serves": "Children and caregivers reporting violence against children, and people reporting gender-based violence.",
+          "url": "https://www.unicef.org/uganda/stories/swedish-mps-visit-sauti-116-ugandas-247-child-and-women-protection-lifeline",
+          "alsoRead": [],
+          "officialHosts": [
+            "unicef.org"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": false,
+          "sourceKind": "secondary",
+          "note": "Read on a UNICEF Uganda story dated 2025-11-06, not on the ministry's own page, so it is not counted as verified."
+        }
+      ],
+      "seeAlso": null,
+      "note": "No emergency number recorded yet."
+    },
+    {
+      "country": "lk",
+      "name": "Sri Lanka",
+      "emergency": null,
+      "crisisLines": [
+        {
+          "id": "lk-1926",
+          "name": "1926 National Mental Health Helpline",
+          "operator": "National Institute of Mental Health",
+          "authority": null,
+          "situations": [
+            "mental-health"
+          ],
+          "channels": [
+            {
+              "type": "text",
+              "value": "1926",
+              "label": "Text",
+              "keyword": null,
+              "note": null
+            }
+          ],
+          "hours": null,
+          "languages": [],
+          "languagesNote": null,
+          "cost": null,
+          "confidentiality": null,
+          "serves": "People in Sri Lanka who want to talk to a mental health specialist by text.",
+          "url": "https://www.airtel.lk/airtel-and-nimh-launches-sri-lankas-first-mental-health-chatline/",
+          "alsoRead": [],
+          "officialHosts": [
+            "airtel.lk"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": false,
+          "sourceKind": "secondary",
+          "note": "Read on a 2020 page of the telecom partner, not on the institute's own page, so it is not counted as verified. The page describes the text service only; whether 1926 also takes calls is not stated there."
+        }
+      ],
+      "seeAlso": null,
+      "note": "No emergency number recorded yet."
     }
   ]
 }
