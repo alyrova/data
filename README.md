@@ -17,6 +17,7 @@ Sizes are for version 2026.12.1. Each folder has `README.md` (what it is, fields
 | [atlas](datasets/atlas/) | Registries, regulators and agencies by country, region and city; recognised bodies; help lines; every country and region | 1.6 MB | Unicode CLDR for `places.json` |
 | [companies](datasets/companies/) | Rewards programs and their terms, facts only | 36 KB | Link only |
 | [costs](datasets/costs/) | What life stages cost by place; what cloud services cost | 181 KB | Five foreign statistics offices, with credit lines |
+| [directory](datasets/directory/) | Organisations and the channels to reach them: phone, post, web, representatives, automated access | 230 KB | US federal facts; link only |
 | [documents](datasets/documents/) | Government document types, issuers and checks, by country | 440 KB | US federal facts; link only |
 | [insurers](datasets/insurers/) | Insurers, claim channels, regulators, public programs | 228 KB | Link only |
 | [places](datasets/places/) | US states and metros compared on tax, law, cost, risk and travel, with map outlines | 1.7 MB | Census outlines; US government facts |

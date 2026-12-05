@@ -13,6 +13,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import _Ajv from "ajv/dist/2020.js";
 import _addFormats from "ajv-formats";
+import { validateDirectory } from "./lib/directory.ts";
 import { currentBlock, dataFiles, hostsBlock } from "./lib/hosts.ts";
 import { findDuplicateKeys } from "./lib/json-scan.ts";
 
@@ -230,6 +231,20 @@ export function validateRepo(root: string): Report {
       if (have === null) err(where("sources.md needs the hosts table markers (run pnpm sources:list)"));
       else if (have !== hostsBlock(dir))
         err(where("sources.md hosts table is out of date (run pnpm sources:list)"));
+    }
+  }
+
+  // The directory dataset has rules a schema cannot hold: published contacts, official hosts and references.
+  if (names.includes("directory")) {
+    try {
+      const spec = JSON.parse(readText(path.join(datasetsDir, "directory", "schema.json"))) as DatasetSchema;
+      for (const e of validateDirectory(
+        root,
+        (spec["x-files"] ?? []).map((f) => f.path),
+      ))
+        err(e);
+    } catch {
+      // the schema problem is already reported above
     }
   }
 
