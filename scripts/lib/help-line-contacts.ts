@@ -8,7 +8,7 @@
  */
 export const publishedHelpContacts: Record<string, string[]> = {
   "ae-emergency": ["999", "998", "997"],
-  "au-emergency": ["000"],
+  "au-emergency": ["000", "112", "106"],
   "au-lifeline": ["13 11 14", "0477 13 11 14"],
   "bd-kaan-pete-roi": ["+880 9612-119911"],
   "br-cvv": ["188"],
@@ -28,7 +28,7 @@ export const publishedHelpContacts: Record<string, string[]> = {
   "es-linea-024": ["024", "https://www.sanidad.gob.es/linea024/home.htm"],
   "et-emergency": ["911", "907"],
   "fr-3114": ["3114"],
-  "fr-emergency": ["112"],
+  "fr-emergency": ["112", "15", "17", "18", "114"],
   "gb-emergency": ["999", "112"],
   "gb-samaritans": ["116 123", "0808 164 0123", "18001 116 123"],
   "hk-18111": ["18111"],
@@ -64,7 +64,7 @@ export const publishedHelpContacts: Record<string, string[]> = {
   "pt-1411": ["1411"],
   "pt-emergency": ["112"],
   "sa-psychological-consultation": ["920033360"],
-  "sg-emergency": ["995", "70995"],
+  "sg-emergency": ["999", "70999", "995", "70995"],
   "sg-national-mindline": ["1771", "6669 1771"],
   "sg-samaritans-of-singapore": ["1767"],
   "th-1323": ["1323"],

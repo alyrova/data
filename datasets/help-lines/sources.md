@@ -22,7 +22,6 @@ Terms for each upstream source are in [LICENSES/](../../LICENSES/README.md). The
 | ch.ch | 3 |
 | eldercare.acl.gov | 3 |
 | gesund.bund.de | 3 |
-| lifeline.org.au | 3 |
 | mhlw.go.jp | 3 |
 | poisonhelp.hrsa.gov | 3 |
 | thehotline.org | 3 |
@@ -35,6 +34,7 @@ Terms for each upstream source are in [LICENSES/](../../LICENSES/README.md). The
 | gov.uk | 2 |
 | humantraffickinghotline.org | 2 |
 | info.gov.hk | 2 |
+| lifeline.org.au | 2 |
 | mchb.hrsa.gov | 2 |
 | medicare.gov | 2 |
 | moh.gov.sg | 2 |
@@ -63,6 +63,7 @@ Terms for each upstream source are in [LICENSES/](../../LICENSES/README.md). The
 | government.nl | 1 |
 | healing119.id | 1 |
 | hotline.rainn.org | 1 |
+| infrastructure.gov.au | 1 |
 | justice.gov | 1 |
 | kaanpeteroi.org | 1 |
 | kemkes.go.id | 1 |
@@ -78,6 +79,7 @@ Terms for each upstream source are in [LICENSES/](../../LICENSES/README.md). The
 | parentsanonymous.org | 1 |
 | pib.gov.in | 1 |
 | police.gov.hk | 1 |
+| police.gov.sg | 1 |
 | portugal.gov.pt | 1 |
 | rainn.org | 1 |
 | report.cybertip.org | 1 |
@@ -85,6 +87,7 @@ Terms for each upstream source are in [LICENSES/](../../LICENSES/README.md). The
 | rijksoverheid.nl | 1 |
 | sante.fr | 1 |
 | scdf.gov.sg | 1 |
+| service-public.gouv.fr | 1 |
 | ssa.gov | 1 |
 | swd.gov.hk | 1 |
 | thailand.go.th | 1 |

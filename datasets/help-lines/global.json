@@ -972,20 +972,43 @@
         "numbers": [
           {
             "value": "112",
-            "label": "All emergency services",
-            "note": "The EU page says 112 is the only number that reaches emergency services in all EU countries. Calls are free from fixed and mobile phones."
+            "label": "All emergencies (Europe)",
+            "note": null
+          },
+          {
+            "value": "15",
+            "label": "Medical emergency (Samu)",
+            "note": null
+          },
+          {
+            "value": "17",
+            "label": "Police",
+            "note": null
+          },
+          {
+            "value": "18",
+            "label": "Fire and rescue",
+            "note": null
+          },
+          {
+            "value": "114",
+            "label": "By text, for people who are deaf, hard of hearing or speech-impaired",
+            "note": null
           }
         ],
-        "url": "https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency/",
-        "alsoRead": [],
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954",
+        "alsoRead": [
+          "https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency/"
+        ],
         "officialHosts": [
+          "service-public.gouv.fr",
           "europa.eu"
         ],
         "method": "read",
         "checked": "2026-12-05",
         "verified": true,
         "sourceKind": "government",
-        "note": "The page does not list a country's own numbers. Some EU countries also keep national numbers."
+        "note": null
       },
       "crisisLines": [
         {
@@ -1594,19 +1617,29 @@
           {
             "value": "000",
             "label": "Triple Zero",
+            "note": "From a landline, pay phone, mobile or satellite phone."
+          },
+          {
+            "value": "112",
+            "label": "From a mobile",
             "note": null
+          },
+          {
+            "value": "106",
+            "label": "TTY",
+            "note": "Reaches the National Relay Service."
           }
         ],
-        "url": "https://lifeline.org.au/get-help/services",
+        "url": "https://www.infrastructure.gov.au/media-communications/phone/triple-zero/how-call-triple-zero-000",
         "alsoRead": [],
         "officialHosts": [
-          "lifeline.org.au"
+          "infrastructure.gov.au"
         ],
         "method": "read",
         "checked": "2026-12-05",
-        "verified": false,
-        "sourceKind": "secondary",
-        "note": "Lifeline's page says to call Triple Zero if life is in danger. It is not the page of the body that runs 000."
+        "verified": true,
+        "sourceKind": "government",
+        "note": null
       },
       "crisisLines": [
         {
@@ -2208,6 +2241,16 @@
         "id": "sg-emergency",
         "numbers": [
           {
+            "value": "999",
+            "label": "Police",
+            "note": "Singapore Police Force."
+          },
+          {
+            "value": "70999",
+            "label": "Police emergency SMS",
+            "note": null
+          },
+          {
             "value": "995",
             "label": "Ambulance and fire",
             "note": "Run by the Singapore Civil Defence Force."
@@ -2219,15 +2262,18 @@
           }
         ],
         "url": "https://scdf.gov.sg/home/about-us/information-on-ems",
-        "alsoRead": [],
+        "alsoRead": [
+          "https://www.police.gov.sg/contact-us"
+        ],
         "officialHosts": [
-          "scdf.gov.sg"
+          "scdf.gov.sg",
+          "police.gov.sg"
         ],
         "method": "read",
         "checked": "2026-12-05",
         "verified": true,
         "sourceKind": "government",
-        "note": "The page does not cover police (999)."
+        "note": null
       },
       "crisisLines": [
         {
