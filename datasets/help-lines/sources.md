@@ -34,6 +34,7 @@ Terms for each upstream source are in [LICENSES/](../../LICENSES/README.md). The
 | gob.mx | 2 |
 | gov.uk | 2 |
 | humantraffickinghotline.org | 2 |
+| info.gov.hk | 2 |
 | mchb.hrsa.gov | 2 |
 | medicare.gov | 2 |
 | moh.gov.sg | 2 |

@@ -24,7 +24,7 @@
           "value": "911",
           "label": "Text where available",
           "keyword": null,
-          "note": "Text-to-911 works only where the local 911 call centre has chosen to accept texts. The FCC page read is dated 22 December 2015, so check with your local call centre."
+          "note": "Text-to-911 works only where the local 911 call centre has chosen to accept texts. The FCC page read is dated 22 December 2015, so check with your local call centre. Call if you can. Text only if you cannot call."
         }
       ],
       "hours": null,
@@ -62,14 +62,14 @@
           "value": "988",
           "label": "Call",
           "keyword": null,
-          "note": null
+          "note": "Press 2 for Spanish."
         },
         {
           "type": "text",
           "value": "988",
           "label": "Text",
           "keyword": null,
-          "note": null
+          "note": "Text AYUDA to 988 for Spanish."
         },
         {
           "type": "chat",
@@ -77,6 +77,13 @@
           "label": null,
           "keyword": null,
           "note": "Chat from the 988lifeline.org site."
+        },
+        {
+          "type": "tty",
+          "value": "711",
+          "label": "TTY or relay",
+          "keyword": null,
+          "note": "Use your preferred relay service, or dial 711, then 988."
         },
         {
           "type": "video-relay",
@@ -108,7 +115,7 @@
       "checked": "2026-12-05",
       "verified": true,
       "sourceKind": "operator",
-      "note": "Veterans press 1 is a separate record (us-veterans-crisis-line). The pages read do not list a Spanish press-2 option or a TTY number."
+      "note": "Veterans press 1 is a separate record (us-veterans-crisis-line). Spanish and TTY options checked by an independent reader on 2026-12-05."
     },
     {
       "id": "us-veterans-crisis-line",
@@ -247,7 +254,7 @@
         },
         {
           "type": "chat",
-          "value": "https://hotline.rainn.org/",
+          "value": "https://hotline.rainn.org/online",
           "label": "Chat",
           "keyword": null,
           "note": null

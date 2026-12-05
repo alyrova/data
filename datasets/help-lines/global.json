@@ -2343,6 +2343,43 @@
       },
       "crisisLines": [
         {
+          "id": "hk-18111",
+          "name": "18111 Mental Health Support Hotline",
+          "operator": "Run for the Health Bureau with about 20 partner organizations.",
+          "authority": "Hong Kong SAR Government, Health Bureau.",
+          "situations": [
+            "suicide",
+            "mental-health"
+          ],
+          "channels": [
+            {
+              "type": "phone",
+              "value": "18111",
+              "label": "Call",
+              "keyword": null,
+              "note": null
+            }
+          ],
+          "hours": "24 hours a day, 7 days a week.",
+          "languages": [],
+          "languagesNote": "The Government says the line supports 12 languages since November 2025.",
+          "cost": null,
+          "confidentiality": null,
+          "serves": "Anyone in Hong Kong with emotional or mental health needs.",
+          "url": "https://www.info.gov.hk/gia/general/202511/04/P2025110400499.htm",
+          "alsoRead": [
+            "https://www.info.gov.hk/gia/general/202312/27/P2023122700238.htm"
+          ],
+          "officialHosts": [
+            "info.gov.hk"
+          ],
+          "method": "read",
+          "checked": "2026-12-05",
+          "verified": true,
+          "sourceKind": "government",
+          "note": "Use this first: it is staffed around the clock."
+        },
+        {
           "id": "hk-sbhk-scic",
           "name": "Suicide Crisis Intervention Centre (Samaritan Befrienders Hong Kong)",
           "operator": "Samaritan Befrienders Hong Kong",
