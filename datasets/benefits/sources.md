@@ -20,16 +20,17 @@ Terms for each upstream source are in [LICENSES/](../../LICENSES/README.md). The
 | ---- | ----: |
 | shiphelp.org | 102 |
 | medicaid.gov | 65 |
-| acf.gov | 55 |
+| acf.gov | 56 |
 | hhs.gov | 51 |
 | napsa-now.org | 51 |
 | aarp.org | 34 |
-| fna.usda.gov | 25 |
+| fna.usda.gov | 30 |
 | medicare.gov | 21 |
 | ssa.gov | 17 |
 | irs.gov | 12 |
 | hud.gov | 11 |
 | va.gov | 11 |
+| ecfr.gov | 8 |
 | acl.gov | 7 |
 | michigan.gov | 7 |
 | dol.gov | 6 |
@@ -233,6 +234,7 @@ Terms for each upstream source are in [LICENSES/](../../LICENSES/README.md). The
 | uinteract.labor.mo.gov | 1 |
 | unemployment.cmt.ohio.gov | 1 |
 | unemployment.state.ok.us | 1 |
+| usda.gov | 1 |
 | vda.virginia.gov | 1 |
 | vec.virginia.gov | 1 |
 | vermont.force.com | 1 |

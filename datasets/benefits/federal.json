@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.05-1",
+  "version": "2026.12.05-2",
   "checked": "2026-12-05",
   "about": "US federal public benefit programs: who runs each one, who it is for, the factors that decide eligibility, how to apply, how to appeal and who may apply for someone else. Facts and links only. Not legal advice.",
   "programs": [
@@ -360,6 +360,10 @@
         {
           "cite": "Agriculture and Consumer Protection Act of 1973, sections 4(a) and 5; 7 CFR part 247",
           "statedOnPage": true
+        },
+        {
+          "cite": "7 CFR 247.9 (CSFP eligibility)",
+          "statedOnPage": true
         }
       ],
       "runBy": "state",
@@ -372,7 +376,8 @@
         "disability": null,
         "citizenship": "Not stated on the pages we read.",
         "other": [
-          "Income must be at or below a set percent of the federal poverty guidelines. The two USDA pages we read give different percents (150 and 130), so check with the state agency.",
+          "State agencies must use a household income limit at or below 150 percent of the federal poverty guidelines (7 CFR 247.9). USDA's 2026 income guideline memo says the same and adds that a state may keep a lower limit, such as 130 percent. Ask your state agency which limit it uses.",
+          "A state may accept people who show full certification for SNAP, FDPIR, SSI, the Low Income Subsidy (Extra Help) or a Medicare Savings Program without a separate income test.",
           "The state may require a nutrition risk check.",
           "It runs in parts of all 50 states, DC, Puerto Rico and some tribes, not everywhere in each state."
         ]
@@ -415,13 +420,27 @@
           "read": "2026-12-05",
           "note": "Applicant page. States 130 percent of poverty.",
           "id": "e2"
+        },
+        {
+          "url": "https://www.ecfr.gov/current/title-7/subtitle-B/chapter-II/subchapter-A/part-247/section-247.9",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "eCFR text of 7 CFR 247.9. Income limit at or below 150 percent; age 60 or older. Source note: 85 FR 68721 (Oct. 30, 2020), amended at 89 FR 87245 (Oct. 31, 2024) and 89 FR 104393 (Dec. 23, 2024).",
+          "id": "e3"
+        },
+        {
+          "url": "https://www.usda.gov/sites/default/files/guidance-documents/fns.csfp-income-guidelines-2026.pdf",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "USDA FNS memo of Feb. 10, 2026 on 2026 CSFP income guidelines. States must use 150 percent or lower. It lists the 130 percent table as well.",
+          "id": "e4"
         }
       ],
       "unread": [
         "representative"
       ],
       "checked": "2026-12-05",
-      "note": "The two USDA pages disagree on the income percent. Treat the percent as unconfirmed."
+      "note": "Income test resolved on 2026-12-05 from the current eCFR text: at or below 150 percent of the federal poverty guidelines, and a state may use a lower limit. The earlier conflict came from two USDA program pages that gave 150 and 130. The USDA income guidelines page shows 100, 130 and 150 percent tables and does not say which one applies. Dollar amounts change each year; read the 2026 tables."
     },
     {
       "id": "us-ctc",
@@ -1636,16 +1655,17 @@
         "disability": null,
         "citizenship": "No citizenship test for the child.",
         "other": [
-          "Free and reduced-price meals depend on household income or on getting certain benefits.",
-          "Some schools serve every student free under a community eligibility option."
+          "Households at or below the income guidelines may qualify for free or reduced-price meals.",
+          "Children in a household that gets SNAP are automatically eligible for free meals, and so are children in a household that gets TANF, according to USDA. Households that get unemployment compensation or WIC may also qualify.",
+          "The page links to a separate page for the dollar limits."
         ]
       },
       "whatYouGet": "Low-cost or free lunches on school days.",
       "howToApply": [
         {
           "method": "in-person",
-          "url": null,
-          "note": "Fill in the household application from your child's school or district. Some children are certified without an application because the household gets other benefits."
+          "url": "https://www.fna.usda.gov/nslp/household",
+          "note": "Contact your child's school or school district for a school meal application. Local officials review it and decide on free or reduced-price benefits. If you get SNAP or TANF, ask the school whether you still need to fill one in."
         }
       ],
       "documents": [
@@ -1656,12 +1676,12 @@
         "basis": "not-published"
       },
       "appeal": {
-        "text": "Not on the page we read. A household can ask the school district about its hearing process when an application is denied.",
-        "url": null
+        "text": "The school district must offer a simple way to ask for a hearing, orally or in writing. A hearing official who did not make the first decision decides in writing. If your benefits were already approved and are being cut, you keep them while you appeal within the 10-day notice period.",
+        "url": "https://www.ecfr.gov/current/title-7/subtitle-B/chapter-II/subchapter-A/part-245/section-245.7"
       },
       "representative": {
         "allowed": "yes",
-        "how": "A parent or guardian signs the household application."
+        "how": "At a hearing the family may be assisted or represented by an attorney or another person (7 CFR 245.7). Who may sign the application is not on the page we read."
       },
       "officialUrl": "https://www.fna.usda.gov/nslp/national-school-lunch-program-nslp",
       "sources": [
@@ -1671,17 +1691,27 @@
           "read": "2026-12-05",
           "note": "Overview; names the Richard B. Russell National School Lunch Act.",
           "id": "e1"
+        },
+        {
+          "url": "https://www.fna.usda.gov/nslp/household",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "USDA page for households: who may qualify, and to contact the school for an application. It lists no documents, decision time or appeal steps.",
+          "id": "e2"
+        },
+        {
+          "url": "https://www.ecfr.gov/current/title-7/subtitle-B/chapter-II/subchapter-A/part-245/section-245.7",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "eCFR text of 7 CFR 245.7, hearing procedures for families. Source note: 39 FR 30339 (Aug. 22, 1974), as amended through 72 FR 63796 (Nov. 13, 2007).",
+          "id": "e3"
         }
       ],
       "unread": [
-        "eligibility",
-        "documents",
-        "appeal",
-        "representative",
-        "howToApply"
+        "documents"
       ],
       "checked": "2026-12-05",
-      "note": "The USDA page did not list eligibility or application steps. The eligibility and apply fields come from general knowledge of the program and need a read of the school meals eligibility page."
+      "note": "Read on 2026-12-05: the USDA household page and 7 CFR 245.7. Documents are still not stated on any page we read; the documents line is general knowledge. Dollar limits are on a separate USDA page."
     },
     {
       "id": "us-oaa-aaa",
@@ -1923,7 +1953,9 @@
         "disability": null,
         "citizenship": "No citizenship test for the child.",
         "other": [
-          "Uses the same household application and income rules as school lunch."
+          "Free breakfast: family income at or below 130 percent of the federal poverty level. Reduced-price: between 130 and 185 percent. Above 185 percent pays the full price, though the meal is still partly subsidized.",
+          "Any child at a participating school can buy a breakfast.",
+          "Dollar amounts are not on the page. They change each year."
         ]
       },
       "whatYouGet": "Breakfast on school days at low cost or free.",
@@ -1942,12 +1974,12 @@
         "basis": "not-published"
       },
       "appeal": {
-        "text": "Not on the page we read. Ask the school district.",
-        "url": null
+        "text": "Hearing rules for school meals are in 7 CFR 245.7: the district must offer a simple way to ask for a hearing, orally or in writing. The SBP page itself does not give appeal steps.",
+        "url": "https://www.ecfr.gov/current/title-7/subtitle-B/chapter-II/subchapter-A/part-245/section-245.7"
       },
       "representative": {
         "allowed": "yes",
-        "how": "A parent or guardian signs the household application."
+        "how": "At a hearing the family may be assisted or represented by an attorney or another person (7 CFR 245.7). Who may sign the application is not on the page we read."
       },
       "officialUrl": "https://www.fna.usda.gov/sbp/school-breakfast-program",
       "sources": [
@@ -1957,18 +1989,29 @@
           "read": "2026-12-05",
           "note": "Who runs it: USDA, state agencies, school food authorities.",
           "id": "e1"
+        },
+        {
+          "url": "https://www.fna.usda.gov/sbp/faqs",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "USDA School Breakfast Program page: who is eligible and the 130 and 185 percent tiers. It names no statute and gives no apply steps. Its figures are old.",
+          "id": "e2"
+        },
+        {
+          "url": "https://www.ecfr.gov/current/title-7/subtitle-B/chapter-II/subchapter-A/part-245/section-245.7",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "eCFR text of 7 CFR 245.7, hearing procedures for families, which covers free and reduced-price meals.",
+          "id": "e3"
         }
       ],
       "unread": [
         "authority",
-        "eligibility",
         "documents",
-        "appeal",
-        "representative",
         "howToApply"
       ],
       "checked": "2026-12-05",
-      "note": null
+      "note": "Read on 2026-12-05: the USDA SBP page and 7 CFR 245.7. The page names no law and gives no apply steps, so the authority, documents and apply fields are still unread."
     },
     {
       "id": "us-scsep",
@@ -2570,6 +2613,10 @@
         {
           "cite": "Title IV-A of the Social Security Act, 42 U.S.C. 601 et seq.",
           "statedOnPage": false
+        },
+        {
+          "cite": "45 CFR 264.1 (60-month limit)",
+          "statedOnPage": true
         }
       ],
       "runBy": "state",
@@ -2582,16 +2629,16 @@
         "disability": null,
         "citizenship": "Varies by state.",
         "other": [
-          "States set income and asset rules and work or activity requirements.",
-          "There is a federal time limit on cash help paid with federal money, with state exceptions."
+          "States set income and asset rules and work or activity requirements. The ACF page names only the general target: families with children and low income.",
+          "Federal TANF money cannot pay for assistance to a family with an adult head of household or spouse who has had 60 cumulative months of federal assistance (45 CFR 264.1). A state may extend for hardship, up to 20 percent of its caseload, or for a family that includes someone who has been battered or subject to extreme cruelty."
         ]
       },
       "whatYouGet": "Cash help and other services for families. The amount and the services depend on the state.",
       "howToApply": [
         {
           "method": "online",
-          "url": "https://acf.gov/ofa/help",
-          "note": "The ACF page says to pick your state or territory from its list to find where to apply. The list did not load for us."
+          "url": "https://acf.gov/ofa/map/about/help-families",
+          "note": "The ACF Help for Families page lists each state's TANF program name and its benefits portal. Pick your state. The text we read had no links, so see states.json for state pages."
         }
       ],
       "documents": [
@@ -2619,11 +2666,25 @@
           "id": "e1"
         },
         {
-          "url": "https://acf.gov/ofa/map/help-families",
-          "method": "found",
+          "url": "https://acf.gov/ofa/map/about/help-families",
+          "method": "read",
           "read": "2026-12-05",
-          "note": "State list of where to apply (found, not opened).",
+          "note": "ACF Help for Families: each state's TANF program name and portal name, with no links in the text we read.",
           "id": "e2"
+        },
+        {
+          "url": "https://acf.gov/ofa/programs/temporary-assistance-needy-families-tanf",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "ACF TANF program page: purpose, block grants, state flexibility. It names no statute, time limit, eligibility rule or appeal steps.",
+          "id": "e3"
+        },
+        {
+          "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-II/part-264/subpart-A/section-264.1",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "eCFR text of 45 CFR 264.1: the 60-month limit on federal TANF assistance and the hardship and domestic violence extensions.",
+          "id": "e4"
         }
       ],
       "unread": [
@@ -2635,7 +2696,7 @@
         "eligibility"
       ],
       "checked": "2026-12-05",
-      "note": "Most fields come from general knowledge. The ACF per-state page would not load; read it to fill state links."
+      "note": "Read on 2026-12-05: the ACF program and Help for Families pages and 45 CFR 264.1. The program page names no statute, eligibility rule, apply steps or appeal. Those stay unread. Appeals are set by each state."
     },
     {
       "id": "us-tefap",
@@ -3140,29 +3201,32 @@
         "disability": null,
         "citizenship": "Not stated on the page we read.",
         "other": [
-          "Household income at or below the WIC limit for the household size. People who get Medicaid, SNAP or TANF may already meet the income rule.",
-          "You apply in the area where you live.",
-          "A free health and nutrition check by WIC staff is part of enrolling."
+          "Gross income at or below 185 percent of the federal poverty guidelines, and a state residency rule. People in some other benefit programs are treated as meeting the income rule.",
+          "A health professional screens for nutrition risk. The screening costs nothing.",
+          "Pregnant, postpartum and breastfeeding women, infants and children up to age 5 can apply."
         ]
       },
       "whatYouGet": "Healthy foods, nutrition education, breastfeeding support and referrals to other services.",
       "howToApply": [
         {
           "method": "online",
-          "url": "https://www.fna.usda.gov/wic/eligibility",
-          "note": "Apply through a local WIC agency. Some agencies take online applications. The page offers a tool to check eligibility and find an office."
+          "url": "https://www.fna.usda.gov/wic/apply",
+          "note": "Check the WIC eligibility tool, then contact a local WIC agency by phone or online. The agency schedules an in-person or virtual appointment."
         }
       ],
       "documents": [
-        "Not on the page we read. Agencies usually ask for proof of identity, where you live and income."
+        "ID for each person enrolling, such as a driver's license, passport, birth certificate or health benefits card.",
+        "Proof of address, such as a recent bill.",
+        "Proof of SNAP, Medicaid or TANF enrollment, or proof of income such as recent paychecks, your latest tax return or a letter from an employer.",
+        "Your local office tells you what to bring."
       ],
       "timeToDecide": {
         "text": null,
         "basis": "not-published"
       },
       "appeal": {
-        "text": "Not on the page we read. State agencies must offer a fair hearing; ask the WIC agency.",
-        "url": null
+        "text": "Federal WIC rules have a section on fair hearing procedures for participants (7 CFR 246.9). We saw its title only. Ask the WIC agency how to ask for a hearing.",
+        "url": "https://www.ecfr.gov/current/title-7/subtitle-B/chapter-II/subchapter-A/part-246?toc=1"
       },
       "representative": {
         "allowed": "varies",
@@ -3176,16 +3240,36 @@
           "read": "2026-12-05",
           "note": "Who WIC is for, the four eligibility factors, how to apply.",
           "id": "e1"
+        },
+        {
+          "url": "https://www.fna.usda.gov/wic/apply",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "USDA How to Apply page: eligibility tool, contact a local agency, what to bring.",
+          "id": "e2"
+        },
+        {
+          "url": "https://www.fna.usda.gov/wic/faqs",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "USDA WIC FAQ page: 185 percent income rule, residency, free nutrition risk screening. It names no law.",
+          "id": "e3"
+        },
+        {
+          "url": "https://www.ecfr.gov/current/title-7/subtitle-B/chapter-II/subchapter-A/part-246?toc=1",
+          "method": "read",
+          "read": "2026-12-05",
+          "note": "eCFR table of contents for 7 CFR part 246. We read the section titles only, including 246.9 Fair hearing procedures for participants.",
+          "id": "e4"
         }
       ],
       "unread": [
         "authority",
-        "documents",
         "appeal",
         "representative"
       ],
       "checked": "2026-12-05",
-      "note": null
+      "note": "Read on 2026-12-05: the USDA apply and FAQ pages. They name no law, no decision time, no appeal steps, and say nothing on who may apply for another person. Those stay unread."
     }
   ]
 }
