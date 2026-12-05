@@ -512,9 +512,10 @@
             "state-page",
             "federal-directory",
             "federal-technical-assistance-center",
-            "third-party-directory"
+            "third-party-directory",
+            "provider-page"
           ],
-          "description": "Where we got the link."
+          "description": "Where we got the link. provider-page: the 211 provider's own site (211 services are often run by a nonprofit, not the state)."
         },
         "source": {
           "type": "object",
