@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.05-2",
+  "version": "2026.12.05-3",
   "checked": "2026-12-05",
   "about": "The official place to apply, or the state program page, for 10 services in the 50 states and DC. Partial: see coverage. Entries with verified true were opened on the state's own page. All others came from a federal, national or third-party directory and were not confirmed on the state's page.",
   "programs": [
@@ -19,7 +19,7 @@
     "medicaid": 51,
     "tanf": 4,
     "liheap": 45,
-    "wic": 0,
+    "wic": 9,
     "ui": 34,
     "sua": 51,
     "ship": 51,
@@ -474,20 +474,20 @@
         },
         {
           "program": "medicaid",
-          "name": "Department of Health Care Services",
-          "agency": "Department of Health Care Services",
-          "url": "https://www.dhcs.ca.gov/services/medi-cal/eligibility/Pages/Programs.aspx",
-          "infoUrl": "https://www.dhcs.ca.gov/services/medi-cal/eligibility/Pages/Medi-Cal%20Eligibility%20Division.aspx",
-          "via": "federal-directory",
+          "name": "California Medi-Cal: apply",
+          "agency": "California Department of Health Care Services",
+          "url": "https://www.ca.gov/departments/217/services/37/index.md",
+          "infoUrl": "https://www.dhcs.ca.gov/medi-cal/",
+          "via": "state-page",
           "source": {
-            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "url": "https://www.ca.gov/departments/217/services/37/index.md",
             "method": "read",
             "read": "2026-12-05",
-            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+            "note": "The state page itself, opened on 2026-12-05."
           },
-          "verified": false,
+          "verified": true,
           "checked": "2026-12-05",
-          "note": null
+          "note": "Opened. A ca.gov service page that names DHCS. It gives no apply steps and points to the DHCS Medi-Cal page."
         },
         {
           "program": "liheap",
@@ -505,6 +505,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page. The ACF list shows the address without https://; we added it."
+        },
+        {
+          "program": "wic",
+          "name": "California WIC",
+          "agency": "California Department of Public Health, WIC Program",
+          "url": "https://myfamily.wic.ca.gov/Home/HowCanIGetWIC",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://myfamily.wic.ca.gov/Home/HowCanIGetWIC",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened. The footer credits CDPH. The page says to find a local office and set up an appointment. It offers an eligibility check."
         },
         {
           "program": "ui",
@@ -559,20 +576,20 @@
         },
         {
           "program": "aps",
-          "name": "California Adult Protective Services",
-          "agency": null,
-          "url": "https://www.cdss.ca.gov/inforesources/adult-protective-services",
-          "infoUrl": null,
-          "via": "third-party-directory",
+          "name": "California Adult Protective Services: report abuse",
+          "agency": "California Department of Social Services",
+          "url": "https://www.cdss.ca.gov/inforesources/adult-protective-services/report-abuse",
+          "infoUrl": "https://www.cdss.ca.gov/Portals/9/APS/aps-county-contact-list.pdf",
+          "via": "state-page",
           "source": {
-            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "url": "https://www.cdss.ca.gov/inforesources/adult-protective-services/report-abuse",
             "method": "read",
             "read": "2026-12-05",
-            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+            "note": "The state page itself, opened on 2026-12-05."
           },
-          "verified": false,
+          "verified": true,
           "checked": "2026-12-05",
-          "note": "The directory entry may be an older link. Open it and confirm."
+          "note": "Opened. You report to your county APS office. The page links a county contact list."
         }
       ]
     },
@@ -1024,20 +1041,20 @@
         },
         {
           "program": "medicaid",
-          "name": "Florida Agency for Health Care Administration",
-          "agency": "Florida Agency for Health Care Administration",
-          "url": "https://myaccess.myflfamilies.com/",
-          "infoUrl": "https://www.myflfamilies.com/services/public-assistance",
-          "via": "federal-directory",
+          "name": "Florida Medicaid: apply",
+          "agency": "Florida Department of Children and Families",
+          "url": "https://www.myflfamilies.com/services/public-assistance/applying-for-assistance",
+          "infoUrl": "https://myaccess.myflfamilies.com",
+          "via": "state-page",
           "source": {
-            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "url": "https://www.myflfamilies.com/services/public-assistance/applying-for-assistance",
             "method": "read",
             "read": "2026-12-05",
-            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+            "note": "The state page itself, opened on 2026-12-05."
           },
-          "verified": false,
+          "verified": true,
           "checked": "2026-12-05",
-          "note": null
+          "note": "Opened. One page covers how to apply for food, cash and medical help, and links the online application. It replaces the MyACCESS home page that the CMS list gave."
         },
         {
           "program": "tanf",
@@ -1072,6 +1089,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page. The ACF list shows the address without https://; we added it."
+        },
+        {
+          "program": "wic",
+          "name": "Florida WIC",
+          "agency": "Florida Department of Health",
+          "url": "https://www.floridahealth.gov/programs-and-services/wic/",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.floridahealth.gov/programs-and-services/wic/",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened. You contact your county health department for a certification visit. The page has no online application link."
         },
         {
           "program": "sua",
@@ -1151,20 +1185,37 @@
         },
         {
           "program": "medicaid",
-          "name": "Georgia Medicaid",
-          "agency": "Georgia Medicaid",
-          "url": "https://medicaid.georgia.gov/how-apply",
-          "infoUrl": "https://medicaid.georgia.gov/how-apply/basic-eligibility",
-          "via": "federal-directory",
+          "name": "Georgia Medicaid: how to apply",
+          "agency": "Georgia Department of Community Health",
+          "url": "https://medicaid.georgia.gov/node/91",
+          "infoUrl": "https://gateway.ga.gov/access/",
+          "via": "state-page",
           "source": {
-            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "url": "https://medicaid.georgia.gov/node/91",
             "method": "read",
             "read": "2026-12-05",
-            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+            "note": "The state page itself, opened on 2026-12-05."
           },
-          "verified": false,
+          "verified": true,
           "checked": "2026-12-05",
-          "note": null
+          "note": "Opened. You apply online through Georgia Gateway or with a paper form."
+        },
+        {
+          "program": "wic",
+          "name": "Georgia WIC",
+          "agency": "Georgia Department of Public Health",
+          "url": "https://dph.georgia.gov/node/14011",
+          "infoUrl": "https://gateway.ga.gov/access/",
+          "via": "state-page",
+          "source": {
+            "url": "https://dph.georgia.gov/node/14011",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened. The page links to apply for WIC on Georgia Gateway."
         },
         {
           "program": "ui",
@@ -1220,19 +1271,19 @@
         {
           "program": "aps",
           "name": "Georgia Adult Protective Services",
-          "agency": null,
-          "url": "http://aging.dhs.georgia.gov/adult-protective-services?vgnextoid=018267b27edb0010VgnVCM100000bf01010aRCRD",
+          "agency": "Georgia Department of Human Services, Division of Aging Services",
+          "url": "https://aging.georgia.gov/node/1386",
           "infoUrl": null,
-          "via": "third-party-directory",
+          "via": "state-page",
           "source": {
-            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "url": "https://aging.georgia.gov/node/1386",
             "method": "read",
             "read": "2026-12-05",
-            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+            "note": "The state page itself, opened on 2026-12-05."
           },
-          "verified": false,
+          "verified": true,
           "checked": "2026-12-05",
-          "note": "The directory entry may be an older link. Open it and confirm."
+          "note": "Opened. The page says it is an official State of Georgia site. You report by phone or an online form. It says to call 911 in danger."
         }
       ]
     },
@@ -1514,6 +1565,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page. The ACF list shows the address without https://; we added it."
         },
         {
+          "program": "wic",
+          "name": "Illinois WIC",
+          "agency": "Illinois Department of Human Services",
+          "url": "https://www.dhs.state.il.us/?item=31907",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.dhs.state.il.us/?item=31907",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened. The page is about the Illinois DHS WIC program. You find a local office and book an appointment. It has no apply link."
+        },
+        {
           "program": "sua",
           "name": "Illinois Division of Aging",
           "agency": "Illinois Division of Aging",
@@ -1549,20 +1617,20 @@
         },
         {
           "program": "aps",
-          "name": "Illinois Adult Protective Services",
-          "agency": null,
-          "url": "http://www.illinois.gov/aging/ProtectionAdvocacy/Pages/abuse.aspx",
+          "name": "Illinois Adult Protective Services: reporting",
+          "agency": "Illinois Department on Aging",
+          "url": "https://ilaging.illinois.gov/protectionadvocacy/abuse-reporting.html",
           "infoUrl": null,
-          "via": "third-party-directory",
+          "via": "state-page",
           "source": {
-            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "url": "https://ilaging.illinois.gov/protectionadvocacy/abuse-reporting.html",
             "method": "read",
             "read": "2026-12-05",
-            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+            "note": "The state page itself, opened on 2026-12-05."
           },
-          "verified": false,
+          "verified": true,
           "checked": "2026-12-05",
-          "note": "The directory entry may be an older link. Open it and confirm."
+          "note": "Opened. The page covers reporting abuse, neglect, exploitation and self-neglect through a 24-hour line. It names other lines for nursing and supportive living facilities."
         }
       ]
     },
@@ -2403,20 +2471,20 @@
         },
         {
           "program": "medicaid",
-          "name": "Michigan Department of Health & Human Services",
-          "agency": "Michigan Department of Health & Human Services",
-          "url": "https://www.michigan.gov/mdhhs/assistance-programs/medicaid/portalhome/beneficiaries",
-          "infoUrl": "https://www.michigan.gov/mdhhs/assistance-programs/medicaid/health-care-programs-eligibility",
-          "via": "federal-directory",
+          "name": "Michigan: apply for health care assistance",
+          "agency": "Michigan Department of Health and Human Services",
+          "url": "https://www.michigan.gov/mdhhs/assistance-programs/medicaid/portalhome/beneficiaries/apply",
+          "infoUrl": null,
+          "via": "state-page",
           "source": {
-            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "url": "https://www.michigan.gov/mdhhs/assistance-programs/medicaid/portalhome/beneficiaries/apply",
             "method": "read",
             "read": "2026-12-05",
-            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+            "note": "The state page itself, opened on 2026-12-05."
           },
-          "verified": false,
+          "verified": true,
           "checked": "2026-12-05",
-          "note": null
+          "note": "Opened. We read the first part of the page only. We did not see the apply steps or a link, so check them."
         },
         {
           "program": "liheap",
@@ -2434,6 +2502,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page. The ACF list shows the address without https://; we added it."
+        },
+        {
+          "program": "wic",
+          "name": "Michigan WIC: how to apply",
+          "agency": "Michigan Department of Health and Human Services",
+          "url": "https://www.michigan.gov/mdhhs/assistance-programs/wic/faq/how-do-i-apply-for-wic",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://www.michigan.gov/mdhhs/assistance-programs/wic/faq/how-do-i-apply-for-wic",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened. We read the first part of the page only. We did not see the apply steps or a link, so check them."
         },
         {
           "program": "sua",
@@ -3485,6 +3570,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page. The ACF list gives an http link."
         },
         {
+          "program": "wic",
+          "name": "New York State WIC: how to apply",
+          "agency": "New York State Department of Health",
+          "url": "https://healthweb-back.health.ny.gov/prevention/nutrition/wic/how_to_apply.htm",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://healthweb-back.health.ny.gov/prevention/nutrition/wic/how_to_apply.htm",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": false,
+          "checked": "2026-12-05",
+          "note": "We opened this address and it is the state Department of Health WIC page. The host name looks like a back-end server, not the public site. Find the public address before showing it to anyone."
+        },
+        {
           "program": "ui",
           "name": "New York unemployment insurance",
           "agency": null,
@@ -3579,20 +3681,20 @@
         },
         {
           "program": "medicaid",
-          "name": "North Carolina Medicaid",
-          "agency": "North Carolina Medicaid",
+          "name": "NC Medicaid: how to apply",
+          "agency": "North Carolina Department of Health and Human Services",
           "url": "https://medicaid.ncdhhs.gov/apply",
-          "infoUrl": "https://ncgov.servicenowservices.com/sp_beneficiary?id=bnf_index",
-          "via": "federal-directory",
+          "infoUrl": "https://epass.nc.gov",
+          "via": "state-page",
           "source": {
-            "url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+            "url": "https://medicaid.ncdhhs.gov/apply",
             "method": "read",
             "read": "2026-12-05",
-            "note": "CMS list of state Medicaid agencies, with each state's enrollment and eligibility links."
+            "note": "The state page itself, opened on 2026-12-05."
           },
-          "verified": false,
+          "verified": true,
           "checked": "2026-12-05",
-          "note": null
+          "note": "Opened. You apply online in ePASS, in person or by phone or mail at the county social services office, or through HealthCare.gov."
         },
         {
           "program": "liheap",
@@ -3610,6 +3712,23 @@
           "verified": false,
           "checked": "2026-12-05",
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
+        },
+        {
+          "program": "wic",
+          "name": "North Carolina WIC: apply",
+          "agency": "North Carolina Department of Health and Human Services",
+          "url": "https://www.ncdhhs.gov/divisions/child-and-family-well-being/community-nutrition-services-section/wic/apply-wic",
+          "infoUrl": "https://www.ncdhhs.gov/north-carolina-wic-families-referral-form",
+          "via": "state-page",
+          "source": {
+            "url": "https://www.ncdhhs.gov/divisions/child-and-family-well-being/community-nutrition-services-section/wic/apply-wic",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened. You call a local WIC agency or send the state referral form."
         },
         {
           "program": "sua",
@@ -3851,19 +3970,19 @@
         {
           "program": "aps",
           "name": "Ohio Adult Protective Services",
-          "agency": null,
-          "url": "http://jfs.ohio.gov/factsheets/APS_FactSheet.pdf",
+          "agency": "Ohio Department of Job and Family Services",
+          "url": "https://aps.jfs.ohio.gov/",
           "infoUrl": null,
-          "via": "third-party-directory",
+          "via": "state-page",
           "source": {
-            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "url": "https://aps.jfs.ohio.gov/",
             "method": "read",
             "read": "2026-12-05",
-            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+            "note": "The state page itself, opened on 2026-12-05."
           },
-          "verified": false,
+          "verified": true,
           "checked": "2026-12-05",
-          "note": "The directory entry may be an older link. Open it and confirm."
+          "note": "Opened. The page covers vulnerable adults 60 and older. You can report online with an OH|ID login or by phone. The page does not say outright that it is the official site, but it uses ODJFS names."
         }
       ]
     },
@@ -4145,6 +4264,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page."
         },
         {
+          "program": "wic",
+          "name": "Pennsylvania WIC",
+          "agency": "Pennsylvania Department of Health",
+          "url": "https://www.pa.gov/agencies/health/programs/maternal-health-and-infant-care/wic.html",
+          "infoUrl": "https://pawic.com/OnlineApplication.aspx",
+          "via": "state-page",
+          "source": {
+            "url": "https://www.pa.gov/agencies/health/programs/maternal-health-and-infant-care/wic.html",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened. The page links an online pre-application."
+        },
+        {
           "program": "ui",
           "name": "Pennsylvania unemployment insurance",
           "agency": null,
@@ -4198,19 +4334,19 @@
         {
           "program": "aps",
           "name": "Pennsylvania Adult Protective Services",
-          "agency": null,
-          "url": "https://www.aging.pa.gov/aging-services/Pages/Report-Elder-Abuse.aspx",
-          "infoUrl": null,
-          "via": "third-party-directory",
+          "agency": "Pennsylvania Department of Human Services",
+          "url": "https://www.pa.gov/agencies/dhs/report-abuse/adult-protective-services.html",
+          "infoUrl": "https://www.aging.pa.gov/aging-services/Pages/Report-Elder-Abuse.aspx",
+          "via": "state-page",
           "source": {
-            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "url": "https://www.pa.gov/agencies/dhs/report-abuse/adult-protective-services.html",
             "method": "read",
             "read": "2026-12-05",
-            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+            "note": "The state page itself, opened on 2026-12-05."
           },
-          "verified": false,
+          "verified": true,
           "checked": "2026-12-05",
-          "note": "The directory entry may be an older link. Open it and confirm."
+          "note": "Opened. This APS covers adults 18 to 59 with a disability. Adults 60 and older are served by the Department of Aging, which the older CMS-style link pointed to."
         }
       ]
     },
@@ -4678,6 +4814,23 @@
           "note": "Listed by ACF as the LIHEAP grantee. We did not open the state page. The link may be old or may sit on a general agency page. The ACF list gives an http link."
         },
         {
+          "program": "wic",
+          "name": "Texas WIC",
+          "agency": "Texas Health and Human Services",
+          "url": "https://texaswic.org/apply",
+          "infoUrl": null,
+          "via": "state-page",
+          "source": {
+            "url": "https://texaswic.org/apply",
+            "method": "read",
+            "read": "2026-12-05",
+            "note": "The state page itself, opened on 2026-12-05."
+          },
+          "verified": true,
+          "checked": "2026-12-05",
+          "note": "Opened. The address is not a .gov one, but the page carries the Texas HHS logo and credits Texas HHS. It offers an online referral and a phone line."
+        },
+        {
           "program": "sua",
           "name": "Texas Department of Health and Human Services – Aging Services",
           "agency": "Texas Department of Health and Human Services – Aging Services",
@@ -4714,19 +4867,19 @@
         {
           "program": "aps",
           "name": "Texas Adult Protective Services",
-          "agency": null,
-          "url": "https://www.dfps.texas.gov/Contact_Us/report_abuse.asp",
+          "agency": "Texas Department of Family and Protective Services",
+          "url": "https://dfps.texas.gov/Protect_Texas_Adults/",
           "infoUrl": null,
-          "via": "third-party-directory",
+          "via": "state-page",
           "source": {
-            "url": "https://www.napsa-now.org/help-in-your-area/",
+            "url": "https://dfps.texas.gov/Protect_Texas_Adults/",
             "method": "read",
             "read": "2026-12-05",
-            "note": "NAPSA Help In Your Area, a directory of state APS programs that is not a government page."
+            "note": "The state page itself, opened on 2026-12-05."
           },
-          "verified": false,
+          "verified": true,
           "checked": "2026-12-05",
-          "note": "The directory entry may be an older link. Open it and confirm."
+          "note": "Opened. The page gives a reporting line and says to call 911 in an emergency. It has no online form."
         }
       ]
     },

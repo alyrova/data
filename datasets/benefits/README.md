@@ -56,7 +56,7 @@ Counts per service (entries, then how many are verified): SNAP 9 (7 verified), M
 - **Federal.** The pages for NSLP, SBP, WIC, TANF, Section 8 and others gave little on documents, decision times and appeals. Those
   values are marked in `unread` and need a read of the program page. TANF and LIHEAP pages on acf.gov would not load.
 - **States.** Full coverage (51 entries): Medicaid, State Unit on Aging, SHIP, Adult Protective Services. Partial: SNAP, TANF, LIHEAP, Unemployment Insurance. Not yet here: WIC, 211. `coverage` in `states.json` shows the counts. Most SNAP, TANF, WIC and 211 entries need a search per state, because the federal directories do not list state links.
-- **Verification.** 12 of 296 state entries are verified. The rest need the state page opened.
+- **Verification.** 31 of 305 state entries are verified. The rest need the state page opened.
 
 ## Update cadence
 
