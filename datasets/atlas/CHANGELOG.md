@@ -2,6 +2,121 @@
 
 Each data file carries a `version`. This file says what changed.
 
+## 2026.12.04-3
+
+- Daily research run of 2026-12-04 (`us.json` only, now 2026.12.04-3). An open PR already
+  covered the queue's first 123 items (California, Delaware, Florida, Georgia, Hawaii — see
+  `research/2026-12-04`, not yet merged), so this run moved to the next distinct part of the
+  queue instead of duplicating it: Iowa, Idaho, Illinois and Indiana, 104 queue items in all.
+  40 distinct addresses opened and moved from "found" to checked.
+- Firecrawl was out of daily credits for the whole run (confirmed by this account's other runs
+  today too); every page was read with WebFetch instead.
+- **Addresses corrected after a redirect or a dead page:**
+  - Iowa's tax agency, `tax.iowa.gov`, now redirects to `revenue.iowa.gov`.
+  - Iowa's utilities regulator, `iub.iowa.gov` (Iowa Utilities Board), now redirects to
+    `iuc.iowa.gov` (renamed the Iowa Utilities Commission; the page itself still carries the
+    old "IUB" name in places).
+  - Indiana's Election Division address, `indianavoters.in.gov`, no longer resolves; corrected
+    to `in.gov/sos/elections/`, confirmed on the Secretary of State's own site.
+- **Could not be opened today, left as "found":**
+  - Illinois Secretary of State, Driver Services and Business Services (`ilsos.gov`): the
+    homepage loaded but returned a stale 2021-22 appointment notice, not a current page for
+    either service, and the specific sub-pages tried (`/departments/drivers.html`,
+    `/departments/business_services/`) are blocked by the site's `robots.txt` for every reader
+    this run had. Someone will need to open these by hand.
+  - Illinois Commerce Commission (utilities), `icc.illinois.gov`: blocked by `robots.txt`.
+  - Iowa Secretary of State, Elections Division, voter information page: failed with a client
+    error on two tries.
+- No overlap with `research/2026-12-04` (the other atlas PR open today): that PR's batch and
+  this one are disjoint parts of the research queue, confirmed before this run started.
+
+## 2026.12.04-2
+
+- Continuation of today's run (`us.json` only, now 2026.12.04-2), on the same branch and PR as
+  2026.12.04-1. This time both Firecrawl and WebFetch were available, so the rest of that run's
+  batch — all 58 unique found-but-unverified addresses across California, Delaware, Florida,
+  Georgia and Hawaii, plus one national prerequisite — were opened and checked today.
+- **National prerequisite filled:** the FBI's National Instant Criminal Background Check System
+  (NICS) registry had `url: null`. It is now `https://ucr.fbi.gov/nics/nics` (FBI CJIS/UCR site),
+  verified.
+- **California (8 agency addresses, 1 requirement):** DMV ID cards, DCA (also the
+  professional-licence requirement), BOE property tax, Courts self-help, DFPI banking, DFPI
+  securities, DRE (a tenant/landlord guide published by the department, not its homepage), and
+  CDSS child care licensing. The DMV address on file was missing a hyphen and redirected to the
+  corrected path.
+- **Delaware (9 agency addresses, 1 requirement):** Superior Court weapons permits, Dept of
+  Insurance consumer services, DMV Real ID, DPR (also the professional-licence requirement),
+  Justice of the Peace Court, Office of the State Bank Commissioner, DOJ Investor Protection
+  Unit, DOJ landlord-tenant unit, and the Office of Child Care Licensing — whose address moved
+  (`education.delaware.gov/families/occl/` now redirects to `.../birth-age-5/occl/`).
+- **Florida (17 agency addresses, 11 requirements):** vital records, driving, elections (moved:
+  `dos.myflorida.com` now redirects to `dos.fl.gov`), business formation (same move), state tax
+  (floridarevenue.com redirects to its `/Pages/default.aspx`), wildlife licensing, consumer
+  services, driver ID cards, property tax oversight, courts help, OFR banking, OFR securities,
+  DCF child care, FWC boating, boat/fish/hunt licensing, concealed-weapon licensing, and health
+  insurance consumer services (moved, same domain). Two addresses needed real correction, not
+  just a redirect: **labour** (`floridacommerce.gov` does not resolve at all; the Florida Dept
+  of State's own "State Agency Homepages" directory, opened the same day, confirms the
+  department's current address is `https://www.floridajobs.org/`) and **own-firearm**
+  (`fdle.state.fl.us/FPP/FAQs2` and every other `/FPP/*` path on that site now 404; FDLE moved
+  this content to `/records-services/firearm-purchase-program`, found via the site's own
+  homepage links). Professional licensing (`myfloridalicense.com`) redirects to
+  `www2.myfloridalicense.com`.
+- **Georgia (10 agency addresses, 9 requirements):** vital records, driver services, elections,
+  the Secretary of State (companies), revenue, wildlife licensing and boating, the firearms
+  carry-licence page (county probate courts handle it), consumer protection, the state health
+  exchange, and the fish/hunt licensing pages. No redirects or dead links.
+- **Hawaii:** the one address left over from 2026.12.04-1 (wildlife/hunting licensing) checked
+  cleanly, along with the 7 requirement rows that point at the same offices 2026.12.04-1 had
+  already verified as agencies but left unverified as separate requirement entries (vital
+  records, driving, elections, taxation, boating, hunting). **Correction to 2026.12.04-1:** its
+  "companies" agency entry recorded `hbe.ehawaii.gov/BizEx/home.eb` as verified, but that address
+  now serves only a notice that the Business Registration Division's portal moved to
+  `https://hbe.dcca.hawaii.gov/` ("Redirecting in 10 seconds..."). The new portal was opened and
+  confirmed today; both the agency and the form-company requirement now point to it.
+- Every change above carries `verified: true, found: false, checked: "2026-12-04"` and a `source`
+  note naming the page opened and a supporting quote, per P-236.
+
+## 2026.12.04-1
+
+- Daily research run of 2026-12-04 (`us.json` only, now 2026.12.04-1). The queue's next batch
+  (`atlas:check --next=100`) was entirely found-but-unverified addresses across five states:
+  California, Delaware, Florida, Georgia and Hawaii (58 unique addresses).
+- **Both readers were down for almost the whole run.** Firecrawl refused the very first call
+  with an insufficient-credits error, so it was not used again. WebFetch (via the `web-fetch`
+  helper) then failed on every California, Delaware, Florida and Georgia address — all with the
+  same `PROVENANCE_REQUIRED` error ("the user did not answer an earlier permission request in
+  time... do not retry"), tried once in parallel batches and again sequentially with the same
+  result. This is the same approval-timeout failure noted in 2026.12.03-3 and 2026.12.03-2;
+  it has now blocked three runs in a row and looks like a standing problem with this
+  environment's WebFetch approval step, not a one-off. **Flagging for the founder:** until
+  WebFetch approvals or a self-hosted Firecrawl (`FIRECRAWL_API_URL`) are fixed, a research run
+  can only make progress on whichever addresses happen to load.
+- Hawaii's 8 addresses were the exception — 7 of 8 loaded normally through WebFetch and are now
+  checked: vital records, driving licences (county offices), elections, business registration,
+  taxation, boat registration and consumer protection. Why Hawaii loaded when nothing else did
+  is not clear; it may simply be the one domain group the approval step let through this run.
+- The 8th Hawaii address (the hunting/wildlife licence page, `hunting.ehawaii.gov`) hit the same
+  `PROVENANCE_REQUIRED` error as the other states and stays found, not yet checked. A side
+  search for Hawaii's missing firearms/concealed-carry authority (`public-safety`, still
+  `url: null`) also failed: the one candidate page tried, the Attorney General's firearms page,
+  returned a site error, so the gap stays unresolved and unguessed.
+- **Left for the next run, unchanged:** all 8 California, 9 Delaware, 20 Florida and 10 Georgia
+  addresses from this batch — every one of them loaded neither through Firecrawl nor WebFetch
+  today. None were edited; none should be treated as checked.
+- **Cleanup, unrelated to today's readers:** four stale duplicate agency entries found while
+  reading these states' data (a prior run appended a second, more complete entry instead of
+  replacing the first) were removed, keeping the newer, fully-sourced one in each case:
+  California labour (Department of Industrial Relations), and Delaware labour (Department of
+  Labor), utilities (Public Service Commission) and insurance (Department of Insurance — this
+  pair also had a stale `url: null` "named only" entry sitting alongside an already-verified one
+  with a real URL). No address, name or fact changed; only the leftover duplicate rows were
+  removed.
+- None of the 5 high-priority cross-check rows in `src/content/sources/queue.json` concern the
+  United States (they are all `crosscheck/subdivisions` disagreements for Cape Verde, the
+  Dominican Republic, Guinea-Bissau, St Kitts & Nevis and Thailand), so none applied to this
+  batch and none were touched.
+
 ## 2026.12.03-4
 
 - Daily research run of 2026-12-03 (`us.json` only, now 2026.12.03-4). Closed out the 15 states
