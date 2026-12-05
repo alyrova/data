@@ -189,6 +189,13 @@ describe("the Florida dataset as shipped", () => {
       for (const f of ["aaa", "adrc", "foodBank", "legalAid", "emergencyManagement"])
         expect((c[f] as string[]).length, `${c.id as string} ${f}`).toBeGreaterThan(0);
   });
+  it("gives every county exactly one Red Cross chapter and at most one of each other single-agency role", () => {
+    for (const c of d.counties) {
+      expect((c.redCross as string[]).length, c.id as string).toBe(1);
+      for (const f of ["aaa", "adrc", "foodBank", "legalAid", "twoOneOne", "coc", "emergencyManagement"])
+        expect((c[f] as string[]).length, `${c.id as string} ${f}`).toBeLessThanOrEqual(1);
+    }
+  });
   it("has eleven area agencies, nine food banks, seven legal aid programs and 27 lead agencies", () => {
     const n = (role: string) => d.organizations.filter((o) => o.roles.includes(role)).length;
     expect(n("aaa")).toBe(11);
@@ -197,6 +204,7 @@ describe("the Florida dataset as shipped", () => {
     expect(n("coc")).toBe(27);
     expect(n("two-one-one")).toBe(11);
     expect(n("emergency-management")).toBe(67);
+    expect(n("red-cross")).toBe(11);
   });
   it("was read on the stated day, and every record says so", () => {
     expect(d.checked).toBe("2026-12-05");

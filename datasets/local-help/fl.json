@@ -4778,33 +4778,85 @@
       "method": "read",
       "checked": "2026-12-05",
       "verified": false,
-      "note": "Part of the American Red Cross of North and Central Florida region. The page's main text lists these seven counties. Its search description also lists Calhoun, Gulf and Jackson, so those three are left out until the page agrees with itself."
+      "note": "Region: North and Central Florida. The page's main text lists these seven counties. Its search description also lists Calhoun, Gulf and Jackson, which the Capital Area page's main text gives to that chapter. We follow the main texts."
     },
     {
-      "id": "fl-red-cross-tampa-bay",
+      "id": "fl-red-cross-capital-area",
       "roles": [
         "red-cross"
       ],
-      "name": "American Red Cross Tampa Bay Chapter",
-      "url": "https://www.redcross.org/local/florida/north-central-florida/about-us/locations/tampa-bay.html",
+      "name": "American Red Cross Capital Area Chapter",
+      "url": "https://www.redcross.org/local/florida/north-central-florida/about-us/locations/capital-area.html",
       "officialHosts": [
         "www.redcross.org"
       ],
       "phones": [],
       "source": {
-        "url": "https://www.redcross.org/local/florida/north-central-florida/about-us/locations/tampa-bay.html",
+        "url": "https://www.redcross.org/local/florida/north-central-florida/about-us/locations/capital-area.html",
         "kind": "operator",
         "read": "2026-12-05"
       },
       "coverageSource": {
-        "url": "https://www.redcross.org/local/florida/north-central-florida/about-us/locations/tampa-bay.html",
+        "url": "https://www.redcross.org/local/florida/north-central-florida/about-us/locations/capital-area.html",
+        "kind": "operator",
+        "read": "2026-12-05"
+      },
+      "method": "read",
+      "checked": "2026-12-05",
+      "verified": false,
+      "note": "Region: North and Central Florida. The page's main text lists these nine counties. Its search description lists twelve others, six of which the North Central Florida page's main text gives to that chapter. We follow the main texts."
+    },
+    {
+      "id": "fl-red-cross-north-central-florida",
+      "roles": [
+        "red-cross"
+      ],
+      "name": "American Red Cross North Central Florida Chapter",
+      "url": "https://www.redcross.org/local/florida/north-central-florida/about-us/locations/north-central-florida.html",
+      "officialHosts": [
+        "www.redcross.org"
+      ],
+      "phones": [],
+      "source": {
+        "url": "https://www.redcross.org/local/florida/north-central-florida/about-us/locations/north-central-florida.html",
+        "kind": "operator",
+        "read": "2026-12-05"
+      },
+      "coverageSource": {
+        "url": "https://www.redcross.org/local/florida/north-central-florida/about-us/locations/north-central-florida.html",
         "kind": "operator",
         "read": "2026-12-05"
       },
       "method": "read",
       "checked": "2026-12-05",
       "verified": true,
-      "note": "Part of the American Red Cross of North and Central Florida region."
+      "note": "Region: North and Central Florida. The page spells Hamilton as Hamiton. Read as Hamilton."
+    },
+    {
+      "id": "fl-red-cross-northeast-florida",
+      "roles": [
+        "red-cross"
+      ],
+      "name": "American Red Cross Northeast Florida Chapter",
+      "url": "https://www.redcross.org/local/florida/north-central-florida/about-us/locations/northeast-florida.html",
+      "officialHosts": [
+        "www.redcross.org"
+      ],
+      "phones": [],
+      "source": {
+        "url": "https://www.redcross.org/local/florida/north-central-florida/about-us/locations/northeast-florida.html",
+        "kind": "operator",
+        "read": "2026-12-05"
+      },
+      "coverageSource": {
+        "url": "https://www.redcross.org/local/florida/north-central-florida/about-us/locations/northeast-florida.html",
+        "kind": "operator",
+        "read": "2026-12-05"
+      },
+      "method": "read",
+      "checked": "2026-12-05",
+      "verified": false,
+      "note": "Region: North and Central Florida (regional headquarters). The page's main text lists these seven counties. Its search description lists thirteen, including six that the North Central Florida page gives to that chapter. We follow the main texts."
     },
     {
       "id": "fl-red-cross-central-florida-coast",
@@ -4830,7 +4882,163 @@
       "method": "read",
       "checked": "2026-12-05",
       "verified": true,
-      "note": "Part of the American Red Cross of North and Central Florida region. The page's search description names only Orange, Osceola and Seminole; the main text names these eight."
+      "note": "Region: North and Central Florida. The page's search description names only Orange, Osceola and Seminole; the main text names these eight."
+    },
+    {
+      "id": "fl-red-cross-tampa-bay",
+      "roles": [
+        "red-cross"
+      ],
+      "name": "American Red Cross Tampa Bay Chapter",
+      "url": "https://www.redcross.org/local/florida/north-central-florida/about-us/locations/tampa-bay.html",
+      "officialHosts": [
+        "www.redcross.org"
+      ],
+      "phones": [],
+      "source": {
+        "url": "https://www.redcross.org/local/florida/north-central-florida/about-us/locations/tampa-bay.html",
+        "kind": "operator",
+        "read": "2026-12-05"
+      },
+      "coverageSource": {
+        "url": "https://www.redcross.org/local/florida/north-central-florida/about-us/locations/tampa-bay.html",
+        "kind": "operator",
+        "read": "2026-12-05"
+      },
+      "method": "read",
+      "checked": "2026-12-05",
+      "verified": true,
+      "note": "Region: North and Central Florida."
+    },
+    {
+      "id": "fl-red-cross-palm-beach-treasure-coast",
+      "roles": [
+        "red-cross"
+      ],
+      "name": "American Red Cross Palm Beach and Treasure Coast Chapter",
+      "url": "https://www.redcross.org/local/florida/south-florida/about-us/locations/palm-beach-treasure-coast.html",
+      "officialHosts": [
+        "www.redcross.org"
+      ],
+      "phones": [],
+      "source": {
+        "url": "https://www.redcross.org/local/florida/south-florida/about-us/locations/palm-beach-treasure-coast.html",
+        "kind": "operator",
+        "read": "2026-12-05"
+      },
+      "coverageSource": {
+        "url": "https://www.redcross.org/local/florida/south-florida/about-us/locations/palm-beach-treasure-coast.html",
+        "kind": "operator",
+        "read": "2026-12-05"
+      },
+      "method": "read",
+      "checked": "2026-12-05",
+      "verified": true,
+      "note": "Region: South Florida."
+    },
+    {
+      "id": "fl-red-cross-broward-county",
+      "roles": [
+        "red-cross"
+      ],
+      "name": "American Red Cross Broward County Chapter",
+      "url": "https://www.redcross.org/local/florida/south-florida/about-us/locations/broward-county.html",
+      "officialHosts": [
+        "www.redcross.org"
+      ],
+      "phones": [],
+      "source": {
+        "url": "https://www.redcross.org/local/florida/south-florida/about-us/locations/broward-county.html",
+        "kind": "operator",
+        "read": "2026-12-05"
+      },
+      "coverageSource": {
+        "url": "https://www.redcross.org/local/florida/south-florida/about-us/locations/broward-county.html",
+        "kind": "operator",
+        "read": "2026-12-05"
+      },
+      "method": "read",
+      "checked": "2026-12-05",
+      "verified": true,
+      "note": "Region: South Florida. The page's search description gives a different street address from its text, so no address is kept."
+    },
+    {
+      "id": "fl-red-cross-southwest-florida",
+      "roles": [
+        "red-cross"
+      ],
+      "name": "American Red Cross Southwest Florida Chapter",
+      "url": "https://www.redcross.org/local/florida/south-florida/about-us/locations/southwest-gulf-coast-to-glades.html",
+      "officialHosts": [
+        "www.redcross.org"
+      ],
+      "phones": [],
+      "source": {
+        "url": "https://www.redcross.org/local/florida/south-florida/about-us/locations/southwest-gulf-coast-to-glades.html",
+        "kind": "operator",
+        "read": "2026-12-05"
+      },
+      "coverageSource": {
+        "url": "https://www.redcross.org/local/florida/south-florida/about-us/locations/southwest-gulf-coast-to-glades.html",
+        "kind": "operator",
+        "read": "2026-12-05"
+      },
+      "method": "read",
+      "checked": "2026-12-05",
+      "verified": true,
+      "note": "Region: South Florida."
+    },
+    {
+      "id": "fl-red-cross-greater-miami-and-the-keys",
+      "roles": [
+        "red-cross"
+      ],
+      "name": "American Red Cross Greater Miami and the Keys Chapter",
+      "url": "https://www.redcross.org/local/florida/south-florida/about-us/locations/greater-miami-the-keys.html",
+      "officialHosts": [
+        "www.redcross.org"
+      ],
+      "phones": [],
+      "source": {
+        "url": "https://www.redcross.org/local/florida/south-florida/about-us/locations/greater-miami-the-keys.html",
+        "kind": "operator",
+        "read": "2026-12-05"
+      },
+      "coverageSource": {
+        "url": "https://www.redcross.org/local/florida/south-florida/about-us/locations/greater-miami-the-keys.html",
+        "kind": "operator",
+        "read": "2026-12-05"
+      },
+      "method": "read",
+      "checked": "2026-12-05",
+      "verified": true,
+      "note": "Region: South Florida (regional headquarters)."
+    },
+    {
+      "id": "fl-red-cross-mid-florida",
+      "roles": [
+        "red-cross"
+      ],
+      "name": "American Red Cross Mid-Florida Chapter",
+      "url": "https://www.redcross.org/local/florida/south-florida/about-us/locations/mid-florida.html",
+      "officialHosts": [
+        "www.redcross.org"
+      ],
+      "phones": [],
+      "source": {
+        "url": "https://www.redcross.org/local/florida/south-florida/about-us/locations/mid-florida.html",
+        "kind": "operator",
+        "read": "2026-12-05"
+      },
+      "coverageSource": {
+        "url": "https://www.redcross.org/local/florida/south-florida/about-us/locations/mid-florida.html",
+        "kind": "operator",
+        "read": "2026-12-05"
+      },
+      "method": "read",
+      "checked": "2026-12-05",
+      "verified": true,
+      "note": "Region: South Florida."
     }
   ],
   "counties": [
@@ -4862,7 +5070,9 @@
       "emergencyManagement": [
         "fl-em-alachua"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-north-central-florida"
+      ]
     },
     {
       "id": "fl-baker",
@@ -4890,7 +5100,9 @@
       "emergencyManagement": [
         "fl-em-baker"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-northeast-florida"
+      ]
     },
     {
       "id": "fl-bay",
@@ -4952,7 +5164,9 @@
       "emergencyManagement": [
         "fl-em-bradford"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-north-central-florida"
+      ]
     },
     {
       "id": "fl-brevard",
@@ -5015,7 +5229,9 @@
       "emergencyManagement": [
         "fl-em-broward"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-broward-county"
+      ]
     },
     {
       "id": "fl-calhoun",
@@ -5045,7 +5261,9 @@
       "emergencyManagement": [
         "fl-em-calhoun"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-capital-area"
+      ]
     },
     {
       "id": "fl-charlotte",
@@ -5075,7 +5293,9 @@
       "emergencyManagement": [
         "fl-em-charlotte"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-southwest-florida"
+      ]
     },
     {
       "id": "fl-citrus",
@@ -5137,7 +5357,9 @@
       "emergencyManagement": [
         "fl-em-clay"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-northeast-florida"
+      ]
     },
     {
       "id": "fl-collier",
@@ -5167,7 +5389,9 @@
       "emergencyManagement": [
         "fl-em-collier"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-southwest-florida"
+      ]
     },
     {
       "id": "fl-columbia",
@@ -5197,7 +5421,9 @@
       "emergencyManagement": [
         "fl-em-columbia"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-north-central-florida"
+      ]
     },
     {
       "id": "fl-desoto",
@@ -5227,7 +5453,9 @@
       "emergencyManagement": [
         "fl-em-desoto"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-mid-florida"
+      ]
     },
     {
       "id": "fl-dixie",
@@ -5255,7 +5483,9 @@
       "emergencyManagement": [
         "fl-em-dixie"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-north-central-florida"
+      ]
     },
     {
       "id": "fl-duval",
@@ -5285,7 +5515,9 @@
       "emergencyManagement": [
         "fl-em-duval"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-northeast-florida"
+      ]
     },
     {
       "id": "fl-escambia",
@@ -5347,7 +5579,9 @@
       "emergencyManagement": [
         "fl-em-flagler"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-northeast-florida"
+      ]
     },
     {
       "id": "fl-franklin",
@@ -5377,7 +5611,9 @@
       "emergencyManagement": [
         "fl-em-franklin"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-capital-area"
+      ]
     },
     {
       "id": "fl-gadsden",
@@ -5407,7 +5643,9 @@
       "emergencyManagement": [
         "fl-em-gadsden"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-capital-area"
+      ]
     },
     {
       "id": "fl-gilchrist",
@@ -5437,7 +5675,9 @@
       "emergencyManagement": [
         "fl-em-gilchrist"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-north-central-florida"
+      ]
     },
     {
       "id": "fl-glades",
@@ -5467,7 +5707,9 @@
       "emergencyManagement": [
         "fl-em-glades"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-southwest-florida"
+      ]
     },
     {
       "id": "fl-gulf",
@@ -5497,7 +5739,9 @@
       "emergencyManagement": [
         "fl-em-gulf"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-capital-area"
+      ]
     },
     {
       "id": "fl-hamilton",
@@ -5527,7 +5771,9 @@
       "emergencyManagement": [
         "fl-em-hamilton"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-north-central-florida"
+      ]
     },
     {
       "id": "fl-hardee",
@@ -5557,7 +5803,9 @@
       "emergencyManagement": [
         "fl-em-hardee"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-mid-florida"
+      ]
     },
     {
       "id": "fl-hendry",
@@ -5587,7 +5835,9 @@
       "emergencyManagement": [
         "fl-em-hendry"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-southwest-florida"
+      ]
     },
     {
       "id": "fl-hernando",
@@ -5649,7 +5899,9 @@
       "emergencyManagement": [
         "fl-em-highlands"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-mid-florida"
+      ]
     },
     {
       "id": "fl-hillsborough",
@@ -5743,7 +5995,9 @@
       "emergencyManagement": [
         "fl-em-indian-river"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-palm-beach-treasure-coast"
+      ]
     },
     {
       "id": "fl-jackson",
@@ -5773,7 +6027,9 @@
       "emergencyManagement": [
         "fl-em-jackson"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-capital-area"
+      ]
     },
     {
       "id": "fl-jefferson",
@@ -5803,7 +6059,9 @@
       "emergencyManagement": [
         "fl-em-jefferson"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-capital-area"
+      ]
     },
     {
       "id": "fl-lafayette",
@@ -5833,7 +6091,9 @@
       "emergencyManagement": [
         "fl-em-lafayette"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-north-central-florida"
+      ]
     },
     {
       "id": "fl-lake",
@@ -5895,7 +6155,9 @@
       "emergencyManagement": [
         "fl-em-lee"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-southwest-florida"
+      ]
     },
     {
       "id": "fl-leon",
@@ -5925,7 +6187,9 @@
       "emergencyManagement": [
         "fl-em-leon"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-capital-area"
+      ]
     },
     {
       "id": "fl-levy",
@@ -5955,7 +6219,9 @@
       "emergencyManagement": [
         "fl-em-levy"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-north-central-florida"
+      ]
     },
     {
       "id": "fl-liberty",
@@ -5985,7 +6251,9 @@
       "emergencyManagement": [
         "fl-em-liberty"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-capital-area"
+      ]
     },
     {
       "id": "fl-madison",
@@ -6015,7 +6283,9 @@
       "emergencyManagement": [
         "fl-em-madison"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-north-central-florida"
+      ]
     },
     {
       "id": "fl-manatee",
@@ -6109,7 +6379,9 @@
       "emergencyManagement": [
         "fl-em-martin"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-palm-beach-treasure-coast"
+      ]
     },
     {
       "id": "fl-miami-dade",
@@ -6140,7 +6412,9 @@
       "emergencyManagement": [
         "fl-em-miami-dade"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-greater-miami-and-the-keys"
+      ]
     },
     {
       "id": "fl-monroe",
@@ -6170,7 +6444,9 @@
       "emergencyManagement": [
         "fl-em-monroe"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-greater-miami-and-the-keys"
+      ]
     },
     {
       "id": "fl-nassau",
@@ -6200,7 +6476,9 @@
       "emergencyManagement": [
         "fl-em-nassau"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-northeast-florida"
+      ]
     },
     {
       "id": "fl-okaloosa",
@@ -6262,7 +6540,9 @@
       "emergencyManagement": [
         "fl-em-okeechobee"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-mid-florida"
+      ]
     },
     {
       "id": "fl-orange",
@@ -6355,7 +6635,9 @@
       "emergencyManagement": [
         "fl-em-palm-beach"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-palm-beach-treasure-coast"
+      ]
     },
     {
       "id": "fl-pasco",
@@ -6449,7 +6731,9 @@
       "emergencyManagement": [
         "fl-em-polk"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-mid-florida"
+      ]
     },
     {
       "id": "fl-putnam",
@@ -6479,7 +6763,9 @@
       "emergencyManagement": [
         "fl-em-putnam"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-northeast-florida"
+      ]
     },
     {
       "id": "fl-st-johns",
@@ -6509,7 +6795,9 @@
       "emergencyManagement": [
         "fl-em-st-johns"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-northeast-florida"
+      ]
     },
     {
       "id": "fl-st-lucie",
@@ -6539,7 +6827,9 @@
       "emergencyManagement": [
         "fl-em-st-lucie"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-palm-beach-treasure-coast"
+      ]
     },
     {
       "id": "fl-santa-rosa",
@@ -6601,7 +6891,9 @@
       "emergencyManagement": [
         "fl-em-sarasota"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-southwest-florida"
+      ]
     },
     {
       "id": "fl-seminole",
@@ -6695,7 +6987,9 @@
       "emergencyManagement": [
         "fl-em-suwannee"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-north-central-florida"
+      ]
     },
     {
       "id": "fl-taylor",
@@ -6725,7 +7019,9 @@
       "emergencyManagement": [
         "fl-em-taylor"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-north-central-florida"
+      ]
     },
     {
       "id": "fl-union",
@@ -6753,7 +7049,9 @@
       "emergencyManagement": [
         "fl-em-union"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-north-central-florida"
+      ]
     },
     {
       "id": "fl-volusia",
@@ -6815,7 +7113,9 @@
       "emergencyManagement": [
         "fl-em-wakulla"
       ],
-      "redCross": []
+      "redCross": [
+        "fl-red-cross-capital-area"
+      ]
     },
     {
       "id": "fl-walton",

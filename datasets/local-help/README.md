@@ -21,12 +21,11 @@ Organisations only. We list no private person, no email address and no street ad
 | `dvCenter` | A certified domestic violence center (41 centers) | 66 |
 | `coc` | The Continuum of Care lead agency for homelessness (27 agencies) | 64 |
 | `emergencyManagement` | The county emergency management office, for disasters (67 offices) | 67 |
-| `redCross` | The American Red Cross chapter (3 chapters of North and Central Florida) | 21 |
+| `redCross` | The American Red Cross chapter (11 chapters in two regions) | 67 |
 
 A field is an empty list when we could not read a source for it. We never guess. Pasco has no 211 provider here because two pages
 of the Florida 211 network disagree. Osceola has no domestic violence center because the coalition's list shows none. Baker, Dixie
-and Union have no Continuum of Care lead agency because the state directory lists none for them. Red Cross chapters for the rest
-of the state are not yet read.
+and Union have no Continuum of Care lead agency because the state directory lists none for them.
 
 State level, in `statewide`: the Florida Elder Helpline, the Florida DCF ACCESS site and call center (to apply for SNAP, Medicaid
 and cash help), and the Florida Domestic Violence Hotline. We found no page that names ACCESS customer service centers by county,
@@ -54,10 +53,10 @@ A county has `id`, `name`, `fips` and the nine lists above, each a list of organ
 (`kind` is `operator` or `government`). The validator fails any other combination.
 
 `verified: false` means a lead, not a fact: the page is a state association, a funder or a list, or the page was unclear, and the
-`note` says why. Show these with care. Of the 179 organisations, 123 are verified. Not verified: the 11 211 providers (read on the
+`note` says why. Show these with care. Of the 187 organisations, 129 are verified. Not verified: the 11 211 providers (read on the
 Florida 211 network page, not their own), the 41 domestic violence centers (read on the coalition's list), Feeding the Gulf Coast
 and Feeding Tampa Bay (counties from Feeding Florida), Legal Services of North Florida (counties from the Florida Bar Foundation
-list) and the Northwest Florida Red Cross chapter (its page names counties two ways).
+list) and the Northwest Florida, Capital Area and Northeast Florida Red Cross chapters (each page's search description names different counties from its main text; we follow the main text, and the main texts of the eleven chapters share the 67 counties once each).
 
 ## Rules
 

@@ -27,11 +27,11 @@ Terms for each upstream source are in [LICENSES/](../../LICENSES/README.md). The
 | ---- | ----: |
 | floridadisaster.org | 134 |
 | fcadv.org | 84 |
+| redcross.org | 33 |
 | myflfamilies.com | 28 |
 | prod.myflfamilies.com | 27 |
 | elderaffairs.org | 24 |
 | fl211.org | 22 |
-| redcross.org | 9 |
 | lsc.gov | 7 |
 | allfaithsfoodbank.org | 3 |
 | feedhopenow.org | 3 |
