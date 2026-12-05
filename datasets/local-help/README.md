@@ -24,8 +24,12 @@ Organisations only. We list no private person, no email address and no street ad
 | `redCross` | The American Red Cross chapter (11 chapters in two regions) | 67 |
 
 A field is an empty list when we could not read a source for it. We never guess. Pasco has no 211 provider here because two pages
-of the Florida 211 network disagree. Osceola has no domestic violence center because the coalition's list shows none. Baker, Dixie
-and Union have no Continuum of Care lead agency because the state directory lists none for them.
+of the Florida 211 network disagree. Osceola has no domestic violence center because the coalition's list shows none; DCF's own
+center finder is an interactive report our tools could not read (checked again 2026-12-05). Baker has no Continuum of Care lead
+agency because neither DCF homelessness page lists one. Dixie and Union are left empty because two DCF pages disagree (checked
+2026-12-05): www.myflfamilies.com/homelessness names Keys to Home for Alachua, Bradford, Gilchrist, Levy and Putnam only, while
+myflfamilies.com/services/abuse/homelessness names the TaskForce for Ending Homelessness for those five counties plus Dixie and
+Union. A person should ask DCF which is current.
 
 State level, in `statewide`: the Florida Elder Helpline, the Florida DCF ACCESS site and call center (to apply for SNAP, Medicaid
 and cash help), and the Florida Domestic Violence Hotline. We found no page that names ACCESS customer service centers by county,
